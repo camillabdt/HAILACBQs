@@ -1,0 +1,1372 @@
+{
+  "captured_at_utc": "2026-10-21T19:14:32.050411+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-046",
+    "execution_order": 46,
+    "corpus_id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos",
+    "area": "Matemática para Computação",
+    "subarea": "Grafos",
+    "habilidade": "Modelar relações por grafos",
+    "objeto_conhecimento": "Conceitos básicos de grafos",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "ROSEN, K. Discrete Mathematics and Its Applications.",
+    "texto_base": "Grafos são formados por vértices e arestas e podem ser dirigidos ou não dirigidos. Caminhos, ciclos, graus e conectividade descrevem propriedades úteis na modelagem de redes e dependências.",
+    "objetivo_pedagogico": "Modelar relações por grafos. Foco conceitual: Conceitos básicos de grafos."
+  },
+  "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+  "create_response": {
+    "id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-046",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T19:13:31.568141+00:00",
+    "updated_at": "2026-10-21T19:13:31.568141+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-046",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Modelar relações por grafos. Foco conceitual: Conceitos básicos de grafos.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Modelar relações por grafos",
+      "objeto_conhecimento": "Conceitos básicos de grafos",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+    "version": {
+      "id": "070f8586-7670-46a3-9715-b0173fca9080",
+      "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:14:31.995960+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um grafo dirigido modela as dependências entre as etapas de um projeto: os vértices são {A, B, C, D} e as arestas são A→B, A→C, B→D e C→D. Nenhum vértice tem uma aresta que o leve a ele próprio nem existe caminho que retorne a um vértice já visitado. Qual propriedade descreve corretamente essa característica do grafo?",
+        "alternativas": [
+          "Graus dos vértix iguais",
+          "Semântica lógico-funcional",
+          "Linguagem de programação",
+          "Grafos completos",
+          "Grafo dirigido acíclico"
+        ],
+        "correta": 4,
+        "explicacao": "O grafo apresentado não contém ciclos, isto é, não há sequência de arestas que parta de um vértice e retorne ao mesmo vértice. Em grafos dirigidos, a ausência de ciclos caracteriza um grafo dirigido acíclico (DAG). Essa propriedade garante que as dependências podem ser ordenadas topologicamente, permitindo a execução das etapas sem conflitos de dependência. Outras propriedades como ser fortemente conectado, regular ou completo não se aplicam ao caso descrito.",
+        "competencia": "Analisar e modelar situações usando estruturas discretas, identificando propriedades relevantes de grafos.",
+        "habilidade": "Modelar relações por grafos",
+        "objeto_conhecimento": "Conceitos básicos de grafos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: dirigido",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: nenhum",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: dirigido",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: nenhum",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 60.455,
+  "history": {
+    "request": {
+      "id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-046",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T19:13:31.568141+00:00",
+      "updated_at": "2026-10-21T19:14:32.025211+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-046",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Modelar relações por grafos. Foco conceitual: Conceitos básicos de grafos.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Modelar relações por grafos",
+        "objeto_conhecimento": "Conceitos básicos de grafos",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "070f8586-7670-46a3-9715-b0173fca9080",
+        "version_number": 1,
+        "created_at": "2026-10-21T19:14:31.995960+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "070f8586-7670-46a3-9715-b0173fca9080",
+      "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:14:31.995960+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um grafo dirigido modela as dependências entre as etapas de um projeto: os vértices são {A, B, C, D} e as arestas são A→B, A→C, B→D e C→D. Nenhum vértice tem uma aresta que o leve a ele próprio nem existe caminho que retorne a um vértice já visitado. Qual propriedade descreve corretamente essa característica do grafo?",
+        "alternativas": [
+          "Graus dos vértix iguais",
+          "Semântica lógico-funcional",
+          "Linguagem de programação",
+          "Grafos completos",
+          "Grafo dirigido acíclico"
+        ],
+        "correta": 4,
+        "explicacao": "O grafo apresentado não contém ciclos, isto é, não há sequência de arestas que parta de um vértice e retorne ao mesmo vértice. Em grafos dirigidos, a ausência de ciclos caracteriza um grafo dirigido acíclico (DAG). Essa propriedade garante que as dependências podem ser ordenadas topologicamente, permitindo a execução das etapas sem conflitos de dependência. Outras propriedades como ser fortemente conectado, regular ou completo não se aplicam ao caso descrito.",
+        "competencia": "Analisar e modelar situações usando estruturas discretas, identificando propriedades relevantes de grafos.",
+        "habilidade": "Modelar relações por grafos",
+        "objeto_conhecimento": "Conceitos básicos de grafos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2106,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T19:13:32.543231+00:00",
+        "payload": {
+          "id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos",
+          "texto": "[Fonte 1: seed-matemtica-para-computao-conceitos-bsicos-de-grafos | Matemática para Computação | Conceitos básicos de grafos]\nGrafos são formados por vértices e arestas e podem ser dirigidos ou não dirigidos. Caminhos, ciclos, graus e conectividade descrevem propriedades úteis na modelagem de redes e dependências.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Matemática para Computação",
+            "subarea": "Grafos",
+            "habilidade": "Modelar relações por grafos",
+            "objeto_conhecimento": "Conceitos básicos de grafos",
+            "palavras_chave": [
+              "grafo",
+              "vértice",
+              "aresta",
+              "caminho",
+              "ciclo"
+            ],
+            "referencia": "ROSEN, K. Discrete Mathematics and Its Applications.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 130,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-matemtica-para-computao-conceitos-bsicos-de-grafos"
+            ],
+            "fontes": [
+              {
+                "id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos",
+                "area": "Matemática para Computação",
+                "subarea": "Grafos",
+                "objeto_conhecimento": "Conceitos básicos de grafos",
+                "referencia": "ROSEN, K. Discrete Mathematics and Its Applications.",
+                "score": 46.882864,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "basicos",
+                  "basicos__grafos",
+                  "grafos",
+                  "grafos__basicos",
+                  "grafos__modelar",
+                  "modelar",
+                  "modelar__relacoes",
+                  "por",
+                  "por__grafos",
+                  "relacoes",
+                  "relacoes__por"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "basicos",
+              "conceitual",
+              "foco",
+              "grafos",
+              "modelar",
+              "por",
+              "relacoes"
+            ],
+            "ranking": [
+              {
+                "id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos",
+                "score": 46.882864,
+                "area": "Matemática para Computação"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+                "score": 6.094553,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-modelos-nosql-e-consistncia",
+                "score": 4.891649,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-rvore-geradora-mnima",
+                "score": 4.68332,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-dijkstra-e-menores-caminhos",
+                "score": 3.623368,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-bellman-ford-e-pesos-negativos",
+                "score": 3.555368,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-floyd-warshall",
+                "score": 3.490567,
+                "area": "Algoritmos e Estruturas de Dados"
+              }
+            ],
+            "query_fingerprint": "fff1872487a74d01"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2107,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "STEM",
+        "created_at": "2026-10-21T19:13:35.023720+00:00",
+        "payload": {
+          "enunciado": "Um grafo dirigido modela as dependências entre as etapas de um projeto: os vértices são {A, B, C, D} e as arestas são A→B, A→C, B→D e C→D. Nenhum vértice tem uma aresta que o leve a ele próprio nem existe caminho que retorne a um vértice já visitado. Qual propriedade descreve corretamente essa característica do grafo?",
+          "resposta_correta": "Grafo dirigido acíclico",
+          "explicacao": "O grafo apresentado não contém ciclos, isto é, não há sequência de arestas que parta de um vértice e retorne ao mesmo vértice. Em grafos dirigidos, a ausência de ciclos caracteriza um grafo dirigido acíclico (DAG). Essa propriedade garante que as dependências podem ser ordenadas topologicamente, permitindo a execução das etapas sem conflitos de dependência. Outras propriedades como ser fortemente conectado, regular ou completo não se aplicam ao caso descrito.",
+          "competencia": "Analisar e modelar situações usando estruturas discretas, identificando propriedades relevantes de grafos.",
+          "habilidade": "Modelar relações por grafos",
+          "objeto_conhecimento": "Conceitos básicos de grafos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2001,
+            "completion_tokens": 877,
+            "total_tokens": 2878
+          }
+        }
+      },
+      {
+        "id": 2108,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T19:13:35.039057+00:00",
+        "payload": {
+          "enunciado": "Um grafo dirigido modela as dependências entre as etapas de um projeto: os vértices são {A, B, C, D} e as arestas são A→B, A→C, B→D e C→D. Nenhum vértice tem uma aresta que o leve a ele próprio nem existe caminho que retorne a um vértice já visitado. Qual propriedade descreve corretamente essa característica do grafo?",
+          "resposta_correta": "Grafo dirigido acíclico",
+          "explicacao": "O grafo apresentado não contém ciclos, isto é, não há sequência de arestas que parta de um vértice e retorne ao mesmo vértice. Em grafos dirigidos, a ausência de ciclos caracteriza um grafo dirigido acíclico (DAG). Essa propriedade garante que as dependências podem ser ordenadas topologicamente, permitindo a execução das etapas sem conflitos de dependência. Outras propriedades como ser fortemente conectado, regular ou completo não se aplicam ao caso descrito.",
+          "competencia": "Analisar e modelar situações usando estruturas discretas, identificando propriedades relevantes de grafos.",
+          "habilidade": "Modelar relações por grafos",
+          "objeto_conhecimento": "Conceitos básicos de grafos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2001,
+            "completion_tokens": 877,
+            "total_tokens": 2878
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2109,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:14:13.054453+00:00",
+        "payload": [
+          {
+            "texto": "Grafos completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Graus dos vértix iguais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Semântica lógico-funcional",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Linguagem de programação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 44,
+              "total_tokens": 644
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2110,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:14:13.060676+00:00",
+        "payload": {
+          "texto": "Grafos completos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 44,
+                "total_tokens": 644
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2111,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:14:13.065890+00:00",
+        "payload": [
+          {
+            "texto": "Grafos completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2112,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:14:13.072666+00:00",
+        "payload": {
+          "texto": "Graus dos vértix iguais",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 44,
+                "total_tokens": 644
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2113,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:14:13.076548+00:00",
+        "payload": [
+          {
+            "texto": "Grafos completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Graus dos vértix iguais",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2114,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:14:13.085584+00:00",
+        "payload": {
+          "texto": "Semântica lógico-funcional",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 44,
+                "total_tokens": 644
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2115,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:14:13.090008+00:00",
+        "payload": [
+          {
+            "texto": "Grafos completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Graus dos vértix iguais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Semântica lógico-funcional",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2116,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:14:13.099745+00:00",
+        "payload": {
+          "texto": "Linguagem de programação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 44,
+                "total_tokens": 644
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2117,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:14:13.104361+00:00",
+        "payload": [
+          {
+            "texto": "Grafos completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Graus dos vértix iguais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Semântica lógico-funcional",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Linguagem de programação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2118,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T19:14:31.939132+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Grafos completos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Graus dos vértix iguais",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Semântica lógico-funcional",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Linguagem de programação",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 663,
+            "output_tokens": 9,
+            "total_tokens": 672
+          }
+        }
+      },
+      {
+        "id": 2119,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T19:14:31.946037+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Grafos completos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Graus dos vértix iguais",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Semântica lógico-funcional",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Linguagem de programação",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 663,
+            "output_tokens": 9,
+            "total_tokens": 672
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2120,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:14:31.953431+00:00",
+        "payload": {
+          "texto": "Grafos completos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 663,
+              "output_tokens": 9,
+              "total_tokens": 672
+            }
+          }
+        }
+      },
+      {
+        "id": 2121,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:14:31.957983+00:00",
+        "payload": {
+          "texto": "Graus dos vértix iguais",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 663,
+              "output_tokens": 9,
+              "total_tokens": 672
+            }
+          }
+        }
+      },
+      {
+        "id": 2122,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:14:31.963836+00:00",
+        "payload": {
+          "texto": "Semântica lógico-funcional",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 663,
+              "output_tokens": 9,
+              "total_tokens": 672
+            }
+          }
+        }
+      },
+      {
+        "id": 2123,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:14:31.968990+00:00",
+        "payload": {
+          "texto": "Linguagem de programação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 663,
+              "output_tokens": 9,
+              "total_tokens": 672
+            }
+          }
+        }
+      },
+      {
+        "id": 2124,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T19:14:31.986093+00:00",
+        "payload": [
+          {
+            "texto": "Grafos completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Graus dos vértix iguais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Semântica lógico-funcional",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Linguagem de programação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2125,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T19:14:32.009096+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: dirigido",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: nenhum",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2126,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T19:14:32.017366+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: dirigido",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: nenhum",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 230,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: dirigido",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T19:14:32.013157+00:00"
+      },
+      {
+        "id": 231,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: nenhum",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T19:14:32.013908+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1814,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T19:13:31.569015+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-046",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Modelar relações por grafos. Foco conceitual: Conceitos básicos de grafos.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Modelar relações por grafos",
+          "objeto_conhecimento": "Conceitos básicos de grafos",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1815,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T19:13:32.551550+00:00",
+        "evidence": {
+          "id": "seed-matemtica-para-computao-conceitos-bsicos-de-grafos"
+        }
+      },
+      {
+        "id": 1816,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T19:13:35.031278+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2001,
+            "completion_tokens": 877,
+            "total_tokens": 2878
+          }
+        }
+      },
+      {
+        "id": 1817,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T19:14:31.991773+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1818,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "version_id": "070f8586-7670-46a3-9715-b0173fca9080",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T19:14:32.003410+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1819,
+        "request_id": "ab43535f-0539-4639-ab16-1d265b9ff638",
+        "version_id": "070f8586-7670-46a3-9715-b0173fca9080",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T19:14:32.025512+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: dirigido",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: nenhum",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: dirigido",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: nenhum",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 60.46
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

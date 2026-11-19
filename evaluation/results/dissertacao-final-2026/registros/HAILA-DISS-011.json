@@ -1,0 +1,1249 @@
+{
+  "captured_at_utc": "2026-10-21T14:17:49.464043+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-011",
+    "execution_order": 11,
+    "corpus_id": "seed-segurana-da-informao-xss-e-contedo-no-confivel",
+    "area": "Segurança da Informação",
+    "subarea": "Web",
+    "habilidade": "Analisar execução de scripts no cliente",
+    "objeto_conhecimento": "XSS e conteúdo não confiável",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+    "texto_base": "Cross-Site Scripting permite que conteúdo controlado por atacante seja interpretado como código no navegador. Codificação contextual de saída, políticas de conteúdo e manipulação segura do DOM ajudam a reduzir a exposição.",
+    "objetivo_pedagogico": "Analisar execução de scripts no cliente. Foco conceitual: XSS e conteúdo não confiável."
+  },
+  "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+  "create_response": {
+    "id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-011",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:17:16.781640+00:00",
+    "updated_at": "2026-10-21T14:17:16.781640+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-011",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar execução de scripts no cliente. Foco conceitual: XSS e conteúdo não confiável.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Analisar execução de scripts no cliente",
+      "objeto_conhecimento": "XSS e conteúdo não confiável",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+    "version": {
+      "id": "94c79748-09f0-4a75-8452-b5bba598dcca",
+      "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:17:49.445383+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um portal de notícias permite que usuários enviem comentários que são exibidos diretamente dentro de um elemento <div> na página de detalhes da notícia. Para impedir que scripts maliciosos inseridos nos comentários sejam executados pelo navegador, o desenvolvedor decide transformar caracteres especiais (como <, >, &, \") em suas representações de entidade HTML antes de inserir o conteúdo no DOM. Qual medida de mitigação corresponde exatamente a essa prática?",
+        "alternativas": [
+          "Regra de transição automática",
+          "Escapamento contextual da saída",
+          "Escapamentos",
+          "Escapamentos baseados em caractéristicas",
+          "Transições automáticas"
+        ],
+        "correta": 1,
+        "explicacao": "Escapamento (escaping) contextual da saída consiste em codificar dados antes de inseri‑los na resposta HTTP, convertendo caracteres especiais em entidades que o navegador interpreta como texto literal, impedindo a execução de código injetado. Essa técnica atua no ponto de saída, ao contrário da validação ou sanitização de entrada, e é a medida descrita no cenário. Outras opções plausíveis – como uso de CSP, sanitização de entrada ou validação de entrada – abordam a mitigação em outros estágios, mas não correspondem ao ato de codificar a saída antes da renderização.",
+        "competencia": "Competência geral 3: analisar, projetar, desenvolver e avaliar soluções computacionais",
+        "habilidade": "Analisar execução de scripts no cliente",
+        "objeto_conhecimento": "XSS e conteúdo não confiável",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-xss-e-contedo-no-confivel",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 32.67,
+  "history": {
+    "request": {
+      "id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-011",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T14:17:16.781640+00:00",
+      "updated_at": "2026-10-21T14:17:49.456129+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-011",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar execução de scripts no cliente. Foco conceitual: XSS e conteúdo não confiável.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Analisar execução de scripts no cliente",
+        "objeto_conhecimento": "XSS e conteúdo não confiável",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "94c79748-09f0-4a75-8452-b5bba598dcca",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:17:49.445383+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "94c79748-09f0-4a75-8452-b5bba598dcca",
+      "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:17:49.445383+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um portal de notícias permite que usuários enviem comentários que são exibidos diretamente dentro de um elemento <div> na página de detalhes da notícia. Para impedir que scripts maliciosos inseridos nos comentários sejam executados pelo navegador, o desenvolvedor decide transformar caracteres especiais (como <, >, &, \") em suas representações de entidade HTML antes de inserir o conteúdo no DOM. Qual medida de mitigação corresponde exatamente a essa prática?",
+        "alternativas": [
+          "Regra de transição automática",
+          "Escapamento contextual da saída",
+          "Escapamentos",
+          "Escapamentos baseados em caractéristicas",
+          "Transições automáticas"
+        ],
+        "correta": 1,
+        "explicacao": "Escapamento (escaping) contextual da saída consiste em codificar dados antes de inseri‑los na resposta HTTP, convertendo caracteres especiais em entidades que o navegador interpreta como texto literal, impedindo a execução de código injetado. Essa técnica atua no ponto de saída, ao contrário da validação ou sanitização de entrada, e é a medida descrita no cenário. Outras opções plausíveis – como uso de CSP, sanitização de entrada ou validação de entrada – abordam a mitigação em outros estágios, mas não correspondem ao ato de codificar a saída antes da renderização.",
+        "competencia": "Competência geral 3: analisar, projetar, desenvolver e avaliar soluções computacionais",
+        "habilidade": "Analisar execução de scripts no cliente",
+        "objeto_conhecimento": "XSS e conteúdo não confiável",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-xss-e-contedo-no-confivel",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1315,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:17:17.187745+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-xss-e-contedo-no-confivel",
+          "texto": "[Fonte 1: seed-segurana-da-informao-xss-e-contedo-no-confivel | Segurança da Informação | XSS e conteúdo não confiável]\nCross-Site Scripting permite que conteúdo controlado por atacante seja interpretado como código no navegador. Codificação contextual de saída, políticas de conteúdo e manipulação segura do DOM ajudam a reduzir a exposição.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Web",
+            "habilidade": "Analisar execução de scripts no cliente",
+            "objeto_conhecimento": "XSS e conteúdo não confiável",
+            "palavras_chave": [
+              "XSS",
+              "CSP",
+              "escape",
+              "DOM"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 104,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-segurana-da-informao-xss-e-contedo-no-confivel"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-xss-e-contedo-no-confivel",
+                "area": "Segurança da Informação",
+                "subarea": "Web",
+                "objeto_conhecimento": "XSS e conteúdo não confiável",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 58.296646,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "cliente",
+                  "cliente__xss",
+                  "confiavel",
+                  "conteudo",
+                  "conteudo__nao",
+                  "execucao",
+                  "execucao__scripts",
+                  "nao",
+                  "nao__confiavel",
+                  "scripts",
+                  "scripts__cliente",
+                  "xss",
+                  "xss__conteudo"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 4,
+            "consulta_normalizada": [
+              "cliente",
+              "conceitual",
+              "confiavel",
+              "conteudo",
+              "execucao",
+              "foco",
+              "nao",
+              "scripts",
+              "xss"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-xss-e-contedo-no-confivel",
+                "score": 58.296646,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+                "score": 12.559673,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+                "score": 6.294921,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade",
+                "score": 4.729526,
+                "area": "Segurança da Informação"
+              }
+            ],
+            "query_fingerprint": "82c5a4b0de8108ef"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1316,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:17:23.269465+00:00",
+        "payload": {
+          "enunciado": "Um portal de notícias permite que usuários enviem comentários que são exibidos diretamente dentro de um elemento <div> na página de detalhes da notícia. Para impedir que scripts maliciosos inseridos nos comentários sejam executados pelo navegador, o desenvolvedor decide transformar caracteres especiais (como <, >, &, \") em suas representações de entidade HTML antes de inserir o conteúdo no DOM. Qual medida de mitigação corresponde exatamente a essa prática?",
+          "resposta_correta": "Escapamento contextual da saída",
+          "explicacao": "Escapamento (escaping) contextual da saída consiste em codificar dados antes de inseri‑los na resposta HTTP, convertendo caracteres especiais em entidades que o navegador interpreta como texto literal, impedindo a execução de código injetado. Essa técnica atua no ponto de saída, ao contrário da validação ou sanitização de entrada, e é a medida descrita no cenário. Outras opções plausíveis – como uso de CSP, sanitização de entrada ou validação de entrada – abordam a mitigação em outros estágios, mas não correspondem ao ato de codificar a saída antes da renderização.",
+          "competencia": "Competência geral 3: analisar, projetar, desenvolver e avaliar soluções computacionais",
+          "habilidade": "Analisar execução de scripts no cliente",
+          "objeto_conhecimento": "XSS e conteúdo não confiável",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1858,
+            "completion_tokens": 1002,
+            "total_tokens": 2860
+          }
+        }
+      },
+      {
+        "id": 1317,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:17:23.280644+00:00",
+        "payload": {
+          "enunciado": "Um portal de notícias permite que usuários enviem comentários que são exibidos diretamente dentro de um elemento <div> na página de detalhes da notícia. Para impedir que scripts maliciosos inseridos nos comentários sejam executados pelo navegador, o desenvolvedor decide transformar caracteres especiais (como <, >, &, \") em suas representações de entidade HTML antes de inserir o conteúdo no DOM. Qual medida de mitigação corresponde exatamente a essa prática?",
+          "resposta_correta": "Escapamento contextual da saída",
+          "explicacao": "Escapamento (escaping) contextual da saída consiste em codificar dados antes de inseri‑los na resposta HTTP, convertendo caracteres especiais em entidades que o navegador interpreta como texto literal, impedindo a execução de código injetado. Essa técnica atua no ponto de saída, ao contrário da validação ou sanitização de entrada, e é a medida descrita no cenário. Outras opções plausíveis – como uso de CSP, sanitização de entrada ou validação de entrada – abordam a mitigação em outros estágios, mas não correspondem ao ato de codificar a saída antes da renderização.",
+          "competencia": "Competência geral 3: analisar, projetar, desenvolver e avaliar soluções computacionais",
+          "habilidade": "Analisar execução de scripts no cliente",
+          "objeto_conhecimento": "XSS e conteúdo não confiável",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1858,
+            "completion_tokens": 1002,
+            "total_tokens": 2860
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1318,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:17:39.940363+00:00",
+        "payload": [
+          {
+            "texto": "Escapamentos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Escapamentos baseados em caractéristicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de transição automática",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Transições automáticas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 601,
+              "output_tokens": 40,
+              "total_tokens": 641
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1319,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:17:39.944347+00:00",
+        "payload": {
+          "texto": "Escapamentos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 601,
+                "output_tokens": 40,
+                "total_tokens": 641
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1320,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:17:39.946754+00:00",
+        "payload": [
+          {
+            "texto": "Escapamentos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1321,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:17:39.950321+00:00",
+        "payload": {
+          "texto": "Escapamentos baseados em caractéristicas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 601,
+                "output_tokens": 40,
+                "total_tokens": 641
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1322,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:17:39.952707+00:00",
+        "payload": [
+          {
+            "texto": "Escapamentos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Escapamentos baseados em caractéristicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1323,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:17:39.957192+00:00",
+        "payload": {
+          "texto": "Regra de transição automática",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 601,
+                "output_tokens": 40,
+                "total_tokens": 641
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1324,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:17:39.959585+00:00",
+        "payload": [
+          {
+            "texto": "Escapamentos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Escapamentos baseados em caractéristicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de transição automática",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1325,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:17:39.963117+00:00",
+        "payload": {
+          "texto": "Transições automáticas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 601,
+                "output_tokens": 40,
+                "total_tokens": 641
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1326,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:17:39.965890+00:00",
+        "payload": [
+          {
+            "texto": "Escapamentos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Escapamentos baseados em caractéristicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de transição automática",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Transições automáticas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1327,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:17:49.421699+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Escapamentos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Escapamentos baseados em caractéristicas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Regra de transição automática",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Transições automáticas",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 679,
+            "output_tokens": 9,
+            "total_tokens": 688
+          }
+        }
+      },
+      {
+        "id": 1328,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:17:49.425654+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Escapamentos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Escapamentos baseados em caractéristicas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Regra de transição automática",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Transições automáticas",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 679,
+            "output_tokens": 9,
+            "total_tokens": 688
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1329,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:17:49.427793+00:00",
+        "payload": {
+          "texto": "Escapamentos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 679,
+              "output_tokens": 9,
+              "total_tokens": 688
+            }
+          }
+        }
+      },
+      {
+        "id": 1330,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:17:49.429848+00:00",
+        "payload": {
+          "texto": "Escapamentos baseados em caractéristicas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 679,
+              "output_tokens": 9,
+              "total_tokens": 688
+            }
+          }
+        }
+      },
+      {
+        "id": 1331,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:17:49.432271+00:00",
+        "payload": {
+          "texto": "Regra de transição automática",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 679,
+              "output_tokens": 9,
+              "total_tokens": 688
+            }
+          }
+        }
+      },
+      {
+        "id": 1332,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:17:49.435249+00:00",
+        "payload": {
+          "texto": "Transições automáticas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 679,
+              "output_tokens": 9,
+              "total_tokens": 688
+            }
+          }
+        }
+      },
+      {
+        "id": 1333,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:17:49.440635+00:00",
+        "payload": [
+          {
+            "texto": "Escapamentos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Escapamentos baseados em caractéristicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de transição automática",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Transições automáticas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1334,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:17:49.451406+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1335,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:17:49.453739+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1604,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:17:16.782483+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-011",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar execução de scripts no cliente. Foco conceitual: XSS e conteúdo não confiável.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Analisar execução de scripts no cliente",
+          "objeto_conhecimento": "XSS e conteúdo não confiável",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1605,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:17:17.191584+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-xss-e-contedo-no-confivel"
+        }
+      },
+      {
+        "id": 1606,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:17:23.274883+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1858,
+            "completion_tokens": 1002,
+            "total_tokens": 2860
+          }
+        }
+      },
+      {
+        "id": 1607,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:17:49.443120+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1608,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "version_id": "94c79748-09f0-4a75-8452-b5bba598dcca",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:17:49.448793+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1609,
+        "request_id": "fa4db15e-7a19-48e5-a1cc-e2866a5f81d1",
+        "version_id": "94c79748-09f0-4a75-8452-b5bba598dcca",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T14:17:49.456192+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 32.67
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

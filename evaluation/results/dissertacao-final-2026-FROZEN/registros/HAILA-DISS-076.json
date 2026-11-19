@@ -1,0 +1,1421 @@
+{
+  "captured_at_utc": "2026-10-21T22:52:47.267772+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-076",
+    "execution_order": 76,
+    "corpus_id": "seed-sistemas-operacionais-condies-para-deadlock",
+    "area": "Sistemas Operacionais",
+    "subarea": "Deadlock",
+    "habilidade": "Analisar impasses",
+    "objeto_conhecimento": "Condições para deadlock",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+    "texto_base": "Deadlock pode ocorrer quando coexistem exclusão mútua, posse e espera, ausência de preempção e espera circular. Estratégias incluem prevenção, evitação, detecção e recuperação.",
+    "objetivo_pedagogico": "Analisar impasses. Foco conceitual: Condições para deadlock."
+  },
+  "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+  "create_response": {
+    "id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-076",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:36.105930+00:00",
+    "updated_at": "2026-10-21T22:06:36.105930+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-076",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar impasses. Foco conceitual: Condições para deadlock.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Analisar impasses",
+      "objeto_conhecimento": "Condições para deadlock",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+    "version": {
+      "id": "47d278b2-c0e6-496a-85f7-850f67ed6f2d",
+      "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:52:47.245194+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em um sistema multiprogramado, três processos P1, P2 e P3 requerem recursos R1, R2 e R3. Cada processo já possui um recurso exclusivo e, simultaneamente, solicita outro recurso que está alocado a outro processo, de modo que P1 aguarda R2, P2 aguarda R3 e P3 aguarda R1, formando um ciclo de dependência. Sabendo que as condições necessárias para que ocorra deadlock são exclusão mútua, posse e espera, ausência de preempção e espera circular, qual das condições, se for removida do sistema, garante que deadlock não poderá mais ocorrer?",
+        "alternativas": [
+          "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+          "Acesso ao recurso por meio de pilhas",
+          "Ausência de condição de espera circular",
+          "Existência de dois processos",
+          "Eliminação da espera circular"
+        ],
+        "correta": 4,
+        "explicacao": "Deadlock só pode ocorrer quando as quatro condições de Coffman coexistem. Remover a condição de espera circular interrompe o ciclo de dependência entre os processos, de modo que, ainda que haja exclusão mútua, posse e espera ou ausência de preempção, o ciclo necessário para o impasse deixa de existir, impossibilitando a formação de deadlock.",
+        "competencia": "Analisar impasses",
+        "habilidade": "Analisar impasses",
+        "objeto_conhecimento": "Condições para deadlock",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-operacionais-condies-para-deadlock",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 5,
+    "active_distractors": 4,
+    "reserve_distractors": 1,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 1
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 90.395,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-076",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:06:36.105930+00:00",
+      "updated_at": "2026-10-21T22:52:47.258176+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-076",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar impasses. Foco conceitual: Condições para deadlock.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Analisar impasses",
+        "objeto_conhecimento": "Condições para deadlock",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "47d278b2-c0e6-496a-85f7-850f67ed6f2d",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:52:47.245194+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "47d278b2-c0e6-496a-85f7-850f67ed6f2d",
+      "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:52:47.245194+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em um sistema multiprogramado, três processos P1, P2 e P3 requerem recursos R1, R2 e R3. Cada processo já possui um recurso exclusivo e, simultaneamente, solicita outro recurso que está alocado a outro processo, de modo que P1 aguarda R2, P2 aguarda R3 e P3 aguarda R1, formando um ciclo de dependência. Sabendo que as condições necessárias para que ocorra deadlock são exclusão mútua, posse e espera, ausência de preempção e espera circular, qual das condições, se for removida do sistema, garante que deadlock não poderá mais ocorrer?",
+        "alternativas": [
+          "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+          "Acesso ao recurso por meio de pilhas",
+          "Ausência de condição de espera circular",
+          "Existência de dois processos",
+          "Eliminação da espera circular"
+        ],
+        "correta": 4,
+        "explicacao": "Deadlock só pode ocorrer quando as quatro condições de Coffman coexistem. Remover a condição de espera circular interrompe o ciclo de dependência entre os processos, de modo que, ainda que haja exclusão mútua, posse e espera ou ausência de preempção, o ciclo necessário para o impasse deixa de existir, impossibilitando a formação de deadlock.",
+        "competencia": "Analisar impasses",
+        "habilidade": "Analisar impasses",
+        "objeto_conhecimento": "Condições para deadlock",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-operacionais-condies-para-deadlock",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2787,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:51:17.237873+00:00",
+        "payload": {
+          "id": "seed-sistemas-operacionais-condies-para-deadlock",
+          "texto": "[Fonte 1: seed-sistemas-operacionais-condies-para-deadlock | Sistemas Operacionais | Condições para deadlock]\nDeadlock pode ocorrer quando coexistem exclusão mútua, posse e espera, ausência de preempção e espera circular. Estratégias incluem prevenção, evitação, detecção e recuperação.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Sistemas Operacionais",
+            "subarea": "Deadlock",
+            "habilidade": "Analisar impasses",
+            "objeto_conhecimento": "Condições para deadlock",
+            "palavras_chave": [
+              "deadlock",
+              "espera circular",
+              "prevenção",
+              "detecção"
+            ],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 78,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-sistemas-operacionais-condies-para-deadlock"
+            ],
+            "fontes": [
+              {
+                "id": "seed-sistemas-operacionais-condies-para-deadlock",
+                "area": "Sistemas Operacionais",
+                "subarea": "Deadlock",
+                "objeto_conhecimento": "Condições para deadlock",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 33.081361,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "condicoes",
+                  "condicoes__deadlock",
+                  "deadlock",
+                  "deadlock__impasses",
+                  "impasses",
+                  "impasses__condicoes"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 6,
+            "consulta_normalizada": [
+              "conceitual",
+              "condicoes",
+              "deadlock",
+              "foco",
+              "impasses"
+            ],
+            "ranking": [
+              {
+                "id": "seed-sistemas-operacionais-condies-para-deadlock",
+                "score": 33.081361,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-so-concorrencia-001",
+                "score": 6.94108,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-inteligncia-artificial-a-e-heursticas",
+                "score": 4.415552,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais",
+                "score": 4.315177,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-banco-de-dados-normalizao-e-dependncias-funcionais",
+                "score": 4.08704,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-programao-excees-e-fluxo-de-erro",
+                "score": 4.044921,
+                "area": "Programação"
+              }
+            ],
+            "query_fingerprint": "137df7e6e4de0bf3"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2788,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:51:20.178246+00:00",
+        "payload": {
+          "enunciado": "Em um sistema multiprogramado, três processos P1, P2 e P3 requerem recursos R1, R2 e R3. Cada processo já possui um recurso exclusivo e, simultaneamente, solicita outro recurso que está alocado a outro processo, de modo que P1 aguarda R2, P2 aguarda R3 e P3 aguarda R1, formando um ciclo de dependência. Sabendo que as condições necessárias para que ocorra deadlock são exclusão mútua, posse e espera, ausência de preempção e espera circular, qual das condições, se for removida do sistema, garante que deadlock não poderá mais ocorrer?",
+          "resposta_correta": "Eliminação da espera circular",
+          "explicacao": "Deadlock só pode ocorrer quando as quatro condições de Coffman coexistem. Remover a condição de espera circular interrompe o ciclo de dependência entre os processos, de modo que, ainda que haja exclusão mútua, posse e espera ou ausência de preempção, o ciclo necessário para o impasse deixa de existir, impossibilitando a formação de deadlock.",
+          "competencia": "Analisar impasses",
+          "habilidade": "Analisar impasses",
+          "objeto_conhecimento": "Condições para deadlock",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1856,
+            "completion_tokens": 1086,
+            "total_tokens": 2942
+          }
+        }
+      },
+      {
+        "id": 2789,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:51:20.188217+00:00",
+        "payload": {
+          "enunciado": "Em um sistema multiprogramado, três processos P1, P2 e P3 requerem recursos R1, R2 e R3. Cada processo já possui um recurso exclusivo e, simultaneamente, solicita outro recurso que está alocado a outro processo, de modo que P1 aguarda R2, P2 aguarda R3 e P3 aguarda R1, formando um ciclo de dependência. Sabendo que as condições necessárias para que ocorra deadlock são exclusão mútua, posse e espera, ausência de preempção e espera circular, qual das condições, se for removida do sistema, garante que deadlock não poderá mais ocorrer?",
+          "resposta_correta": "Eliminação da espera circular",
+          "explicacao": "Deadlock só pode ocorrer quando as quatro condições de Coffman coexistem. Remover a condição de espera circular interrompe o ciclo de dependência entre os processos, de modo que, ainda que haja exclusão mútua, posse e espera ou ausência de preempção, o ciclo necessário para o impasse deixa de existir, impossibilitando a formação de deadlock.",
+          "competencia": "Analisar impasses",
+          "habilidade": "Analisar impasses",
+          "objeto_conhecimento": "Condições para deadlock",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1856,
+            "completion_tokens": 1086,
+            "total_tokens": 2942
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2790,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:51:38.286866+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ausência de condição de espera circular",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso ao recurso por meio de pilhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 647,
+              "output_tokens": 48,
+              "total_tokens": 695
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2791,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:51:38.290998+00:00",
+        "payload": {
+          "texto": "Existência de dois processos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 647,
+                "output_tokens": 48,
+                "total_tokens": 695
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2792,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:51:38.293839+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2793,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:51:38.297173+00:00",
+        "payload": {
+          "texto": "Ausência de condição de espera circular",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 647,
+                "output_tokens": 48,
+                "total_tokens": 695
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2794,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:51:38.299764+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ausência de condição de espera circular",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2795,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:51:38.302680+00:00",
+        "payload": {
+          "texto": "Acesso ao recurso por meio de pilhas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 647,
+                "output_tokens": 48,
+                "total_tokens": 695
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2796,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:51:38.306002+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ausência de condição de espera circular",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso ao recurso por meio de pilhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2797,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:52:07.734596+00:00",
+        "payload": [
+          {
+            "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preempção dos recursos por parte dos processadores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"aguardar\" (similaridade=0.93 com \"aguarda\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "Existência de dois processos",
+              "Ausência de condição de espera circular",
+              "Acesso ao recurso por meio de pilhas"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 709,
+              "output_tokens": 79,
+              "total_tokens": 788
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2798,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:52:07.738440+00:00",
+        "payload": {
+          "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"aguardar\" (similaridade=0.93 com \"aguarda\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Existência de dois processos",
+                "Ausência de condição de espera circular",
+                "Acesso ao recurso por meio de pilhas"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 709,
+                "output_tokens": 79,
+                "total_tokens": 788
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2799,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:52:07.741571+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ausência de condição de espera circular",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso ao recurso por meio de pilhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2800,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:52:07.744680+00:00",
+        "payload": {
+          "texto": "Preempção dos recursos por parte dos processadores.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"mutua\" para termo existente na questão",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"aguardar\" (similaridade=0.93 com \"aguarda\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Existência de dois processos",
+                "Ausência de condição de espera circular",
+                "Acesso ao recurso por meio de pilhas"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 709,
+                "output_tokens": 79,
+                "total_tokens": 788
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2801,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:52:07.746919+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ausência de condição de espera circular",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso ao recurso por meio de pilhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preempção dos recursos por parte dos processadores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2802,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:52:47.222824+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Existência de dois processos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ausência de condição de espera circular",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Acesso ao recurso por meio de pilhas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 688,
+            "output_tokens": 128,
+            "total_tokens": 816
+          }
+        }
+      },
+      {
+        "id": 2803,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:52:47.226597+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Existência de dois processos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ausência de condição de espera circular",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Acesso ao recurso por meio de pilhas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 688,
+            "output_tokens": 128,
+            "total_tokens": 816
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2804,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:52:47.228763+00:00",
+        "payload": {
+          "texto": "Existência de dois processos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 128,
+              "total_tokens": 816
+            }
+          }
+        }
+      },
+      {
+        "id": 2805,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:52:47.230860+00:00",
+        "payload": {
+          "texto": "Ausência de condição de espera circular",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 128,
+              "total_tokens": 816
+            }
+          }
+        }
+      },
+      {
+        "id": 2806,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:52:47.233654+00:00",
+        "payload": {
+          "texto": "Acesso ao recurso por meio de pilhas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 128,
+              "total_tokens": 816
+            }
+          }
+        }
+      },
+      {
+        "id": 2807,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:52:47.235895+00:00",
+        "payload": {
+          "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 128,
+              "total_tokens": 816
+            }
+          }
+        }
+      },
+      {
+        "id": 2808,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:52:47.240572+00:00",
+        "payload": [
+          {
+            "texto": "Existência de dois processos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ausência de condição de espera circular",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso ao recurso por meio de pilhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Posse dos recursos pela primeira vez solicitados pelas execuções dos processos, independentemente da ordem.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2809,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:52:47.251933+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2810,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:52:47.254334+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 1
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1856,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:36.106760+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-076",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar impasses. Foco conceitual: Condições para deadlock.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Analisar impasses",
+          "objeto_conhecimento": "Condições para deadlock",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2019,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:51:17.242626+00:00",
+        "evidence": {
+          "id": "seed-sistemas-operacionais-condies-para-deadlock"
+        }
+      },
+      {
+        "id": 2020,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:51:20.182111+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1856,
+            "completion_tokens": 1086,
+            "total_tokens": 2942
+          }
+        }
+      },
+      {
+        "id": 2021,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:52:47.243004+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2022,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "version_id": "47d278b2-c0e6-496a-85f7-850f67ed6f2d",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:52:47.248046+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2023,
+        "request_id": "ddc4cdd6-2f56-4388-ac52-8b74de34d578",
+        "version_id": "47d278b2-c0e6-496a-85f7-850f67ed6f2d",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:52:47.258278+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 2771.15
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

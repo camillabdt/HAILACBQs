@@ -1,0 +1,1567 @@
+{
+  "captured_at_utc": "2026-10-21T22:41:49.880083+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-066",
+    "execution_order": 66,
+    "corpus_id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+    "area": "Redes de Computadores",
+    "subarea": "Camada de Rede",
+    "habilidade": "Determinar faixas de endereços",
+    "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "Em uma sub-rede IPv4 tradicional, o primeiro endereço representa a rede e o último é o broadcast dirigido; os endereços intermediários podem ser atribuídos a interfaces de hosts, observadas exceções e usos especiais.",
+    "objetivo_pedagogico": "Determinar faixas de endereços. Foco conceitual: Endereço de rede, broadcast e hosts IPv4."
+  },
+  "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+  "create_response": {
+    "id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-066",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:11.883074+00:00",
+    "updated_at": "2026-10-21T22:06:11.883074+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-066",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Determinar faixas de endereços. Foco conceitual: Endereço de rede, broadcast e hosts IPv4.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Determinar faixas de endereços",
+      "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+    "version": {
+      "id": "83c730ee-7601-4f8b-9600-e5aec7caf94c",
+      "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:41:49.836814+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um host possui o endereço IPv4 172.16.45.130 com máscara de sub-rede 255.255.255.224. Considerando a convenção tradicional de endereçamento IPv4, determine o endereço de broadcast da sub-rede em que esse host está inserido?",
+        "alternativas": [
+          "172.16.45.159",
+          "176.240.47.128",
+          "192.0.2.239",
+          "254.208.48.21",
+          "178.17.46.1"
+        ],
+        "correta": 0,
+        "explicacao": "A máscara 255.255.255.224 corresponde a /27, ou seja, cada sub-rede possui 2⁵=32 endereços. O bloco de 32 endereços que contém 172.16.45.130 tem início em 172.16.45.128 (endereço de rede) e termina em 172.16.45.159, que é o endereço de broadcast. Portanto, o broadcast da sub-rede é 172.16.45.159.",
+        "competencia": "Competência 2 – Analisar, projetar e implementar soluções de redes de computadores",
+        "habilidade": "Determinar faixas de endereços",
+        "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 54.594,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-066",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:06:11.883074+00:00",
+      "updated_at": "2026-10-21T22:41:49.858858+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-066",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Determinar faixas de endereços. Foco conceitual: Endereço de rede, broadcast e hosts IPv4.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Determinar faixas de endereços",
+        "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "83c730ee-7601-4f8b-9600-e5aec7caf94c",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:41:49.836814+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "83c730ee-7601-4f8b-9600-e5aec7caf94c",
+      "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:41:49.836814+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um host possui o endereço IPv4 172.16.45.130 com máscara de sub-rede 255.255.255.224. Considerando a convenção tradicional de endereçamento IPv4, determine o endereço de broadcast da sub-rede em que esse host está inserido?",
+        "alternativas": [
+          "172.16.45.159",
+          "176.240.47.128",
+          "192.0.2.239",
+          "254.208.48.21",
+          "178.17.46.1"
+        ],
+        "correta": 0,
+        "explicacao": "A máscara 255.255.255.224 corresponde a /27, ou seja, cada sub-rede possui 2⁵=32 endereços. O bloco de 32 endereços que contém 172.16.45.130 tem início em 172.16.45.128 (endereço de rede) e termina em 172.16.45.159, que é o endereço de broadcast. Portanto, o broadcast da sub-rede é 172.16.45.159.",
+        "competencia": "Competência 2 – Analisar, projetar e implementar soluções de redes de computadores",
+        "habilidade": "Determinar faixas de endereços",
+        "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2558,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:40:55.655193+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+          "texto": "[Fonte 1: seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4 | Redes de Computadores | Endereço de rede, broadcast e hosts IPv4]\nEm uma sub-rede IPv4 tradicional, o primeiro endereço representa a rede e o último é o broadcast dirigido; os endereços intermediários podem ser atribuídos a interfaces de hosts, observadas exceções e usos especiais.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "habilidade": "Determinar faixas de endereços",
+            "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+            "palavras_chave": [
+              "endereço de rede",
+              "broadcast",
+              "hosts",
+              "IPv4",
+              "sub-rede"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 20,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 78.070453,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "broadcast",
+                  "broadcast__hosts",
+                  "determinar",
+                  "determinar__faixas",
+                  "endereco",
+                  "endereco__rede",
+                  "enderecos",
+                  "enderecos__endereco",
+                  "faixas",
+                  "faixas__enderecos",
+                  "hosts",
+                  "hosts__ipv4",
+                  "ipv4",
+                  "rede",
+                  "rede__broadcast"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 20,
+            "consulta_normalizada": [
+              "broadcast",
+              "conceitual",
+              "determinar",
+              "endereco",
+              "enderecos",
+              "faixas",
+              "foco",
+              "hosts",
+              "ipv4",
+              "rede"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "score": 78.070453,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-nat-e-traduo-de-endereos",
+                "score": 19.367872,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "score": 18.617315,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-subnetting-ipv4",
+                "score": 16.992,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arp-e-resoluo-ipv4-mac",
+                "score": 16.948714,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-ipv6-e-estrutura-de-endereamento",
+                "score": 12.310436,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+                "score": 11.344185,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-dhcp-e-configurao-automtica",
+                "score": 9.576293,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "0fc1cae616f9d002"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2559,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:40:59.099818+00:00",
+        "payload": {
+          "enunciado": "Um host possui o endereço IPv4 172.16.45.130 com máscara de sub-rede 255.255.255.224. Considerando a convenção tradicional de endereçamento IPv4, determine o endereço de broadcast da sub-rede em que esse host está inserido?",
+          "resposta_correta": "172.16.45.159",
+          "explicacao": "A máscara 255.255.255.224 corresponde a /27, ou seja, cada sub-rede possui 2⁵=32 endereços. O bloco de 32 endereços que contém 172.16.45.130 tem início em 172.16.45.128 (endereço de rede) e termina em 172.16.45.159, que é o endereço de broadcast. Portanto, o broadcast da sub-rede é 172.16.45.159.",
+          "competencia": "Competência 2 – Analisar, projetar e implementar soluções de redes de computadores",
+          "habilidade": "Determinar faixas de endereços",
+          "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2122,
+            "completion_tokens": 988,
+            "total_tokens": 3110
+          }
+        }
+      },
+      {
+        "id": 2560,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:40:59.107789+00:00",
+        "payload": {
+          "enunciado": "Um host possui o endereço IPv4 172.16.45.130 com máscara de sub-rede 255.255.255.224. Considerando a convenção tradicional de endereçamento IPv4, determine o endereço de broadcast da sub-rede em que esse host está inserido?",
+          "resposta_correta": "172.16.45.159",
+          "explicacao": "A máscara 255.255.255.224 corresponde a /27, ou seja, cada sub-rede possui 2⁵=32 endereços. O bloco de 32 endereços que contém 172.16.45.130 tem início em 172.16.45.128 (endereço de rede) e termina em 172.16.45.159, que é o endereço de broadcast. Portanto, o broadcast da sub-rede é 172.16.45.159.",
+          "competencia": "Competência 2 – Analisar, projetar e implementar soluções de redes de computadores",
+          "habilidade": "Determinar faixas de endereços",
+          "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2122,
+            "completion_tokens": 988,
+            "total_tokens": 3110
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2561,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:41:20.068542+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "254.208.48.21",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 582,
+              "output_tokens": 52,
+              "total_tokens": 634
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2562,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:41:20.071741+00:00",
+        "payload": {
+          "texto": "178.17.46.1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 582,
+                "output_tokens": 52,
+                "total_tokens": 634
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2563,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:41:20.077335+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2564,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:41:20.080641+00:00",
+        "payload": {
+          "texto": "176.240.47.128",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 582,
+                "output_tokens": 52,
+                "total_tokens": 634
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2565,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:41:20.085495+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2566,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:41:20.089486+00:00",
+        "payload": {
+          "texto": "254.208.48.21",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 582,
+                "output_tokens": 52,
+                "total_tokens": 634
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2567,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:41:20.095131+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "254.208.48.21",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2568,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:41:39.957677+00:00",
+        "payload": [
+          {
+            "texto": "192.0.2.239",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "0.0/24",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "None of the above.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "198.51.100.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "178.17.46.1",
+              "176.240.47.128",
+              "254.208.48.21"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 658,
+              "output_tokens": 47,
+              "total_tokens": 705
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2569,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:41:39.960393+00:00",
+        "payload": {
+          "texto": "192.0.2.239",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "178.17.46.1",
+                "176.240.47.128",
+                "254.208.48.21"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 658,
+                "output_tokens": 47,
+                "total_tokens": 705
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2570,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:41:39.965304+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "254.208.48.21",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "192.0.2.239",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2571,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:41:39.968040+00:00",
+        "payload": {
+          "texto": "0.0/24",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "178.17.46.1",
+                "176.240.47.128",
+                "254.208.48.21"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 658,
+                "output_tokens": 47,
+                "total_tokens": 705
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2572,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:41:39.970678+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "254.208.48.21",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "192.0.2.239",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "0.0/24",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2573,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:41:39.975394+00:00",
+        "payload": {
+          "texto": "None of the above.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "178.17.46.1",
+                "176.240.47.128",
+                "254.208.48.21"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 658,
+                "output_tokens": 47,
+                "total_tokens": 705
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2574,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:41:39.978524+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "254.208.48.21",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "192.0.2.239",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "0.0/24",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "None of the above.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2575,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_UNUSED_CAPACITY",
+        "created_at": "2026-10-21T22:41:39.982548+00:00",
+        "payload": {
+          "texto": "198.51.100.1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 3,
+          "reason": "candidate_bank_capacity_reached",
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2576,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:41:49.802079+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "178.17.46.1",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "176.240.47.128",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "254.208.48.21",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "192.0.2.239",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 698,
+            "output_tokens": 9,
+            "total_tokens": 707
+          }
+        }
+      },
+      {
+        "id": 2577,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:41:49.808484+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "178.17.46.1",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "176.240.47.128",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "254.208.48.21",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "192.0.2.239",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 698,
+            "output_tokens": 9,
+            "total_tokens": 707
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2578,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:41:49.811637+00:00",
+        "payload": {
+          "texto": "178.17.46.1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 698,
+              "output_tokens": 9,
+              "total_tokens": 707
+            }
+          }
+        }
+      },
+      {
+        "id": 2579,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:41:49.816763+00:00",
+        "payload": {
+          "texto": "176.240.47.128",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 698,
+              "output_tokens": 9,
+              "total_tokens": 707
+            }
+          }
+        }
+      },
+      {
+        "id": 2580,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:41:49.820148+00:00",
+        "payload": {
+          "texto": "254.208.48.21",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 698,
+              "output_tokens": 9,
+              "total_tokens": 707
+            }
+          }
+        }
+      },
+      {
+        "id": 2581,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:41:49.824658+00:00",
+        "payload": {
+          "texto": "192.0.2.239",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 698,
+              "output_tokens": 9,
+              "total_tokens": 707
+            }
+          }
+        }
+      },
+      {
+        "id": 2582,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:41:49.828354+00:00",
+        "payload": [
+          {
+            "texto": "178.17.46.1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "176.240.47.128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "254.208.48.21",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "192.0.2.239",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2583,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:41:49.848735+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2584,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:41:49.855132+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1846,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:11.883927+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-066",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Determinar faixas de endereços. Foco conceitual: Endereço de rede, broadcast e hosts IPv4.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Determinar faixas de endereços",
+          "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1969,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:40:55.663022+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4"
+        }
+      },
+      {
+        "id": 1970,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:40:59.105066+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2122,
+            "completion_tokens": 988,
+            "total_tokens": 3110
+          }
+        }
+      },
+      {
+        "id": 1971,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:41:49.831982+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1972,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "version_id": "83c730ee-7601-4f8b-9600-e5aec7caf94c",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:41:49.844340+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1973,
+        "request_id": "8addc8a4-4454-4f71-afdd-a38ba2a7bbc3",
+        "version_id": "83c730ee-7601-4f8b-9600-e5aec7caf94c",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:41:49.859065+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 2137.98
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

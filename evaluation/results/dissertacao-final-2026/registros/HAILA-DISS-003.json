@@ -1,0 +1,1464 @@
+{
+  "captured_at_utc": "2026-10-21T14:07:33.372389+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-003",
+    "execution_order": 3,
+    "corpus_id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+    "area": "Segurança da Informação",
+    "subarea": "Criptografia",
+    "habilidade": "Distinguir garantias criptográficas",
+    "objeto_conhecimento": "Hash, MAC e assinatura digital",
+    "dificuldade_alvo": 1,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+    "texto_base": "Hash criptográfico produz um resumo de tamanho fixo; MAC combina segredo e mensagem para autenticar integridade e origem entre partes que compartilham chave; assinatura digital usa criptografia assimétrica para autenticidade e integridade verificável.",
+    "objetivo_pedagogico": "Distinguir garantias criptográficas. Foco conceitual: Hash, MAC e assinatura digital."
+  },
+  "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+  "create_response": {
+    "id": "99718824-1ec2-4117-8945-cc525abbe420",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-003",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:06:51.273060+00:00",
+    "updated_at": "2026-10-21T14:06:51.273060+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-003",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Distinguir garantias criptográficas. Foco conceitual: Hash, MAC e assinatura digital.",
+      "dificuldade": 1,
+      "competencia": null,
+      "habilidade": "Distinguir garantias criptográficas",
+      "objeto_conhecimento": "Hash, MAC e assinatura digital",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+    "version": {
+      "id": "9388ed71-37d8-46d0-99d9-31bb9cf0e701",
+      "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:07:33.350111+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere três mecanismos criptográficos: (i) uma função hash que produz um resumo de tamanho fixo de uma mensagem; (ii) um código de autenticação de mensagem (MAC) que combina uma chave secreta com a mensagem para gerar um valor de verificação; (iii) uma assinatura digital que utiliza criptografia assimétrica para gerar um valor verificável por qualquer parte. Cada mecanismo pode oferecer propriedades como integridade, autenticidade, confidencialidade ou não repúdio. Qual propriedade de segurança é garantida exclusivamente pela assinatura digital, não sendo oferecida nem pela função hash nem pelo MAC?",
+        "alternativas": [
+          "Autenticação",
+          "Autenticidade",
+          "Não repúdio",
+          "ConfidencialIDADE",
+          "Integridade"
+        ],
+        "correta": 2,
+        "explicacao": "A assinatura digital, ao ser gerada com a chave privada do emissor e verificável com a chave pública, permite provar que aquele emissor específico produziu a mensagem, fornecendo a garantia de não repúdio. Uma função hash oferece apenas integridade (não impede alterações), e um MAC oferece integridade e autenticidade entre partes que compartilham a chave, mas nenhum deles permite que terceiros provem a autoria da mensagem, logo não fornecem não repúdio.",
+        "competencia": "Aplicar conceitos de criptografia para identificar as garantias de segurança oferecidas por diferentes mecanismos criptográficos.",
+        "habilidade": "Distinguir garantias criptográficas",
+        "objeto_conhecimento": "Hash, MAC e assinatura digital",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "gabarito_repetido_no_enunciado",
+        "etapa": "NUCLEO",
+        "campo": "enunciado",
+        "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: repudio",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "gabarito_repetido_no_enunciado",
+        "etapa": "NUCLEO",
+        "campo": "enunciado",
+        "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: repudio",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 42.087,
+  "history": {
+    "request": {
+      "id": "99718824-1ec2-4117-8945-cc525abbe420",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-003",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:06:51.273060+00:00",
+      "updated_at": "2026-10-21T14:07:33.363919+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-003",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir garantias criptográficas. Foco conceitual: Hash, MAC e assinatura digital.",
+        "dificuldade": 1,
+        "competencia": null,
+        "habilidade": "Distinguir garantias criptográficas",
+        "objeto_conhecimento": "Hash, MAC e assinatura digital",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "9388ed71-37d8-46d0-99d9-31bb9cf0e701",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:07:33.350111+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "9388ed71-37d8-46d0-99d9-31bb9cf0e701",
+      "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:07:33.350111+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere três mecanismos criptográficos: (i) uma função hash que produz um resumo de tamanho fixo de uma mensagem; (ii) um código de autenticação de mensagem (MAC) que combina uma chave secreta com a mensagem para gerar um valor de verificação; (iii) uma assinatura digital que utiliza criptografia assimétrica para gerar um valor verificável por qualquer parte. Cada mecanismo pode oferecer propriedades como integridade, autenticidade, confidencialidade ou não repúdio. Qual propriedade de segurança é garantida exclusivamente pela assinatura digital, não sendo oferecida nem pela função hash nem pelo MAC?",
+        "alternativas": [
+          "Autenticação",
+          "Autenticidade",
+          "Não repúdio",
+          "ConfidencialIDADE",
+          "Integridade"
+        ],
+        "correta": 2,
+        "explicacao": "A assinatura digital, ao ser gerada com a chave privada do emissor e verificável com a chave pública, permite provar que aquele emissor específico produziu a mensagem, fornecendo a garantia de não repúdio. Uma função hash oferece apenas integridade (não impede alterações), e um MAC oferece integridade e autenticidade entre partes que compartilham a chave, mas nenhum deles permite que terceiros provem a autoria da mensagem, logo não fornecem não repúdio.",
+        "competencia": "Aplicar conceitos de criptografia para identificar as garantias de segurança oferecidas por diferentes mecanismos criptográficos.",
+        "habilidade": "Distinguir garantias criptográficas",
+        "objeto_conhecimento": "Hash, MAC e assinatura digital",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1123,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:06:51.687024+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+          "texto": "[Fonte 1: seed-segurana-da-informao-hash-mac-e-assinatura-digital | Segurança da Informação | Hash, MAC e assinatura digital]\nHash criptográfico produz um resumo de tamanho fixo; MAC combina segredo e mensagem para autenticar integridade e origem entre partes que compartilham chave; assinatura digital usa criptografia assimétrica para autenticidade e integridade verificável.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Criptografia",
+            "habilidade": "Distinguir garantias criptográficas",
+            "objeto_conhecimento": "Hash, MAC e assinatura digital",
+            "palavras_chave": [
+              "hash",
+              "HMAC",
+              "MAC",
+              "assinatura digital"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 100,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-segurana-da-informao-hash-mac-e-assinatura-digital"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "area": "Segurança da Informação",
+                "subarea": "Criptografia",
+                "objeto_conhecimento": "Hash, MAC e assinatura digital",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 59.171079,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "assinatura",
+                  "assinatura__digital",
+                  "criptograficas",
+                  "criptograficas__hash",
+                  "digital",
+                  "garantias",
+                  "garantias__criptograficas",
+                  "hash",
+                  "hash__mac",
+                  "mac",
+                  "mac__assinatura"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 4,
+            "consulta_normalizada": [
+              "assinatura",
+              "conceitual",
+              "criptograficas",
+              "digital",
+              "foco",
+              "garantias",
+              "hash",
+              "mac"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "score": 59.171079,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "score": 15.312986,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-controle-de-acesso",
+                "score": 7.818484,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+                "score": 2.933333,
+                "area": "Segurança da Informação"
+              }
+            ],
+            "query_fingerprint": "23965d5bf00c46e4"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1124,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:06:54.325776+00:00",
+        "payload": {
+          "enunciado": "Considere três mecanismos criptográficos: (i) uma função hash que produz um resumo de tamanho fixo de uma mensagem; (ii) um código de autenticação de mensagem (MAC) que combina uma chave secreta com a mensagem para gerar um valor de verificação; (iii) uma assinatura digital que utiliza criptografia assimétrica para gerar um valor verificável por qualquer parte. Cada mecanismo pode oferecer propriedades como integridade, autenticidade, confidencialidade ou não repúdio. Qual propriedade de segurança é garantida exclusivamente pela assinatura digital, não sendo oferecida nem pela função hash nem pelo MAC?",
+          "resposta_correta": "Não repúdio",
+          "explicacao": "A assinatura digital, ao ser gerada com a chave privada do emissor e verificável com a chave pública, permite provar que aquele emissor específico produziu a mensagem, fornecendo a garantia de não repúdio. Uma função hash oferece apenas integridade (não impede alterações), e um MAC oferece integridade e autenticidade entre partes que compartilham a chave, mas nenhum deles permite que terceiros provem a autoria da mensagem, logo não fornecem não repúdio.",
+          "competencia": "Aplicar conceitos de criptografia para identificar as garantias de segurança oferecidas por diferentes mecanismos criptográficos.",
+          "habilidade": "Distinguir garantias criptográficas",
+          "objeto_conhecimento": "Hash, MAC e assinatura digital",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1854,
+            "completion_tokens": 909,
+            "total_tokens": 2763
+          }
+        }
+      },
+      {
+        "id": 1125,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "STEM_QUALITY_FLAGS",
+        "created_at": "2026-10-21T14:06:54.339106+00:00",
+        "payload": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "blocking_policy": "essential_fields_only"
+        }
+      },
+      {
+        "id": 1126,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:06:54.342062+00:00",
+        "payload": {
+          "enunciado": "Considere três mecanismos criptográficos: (i) uma função hash que produz um resumo de tamanho fixo de uma mensagem; (ii) um código de autenticação de mensagem (MAC) que combina uma chave secreta com a mensagem para gerar um valor de verificação; (iii) uma assinatura digital que utiliza criptografia assimétrica para gerar um valor verificável por qualquer parte. Cada mecanismo pode oferecer propriedades como integridade, autenticidade, confidencialidade ou não repúdio. Qual propriedade de segurança é garantida exclusivamente pela assinatura digital, não sendo oferecida nem pela função hash nem pelo MAC?",
+          "resposta_correta": "Não repúdio",
+          "explicacao": "A assinatura digital, ao ser gerada com a chave privada do emissor e verificável com a chave pública, permite provar que aquele emissor específico produziu a mensagem, fornecendo a garantia de não repúdio. Uma função hash oferece apenas integridade (não impede alterações), e um MAC oferece integridade e autenticidade entre partes que compartilham a chave, mas nenhum deles permite que terceiros provem a autoria da mensagem, logo não fornecem não repúdio.",
+          "competencia": "Aplicar conceitos de criptografia para identificar as garantias de segurança oferecidas por diferentes mecanismos criptográficos.",
+          "habilidade": "Distinguir garantias criptográficas",
+          "objeto_conhecimento": "Hash, MAC e assinatura digital",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1854,
+            "completion_tokens": 909,
+            "total_tokens": 2763
+          },
+          "locked": true,
+          "quality_flags": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1127,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:07:08.161859+00:00",
+        "payload": [
+          {
+            "texto": "Integridade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ConfidencialIDADE",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 647,
+              "output_tokens": 28,
+              "total_tokens": 675
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Repudiação",
+              "motivo": "possivel_deformacao_lexical:Repudiação~repudio:0.82"
+            }
+          ],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1128,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:08.165104+00:00",
+        "payload": {
+          "texto": "Integridade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 647,
+                "output_tokens": 28,
+                "total_tokens": 675
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Repudiação",
+                "motivo": "possivel_deformacao_lexical:Repudiação~repudio:0.82"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1129,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:08.168064+00:00",
+        "payload": [
+          {
+            "texto": "Integridade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1130,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:08.171173+00:00",
+        "payload": {
+          "texto": "Autenticidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 647,
+                "output_tokens": 28,
+                "total_tokens": 675
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Repudiação",
+                "motivo": "possivel_deformacao_lexical:Repudiação~repudio:0.82"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1131,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:08.173474+00:00",
+        "payload": [
+          {
+            "texto": "Integridade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1132,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:08.176403+00:00",
+        "payload": {
+          "texto": "ConfidencialIDADE",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 647,
+                "output_tokens": 28,
+                "total_tokens": 675
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Repudiação",
+                "motivo": "possivel_deformacao_lexical:Repudiação~repudio:0.82"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1133,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:08.179612+00:00",
+        "payload": [
+          {
+            "texto": "Integridade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ConfidencialIDADE",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1134,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:07:22.561910+00:00",
+        "payload": [
+          {
+            "texto": "Autenticação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:placeholder_descartado"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "Integridade",
+              "Autenticidade",
+              "ConfidencialIDADE"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 696,
+              "output_tokens": 25,
+              "total_tokens": 721
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Repudiação",
+              "motivo": "possivel_deformacao_lexical:Repudiação~repudio:0.82"
+            }
+          ],
+          "candidatos_no_lote": 1,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 1135,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:22.564671+00:00",
+        "payload": {
+          "texto": "Autenticação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:placeholder_descartado"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Integridade",
+                "Autenticidade",
+                "ConfidencialIDADE"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 696,
+                "output_tokens": 25,
+                "total_tokens": 721
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Repudiação",
+                "motivo": "possivel_deformacao_lexical:Repudiação~repudio:0.82"
+              }
+            ],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 1136,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:22.567782+00:00",
+        "payload": [
+          {
+            "texto": "Integridade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ConfidencialIDADE",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1137,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:07:33.327617+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Integridade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Autenticidade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "ConfidencialIDADE",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Autenticação",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 694,
+            "output_tokens": 9,
+            "total_tokens": 703
+          }
+        }
+      },
+      {
+        "id": 1138,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:07:33.330793+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Integridade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Autenticidade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "ConfidencialIDADE",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Autenticação",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 694,
+            "output_tokens": 9,
+            "total_tokens": 703
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1139,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:07:33.333262+00:00",
+        "payload": {
+          "texto": "Integridade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 694,
+              "output_tokens": 9,
+              "total_tokens": 703
+            }
+          }
+        }
+      },
+      {
+        "id": 1140,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:07:33.335824+00:00",
+        "payload": {
+          "texto": "Autenticidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 694,
+              "output_tokens": 9,
+              "total_tokens": 703
+            }
+          }
+        }
+      },
+      {
+        "id": 1141,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:07:33.338311+00:00",
+        "payload": {
+          "texto": "ConfidencialIDADE",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 694,
+              "output_tokens": 9,
+              "total_tokens": 703
+            }
+          }
+        }
+      },
+      {
+        "id": 1142,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:07:33.340902+00:00",
+        "payload": {
+          "texto": "Autenticação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 694,
+              "output_tokens": 9,
+              "total_tokens": 703
+            }
+          }
+        }
+      },
+      {
+        "id": 1143,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:07:33.344906+00:00",
+        "payload": [
+          {
+            "texto": "Integridade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ConfidencialIDADE",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autenticação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1144,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:07:33.355736+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: repudio",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1145,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:07:33.361228+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: repudio",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 189,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "code": "gabarito_repetido_no_enunciado",
+        "stage": "NUCLEO",
+        "field": "enunciado",
+        "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:06:54.336283+00:00"
+      },
+      {
+        "id": 190,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: repudio",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:07:33.358617+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1556,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:06:51.274110+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-003",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir garantias criptográficas. Foco conceitual: Hash, MAC e assinatura digital.",
+          "dificuldade": 1,
+          "competencia": null,
+          "habilidade": "Distinguir garantias criptográficas",
+          "objeto_conhecimento": "Hash, MAC e assinatura digital",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1557,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:06:51.690860+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital"
+        }
+      },
+      {
+        "id": 1558,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:06:54.330552+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1854,
+            "completion_tokens": 909,
+            "total_tokens": 2763
+          }
+        }
+      },
+      {
+        "id": 1559,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:07:33.347536+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1560,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "version_id": "9388ed71-37d8-46d0-99d9-31bb9cf0e701",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:07:33.353169+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1561,
+        "request_id": "99718824-1ec2-4117-8945-cc525abbe420",
+        "version_id": "9388ed71-37d8-46d0-99d9-31bb9cf0e701",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:07:33.363994+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: repudio",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: repudio",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 42.09
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

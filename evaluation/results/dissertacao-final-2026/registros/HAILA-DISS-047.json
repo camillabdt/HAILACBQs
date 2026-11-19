@@ -1,0 +1,1273 @@
+{
+  "captured_at_utc": "2026-10-21T19:16:28.924756+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-047",
+    "execution_order": 47,
+    "corpus_id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+    "area": "Redes de Computadores",
+    "subarea": "Fundamentos",
+    "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+    "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "A arquitetura TCP/IP organiza a comunicação em camadas. Aplicação, transporte, internet e acesso à rede executam funções distintas; cada camada adiciona informações de controle durante o encapsulamento e as remove no destino.",
+    "objetivo_pedagogico": "Relacionar camadas, protocolos e unidades de dados. Foco conceitual: Arquitetura TCP/IP e encapsulamento."
+  },
+  "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+  "create_response": {
+    "id": "2d155893-b8c4-407a-957e-f16581180043",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-047",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T19:14:34.111030+00:00",
+    "updated_at": "2026-10-21T19:14:34.111030+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-047",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Relacionar camadas, protocolos e unidades de dados. Foco conceitual: Arquitetura TCP/IP e encapsulamento.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+      "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+    "version": {
+      "id": "4d6305b5-d39b-4408-8d5b-bb020dbf29ac",
+      "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:16:28.877215+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente executa um programa de transferência de arquivos que gera um fluxo de bytes a ser enviado ao servidor. Na camada de transporte, o protocolo TCP encapsula esse fluxo acrescentando um cabeçalho contendo os números de porta de origem e destino, número de sequência, número de reconhecimento e campo de checksum. Em seguida, a camada de internet encapsula o resultado com um cabeçalho IP, e a camada de enlace acrescenta o cabeçalho Ethernet. Qual é a designação correta da unidade de dados que circula na camada de transporte após a inserção do cabeçalho TCP?",
+        "alternativas": [
+          "Datagrama",
+          "Segmento",
+          "Packet Data Unit (PDU)",
+          "Pacote",
+          "Frame"
+        ],
+        "correta": 1,
+        "explicacao": "Na arquitetura TCP/IP, cada camada adiciona seu próprio cabeçalho formando unidades de dados distintas. Quando o protocolo TCP na camada de transporte encapsula os dados da aplicação, a PDU resultante recebe o nome de \"segmento\" (ou TCP segment). O segmento contém os campos de porta, sequência, reconhecimento e checksum especificados. Ao ser entregue à camada de internet, esse segmento passa a ser parte do datagrama IP, e ao chegar à camada de enlace torna‑se um quadro Ethernet. Portanto, a unidade de dados que circula na camada de transporte é o segmento.",
+        "competencia": "Relacionar as camadas da arquitetura TCP/IP e identificar as unidades de dados associadas a cada camada.",
+        "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+        "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 114.786,
+  "history": {
+    "request": {
+      "id": "2d155893-b8c4-407a-957e-f16581180043",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-047",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T19:14:34.111030+00:00",
+      "updated_at": "2026-10-21T19:16:28.900977+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-047",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Relacionar camadas, protocolos e unidades de dados. Foco conceitual: Arquitetura TCP/IP e encapsulamento.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+        "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "4d6305b5-d39b-4408-8d5b-bb020dbf29ac",
+        "version_number": 1,
+        "created_at": "2026-10-21T19:16:28.877215+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "4d6305b5-d39b-4408-8d5b-bb020dbf29ac",
+      "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:16:28.877215+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente executa um programa de transferência de arquivos que gera um fluxo de bytes a ser enviado ao servidor. Na camada de transporte, o protocolo TCP encapsula esse fluxo acrescentando um cabeçalho contendo os números de porta de origem e destino, número de sequência, número de reconhecimento e campo de checksum. Em seguida, a camada de internet encapsula o resultado com um cabeçalho IP, e a camada de enlace acrescenta o cabeçalho Ethernet. Qual é a designação correta da unidade de dados que circula na camada de transporte após a inserção do cabeçalho TCP?",
+        "alternativas": [
+          "Datagrama",
+          "Segmento",
+          "Packet Data Unit (PDU)",
+          "Pacote",
+          "Frame"
+        ],
+        "correta": 1,
+        "explicacao": "Na arquitetura TCP/IP, cada camada adiciona seu próprio cabeçalho formando unidades de dados distintas. Quando o protocolo TCP na camada de transporte encapsula os dados da aplicação, a PDU resultante recebe o nome de \"segmento\" (ou TCP segment). O segmento contém os campos de porta, sequência, reconhecimento e checksum especificados. Ao ser entregue à camada de internet, esse segmento passa a ser parte do datagrama IP, e ao chegar à camada de enlace torna‑se um quadro Ethernet. Portanto, a unidade de dados que circula na camada de transporte é o segmento.",
+        "competencia": "Relacionar as camadas da arquitetura TCP/IP e identificar as unidades de dados associadas a cada camada.",
+        "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+        "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2127,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T19:14:35.103962+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+          "texto": "[Fonte 1: seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento | Redes de Computadores | Arquitetura TCP/IP e encapsulamento]\nA arquitetura TCP/IP organiza a comunicação em camadas. Aplicação, transporte, internet e acesso à rede executam funções distintas; cada camada adiciona informações de controle durante o encapsulamento e as remove no destino.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Fundamentos",
+            "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+            "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+            "palavras_chave": [
+              "TCP/IP",
+              "camadas",
+              "encapsulamento",
+              "PDU",
+              "internet"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 13,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+                "area": "Redes de Computadores",
+                "subarea": "Fundamentos",
+                "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 70.1369,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "arquitetura",
+                  "arquitetura__tcp",
+                  "camadas",
+                  "camadas__protocolos",
+                  "encapsulamento",
+                  "ip",
+                  "ip__encapsulamento",
+                  "protocolos",
+                  "protocolos__unidades",
+                  "relacionar",
+                  "relacionar__camadas",
+                  "tcp",
+                  "tcp__ip",
+                  "unidades",
+                  "unidades__arquitetura"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 21,
+            "consulta_normalizada": [
+              "arquitetura",
+              "camadas",
+              "conceitual",
+              "encapsulamento",
+              "foco",
+              "ip",
+              "protocolos",
+              "relacionar",
+              "tcp",
+              "unidades"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+                "score": 70.1369,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "rag-redes-transporte-007",
+                "score": 23.936545,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-portas-e-multiplexao",
+                "score": 10.640735,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-tcp-conexo-e-confiabilidade",
+                "score": 8.483009,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-dhcp-e-configurao-automtica",
+                "score": 7.323442,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "score": 6.196445,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-udp-e-comunicao-sem-conexo",
+                "score": 6.09954,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+                "score": 6.095659,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "704d2ffd28117575"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2128,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "STEM",
+        "created_at": "2026-10-21T19:14:37.758525+00:00",
+        "payload": {
+          "enunciado": "Um cliente executa um programa de transferência de arquivos que gera um fluxo de bytes a ser enviado ao servidor. Na camada de transporte, o protocolo TCP encapsula esse fluxo acrescentando um cabeçalho contendo os números de porta de origem e destino, número de sequência, número de reconhecimento e campo de checksum. Em seguida, a camada de internet encapsula o resultado com um cabeçalho IP, e a camada de enlace acrescenta o cabeçalho Ethernet. Qual é a designação correta da unidade de dados que circula na camada de transporte após a inserção do cabeçalho TCP?",
+          "resposta_correta": "Segmento",
+          "explicacao": "Na arquitetura TCP/IP, cada camada adiciona seu próprio cabeçalho formando unidades de dados distintas. Quando o protocolo TCP na camada de transporte encapsula os dados da aplicação, a PDU resultante recebe o nome de \"segmento\" (ou TCP segment). O segmento contém os campos de porta, sequência, reconhecimento e checksum especificados. Ao ser entregue à camada de internet, esse segmento passa a ser parte do datagrama IP, e ao chegar à camada de enlace torna‑se um quadro Ethernet. Portanto, a unidade de dados que circula na camada de transporte é o segmento.",
+          "competencia": "Relacionar as camadas da arquitetura TCP/IP e identificar as unidades de dados associadas a cada camada.",
+          "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+          "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2120,
+            "completion_tokens": 826,
+            "total_tokens": 2946
+          }
+        }
+      },
+      {
+        "id": 2129,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T19:14:37.771061+00:00",
+        "payload": {
+          "enunciado": "Um cliente executa um programa de transferência de arquivos que gera um fluxo de bytes a ser enviado ao servidor. Na camada de transporte, o protocolo TCP encapsula esse fluxo acrescentando um cabeçalho contendo os números de porta de origem e destino, número de sequência, número de reconhecimento e campo de checksum. Em seguida, a camada de internet encapsula o resultado com um cabeçalho IP, e a camada de enlace acrescenta o cabeçalho Ethernet. Qual é a designação correta da unidade de dados que circula na camada de transporte após a inserção do cabeçalho TCP?",
+          "resposta_correta": "Segmento",
+          "explicacao": "Na arquitetura TCP/IP, cada camada adiciona seu próprio cabeçalho formando unidades de dados distintas. Quando o protocolo TCP na camada de transporte encapsula os dados da aplicação, a PDU resultante recebe o nome de \"segmento\" (ou TCP segment). O segmento contém os campos de porta, sequência, reconhecimento e checksum especificados. Ao ser entregue à camada de internet, esse segmento passa a ser parte do datagrama IP, e ao chegar à camada de enlace torna‑se um quadro Ethernet. Portanto, a unidade de dados que circula na camada de transporte é o segmento.",
+          "competencia": "Relacionar as camadas da arquitetura TCP/IP e identificar as unidades de dados associadas a cada camada.",
+          "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+          "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2120,
+            "completion_tokens": 826,
+            "total_tokens": 2946
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2130,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:15:06.627022+00:00",
+        "payload": [
+          {
+            "texto": "Pacote",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Frame",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Datagrama",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Packet Data Unit (PDU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 636,
+              "output_tokens": 28,
+              "total_tokens": 664
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2131,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:15:06.638007+00:00",
+        "payload": {
+          "texto": "Pacote",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 636,
+                "output_tokens": 28,
+                "total_tokens": 664
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2132,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:15:06.642052+00:00",
+        "payload": [
+          {
+            "texto": "Pacote",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2133,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:15:06.649614+00:00",
+        "payload": {
+          "texto": "Frame",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 636,
+                "output_tokens": 28,
+                "total_tokens": 664
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2134,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:15:06.654883+00:00",
+        "payload": [
+          {
+            "texto": "Pacote",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Frame",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2135,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:15:06.663354+00:00",
+        "payload": {
+          "texto": "Datagrama",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 636,
+                "output_tokens": 28,
+                "total_tokens": 664
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2136,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:15:06.669078+00:00",
+        "payload": [
+          {
+            "texto": "Pacote",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Frame",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Datagrama",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2137,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:15:06.676896+00:00",
+        "payload": {
+          "texto": "Packet Data Unit (PDU)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 636,
+                "output_tokens": 28,
+                "total_tokens": 664
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2138,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:15:06.680804+00:00",
+        "payload": [
+          {
+            "texto": "Pacote",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Frame",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Datagrama",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Packet Data Unit (PDU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2139,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T19:16:28.820792+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Pacote",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Frame",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Datagrama",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Packet Data Unit (PDU)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 714,
+            "output_tokens": 128,
+            "total_tokens": 842
+          }
+        }
+      },
+      {
+        "id": 2140,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T19:16:28.828917+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Pacote",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Frame",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Datagrama",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Packet Data Unit (PDU)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 714,
+            "output_tokens": 128,
+            "total_tokens": 842
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2141,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:16:28.833495+00:00",
+        "payload": {
+          "texto": "Pacote",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 714,
+              "output_tokens": 128,
+              "total_tokens": 842
+            }
+          }
+        }
+      },
+      {
+        "id": 2142,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:16:28.837521+00:00",
+        "payload": {
+          "texto": "Frame",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 714,
+              "output_tokens": 128,
+              "total_tokens": 842
+            }
+          }
+        }
+      },
+      {
+        "id": 2143,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:16:28.842836+00:00",
+        "payload": {
+          "texto": "Datagrama",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 714,
+              "output_tokens": 128,
+              "total_tokens": 842
+            }
+          }
+        }
+      },
+      {
+        "id": 2144,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:16:28.847461+00:00",
+        "payload": {
+          "texto": "Packet Data Unit (PDU)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 714,
+              "output_tokens": 128,
+              "total_tokens": 842
+            }
+          }
+        }
+      },
+      {
+        "id": 2145,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T19:16:28.865223+00:00",
+        "payload": [
+          {
+            "texto": "Pacote",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Frame",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Datagrama",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Packet Data Unit (PDU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2146,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T19:16:28.891645+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2147,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T19:16:28.895883+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1820,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T19:14:34.111877+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-047",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Relacionar camadas, protocolos e unidades de dados. Foco conceitual: Arquitetura TCP/IP e encapsulamento.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Relacionar camadas, protocolos e unidades de dados",
+          "objeto_conhecimento": "Arquitetura TCP/IP e encapsulamento",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1821,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T19:14:35.111601+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento"
+        }
+      },
+      {
+        "id": 1822,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T19:14:37.765484+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2120,
+            "completion_tokens": 826,
+            "total_tokens": 2946
+          }
+        }
+      },
+      {
+        "id": 1823,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T19:16:28.871194+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1824,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "version_id": "4d6305b5-d39b-4408-8d5b-bb020dbf29ac",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T19:16:28.884647+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1825,
+        "request_id": "2d155893-b8c4-407a-957e-f16581180043",
+        "version_id": "4d6305b5-d39b-4408-8d5b-bb020dbf29ac",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T19:16:28.901299+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 114.79
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

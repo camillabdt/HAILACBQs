@@ -1,0 +1,1636 @@
+{
+  "captured_at_utc": "2026-10-21T22:47:18.451371+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-072",
+    "execution_order": 72,
+    "corpus_id": "rag-bd-modelagem-006",
+    "area": "Banco de Dados",
+    "subarea": null,
+    "habilidade": "Projetar esquemas relacionais",
+    "objeto_conhecimento": "Modelo relacional e normalização",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": true,
+    "componente_inferido": true,
+    "corpus_ano": 2024,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": null,
+    "origem": null,
+    "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados.",
+    "texto_base": "A modelagem relacional representa dados em relações compostas por atributos e tuplas. Chaves identificam registros e restrições de integridade mantêm associações válidas. A normalização reduz redundâncias e anomalias de atualização por meio da análise de dependências funcionais.",
+    "objetivo_pedagogico": "Projetar esquemas relacionais. Foco conceitual: Modelo relacional e normalização."
+  },
+  "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+  "create_response": {
+    "id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-072",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:26.426950+00:00",
+    "updated_at": "2026-10-21T22:06:26.426950+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-072",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Projetar esquemas relacionais. Foco conceitual: Modelo relacional e normalização.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Projetar esquemas relacionais",
+      "objeto_conhecimento": "Modelo relacional e normalização",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+    "version": {
+      "id": "3c8d294a-a054-45aa-8f44-117915f4c92b",
+      "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:47:18.431256+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa mantém os dados de seus funcionários em uma única relação R(EmpID, Nome, DeptID, DeptNome, GerenteID, GerenteNome, Salario). As dependências funcionais conhecidas são: EmpID → Nome, DeptID, Salario; DeptID → DeptNome, GerenteID; GerenteID → GerenteNome. Considerando essas dependências, qual é a forma normal mais alta que a relação R atinge sem quebras de integridade ao ser decomposta?",
+        "alternativas": [
+          "Primeiro Formamento Normal (1FN)",
+          "Primeira Forma Dígita",
+          "Primeira FORMA DÍGITAL (FDN)",
+          "Terceira Formação Normal (3FN)",
+          "Segunda Forma Normal (2FN)"
+        ],
+        "correta": 4,
+        "explicacao": "EmpID determina todos os atributos, logo é a chave primária única, o que garante 1FN e 2FN (não há dependência parcial de uma chave composta). Contudo, existem dependências transitivas (DeptID → DeptNome, GerenteID e GerenteID → GerenteNome) onde o determinante não é superchave, violando a 3FN. Portanto, a forma normal mais alta alcançada é a 2FN.",
+        "competencia": "Competência I – Aplicar conhecimentos de fundamentos de computação para analisar, projetar e implementar sistemas de informação, incluindo modelagem de dados.",
+        "habilidade": "Projetar esquemas relacionais",
+        "objeto_conhecimento": "Modelo relacional e normalização",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-bd-modelagem-006",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 101.86,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-072",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-10-21T22:06:26.426950+00:00",
+      "updated_at": "2026-10-21T22:47:18.441207+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-072",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Projetar esquemas relacionais. Foco conceitual: Modelo relacional e normalização.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Projetar esquemas relacionais",
+        "objeto_conhecimento": "Modelo relacional e normalização",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "3c8d294a-a054-45aa-8f44-117915f4c92b",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:47:18.431256+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "3c8d294a-a054-45aa-8f44-117915f4c92b",
+      "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:47:18.431256+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa mantém os dados de seus funcionários em uma única relação R(EmpID, Nome, DeptID, DeptNome, GerenteID, GerenteNome, Salario). As dependências funcionais conhecidas são: EmpID → Nome, DeptID, Salario; DeptID → DeptNome, GerenteID; GerenteID → GerenteNome. Considerando essas dependências, qual é a forma normal mais alta que a relação R atinge sem quebras de integridade ao ser decomposta?",
+        "alternativas": [
+          "Primeiro Formamento Normal (1FN)",
+          "Primeira Forma Dígita",
+          "Primeira FORMA DÍGITAL (FDN)",
+          "Terceira Formação Normal (3FN)",
+          "Segunda Forma Normal (2FN)"
+        ],
+        "correta": 4,
+        "explicacao": "EmpID determina todos os atributos, logo é a chave primária única, o que garante 1FN e 2FN (não há dependência parcial de uma chave composta). Contudo, existem dependências transitivas (DeptID → DeptNome, GerenteID e GerenteID → GerenteNome) onde o determinante não é superchave, violando a 3FN. Portanto, a forma normal mais alta alcançada é a 2FN.",
+        "competencia": "Competência I – Aplicar conhecimentos de fundamentos de computação para analisar, projetar e implementar sistemas de informação, incluindo modelagem de dados.",
+        "habilidade": "Projetar esquemas relacionais",
+        "objeto_conhecimento": "Modelo relacional e normalização",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-bd-modelagem-006",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2691,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:45:36.973540+00:00",
+        "payload": {
+          "id": "rag-bd-modelagem-006",
+          "texto": "[Fonte 1: rag-bd-modelagem-006 | Banco de Dados | Modelo relacional e normalização]\nA modelagem relacional representa dados em relações compostas por atributos e tuplas. Chaves identificam registros e restrições de integridade mantêm associações válidas. A normalização reduz redundâncias e anomalias de atualização por meio da análise de dependências funcionais.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Banco de Dados",
+            "subarea": null,
+            "habilidade": "Projetar esquemas relacionais",
+            "objeto_conhecimento": "Modelo relacional e normalização",
+            "palavras_chave": [],
+            "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 6,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Banco de Dados",
+            "top_k": 1,
+            "fontes_ids": [
+              "rag-bd-modelagem-006"
+            ],
+            "fontes": [
+              {
+                "id": "rag-bd-modelagem-006",
+                "area": "Banco de Dados",
+                "subarea": null,
+                "objeto_conhecimento": "Modelo relacional e normalização",
+                "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados.",
+                "score": 52.432159,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "esquemas",
+                  "esquemas__relacionais",
+                  "modelo",
+                  "modelo__relacional",
+                  "normalizacao",
+                  "projetar",
+                  "projetar__esquemas",
+                  "relacionais",
+                  "relacionais__modelo",
+                  "relacional",
+                  "relacional__normalizacao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "conceitual",
+              "esquemas",
+              "foco",
+              "modelo",
+              "normalizacao",
+              "projetar",
+              "relacionais",
+              "relacional"
+            ],
+            "ranking": [
+              {
+                "id": "rag-bd-modelagem-006",
+                "score": 52.432159,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-modelo-relacional-e-chaves",
+                "score": 21.983098,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-normalizao-e-dependncias-funcionais",
+                "score": 13.507446,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-modelos-nosql-e-consistncia",
+                "score": 6.207236,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-engenharia-de-software-atributos-de-qualidade-de-software",
+                "score": 4.04252,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-inteligncia-artificial-overfitting-validao-e-regularizao",
+                "score": 3.957236,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+                "score": 3.799455,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "82405a857514d706"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2692,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:45:39.827038+00:00",
+        "payload": {
+          "enunciado": "Uma empresa mantém os dados de seus funcionários em uma única relação R(EmpID, Nome, DeptID, DeptNome, GerenteID, GerenteNome, Salario). As dependências funcionais conhecidas são: EmpID → Nome, DeptID, Salario; DeptID → DeptNome, GerenteID; GerenteID → GerenteNome. Considerando essas dependências, qual é a forma normal mais alta que a relação R atinge sem quebras de integridade ao ser decomposta?",
+          "resposta_correta": "Segunda Forma Normal (2FN)",
+          "explicacao": "EmpID determina todos os atributos, logo é a chave primária única, o que garante 1FN e 2FN (não há dependência parcial de uma chave composta). Contudo, existem dependências transitivas (DeptID → DeptNome, GerenteID e GerenteID → GerenteNome) onde o determinante não é superchave, violando a 3FN. Portanto, a forma normal mais alta alcançada é a 2FN.",
+          "competencia": "Competência I – Aplicar conhecimentos de fundamentos de computação para analisar, projetar e implementar sistemas de informação, incluindo modelagem de dados.",
+          "habilidade": "Projetar esquemas relacionais",
+          "objeto_conhecimento": "Modelo relacional e normalização",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1862,
+            "completion_tokens": 1119,
+            "total_tokens": 2981
+          }
+        }
+      },
+      {
+        "id": 2693,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:45:39.836889+00:00",
+        "payload": {
+          "enunciado": "Uma empresa mantém os dados de seus funcionários em uma única relação R(EmpID, Nome, DeptID, DeptNome, GerenteID, GerenteNome, Salario). As dependências funcionais conhecidas são: EmpID → Nome, DeptID, Salario; DeptID → DeptNome, GerenteID; GerenteID → GerenteNome. Considerando essas dependências, qual é a forma normal mais alta que a relação R atinge sem quebras de integridade ao ser decomposta?",
+          "resposta_correta": "Segunda Forma Normal (2FN)",
+          "explicacao": "EmpID determina todos os atributos, logo é a chave primária única, o que garante 1FN e 2FN (não há dependência parcial de uma chave composta). Contudo, existem dependências transitivas (DeptID → DeptNome, GerenteID e GerenteID → GerenteNome) onde o determinante não é superchave, violando a 3FN. Portanto, a forma normal mais alta alcançada é a 2FN.",
+          "competencia": "Competência I – Aplicar conhecimentos de fundamentos de computação para analisar, projetar e implementar sistemas de informação, incluindo modelagem de dados.",
+          "habilidade": "Projetar esquemas relacionais",
+          "objeto_conhecimento": "Modelo relacional e normalização",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1862,
+            "completion_tokens": 1119,
+            "total_tokens": 2981
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2694,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:45:54.774300+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Norma\" (similaridade=0.91 com \"normal\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 605,
+              "output_tokens": 38,
+              "total_tokens": 643
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2695,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:45:54.777718+00:00",
+        "payload": {
+          "texto": "Primeira Forma Dígita",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Norma\" (similaridade=0.91 com \"normal\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 605,
+                "output_tokens": 38,
+                "total_tokens": 643
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2696,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:45:54.779700+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2697,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:45:54.782308+00:00",
+        "payload": {
+          "texto": "Terceira Formação Normal (3FN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Norma\" (similaridade=0.91 com \"normal\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 605,
+                "output_tokens": 38,
+                "total_tokens": 643
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2698,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:45:54.785188+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2699,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:46:12.741675+00:00",
+        "payload": [
+          {
+            "texto": "Primeira FORMA DÍGITAL (FDN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Norma\" (similaridade=0.91 com \"normal\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"NORMA\" (similaridade=0.91 com \"normal\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 1,
+            "evitados": [
+              "Primeira Forma Dígita",
+              "Terceira Formação Normal (3FN)"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 658,
+              "output_tokens": 44,
+              "total_tokens": 702
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 2700,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:46:12.744547+00:00",
+        "payload": {
+          "texto": "Primeira FORMA DÍGITAL (FDN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Norma\" (similaridade=0.91 com \"normal\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"NORMA\" (similaridade=0.91 com \"normal\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 1,
+              "evitados": [
+                "Primeira Forma Dígita",
+                "Terceira Formação Normal (3FN)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 658,
+                "output_tokens": 44,
+                "total_tokens": 702
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 2701,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:46:12.747140+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeira FORMA DÍGITAL (FDN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2702,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:46:40.681205+00:00",
+        "payload": [
+          {
+            "texto": "Primeiro Formamento Normal (1FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "(0NF + 1FN) - Segunda Formação NORMAL (2FON)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tabela Declaratória (TD)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "(0NF+1FN)- Terceira FORMAÇÃO NORMAL (3FON)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Quarta FORMAÇÃO NORMAL (4FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 5
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:distrutores->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 5,
+            "evitados": [
+              "Primeira Forma Dígita",
+              "Terceira Formação Normal (3FN)",
+              "Primeira FORMA DÍGITAL (FDN)"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 671,
+              "output_tokens": 87,
+              "total_tokens": 758
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 5,
+          "round": 3,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2703,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:46:40.683901+00:00",
+        "payload": {
+          "texto": "Primeiro Formamento Normal (1FN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 5
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:distrutores->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 5,
+              "evitados": [
+                "Primeira Forma Dígita",
+                "Terceira Formação Normal (3FN)",
+                "Primeira FORMA DÍGITAL (FDN)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 671,
+                "output_tokens": 87,
+                "total_tokens": 758
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 5
+          }
+        }
+      },
+      {
+        "id": 2704,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:46:40.686754+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeira FORMA DÍGITAL (FDN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeiro Formamento Normal (1FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2705,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:46:40.689301+00:00",
+        "payload": {
+          "texto": "(0NF + 1FN) - Segunda Formação NORMAL (2FON)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 5
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:distrutores->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 5,
+              "evitados": [
+                "Primeira Forma Dígita",
+                "Terceira Formação Normal (3FN)",
+                "Primeira FORMA DÍGITAL (FDN)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 671,
+                "output_tokens": 87,
+                "total_tokens": 758
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 5
+          }
+        }
+      },
+      {
+        "id": 2706,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:46:40.691445+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeira FORMA DÍGITAL (FDN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeiro Formamento Normal (1FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "(0NF + 1FN) - Segunda Formação NORMAL (2FON)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2707,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:46:40.694257+00:00",
+        "payload": {
+          "texto": "Tabela Declaratória (TD)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 5
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:distrutores->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 5,
+              "evitados": [
+                "Primeira Forma Dígita",
+                "Terceira Formação Normal (3FN)",
+                "Primeira FORMA DÍGITAL (FDN)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 671,
+                "output_tokens": 87,
+                "total_tokens": 758
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 5
+          }
+        }
+      },
+      {
+        "id": 2708,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:46:40.697210+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeira FORMA DÍGITAL (FDN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeiro Formamento Normal (1FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "(0NF + 1FN) - Segunda Formação NORMAL (2FON)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tabela Declaratória (TD)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2709,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_UNUSED_CAPACITY",
+        "created_at": "2026-10-21T22:46:40.699893+00:00",
+        "payload": {
+          "texto": "(0NF+1FN)- Terceira FORMAÇÃO NORMAL (3FON)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 3,
+          "reason": "candidate_bank_capacity_reached",
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2710,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_UNUSED_CAPACITY",
+        "created_at": "2026-10-21T22:46:40.702457+00:00",
+        "payload": {
+          "texto": "Quarta FORMAÇÃO NORMAL (4FN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 4,
+          "reason": "candidate_bank_capacity_reached",
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2711,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:47:18.406892+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Primeira Forma Dígita",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Terceira Formação Normal (3FN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Primeira FORMA DÍGITAL (FDN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Primeiro Formamento Normal (1FN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 655,
+            "output_tokens": 128,
+            "total_tokens": 783
+          }
+        }
+      },
+      {
+        "id": 2712,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:47:18.412596+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Primeira Forma Dígita",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Terceira Formação Normal (3FN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Primeira FORMA DÍGITAL (FDN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Primeiro Formamento Normal (1FN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 655,
+            "output_tokens": 128,
+            "total_tokens": 783
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2713,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:47:18.415358+00:00",
+        "payload": {
+          "texto": "Primeira Forma Dígita",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 655,
+              "output_tokens": 128,
+              "total_tokens": 783
+            }
+          }
+        }
+      },
+      {
+        "id": 2714,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:47:18.417495+00:00",
+        "payload": {
+          "texto": "Terceira Formação Normal (3FN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 655,
+              "output_tokens": 128,
+              "total_tokens": 783
+            }
+          }
+        }
+      },
+      {
+        "id": 2715,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:47:18.419690+00:00",
+        "payload": {
+          "texto": "Primeira FORMA DÍGITAL (FDN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 655,
+              "output_tokens": 128,
+              "total_tokens": 783
+            }
+          }
+        }
+      },
+      {
+        "id": 2716,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:47:18.421782+00:00",
+        "payload": {
+          "texto": "Primeiro Formamento Normal (1FN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 655,
+              "output_tokens": 128,
+              "total_tokens": 783
+            }
+          }
+        }
+      },
+      {
+        "id": 2717,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:47:18.426382+00:00",
+        "payload": [
+          {
+            "texto": "Primeira Forma Dígita",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Terceira Formação Normal (3FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeira FORMA DÍGITAL (FDN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Primeiro Formamento Normal (1FN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2718,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:47:18.436645+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2719,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:47:18.438842+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1852,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:26.427883+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-072",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Projetar esquemas relacionais. Foco conceitual: Modelo relacional e normalização.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Projetar esquemas relacionais",
+          "objeto_conhecimento": "Modelo relacional e normalização",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1999,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:45:36.977325+00:00",
+        "evidence": {
+          "id": "rag-bd-modelagem-006"
+        }
+      },
+      {
+        "id": 2000,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:45:39.831885+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1862,
+            "completion_tokens": 1119,
+            "total_tokens": 2981
+          }
+        }
+      },
+      {
+        "id": 2001,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:47:18.428930+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2002,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "version_id": "3c8d294a-a054-45aa-8f44-117915f4c92b",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:47:18.433999+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 2003,
+        "request_id": "8908d748-4c1f-4446-9cf3-8f71c58386b7",
+        "version_id": "3c8d294a-a054-45aa-8f44-117915f4c92b",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:47:18.441291+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 3,
+        "candidates_generated": 8,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 2452.01
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

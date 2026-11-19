@@ -1,0 +1,1541 @@
+{
+  "captured_at_utc": "2026-10-21T22:32:15.919858+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-057",
+    "execution_order": 57,
+    "corpus_id": "seed-matemtica-para-computao-princpios-de-contagem",
+    "area": "Matemática para Computação",
+    "subarea": "Combinatória",
+    "habilidade": "Resolver problemas de contagem",
+    "objeto_conhecimento": "Princípios de contagem",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "ROSEN, K. Discrete Mathematics and Its Applications.",
+    "texto_base": "Princípios aditivo e multiplicativo estruturam contagens. Permutações, arranjos e combinações dependem de ordem, repetição e seleção dos elementos envolvidos.",
+    "objetivo_pedagogico": "Resolver problemas de contagem. Foco conceitual: Princípios de contagem."
+  },
+  "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+  "create_response": {
+    "id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-057",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:05:50.039262+00:00",
+    "updated_at": "2026-10-21T22:05:50.039262+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-057",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Resolver problemas de contagem. Foco conceitual: Princípios de contagem.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Resolver problemas de contagem",
+      "objeto_conhecimento": "Princípios de contagem",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+    "version": {
+      "id": "a34afa01-931a-49ff-b56e-2bac76c75233",
+      "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:32:15.892968+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema gera códigos de acesso de quatro caracteres. O primeiro caractere deve ser um dígito decimal (0‑9). O segundo caractere deve ser uma vogal (a, e, i, o, u). O terceiro caractere deve ser uma consoante do alfabeto inglês (excluindo as vogais). O quarto caractere pode ser qualquer dígito decimal ou qualquer letra maiúscula (A‑Z). Quantos códigos diferentes podem ser gerados?",
+        "alternativas": [
+          "5600",
+          "9000",
+          "6789",
+          "37909",
+          "37800"
+        ],
+        "correta": 4,
+        "explicacao": "Para cada posição do código há um número independente de opções, logo aplicamos o princípio multiplicativo: 1ª posição: 10 dígitos; 2ª posição: 5 vogais; 3ª posição: 21 consoantes (26 letras menos 5 vogais); 4ª posição: 10 dígitos + 26 letras maiúsculas = 36 opções. O total é 10 × 5 × 21 × 36 = 37800 códigos distintos.",
+        "competencia": "Aplicar princípios de contagem (aditivo e multiplicativo) para modelar e resolver problemas combinatórios.",
+        "habilidade": "Resolver problemas de contagem",
+        "objeto_conhecimento": "Princípios de contagem",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-matemtica-para-computao-princpios-de-contagem",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 38.387,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-057",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:05:50.039262+00:00",
+      "updated_at": "2026-10-21T22:32:15.910022+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-057",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Resolver problemas de contagem. Foco conceitual: Princípios de contagem.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Resolver problemas de contagem",
+        "objeto_conhecimento": "Princípios de contagem",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "a34afa01-931a-49ff-b56e-2bac76c75233",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:32:15.892968+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "a34afa01-931a-49ff-b56e-2bac76c75233",
+      "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:32:15.892968+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema gera códigos de acesso de quatro caracteres. O primeiro caractere deve ser um dígito decimal (0‑9). O segundo caractere deve ser uma vogal (a, e, i, o, u). O terceiro caractere deve ser uma consoante do alfabeto inglês (excluindo as vogais). O quarto caractere pode ser qualquer dígito decimal ou qualquer letra maiúscula (A‑Z). Quantos códigos diferentes podem ser gerados?",
+        "alternativas": [
+          "5600",
+          "9000",
+          "6789",
+          "37909",
+          "37800"
+        ],
+        "correta": 4,
+        "explicacao": "Para cada posição do código há um número independente de opções, logo aplicamos o princípio multiplicativo: 1ª posição: 10 dígitos; 2ª posição: 5 vogais; 3ª posição: 21 consoantes (26 letras menos 5 vogais); 4ª posição: 10 dígitos + 26 letras maiúsculas = 36 opções. O total é 10 × 5 × 21 × 36 = 37800 códigos distintos.",
+        "competencia": "Aplicar princípios de contagem (aditivo e multiplicativo) para modelar e resolver problemas combinatórios.",
+        "habilidade": "Resolver problemas de contagem",
+        "objeto_conhecimento": "Princípios de contagem",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-matemtica-para-computao-princpios-de-contagem",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2342,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:31:37.914929+00:00",
+        "payload": {
+          "id": "seed-matemtica-para-computao-princpios-de-contagem",
+          "texto": "[Fonte 1: seed-matemtica-para-computao-princpios-de-contagem | Matemática para Computação | Princípios de contagem]\nPrincípios aditivo e multiplicativo estruturam contagens. Permutações, arranjos e combinações dependem de ordem, repetição e seleção dos elementos envolvidos.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Matemática para Computação",
+            "subarea": "Combinatória",
+            "habilidade": "Resolver problemas de contagem",
+            "objeto_conhecimento": "Princípios de contagem",
+            "palavras_chave": [
+              "combinatória",
+              "combinação",
+              "permutação",
+              "contagem"
+            ],
+            "referencia": "ROSEN, K. Discrete Mathematics and Its Applications.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 128,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-matemtica-para-computao-princpios-de-contagem"
+            ],
+            "fontes": [
+              {
+                "id": "seed-matemtica-para-computao-princpios-de-contagem",
+                "area": "Matemática para Computação",
+                "subarea": "Combinatória",
+                "objeto_conhecimento": "Princípios de contagem",
+                "referencia": "ROSEN, K. Discrete Mathematics and Its Applications.",
+                "score": 42.519856,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "contagem",
+                  "contagem__principios",
+                  "principios",
+                  "principios__contagem",
+                  "problemas",
+                  "problemas__contagem",
+                  "resolver",
+                  "resolver__problemas"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 6,
+            "consulta_normalizada": [
+              "conceitual",
+              "contagem",
+              "foco",
+              "principios",
+              "problemas",
+              "resolver"
+            ],
+            "ranking": [
+              {
+                "id": "seed-matemtica-para-computao-princpios-de-contagem",
+                "score": 42.519856,
+                "area": "Matemática para Computação"
+              },
+              {
+                "id": "seed-interao-humano-computador-avaliao-heurstica",
+                "score": 8.064687,
+                "area": "Interação Humano-Computador"
+              },
+              {
+                "id": "seed-computao-e-sociedade-proteo-de-dados-e-lgpd",
+                "score": 5.248929,
+                "area": "Computação e Sociedade"
+              },
+              {
+                "id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+                "score": 4.789537,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-engenharia-de-software-coeso-e-acoplamento",
+                "score": 4.220225,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-programao-encapsulamento-herana-e-polimorfismo",
+                "score": 4.044921,
+                "area": "Programação"
+              }
+            ],
+            "query_fingerprint": "89a0f220cda0e67d"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2343,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:31:40.532020+00:00",
+        "payload": {
+          "enunciado": "Um sistema gera códigos de acesso de quatro caracteres. O primeiro caractere deve ser um dígito decimal (0‑9). O segundo caractere deve ser uma vogal (a, e, i, o, u). O terceiro caractere deve ser uma consoante do alfabeto inglês (excluindo as vogais). O quarto caractere pode ser qualquer dígito decimal ou qualquer letra maiúscula (A‑Z). Quantos códigos diferentes podem ser gerados?",
+          "resposta_correta": "37800",
+          "explicacao": "Para cada posição do código há um número independente de opções, logo aplicamos o princípio multiplicativo: 1ª posição: 10 dígitos; 2ª posição: 5 vogais; 3ª posição: 21 consoantes (26 letras menos 5 vogais); 4ª posição: 10 dígitos + 26 letras maiúsculas = 36 opções. O total é 10 × 5 × 21 × 36 = 37800 códigos distintos.",
+          "competencia": "Aplicar princípios de contagem (aditivo e multiplicativo) para modelar e resolver problemas combinatórios.",
+          "habilidade": "Resolver problemas de contagem",
+          "objeto_conhecimento": "Princípios de contagem",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1867,
+            "completion_tokens": 738,
+            "total_tokens": 2605
+          }
+        }
+      },
+      {
+        "id": 2344,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:31:40.541056+00:00",
+        "payload": {
+          "enunciado": "Um sistema gera códigos de acesso de quatro caracteres. O primeiro caractere deve ser um dígito decimal (0‑9). O segundo caractere deve ser uma vogal (a, e, i, o, u). O terceiro caractere deve ser uma consoante do alfabeto inglês (excluindo as vogais). O quarto caractere pode ser qualquer dígito decimal ou qualquer letra maiúscula (A‑Z). Quantos códigos diferentes podem ser gerados?",
+          "resposta_correta": "37800",
+          "explicacao": "Para cada posição do código há um número independente de opções, logo aplicamos o princípio multiplicativo: 1ª posição: 10 dígitos; 2ª posição: 5 vogais; 3ª posição: 21 consoantes (26 letras menos 5 vogais); 4ª posição: 10 dígitos + 26 letras maiúsculas = 36 opções. O total é 10 × 5 × 21 × 36 = 37800 códigos distintos.",
+          "competencia": "Aplicar princípios de contagem (aditivo e multiplicativo) para modelar e resolver problemas combinatórios.",
+          "habilidade": "Resolver problemas de contagem",
+          "objeto_conhecimento": "Princípios de contagem",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1867,
+            "completion_tokens": 738,
+            "total_tokens": 2605
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2345,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:31:51.580740+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "9000",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 606,
+              "output_tokens": 24,
+              "total_tokens": 630
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2346,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:31:51.583496+00:00",
+        "payload": {
+          "texto": "5600",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 606,
+                "output_tokens": 24,
+                "total_tokens": 630
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2347,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:31:51.585719+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2348,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:31:51.589964+00:00",
+        "payload": {
+          "texto": "6789",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 606,
+                "output_tokens": 24,
+                "total_tokens": 630
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2349,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:31:51.593016+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2350,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:31:51.597312+00:00",
+        "payload": {
+          "texto": "9000",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 606,
+                "output_tokens": 24,
+                "total_tokens": 630
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2351,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:31:51.600207+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "9000",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2352,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:32:06.307798+00:00",
+        "payload": [
+          {
+            "texto": "37909",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "-10090",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "-9010",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "+109",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "5600",
+              "6789",
+              "9000"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 656,
+              "output_tokens": 31,
+              "total_tokens": 687
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2353,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:32:06.310682+00:00",
+        "payload": {
+          "texto": "37909",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "5600",
+                "6789",
+                "9000"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 656,
+                "output_tokens": 31,
+                "total_tokens": 687
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2354,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:32:06.314615+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "9000",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "37909",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2355,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:32:06.317004+00:00",
+        "payload": {
+          "texto": "-10090",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "5600",
+                "6789",
+                "9000"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 656,
+                "output_tokens": 31,
+                "total_tokens": 687
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2356,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:32:06.319609+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "9000",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "37909",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "-10090",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2357,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:32:06.323721+00:00",
+        "payload": {
+          "texto": "-9010",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "5600",
+                "6789",
+                "9000"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 656,
+                "output_tokens": 31,
+                "total_tokens": 687
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2358,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:32:06.325953+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "9000",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "37909",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "-10090",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "-9010",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2359,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_UNUSED_CAPACITY",
+        "created_at": "2026-10-21T22:32:06.330081+00:00",
+        "payload": {
+          "texto": "+109",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 3,
+          "reason": "candidate_bank_capacity_reached",
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2360,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:32:15.862446+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "5600",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "6789",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "9000",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "37909",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 659,
+            "output_tokens": 9,
+            "total_tokens": 668
+          }
+        }
+      },
+      {
+        "id": 2361,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:32:15.870317+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "5600",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "6789",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "9000",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "37909",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 659,
+            "output_tokens": 9,
+            "total_tokens": 668
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2362,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:32:15.872940+00:00",
+        "payload": {
+          "texto": "5600",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 9,
+              "total_tokens": 668
+            }
+          }
+        }
+      },
+      {
+        "id": 2363,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:32:15.875536+00:00",
+        "payload": {
+          "texto": "6789",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 9,
+              "total_tokens": 668
+            }
+          }
+        }
+      },
+      {
+        "id": 2364,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:32:15.879363+00:00",
+        "payload": {
+          "texto": "9000",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 9,
+              "total_tokens": 668
+            }
+          }
+        }
+      },
+      {
+        "id": 2365,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:32:15.881984+00:00",
+        "payload": {
+          "texto": "37909",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 9,
+              "total_tokens": 668
+            }
+          }
+        }
+      },
+      {
+        "id": 2366,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:32:15.886394+00:00",
+        "payload": [
+          {
+            "texto": "5600",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "6789",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "9000",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "37909",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2367,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:32:15.902045+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2368,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:32:15.904667+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1837,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:05:50.040201+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-057",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Resolver problemas de contagem. Foco conceitual: Princípios de contagem.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Resolver problemas de contagem",
+          "objeto_conhecimento": "Princípios de contagem",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1924,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:31:37.918911+00:00",
+        "evidence": {
+          "id": "seed-matemtica-para-computao-princpios-de-contagem"
+        }
+      },
+      {
+        "id": 1925,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:31:40.536287+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1867,
+            "completion_tokens": 738,
+            "total_tokens": 2605
+          }
+        }
+      },
+      {
+        "id": 1926,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:32:15.888893+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1927,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "version_id": "a34afa01-931a-49ff-b56e-2bac76c75233",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:32:15.896381+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1928,
+        "request_id": "14f95990-f903-4d08-9e7e-5ed333ff2ef6",
+        "version_id": "a34afa01-931a-49ff-b56e-2bac76c75233",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:32:15.910169+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 1585.87
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

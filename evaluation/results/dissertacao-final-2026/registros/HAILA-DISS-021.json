@@ -1,0 +1,1316 @@
+{
+  "captured_at_utc": "2026-10-21T14:26:49.130582+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-021",
+    "execution_order": 21,
+    "corpus_id": "rag-so-memoria-002",
+    "area": "Sistemas Operacionais",
+    "subarea": null,
+    "habilidade": "Analisar gerenciamento de memória",
+    "objeto_conhecimento": "Memória virtual e paginação",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": true,
+    "componente_inferido": true,
+    "corpus_ano": 2024,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": null,
+    "origem": null,
+    "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+    "texto_base": "A memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.",
+    "objetivo_pedagogico": "Analisar gerenciamento de memória. Foco conceitual: Memória virtual e paginação."
+  },
+  "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+  "create_response": {
+    "id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-021",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:26:19.446375+00:00",
+    "updated_at": "2026-10-21T14:26:19.446375+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-021",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar gerenciamento de memória. Foco conceitual: Memória virtual e paginação.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Analisar gerenciamento de memória",
+      "objeto_conhecimento": "Memória virtual e paginação",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+    "version": {
+      "id": "83145058-a7dd-4b30-b325-d8f6d0c451ee",
+      "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:26:49.108481+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema operacional possui 200 quadros de página disponíveis e, ao lidar com múltiplos processos, adota a política de substituição de páginas Least Recently Used (LRU). Considerando que o objetivo principal dessa política é minimizar o número de vezes que o processador precisa interromper a execução para buscar uma página que não está na memória física, qual atributo de desempenho essa política de substituição de páginas busca otimizar?",
+        "alternativas": [
+          "Tamanho dos blocos físicos",
+          "Número total de acessos ao disco",
+          "Taxa máxima de transferência",
+          "Taxa de faltas de página",
+          "Taxa média de acesso aos arquivos"
+        ],
+        "correta": 3,
+        "explicacao": "A política LRU substitui a página que foi usada há mais tempo, reduzindo a probabilidade de que a página substituída seja necessária novamente em curto prazo. Isso diminui a frequência de faltas de página, que são interrupções do fluxo de execução para carregar páginas da memória secundária. Assim, o atributo de desempenho diretamente afetado é a taxa de faltas de página. Outras opções plausíveis (tempo de resposta, throughput, utilização de memória) confundem diferentes métricas de desempenho, mas não correspondem ao objetivo específico da LRU.",
+        "competencia": "Analisar e avaliar estratégias de gerenciamento de memória virtual",
+        "habilidade": "Analisar gerenciamento de memória",
+        "objeto_conhecimento": "Memória virtual e paginação",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-so-memoria-002",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: pagina",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: pagina",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 29.671,
+  "history": {
+    "request": {
+      "id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-021",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T14:26:19.446375+00:00",
+      "updated_at": "2026-10-21T14:26:49.121615+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-021",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar gerenciamento de memória. Foco conceitual: Memória virtual e paginação.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Analisar gerenciamento de memória",
+        "objeto_conhecimento": "Memória virtual e paginação",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "83145058-a7dd-4b30-b325-d8f6d0c451ee",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:26:49.108481+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "83145058-a7dd-4b30-b325-d8f6d0c451ee",
+      "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:26:49.108481+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema operacional possui 200 quadros de página disponíveis e, ao lidar com múltiplos processos, adota a política de substituição de páginas Least Recently Used (LRU). Considerando que o objetivo principal dessa política é minimizar o número de vezes que o processador precisa interromper a execução para buscar uma página que não está na memória física, qual atributo de desempenho essa política de substituição de páginas busca otimizar?",
+        "alternativas": [
+          "Tamanho dos blocos físicos",
+          "Número total de acessos ao disco",
+          "Taxa máxima de transferência",
+          "Taxa de faltas de página",
+          "Taxa média de acesso aos arquivos"
+        ],
+        "correta": 3,
+        "explicacao": "A política LRU substitui a página que foi usada há mais tempo, reduzindo a probabilidade de que a página substituída seja necessária novamente em curto prazo. Isso diminui a frequência de faltas de página, que são interrupções do fluxo de execução para carregar páginas da memória secundária. Assim, o atributo de desempenho diretamente afetado é a taxa de faltas de página. Outras opções plausíveis (tempo de resposta, throughput, utilização de memória) confundem diferentes métricas de desempenho, mas não correspondem ao objetivo específico da LRU.",
+        "competencia": "Analisar e avaliar estratégias de gerenciamento de memória virtual",
+        "habilidade": "Analisar gerenciamento de memória",
+        "objeto_conhecimento": "Memória virtual e paginação",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-so-memoria-002",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1546,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:26:19.839088+00:00",
+        "payload": {
+          "id": "rag-so-memoria-002",
+          "texto": "[Fonte 1: rag-so-memoria-002 | Sistemas Operacionais | Memória virtual e paginação]\nA memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.\n\n[Fonte 2: seed-sistemas-operacionais-paginao-e-memria-virtual | Sistemas Operacionais | Paginação e memória virtual]\nPaginação divide endereços virtuais em páginas e memória física em quadros. Tabelas de páginas realizam o mapeamento e uma TLB armazena traduções recentes para reduzir custo de acesso.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "habilidade": "Analisar gerenciamento de memória",
+            "objeto_conhecimento": "Memória virtual e paginação",
+            "palavras_chave": [],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 2,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-so-memoria-002",
+              "seed-sistemas-operacionais-paginao-e-memria-virtual"
+            ],
+            "fontes": [
+              {
+                "id": "rag-so-memoria-002",
+                "area": "Sistemas Operacionais",
+                "subarea": null,
+                "objeto_conhecimento": "Memória virtual e paginação",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+                "score": 36.281914,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "gerenciamento",
+                  "gerenciamento__memoria",
+                  "memoria",
+                  "memoria__memoria_virtual",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "paginacao"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "area": "Sistemas Operacionais",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Paginação e memória virtual",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 23.182985,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "paginacao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 5,
+            "consulta_normalizada": [
+              "conceitual",
+              "foco",
+              "gerenciamento",
+              "memoria",
+              "memoria_virtual",
+              "paginacao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-so-memoria-002",
+                "score": 36.281914,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 23.182985,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 4.816279,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 4.816279,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 4.750511,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "77b0f1b7584f35d7"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1547,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:26:23.940521+00:00",
+        "payload": {
+          "enunciado": "Um sistema operacional possui 200 quadros de página disponíveis e, ao lidar com múltiplos processos, adota a política de substituição de páginas Least Recently Used (LRU). Considerando que o objetivo principal dessa política é minimizar o número de vezes que o processador precisa interromper a execução para buscar uma página que não está na memória física, qual atributo de desempenho essa política de substituição de páginas busca otimizar?",
+          "resposta_correta": "Taxa de faltas de página",
+          "explicacao": "A política LRU substitui a página que foi usada há mais tempo, reduzindo a probabilidade de que a página substituída seja necessária novamente em curto prazo. Isso diminui a frequência de faltas de página, que são interrupções do fluxo de execução para carregar páginas da memória secundária. Assim, o atributo de desempenho diretamente afetado é a taxa de faltas de página. Outras opções plausíveis (tempo de resposta, throughput, utilização de memória) confundem diferentes métricas de desempenho, mas não correspondem ao objetivo específico da LRU.",
+          "competencia": "Analisar e avaliar estratégias de gerenciamento de memória virtual",
+          "habilidade": "Analisar gerenciamento de memória",
+          "objeto_conhecimento": "Memória virtual e paginação",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 728,
+            "total_tokens": 2732
+          }
+        }
+      },
+      {
+        "id": 1548,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:23.951498+00:00",
+        "payload": {
+          "enunciado": "Um sistema operacional possui 200 quadros de página disponíveis e, ao lidar com múltiplos processos, adota a política de substituição de páginas Least Recently Used (LRU). Considerando que o objetivo principal dessa política é minimizar o número de vezes que o processador precisa interromper a execução para buscar uma página que não está na memória física, qual atributo de desempenho essa política de substituição de páginas busca otimizar?",
+          "resposta_correta": "Taxa de faltas de página",
+          "explicacao": "A política LRU substitui a página que foi usada há mais tempo, reduzindo a probabilidade de que a página substituída seja necessária novamente em curto prazo. Isso diminui a frequência de faltas de página, que são interrupções do fluxo de execução para carregar páginas da memória secundária. Assim, o atributo de desempenho diretamente afetado é a taxa de faltas de página. Outras opções plausíveis (tempo de resposta, throughput, utilização de memória) confundem diferentes métricas de desempenho, mas não correspondem ao objetivo específico da LRU.",
+          "competencia": "Analisar e avaliar estratégias de gerenciamento de memória virtual",
+          "habilidade": "Analisar gerenciamento de memória",
+          "objeto_conhecimento": "Memória virtual e paginação",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 728,
+            "total_tokens": 2732
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1549,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:26:39.400239+00:00",
+        "payload": [
+          {
+            "texto": "Taxa média de acesso aos arquivos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho dos blocos físicos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Número total de acessos ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Taxa máxima de transferência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 43,
+              "total_tokens": 643
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1550,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:26:39.404970+00:00",
+        "payload": {
+          "texto": "Taxa média de acesso aos arquivos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 43,
+                "total_tokens": 643
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1551,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:39.407475+00:00",
+        "payload": [
+          {
+            "texto": "Taxa média de acesso aos arquivos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1552,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:26:39.410713+00:00",
+        "payload": {
+          "texto": "Tamanho dos blocos físicos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 43,
+                "total_tokens": 643
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1553,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:39.412997+00:00",
+        "payload": [
+          {
+            "texto": "Taxa média de acesso aos arquivos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho dos blocos físicos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1554,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:26:39.416866+00:00",
+        "payload": {
+          "texto": "Número total de acessos ao disco",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 43,
+                "total_tokens": 643
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1555,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:39.419158+00:00",
+        "payload": [
+          {
+            "texto": "Taxa média de acesso aos arquivos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho dos blocos físicos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Número total de acessos ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1556,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:26:39.421963+00:00",
+        "payload": {
+          "texto": "Taxa máxima de transferência",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 600,
+                "output_tokens": 43,
+                "total_tokens": 643
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1557,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:39.424311+00:00",
+        "payload": [
+          {
+            "texto": "Taxa média de acesso aos arquivos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho dos blocos físicos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Número total de acessos ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Taxa máxima de transferência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1558,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:26:49.083651+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Taxa média de acesso aos arquivos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Tamanho dos blocos físicos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Número total de acessos ao disco",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Taxa máxima de transferência",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 688,
+            "output_tokens": 9,
+            "total_tokens": 697
+          }
+        }
+      },
+      {
+        "id": 1559,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:26:49.087582+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Taxa média de acesso aos arquivos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Tamanho dos blocos físicos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Número total de acessos ao disco",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Taxa máxima de transferência",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 688,
+            "output_tokens": 9,
+            "total_tokens": 697
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1560,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:49.090102+00:00",
+        "payload": {
+          "texto": "Taxa média de acesso aos arquivos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 9,
+              "total_tokens": 697
+            }
+          }
+        }
+      },
+      {
+        "id": 1561,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:49.092503+00:00",
+        "payload": {
+          "texto": "Tamanho dos blocos físicos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 9,
+              "total_tokens": 697
+            }
+          }
+        }
+      },
+      {
+        "id": 1562,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:49.094843+00:00",
+        "payload": {
+          "texto": "Número total de acessos ao disco",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 9,
+              "total_tokens": 697
+            }
+          }
+        }
+      },
+      {
+        "id": 1563,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:49.097946+00:00",
+        "payload": {
+          "texto": "Taxa máxima de transferência",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 688,
+              "output_tokens": 9,
+              "total_tokens": 697
+            }
+          }
+        }
+      },
+      {
+        "id": 1564,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:26:49.103211+00:00",
+        "payload": [
+          {
+            "texto": "Taxa média de acesso aos arquivos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho dos blocos físicos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Número total de acessos ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Taxa máxima de transferência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1565,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:26:49.114843+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: pagina",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1566,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:26:49.119097+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: pagina",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 206,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: pagina",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:26:49.116951+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1664,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:26:19.447327+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-021",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar gerenciamento de memória. Foco conceitual: Memória virtual e paginação.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Analisar gerenciamento de memória",
+          "objeto_conhecimento": "Memória virtual e paginação",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1665,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:26:19.843658+00:00",
+        "evidence": {
+          "id": "rag-so-memoria-002"
+        }
+      },
+      {
+        "id": 1666,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:26:23.945152+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 728,
+            "total_tokens": 2732
+          }
+        }
+      },
+      {
+        "id": 1667,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:26:49.105867+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1668,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "version_id": "83145058-a7dd-4b30-b325-d8f6d0c451ee",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:26:49.111918+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1669,
+        "request_id": "14af99bb-dead-47b0-8304-7e8ed0882a9c",
+        "version_id": "83145058-a7dd-4b30-b325-d8f6d0c451ee",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:26:49.121675+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: pagina",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: pagina",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 29.67
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

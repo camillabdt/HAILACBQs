@@ -1,0 +1,1191 @@
+{
+  "captured_at_utc": "2026-10-21T22:54:46.634641+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-078",
+    "execution_order": 78,
+    "corpus_id": "seed-redes-de-computadores-subnetting-ipv4",
+    "area": "Redes de Computadores",
+    "subarea": "Camada de Rede",
+    "habilidade": "Dividir uma rede em sub-redes",
+    "objeto_conhecimento": "Subnetting IPv4",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "Para dividir uma rede IPv4 em sub-redes, bits originalmente destinados a hosts são incorporados ao prefixo. Cada bit adicional no prefixo dobra o número de sub-redes possíveis e reduz pela metade o bloco de endereços de cada sub-rede.",
+    "objetivo_pedagogico": "Dividir uma rede em sub-redes. Foco conceitual: Subnetting IPv4."
+  },
+  "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+  "create_response": {
+    "id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-078",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:40.955637+00:00",
+    "updated_at": "2026-10-21T22:06:40.955637+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-078",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Dividir uma rede em sub-redes. Foco conceitual: Subnetting IPv4.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Dividir uma rede em sub-redes",
+      "objeto_conhecimento": "Subnetting IPv4",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+    "version": {
+      "id": "6e0b0823-1830-47b1-a9d7-4e7fe462b1be",
+      "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:54:46.605725+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere a rede IPv4 10.0.0.0/16. Deseja‑se dividir essa rede em exatamente oito sub‑redes de tamanho idêntico, utilizando máscara de sub‑rede em notação CIDR. Qual deve ser o novo prefixo CIDR que atende a esse requisito?",
+        "alternativas": [
+          "/20",
+          "/18",
+          "/19",
+          "/21",
+          "/17"
+        ],
+        "correta": 2,
+        "explicacao": "Para obter 8 sub‑redes a partir de /16, é necessário emprestar 3 bits do campo de host (2³ = 8). Cada bit emprestado aumenta o prefixo em 1, resultando em /16 + 3 = /19. Assim, a máscara /19 gera oito sub‑redes iguais, cada uma com 2¹³ = 8192 endereços (8190 utilizáveis).",
+        "competencia": "Analisar e projetar soluções de redes de computadores, aplicando técnicas de endereçamento e subnetting.",
+        "habilidade": "Dividir uma rede em sub‑redes",
+        "objeto_conhecimento": "Subnetting IPv4",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-subnetting-ipv4",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 11.038,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-078",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T22:06:40.955637+00:00",
+      "updated_at": "2026-10-21T22:54:46.620938+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-078",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Dividir uma rede em sub-redes. Foco conceitual: Subnetting IPv4.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Dividir uma rede em sub-redes",
+        "objeto_conhecimento": "Subnetting IPv4",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "6e0b0823-1830-47b1-a9d7-4e7fe462b1be",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:54:46.605725+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "6e0b0823-1830-47b1-a9d7-4e7fe462b1be",
+      "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:54:46.605725+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere a rede IPv4 10.0.0.0/16. Deseja‑se dividir essa rede em exatamente oito sub‑redes de tamanho idêntico, utilizando máscara de sub‑rede em notação CIDR. Qual deve ser o novo prefixo CIDR que atende a esse requisito?",
+        "alternativas": [
+          "/20",
+          "/18",
+          "/19",
+          "/21",
+          "/17"
+        ],
+        "correta": 2,
+        "explicacao": "Para obter 8 sub‑redes a partir de /16, é necessário emprestar 3 bits do campo de host (2³ = 8). Cada bit emprestado aumenta o prefixo em 1, resultando em /16 + 3 = /19. Assim, a máscara /19 gera oito sub‑redes iguais, cada uma com 2¹³ = 8192 endereços (8190 utilizáveis).",
+        "competencia": "Analisar e projetar soluções de redes de computadores, aplicando técnicas de endereçamento e subnetting.",
+        "habilidade": "Dividir uma rede em sub‑redes",
+        "objeto_conhecimento": "Subnetting IPv4",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-subnetting-ipv4",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2834,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:54:35.972358+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-subnetting-ipv4",
+          "texto": "[Fonte 1: seed-redes-de-computadores-subnetting-ipv4 | Redes de Computadores | Subnetting IPv4]\nPara dividir uma rede IPv4 em sub-redes, bits originalmente destinados a hosts são incorporados ao prefixo. Cada bit adicional no prefixo dobra o número de sub-redes possíveis e reduz pela metade o bloco de endereços de cada sub-rede.\n\n[Fonte 2: seed-redes-de-computadores-mscara-de-sub-rede-e-cidr | Redes de Computadores | Máscara de sub-rede e CIDR]\nA máscara de sub-rede separa bits de rede e host. Em CIDR, /24 equivale a 24 bits de prefixo; aumentar o prefixo cria sub-redes menores e reduz a quantidade de endereços disponível em cada uma.\n\n[Fonte 3: seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4 | Redes de Computadores | Endereço de rede, broadcast e hosts IPv4]\nEm uma sub-rede IPv4 tradicional, o primeiro endereço representa a rede e o último é o broadcast dirigido; os endereços intermediários podem ser atribuídos a interfaces de hosts, observadas exceções e usos especiais.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "habilidade": "Dividir uma rede em sub-redes",
+            "objeto_conhecimento": "Subnetting IPv4",
+            "palavras_chave": [
+              "subnetting",
+              "IPv4",
+              "sub-redes",
+              "máscara",
+              "prefixo"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 18,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 3,
+            "fontes_ids": [
+              "seed-redes-de-computadores-subnetting-ipv4",
+              "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+              "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-subnetting-ipv4",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Subnetting IPv4",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 40.583571,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "dividir",
+                  "dividir__rede",
+                  "ipv4",
+                  "rede",
+                  "rede__subrede",
+                  "subrede",
+                  "subrede__ipv4",
+                  "subrede__subrede"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Máscara de sub-rede e CIDR",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 22.623872,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "ipv4",
+                  "rede",
+                  "subrede",
+                  "subrede__ipv4",
+                  "subrede__subrede"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Endereço de rede, broadcast e hosts IPv4",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 21.886733,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "ipv4",
+                  "rede",
+                  "subrede",
+                  "subrede__ipv4",
+                  "subrede__subrede"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 18,
+            "consulta_normalizada": [
+              "conceitual",
+              "dividir",
+              "foco",
+              "ipv4",
+              "rede",
+              "subrede"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-subnetting-ipv4",
+                "score": 40.583571,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+                "score": 22.623872,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "score": 21.886733,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "score": 13.670945,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arp-e-resoluo-ipv4-mac",
+                "score": 13.240733,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes",
+                "score": 9.357654,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-ipv6-e-estrutura-de-endereamento",
+                "score": 9.250773,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-nat-e-traduo-de-endereos",
+                "score": 8.382861,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "c8460ae0c40ab03c"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2835,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:54:38.027749+00:00",
+        "payload": {
+          "enunciado": "Considere a rede IPv4 10.0.0.0/16. Deseja‑se dividir essa rede em exatamente oito sub‑redes de tamanho idêntico, utilizando máscara de sub‑rede em notação CIDR. Qual deve ser o novo prefixo CIDR que atende a esse requisito?",
+          "resposta_correta": "/19",
+          "explicacao": "Para obter 8 sub‑redes a partir de /16, é necessário emprestar 3 bits do campo de host (2³ = 8). Cada bit emprestado aumenta o prefixo em 1, resultando em /16 + 3 = /19. Assim, a máscara /19 gera oito sub‑redes iguais, cada uma com 2¹³ = 8192 endereços (8190 utilizáveis).",
+          "competencia": "Analisar e projetar soluções de redes de computadores, aplicando técnicas de endereçamento e subnetting.",
+          "habilidade": "Dividir uma rede em sub‑redes",
+          "objeto_conhecimento": "Subnetting IPv4",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2586,
+            "completion_tokens": 623,
+            "total_tokens": 3209
+          }
+        }
+      },
+      {
+        "id": 2836,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:38.040204+00:00",
+        "payload": {
+          "enunciado": "Considere a rede IPv4 10.0.0.0/16. Deseja‑se dividir essa rede em exatamente oito sub‑redes de tamanho idêntico, utilizando máscara de sub‑rede em notação CIDR. Qual deve ser o novo prefixo CIDR que atende a esse requisito?",
+          "resposta_correta": "/19",
+          "explicacao": "Para obter 8 sub‑redes a partir de /16, é necessário emprestar 3 bits do campo de host (2³ = 8). Cada bit emprestado aumenta o prefixo em 1, resultando em /16 + 3 = /19. Assim, a máscara /19 gera oito sub‑redes iguais, cada uma com 2¹³ = 8192 endereços (8190 utilizáveis).",
+          "competencia": "Analisar e projetar soluções de redes de computadores, aplicando técnicas de endereçamento e subnetting.",
+          "habilidade": "Dividir uma rede em sub‑redes",
+          "objeto_conhecimento": "Subnetting IPv4",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2586,
+            "completion_tokens": 623,
+            "total_tokens": 3209
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2837,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:54:38.060876+00:00",
+        "payload": [
+          {
+            "texto": "/18",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/20",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/17",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/21",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "deterministic-ipv4-cidr-v1",
+              "adicionados": 4
+            }
+          ],
+          "slm": null,
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2838,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:54:38.065391+00:00",
+        "payload": {
+          "texto": "/18",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2839,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:38.071451+00:00",
+        "payload": [
+          {
+            "texto": "/18",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2840,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:54:38.075289+00:00",
+        "payload": {
+          "texto": "/20",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2841,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:38.078682+00:00",
+        "payload": [
+          {
+            "texto": "/18",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/20",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2842,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:54:38.084640+00:00",
+        "payload": {
+          "texto": "/17",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2843,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:38.088366+00:00",
+        "payload": [
+          {
+            "texto": "/18",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/20",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/17",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2844,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:54:38.092187+00:00",
+        "payload": {
+          "texto": "/21",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2845,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:38.096862+00:00",
+        "payload": [
+          {
+            "texto": "/18",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/20",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/17",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/21",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2846,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:54:46.578161+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "/18",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/20",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/17",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/21",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 605,
+            "output_tokens": 9,
+            "total_tokens": 614
+          }
+        }
+      },
+      {
+        "id": 2847,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:54:46.583134+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "/18",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/20",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/17",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/21",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 605,
+            "output_tokens": 9,
+            "total_tokens": 614
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2848,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:46.586894+00:00",
+        "payload": {
+          "texto": "/18",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 605,
+              "output_tokens": 9,
+              "total_tokens": 614
+            }
+          }
+        }
+      },
+      {
+        "id": 2849,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:46.589138+00:00",
+        "payload": {
+          "texto": "/20",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 605,
+              "output_tokens": 9,
+              "total_tokens": 614
+            }
+          }
+        }
+      },
+      {
+        "id": 2850,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:46.593367+00:00",
+        "payload": {
+          "texto": "/17",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 605,
+              "output_tokens": 9,
+              "total_tokens": 614
+            }
+          }
+        }
+      },
+      {
+        "id": 2851,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:46.595858+00:00",
+        "payload": {
+          "texto": "/21",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 605,
+              "output_tokens": 9,
+              "total_tokens": 614
+            }
+          }
+        }
+      },
+      {
+        "id": 2852,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:54:46.598894+00:00",
+        "payload": [
+          {
+            "texto": "/18",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /18 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/20",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /20 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/17",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /17 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/21",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /21 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2853,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:54:46.612897+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2854,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:54:46.615708+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1858,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:40.956526+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-078",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Dividir uma rede em sub-redes. Foco conceitual: Subnetting IPv4.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Dividir uma rede em sub-redes",
+          "objeto_conhecimento": "Subnetting IPv4",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2029,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:54:35.978646+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-subnetting-ipv4"
+        }
+      },
+      {
+        "id": 2030,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:54:38.034553+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2586,
+            "completion_tokens": 623,
+            "total_tokens": 3209
+          }
+        }
+      },
+      {
+        "id": 2031,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:54:46.603117+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2032,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "version_id": "6e0b0823-1830-47b1-a9d7-4e7fe462b1be",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:54:46.610057+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2033,
+        "request_id": "4097da8c-cebd-4a18-8e63-09fbec412c87",
+        "version_id": "6e0b0823-1830-47b1-a9d7-4e7fe462b1be",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:54:46.621013+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 2885.66
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

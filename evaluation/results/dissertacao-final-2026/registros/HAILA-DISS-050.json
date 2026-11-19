@@ -1,0 +1,1597 @@
+{
+  "captured_at_utc": "2026-10-21T22:26:37.606196+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-050",
+    "execution_order": 50,
+    "corpus_id": "seed-segurana-da-informao-firewall-e-segmentao",
+    "area": "Segurança da Informação",
+    "subarea": "Redes",
+    "habilidade": "Analisar controles de rede",
+    "objeto_conhecimento": "Firewall e segmentação",
+    "dificuldade_alvo": 2,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+    "texto_base": "Firewalls aplicam regras ao tráfego com base em atributos de comunicação e estado. Segmentação reduz exposição lateral ao separar zonas e limitar fluxos conforme necessidade de negócio e segurança.",
+    "objetivo_pedagogico": "Analisar controles de rede. Foco conceitual: Firewall e segmentação."
+  },
+  "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+  "create_response": {
+    "id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-050",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:05:33.046077+00:00",
+    "updated_at": "2026-10-21T22:05:33.046077+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-050",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar controles de rede. Foco conceitual: Firewall e segmentação.",
+      "dificuldade": 2,
+      "competencia": null,
+      "habilidade": "Analisar controles de rede",
+      "objeto_conhecimento": "Firewall e segmentação",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+    "version": {
+      "id": "f55abc93-ff92-48f1-975f-552dbcf6becc",
+      "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:26:37.568090+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em uma empresa, o tráfego da Internet entra em um firewall que separa a rede interna em três zonas: (i) DMZ contendo um servidor web, (ii) zona interna com estações de trabalho dos funcionários e (iii) zona restrita onde ficam os bancos de dados. O firewall possui apenas uma regra de entrada que permite tráfego TCP na porta 443 de qualquer endereço externo ao servidor web na DMZ e nega todo o restante do tráfego de entrada. O tráfego entre as zonas internas é permitido apenas quando explicitamente necessário pelos requisitos de negócio. Considerando essa configuração, qual é a principal vantagem de segurança proporcionada pelo firewall em conjunto com a segmentação descrita?",
+        "alternativas": [
+          "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+          "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+          "Reduz a superfície de ataque ao expor somente o serviço HTTPS ao tráfego externo, impedindo acesso não autorizado a outras zonas e dificultando movimentos laterais.",
+          "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+          "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais."
+        ],
+        "correta": 2,
+        "explicacao": "A regra única permite apenas conexões HTTPS ao servidor da DMZ, aplicando o princípio do menor privilégio. Todas as demais portas são bloqueadas, o que limita a exposição da rede a vulnerabilidades externas. A segmentação em zonas garante que, mesmo que o servidor da DMZ seja comprometido, o atacante não terá acesso direto às estações de trabalho ou aos bancos de dados, pois o tráfego inter‑zona está restrito. Essa combinação reduz tanto a superfície de ataque quanto a possibilidade de movimento lateral dentro da rede, que são os principais benefícios de segurança buscados em projetos de firewall e segmentação.",
+        "competencia": "Aplicar princípios de segurança de redes para proteger ativos críticos",
+        "habilidade": "Analisar controles de rede",
+        "objeto_conhecimento": "Firewall e segmentação",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-firewall-e-segmentao",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: todo",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: todo",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 5,
+    "active_distractors": 4,
+    "reserve_distractors": 1,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 1
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 151.598,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-050",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-10-21T22:05:33.046077+00:00",
+      "updated_at": "2026-10-21T22:26:37.582734+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-050",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar controles de rede. Foco conceitual: Firewall e segmentação.",
+        "dificuldade": 2,
+        "competencia": null,
+        "habilidade": "Analisar controles de rede",
+        "objeto_conhecimento": "Firewall e segmentação",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "f55abc93-ff92-48f1-975f-552dbcf6becc",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:26:37.568090+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "f55abc93-ff92-48f1-975f-552dbcf6becc",
+      "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:26:37.568090+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em uma empresa, o tráfego da Internet entra em um firewall que separa a rede interna em três zonas: (i) DMZ contendo um servidor web, (ii) zona interna com estações de trabalho dos funcionários e (iii) zona restrita onde ficam os bancos de dados. O firewall possui apenas uma regra de entrada que permite tráfego TCP na porta 443 de qualquer endereço externo ao servidor web na DMZ e nega todo o restante do tráfego de entrada. O tráfego entre as zonas internas é permitido apenas quando explicitamente necessário pelos requisitos de negócio. Considerando essa configuração, qual é a principal vantagem de segurança proporcionada pelo firewall em conjunto com a segmentação descrita?",
+        "alternativas": [
+          "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+          "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+          "Reduz a superfície de ataque ao expor somente o serviço HTTPS ao tráfego externo, impedindo acesso não autorizado a outras zonas e dificultando movimentos laterais.",
+          "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+          "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais."
+        ],
+        "correta": 2,
+        "explicacao": "A regra única permite apenas conexões HTTPS ao servidor da DMZ, aplicando o princípio do menor privilégio. Todas as demais portas são bloqueadas, o que limita a exposição da rede a vulnerabilidades externas. A segmentação em zonas garante que, mesmo que o servidor da DMZ seja comprometido, o atacante não terá acesso direto às estações de trabalho ou aos bancos de dados, pois o tráfego inter‑zona está restrito. Essa combinação reduz tanto a superfície de ataque quanto a possibilidade de movimento lateral dentro da rede, que são os principais benefícios de segurança buscados em projetos de firewall e segmentação.",
+        "competencia": "Aplicar princípios de segurança de redes para proteger ativos críticos",
+        "habilidade": "Analisar controles de rede",
+        "objeto_conhecimento": "Firewall e segmentação",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-firewall-e-segmentao",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2190,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:24:06.415332+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-firewall-e-segmentao",
+          "texto": "[Fonte 1: seed-segurana-da-informao-firewall-e-segmentao | Segurança da Informação | Firewall e segmentação]\nFirewalls aplicam regras ao tráfego com base em atributos de comunicação e estado. Segmentação reduz exposição lateral ao separar zonas e limitar fluxos conforme necessidade de negócio e segurança.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Redes",
+            "habilidade": "Analisar controles de rede",
+            "objeto_conhecimento": "Firewall e segmentação",
+            "palavras_chave": [
+              "firewall",
+              "segmentação",
+              "ACL",
+              "stateful"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 105,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-segurana-da-informao-firewall-e-segmentao"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-firewall-e-segmentao",
+                "area": "Segurança da Informação",
+                "subarea": "Redes",
+                "objeto_conhecimento": "Firewall e segmentação",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 38.546344,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "controles",
+                  "controles__rede",
+                  "firewall",
+                  "firewall__segmentacao",
+                  "rede",
+                  "rede__firewall",
+                  "segmentacao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 3,
+            "consulta_normalizada": [
+              "conceitual",
+              "controles",
+              "firewall",
+              "foco",
+              "rede",
+              "segmentacao"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-firewall-e-segmentao",
+                "score": 38.546344,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "rag-seguranca-008",
+                "score": 7.694273,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-controle-de-acesso",
+                "score": 2.579412,
+                "area": "Segurança da Informação"
+              }
+            ],
+            "query_fingerprint": "b75fc9415eb9d60f"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2191,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:24:08.799841+00:00",
+        "payload": {
+          "enunciado": "Em uma empresa, o tráfego da Internet entra em um firewall que separa a rede interna em três zonas: (i) DMZ contendo um servidor web, (ii) zona interna com estações de trabalho dos funcionários e (iii) zona restrita onde ficam os bancos de dados. O firewall possui apenas uma regra de entrada que permite tráfego TCP na porta 443 de qualquer endereço externo ao servidor web na DMZ e nega todo o restante do tráfego de entrada. O tráfego entre as zonas internas é permitido apenas quando explicitamente necessário pelos requisitos de negócio. Considerando essa configuração, qual é a principal vantagem de segurança proporcionada pelo firewall em conjunto com a segmentação descrita?",
+          "resposta_correta": "Reduz a superfície de ataque ao expor somente o serviço HTTPS ao tráfego externo, impedindo acesso não autorizado a outras zonas e dificultando movimentos laterais.",
+          "explicacao": "A regra única permite apenas conexões HTTPS ao servidor da DMZ, aplicando o princípio do menor privilégio. Todas as demais portas são bloqueadas, o que limita a exposição da rede a vulnerabilidades externas. A segmentação em zonas garante que, mesmo que o servidor da DMZ seja comprometido, o atacante não terá acesso direto às estações de trabalho ou aos bancos de dados, pois o tráfego inter‑zona está restrito. Essa combinação reduz tanto a superfície de ataque quanto a possibilidade de movimento lateral dentro da rede, que são os principais benefícios de segurança buscados em projetos de firewall e segmentação.",
+          "competencia": "Aplicar princípios de segurança de redes para proteger ativos críticos",
+          "habilidade": "Analisar controles de rede",
+          "objeto_conhecimento": "Firewall e segmentação",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1720,
+            "completion_tokens": 893,
+            "total_tokens": 2613
+          }
+        }
+      },
+      {
+        "id": 2192,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:24:08.811017+00:00",
+        "payload": {
+          "enunciado": "Em uma empresa, o tráfego da Internet entra em um firewall que separa a rede interna em três zonas: (i) DMZ contendo um servidor web, (ii) zona interna com estações de trabalho dos funcionários e (iii) zona restrita onde ficam os bancos de dados. O firewall possui apenas uma regra de entrada que permite tráfego TCP na porta 443 de qualquer endereço externo ao servidor web na DMZ e nega todo o restante do tráfego de entrada. O tráfego entre as zonas internas é permitido apenas quando explicitamente necessário pelos requisitos de negócio. Considerando essa configuração, qual é a principal vantagem de segurança proporcionada pelo firewall em conjunto com a segmentação descrita?",
+          "resposta_correta": "Reduz a superfície de ataque ao expor somente o serviço HTTPS ao tráfego externo, impedindo acesso não autorizado a outras zonas e dificultando movimentos laterais.",
+          "explicacao": "A regra única permite apenas conexões HTTPS ao servidor da DMZ, aplicando o princípio do menor privilégio. Todas as demais portas são bloqueadas, o que limita a exposição da rede a vulnerabilidades externas. A segmentação em zonas garante que, mesmo que o servidor da DMZ seja comprometido, o atacante não terá acesso direto às estações de trabalho ou aos bancos de dados, pois o tráfego inter‑zona está restrito. Essa combinação reduz tanto a superfície de ataque quanto a possibilidade de movimento lateral dentro da rede, que são os principais benefícios de segurança buscados em projetos de firewall e segmentação.",
+          "competencia": "Aplicar princípios de segurança de redes para proteger ativos críticos",
+          "habilidade": "Analisar controles de rede",
+          "objeto_conhecimento": "Firewall e segmentação",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1720,
+            "completion_tokens": 893,
+            "total_tokens": 2613
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2193,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:24:44.499261+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"internos\" (similaridade=0.88 com \"internas\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"configurado\" (similaridade=0.87 com \"configuracao\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 696,
+              "output_tokens": 116,
+              "total_tokens": 812
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Limita o número de conexões abertas ao servidor Web, reduzindo assim o impacto de ataques contra o sistema.",
+              "motivo": "possivel_deformacao_lexical:servidor~servico:0.80"
+            }
+          ],
+          "candidatos_no_lote": 1,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2194,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:24:44.504108+00:00",
+        "payload": {
+          "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"internos\" (similaridade=0.88 com \"internas\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"configurado\" (similaridade=0.87 com \"configuracao\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 696,
+                "output_tokens": 116,
+                "total_tokens": 812
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Limita o número de conexões abertas ao servidor Web, reduzindo assim o impacto de ataques contra o sistema.",
+                "motivo": "possivel_deformacao_lexical:servidor~servico:0.80"
+              }
+            ],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 2195,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:24:44.507059+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2196,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-10-21T22:25:17.907665+00:00",
+        "payload": {
+          "message": "Qwen não produziu candidato novo utilizável nesta rodada; amostras=1; inicios=['{\"distratos\": [\"Limita a quantidade de conexões abertas ao servidor Web, reduzindo assim o impacto nas capacidades computacionais.\", \"Aumenta a velocidade das transações envolvendo']",
+          "missing": 3
+        },
+        "provenance": {
+          "round": 2,
+          "pool_size": 1
+        }
+      },
+      {
+        "id": 2197,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:26:00.425318+00:00",
+        "payload": [
+          {
+            "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes têm menos chances de ter seus dados comprometidos pois o trânsito de mensageiros está protegido por meio da utilização de algoritmos criptográficos.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 3,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distrATOrios->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 3,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "distratos",
+              "Limita a quantidade de conexões abertas ao servidor Web, reduzindo assim o impacto nas capacidades computacionais.",
+              "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 784,
+              "output_tokens": 146,
+              "total_tokens": 930
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 3,
+          "missing_before": 3
+        }
+      },
+      {
+        "id": 2198,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:26:00.431254+00:00",
+        "payload": {
+          "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "Limita a quantidade de conexões abertas ao servidor Web, reduzindo assim o impacto nas capacidades computacionais.",
+                "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 784,
+                "output_tokens": 146,
+                "total_tokens": 930
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2199,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:26:00.433481+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2200,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:26:00.440188+00:00",
+        "payload": {
+          "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "Limita a quantidade de conexões abertas ao servidor Web, reduzindo assim o impacto nas capacidades computacionais.",
+                "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 784,
+                "output_tokens": 146,
+                "total_tokens": 930
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2201,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:26:00.442574+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2202,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:26:00.450393+00:00",
+        "payload": {
+          "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "Limita a quantidade de conexões abertas ao servidor Web, reduzindo assim o impacto nas capacidades computacionais.",
+                "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 784,
+                "output_tokens": 146,
+                "total_tokens": 930
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2203,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:26:00.454104+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2204,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:26:00.461880+00:00",
+        "payload": {
+          "texto": "Os clientes têm menos chances de ter seus dados comprometidos pois o trânsito de mensageiros está protegido por meio da utilização de algoritmos criptográficos.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 3,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "Limita a quantidade de conexões abertas ao servidor Web, reduzindo assim o impacto nas capacidades computacionais.",
+                "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 784,
+                "output_tokens": 146,
+                "total_tokens": 930
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2205,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:26:00.464628+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes têm menos chances de ter seus dados comprometidos pois o trânsito de mensageiros está protegido por meio da utilização de algoritmos criptográficos.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2206,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:26:37.534702+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 874,
+            "output_tokens": 128,
+            "total_tokens": 1002
+          }
+        }
+      },
+      {
+        "id": 2207,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:26:37.537662+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 874,
+            "output_tokens": 128,
+            "total_tokens": 1002
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2208,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:26:37.539881+00:00",
+        "payload": {
+          "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 874,
+              "output_tokens": 128,
+              "total_tokens": 1002
+            }
+          }
+        }
+      },
+      {
+        "id": 2209,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:26:37.542781+00:00",
+        "payload": {
+          "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 874,
+              "output_tokens": 128,
+              "total_tokens": 1002
+            }
+          }
+        }
+      },
+      {
+        "id": 2210,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:26:37.544932+00:00",
+        "payload": {
+          "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 874,
+              "output_tokens": 128,
+              "total_tokens": 1002
+            }
+          }
+        }
+      },
+      {
+        "id": 2211,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:26:37.547154+00:00",
+        "payload": {
+          "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 874,
+              "output_tokens": 128,
+              "total_tokens": 1002
+            }
+          }
+        }
+      },
+      {
+        "id": 2212,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:26:37.561567+00:00",
+        "payload": [
+          {
+            "texto": "Permite que usuários interagitem diretamente com o banco de dados através de uma porta específica.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O firewall pode bloquear todas as tentativas de penetração por meio de ataques maliciosos contra a infraestrutura física das redes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Através da segmentação, o firewall consegue identificar melhor o tráfico de cada cliente e evitar a perda de mensagens durante transações comerciais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As operações de gerenciamento de sistemas são mais seguras porque podem ser realizadas pela equipe administradora usando ferramentas próprias.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2213,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:26:37.574896+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: todo",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2214,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:26:37.580005+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: todo",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 3,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 1
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 233,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T22:26:37.577469+00:00"
+      },
+      {
+        "id": 234,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:26:37.577728+00:00"
+      },
+      {
+        "id": 235,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: todo",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:26:37.577743+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1830,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:05:33.046860+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-050",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar controles de rede. Foco conceitual: Firewall e segmentação.",
+          "dificuldade": 2,
+          "competencia": null,
+          "habilidade": "Analisar controles de rede",
+          "objeto_conhecimento": "Firewall e segmentação",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1889,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:24:06.419974+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-firewall-e-segmentao"
+        }
+      },
+      {
+        "id": 1890,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:24:08.805071+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1720,
+            "completion_tokens": 893,
+            "total_tokens": 2613
+          }
+        }
+      },
+      {
+        "id": 1891,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:26:37.565468+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1892,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "version_id": "f55abc93-ff92-48f1-975f-552dbcf6becc",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:26:37.571549+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 1893,
+        "request_id": "e80d5f2b-d320-4b97-8ea2-070b4627e14d",
+        "version_id": "f55abc93-ff92-48f1-975f-552dbcf6becc",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T22:26:37.582804+00:00",
+        "evidence": {
+          "warning_count": 3,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: todo",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 3,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[20, 19, 25, 15, 22]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: externo, trafego, zonas",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: todo",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 3,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 1264.54
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

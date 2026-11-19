@@ -1,0 +1,1356 @@
+{
+  "captured_at_utc": "2026-10-21T22:54:33.518175+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-077",
+    "execution_order": 77,
+    "corpus_id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes",
+    "area": "Redes de Computadores",
+    "subarea": "Aplicação",
+    "habilidade": "Explicar resolução hierárquica de nomes",
+    "objeto_conhecimento": "DNS e resolução de nomes",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "DNS é um sistema distribuído e hierárquico que associa nomes a informações como endereços IP. Registros A apontam para IPv4, AAAA para IPv6 e outros tipos descrevem servidores e aliases.",
+    "objetivo_pedagogico": "Explicar resolução hierárquica de nomes. Foco conceitual: DNS e resolução de nomes."
+  },
+  "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+  "create_response": {
+    "id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-077",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:38.532960+00:00",
+    "updated_at": "2026-10-21T22:06:38.532960+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-077",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Explicar resolução hierárquica de nomes. Foco conceitual: DNS e resolução de nomes.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Explicar resolução hierárquica de nomes",
+      "objeto_conhecimento": "DNS e resolução de nomes",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+    "version": {
+      "id": "9100cde2-ecc3-4c48-a8c1-f90a8a843804",
+      "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:54:33.478116+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente solicita a página web de \"www.exemplo.com\". O resolver recursivo configurado na rede local recebe a consulta e inicia o processo de resolução hierárquica: primeiro consulta um servidor raiz, que devolve a delegação para o domínio de nível superior \".com\"; em seguida o resolver consulta o servidor TLD \".com\", que devolve a delegação para o domínio \"exemplo.com\"; por fim o resolver consulta o servidor que detém a zona \"exemplo.com\" e obtém o registro A correspondente ao endereço IPv4 do host. Considerando os servidores consultados nessa sequência, qual deles possui autoridade direta sobre o domínio \"exemplo.com\"?",
+        "alternativas": [
+          "Servidor TLD (.com) para \"exemplo.\".",
+          "Servidor raiz (root-servers.net)",
+          "Todas as alternativas.",
+          "Servidor DNS autoritativo para \"exemplo.com\"",
+          "Domínios registrados no Registro Nacional de Domínios (NAD)."
+        ],
+        "correta": 3,
+        "explicacao": "Na hierarquia do DNS, apenas o servidor que contém a zona \"exemplo.com\" tem autoridade direta sobre esse domínio, pois ele armazena os registros definitivos (A, AAAA, MX etc.) para os nomes dentro da zona. Os servidores raiz e TLD são apenas delegadores que apontam para servidores autoritativos de níveis inferiores, e o resolver recursivo apenas encaminha a consulta sem autoridade sobre a zona consultada.",
+        "competencia": "Analisar e explicar o funcionamento dos sistemas de nomes de domínio (DNS) e sua hierarquia na Internet",
+        "habilidade": "Explicar resolução hierárquica de nomes",
+        "objeto_conhecimento": "DNS e resolução de nomes",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 104.2,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-077",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-10-21T22:06:38.532960+00:00",
+      "updated_at": "2026-10-21T22:54:33.495676+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-077",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Explicar resolução hierárquica de nomes. Foco conceitual: DNS e resolução de nomes.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Explicar resolução hierárquica de nomes",
+        "objeto_conhecimento": "DNS e resolução de nomes",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "9100cde2-ecc3-4c48-a8c1-f90a8a843804",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:54:33.478116+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "9100cde2-ecc3-4c48-a8c1-f90a8a843804",
+      "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:54:33.478116+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente solicita a página web de \"www.exemplo.com\". O resolver recursivo configurado na rede local recebe a consulta e inicia o processo de resolução hierárquica: primeiro consulta um servidor raiz, que devolve a delegação para o domínio de nível superior \".com\"; em seguida o resolver consulta o servidor TLD \".com\", que devolve a delegação para o domínio \"exemplo.com\"; por fim o resolver consulta o servidor que detém a zona \"exemplo.com\" e obtém o registro A correspondente ao endereço IPv4 do host. Considerando os servidores consultados nessa sequência, qual deles possui autoridade direta sobre o domínio \"exemplo.com\"?",
+        "alternativas": [
+          "Servidor TLD (.com) para \"exemplo.\".",
+          "Servidor raiz (root-servers.net)",
+          "Todas as alternativas.",
+          "Servidor DNS autoritativo para \"exemplo.com\"",
+          "Domínios registrados no Registro Nacional de Domínios (NAD)."
+        ],
+        "correta": 3,
+        "explicacao": "Na hierarquia do DNS, apenas o servidor que contém a zona \"exemplo.com\" tem autoridade direta sobre esse domínio, pois ele armazena os registros definitivos (A, AAAA, MX etc.) para os nomes dentro da zona. Os servidores raiz e TLD são apenas delegadores que apontam para servidores autoritativos de níveis inferiores, e o resolver recursivo apenas encaminha a consulta sem autoridade sobre a zona consultada.",
+        "competencia": "Analisar e explicar o funcionamento dos sistemas de nomes de domínio (DNS) e sua hierarquia na Internet",
+        "habilidade": "Explicar resolução hierárquica de nomes",
+        "objeto_conhecimento": "DNS e resolução de nomes",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2811,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:52:49.668069+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes",
+          "texto": "[Fonte 1: seed-redes-de-computadores-dns-e-resoluo-de-nomes | Redes de Computadores | DNS e resolução de nomes]\nDNS é um sistema distribuído e hierárquico que associa nomes a informações como endereços IP. Registros A apontam para IPv4, AAAA para IPv6 e outros tipos descrevem servidores e aliases.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Aplicação",
+            "habilidade": "Explicar resolução hierárquica de nomes",
+            "objeto_conhecimento": "DNS e resolução de nomes",
+            "palavras_chave": [
+              "DNS",
+              "A",
+              "AAAA",
+              "resolução de nomes",
+              "servidor DNS"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 33,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-dns-e-resoluo-de-nomes"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes",
+                "area": "Redes de Computadores",
+                "subarea": "Aplicação",
+                "objeto_conhecimento": "DNS e resolução de nomes",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 54.59372,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "dns",
+                  "dns__resolucao",
+                  "hierarquica",
+                  "hierarquica__nomes",
+                  "nomes",
+                  "nomes__dns",
+                  "resolucao",
+                  "resolucao__hierarquica",
+                  "resolucao__nomes"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 4,
+            "consulta_normalizada": [
+              "conceitual",
+              "dns",
+              "foco",
+              "hierarquica",
+              "nomes",
+              "resolucao"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes",
+                "score": 54.59372,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arp-e-resoluo-ipv4-mac",
+                "score": 9.207224,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-dhcp-e-configurao-automtica",
+                "score": 8.494273,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "score": 5.177189,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "43289160dbb409d4"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2812,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:52:52.494562+00:00",
+        "payload": {
+          "enunciado": "Um cliente solicita a página web de \"www.exemplo.com\". O resolver recursivo configurado na rede local recebe a consulta e inicia o processo de resolução hierárquica: primeiro consulta um servidor raiz, que devolve a delegação para o domínio de nível superior \".com\"; em seguida o resolver consulta o servidor TLD \".com\", que devolve a delegação para o domínio \"exemplo.com\"; por fim o resolver consulta o servidor que detém a zona \"exemplo.com\" e obtém o registro A correspondente ao endereço IPv4 do host. Considerando os servidores consultados nessa sequência, qual deles possui autoridade direta sobre o domínio \"exemplo.com\"?",
+          "resposta_correta": "Servidor DNS autoritativo para \"exemplo.com\"",
+          "explicacao": "Na hierarquia do DNS, apenas o servidor que contém a zona \"exemplo.com\" tem autoridade direta sobre esse domínio, pois ele armazena os registros definitivos (A, AAAA, MX etc.) para os nomes dentro da zona. Os servidores raiz e TLD são apenas delegadores que apontam para servidores autoritativos de níveis inferiores, e o resolver recursivo apenas encaminha a consulta sem autoridade sobre a zona consultada.",
+          "competencia": "Analisar e explicar o funcionamento dos sistemas de nomes de domínio (DNS) e sua hierarquia na Internet",
+          "habilidade": "Explicar resolução hierárquica de nomes",
+          "objeto_conhecimento": "DNS e resolução de nomes",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1887,
+            "completion_tokens": 990,
+            "total_tokens": 2877
+          }
+        }
+      },
+      {
+        "id": 2813,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:52:52.506337+00:00",
+        "payload": {
+          "enunciado": "Um cliente solicita a página web de \"www.exemplo.com\". O resolver recursivo configurado na rede local recebe a consulta e inicia o processo de resolução hierárquica: primeiro consulta um servidor raiz, que devolve a delegação para o domínio de nível superior \".com\"; em seguida o resolver consulta o servidor TLD \".com\", que devolve a delegação para o domínio \"exemplo.com\"; por fim o resolver consulta o servidor que detém a zona \"exemplo.com\" e obtém o registro A correspondente ao endereço IPv4 do host. Considerando os servidores consultados nessa sequência, qual deles possui autoridade direta sobre o domínio \"exemplo.com\"?",
+          "resposta_correta": "Servidor DNS autoritativo para \"exemplo.com\"",
+          "explicacao": "Na hierarquia do DNS, apenas o servidor que contém a zona \"exemplo.com\" tem autoridade direta sobre esse domínio, pois ele armazena os registros definitivos (A, AAAA, MX etc.) para os nomes dentro da zona. Os servidores raiz e TLD são apenas delegadores que apontam para servidores autoritativos de níveis inferiores, e o resolver recursivo apenas encaminha a consulta sem autoridade sobre a zona consultada.",
+          "competencia": "Analisar e explicar o funcionamento dos sistemas de nomes de domínio (DNS) e sua hierarquia na Internet",
+          "habilidade": "Explicar resolução hierárquica de nomes",
+          "objeto_conhecimento": "DNS e resolução de nomes",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1887,
+            "completion_tokens": 990,
+            "total_tokens": 2877
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2814,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-10-21T22:53:21.667160+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 1,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 2815,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:53:41.346816+00:00",
+        "payload": [
+          {
+            "texto": "Servidor TLD (.com) para \"exemplo.\".",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Servidor raiz (root-servers.net)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 656,
+              "output_tokens": 41,
+              "total_tokens": 697
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Serviço DNS (DNS service).",
+              "motivo": "possivel_deformacao_lexical:Serviço~servidor:0.80"
+            }
+          ],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2816,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:53:41.350350+00:00",
+        "payload": {
+          "texto": "Servidor TLD (.com) para \"exemplo.\".",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 656,
+                "output_tokens": 41,
+                "total_tokens": 697
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Serviço DNS (DNS service).",
+                "motivo": "possivel_deformacao_lexical:Serviço~servidor:0.80"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2817,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:53:41.352393+00:00",
+        "payload": [
+          {
+            "texto": "Servidor TLD (.com) para \"exemplo.\".",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2818,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:53:41.355278+00:00",
+        "payload": {
+          "texto": "Servidor raiz (root-servers.net)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 656,
+                "output_tokens": 41,
+                "total_tokens": 697
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Serviço DNS (DNS service).",
+                "motivo": "possivel_deformacao_lexical:Serviço~servidor:0.80"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2819,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:53:41.358005+00:00",
+        "payload": [
+          {
+            "texto": "Servidor TLD (.com) para \"exemplo.\".",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Servidor raiz (root-servers.net)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2820,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:54:05.743903+00:00",
+        "payload": [
+          {
+            "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Todas as alternativas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "Servidor TLD (.com) para \"exemplo.\".",
+              "Servidor raiz (root-servers.net)"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 714,
+              "output_tokens": 66,
+              "total_tokens": 780
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Servidores DNS autoritéiros para \"www.exemple.com\".",
+              "motivo": "possivel_deformacao_lexical:Servidores~servidor:0.89"
+            },
+            {
+              "texto": "Servidores IP dos hosts associados aos registros A do domínios exemplo.com.",
+              "motivo": "possivel_deformacao_lexical:Servidores~servidor:0.89"
+            }
+          ],
+          "candidatos_no_lote": 2,
+          "round": 3,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 2821,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:54:05.749487+00:00",
+        "payload": {
+          "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Servidor TLD (.com) para \"exemplo.\".",
+                "Servidor raiz (root-servers.net)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 714,
+                "output_tokens": 66,
+                "total_tokens": 780
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Servidores DNS autoritéiros para \"www.exemple.com\".",
+                "motivo": "possivel_deformacao_lexical:Servidores~servidor:0.89"
+              },
+              {
+                "texto": "Servidores IP dos hosts associados aos registros A do domínios exemplo.com.",
+                "motivo": "possivel_deformacao_lexical:Servidores~servidor:0.89"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2822,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:05.753342+00:00",
+        "payload": [
+          {
+            "texto": "Servidor TLD (.com) para \"exemplo.\".",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Servidor raiz (root-servers.net)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2823,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:54:05.758455+00:00",
+        "payload": {
+          "texto": "Todas as alternativas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Servidor TLD (.com) para \"exemplo.\".",
+                "Servidor raiz (root-servers.net)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 714,
+                "output_tokens": 66,
+                "total_tokens": 780
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Servidores DNS autoritéiros para \"www.exemple.com\".",
+                "motivo": "possivel_deformacao_lexical:Servidores~servidor:0.89"
+              },
+              {
+                "texto": "Servidores IP dos hosts associados aos registros A do domínios exemplo.com.",
+                "motivo": "possivel_deformacao_lexical:Servidores~servidor:0.89"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2824,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:54:05.761734+00:00",
+        "payload": [
+          {
+            "texto": "Servidor TLD (.com) para \"exemplo.\".",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Servidor raiz (root-servers.net)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Todas as alternativas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2825,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:54:33.445126+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Servidor TLD (.com) para \"exemplo.\".",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Servidor raiz (root-servers.net)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Todas as alternativas.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 720,
+            "output_tokens": 75,
+            "total_tokens": 795
+          }
+        }
+      },
+      {
+        "id": 2826,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:54:33.453844+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Servidor TLD (.com) para \"exemplo.\".",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Servidor raiz (root-servers.net)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Todas as alternativas.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 720,
+            "output_tokens": 75,
+            "total_tokens": 795
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2827,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:33.457554+00:00",
+        "payload": {
+          "texto": "Servidor TLD (.com) para \"exemplo.\".",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 720,
+              "output_tokens": 75,
+              "total_tokens": 795
+            }
+          }
+        }
+      },
+      {
+        "id": 2828,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:33.459748+00:00",
+        "payload": {
+          "texto": "Servidor raiz (root-servers.net)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 720,
+              "output_tokens": 75,
+              "total_tokens": 795
+            }
+          }
+        }
+      },
+      {
+        "id": 2829,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:33.464188+00:00",
+        "payload": {
+          "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 720,
+              "output_tokens": 75,
+              "total_tokens": 795
+            }
+          }
+        }
+      },
+      {
+        "id": 2830,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:54:33.466557+00:00",
+        "payload": {
+          "texto": "Todas as alternativas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 720,
+              "output_tokens": 75,
+              "total_tokens": 795
+            }
+          }
+        }
+      },
+      {
+        "id": 2831,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:54:33.472646+00:00",
+        "payload": [
+          {
+            "texto": "Servidor TLD (.com) para \"exemplo.\".",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Servidor raiz (root-servers.net)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Domínios registrados no Registro Nacional de Domínios (NAD).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Todas as alternativas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2832,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:54:33.487186+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2833,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:54:33.491665+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1857,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:38.533819+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-077",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Explicar resolução hierárquica de nomes. Foco conceitual: DNS e resolução de nomes.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Explicar resolução hierárquica de nomes",
+          "objeto_conhecimento": "DNS e resolução de nomes",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2024,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:52:49.671737+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-dns-e-resoluo-de-nomes"
+        }
+      },
+      {
+        "id": 2025,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:52:52.499231+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1887,
+            "completion_tokens": 990,
+            "total_tokens": 2877
+          }
+        }
+      },
+      {
+        "id": 2026,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:54:33.475488+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2027,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "version_id": "9100cde2-ecc3-4c48-a8c1-f90a8a843804",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:54:33.483800+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2028,
+        "request_id": "b270a8ca-e850-40e2-a912-b0681519fb3d",
+        "version_id": "9100cde2-ecc3-4c48-a8c1-f90a8a843804",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:54:33.495862+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 2874.96
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

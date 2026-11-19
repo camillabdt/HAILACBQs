@@ -1,0 +1,1477 @@
+{
+  "captured_at_utc": "2026-10-21T22:38:27.541188+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-062",
+    "execution_order": 62,
+    "corpus_id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento",
+    "area": "Algoritmos e Estruturas de Dados",
+    "subarea": "Árvores",
+    "habilidade": "Explicar balanceamento de árvores",
+    "objeto_conhecimento": "Árvores AVL e balanceamento",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+    "texto_base": "Árvores AVL mantêm restrição sobre a diferença de alturas entre subárvores e usam rotações após atualizações para preservar altura O(log n), garantindo operações de busca e atualização logarítmicas.",
+    "objetivo_pedagogico": "Explicar balanceamento de árvores. Foco conceitual: Árvores AVL e balanceamento."
+  },
+  "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+  "create_response": {
+    "id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-062",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:02.171234+00:00",
+    "updated_at": "2026-10-21T22:06:02.171234+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-062",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Explicar balanceamento de árvores. Foco conceitual: Árvores AVL e balanceamento.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Explicar balanceamento de árvores",
+      "objeto_conhecimento": "Árvores AVL e balanceamento",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+    "version": {
+      "id": "53e53317-e183-4455-bad4-84b97c91e7c4",
+      "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:38:27.510780+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em uma árvore AVL, após a inserção de um novo nó, o algoritmo verifica o fator de balanceamento dos nós para decidir se uma rotação é necessária. Qual é a condição necessária para que seja aplicada uma rotação simples à direita (caso LL) em um nó desbalanceado?",
+        "alternativas": [
+          "Fator de balanceamento do nó desbalanceado = +2 e fator de balanceamento do seu filho esquerdo = +1",
+          "Apenas o fatorial negativo.",
+          "Nenhum dos anteriores.",
+          "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+          "Fator do balanço do nó pai = -2"
+        ],
+        "correta": 0,
+        "explicacao": "Em uma árvore AVL, o fator de balanceamento (altura da subárvore esquerda menos altura da subárvore direita) deve permanecer entre -1 e +1. Quando a inserção provoca um fator de +2 no nó X e o filho esquerdo Y tem fator de +1 (ou 0 imediatamente após a inserção), o caso LL ocorre e a correção é feita por uma rotação simples à direita sobre X. Essa condição garante que a rotação restaure a propriedade de balanceamento mantendo a altura O(log n).",
+        "competencia": "Aplicar e avaliar estruturas de dados avançadas para resolução de problemas computacionais",
+        "habilidade": "Explicar balanceamento de árvores",
+        "objeto_conhecimento": "Árvores AVL e balanceamento",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: desbalanceado",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: nenhum",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: desbalanceado",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: nenhum",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 59.235,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-062",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:06:02.171234+00:00",
+      "updated_at": "2026-10-21T22:38:27.530278+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-062",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Explicar balanceamento de árvores. Foco conceitual: Árvores AVL e balanceamento.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Explicar balanceamento de árvores",
+        "objeto_conhecimento": "Árvores AVL e balanceamento",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "53e53317-e183-4455-bad4-84b97c91e7c4",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:38:27.510780+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "53e53317-e183-4455-bad4-84b97c91e7c4",
+      "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:38:27.510780+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em uma árvore AVL, após a inserção de um novo nó, o algoritmo verifica o fator de balanceamento dos nós para decidir se uma rotação é necessária. Qual é a condição necessária para que seja aplicada uma rotação simples à direita (caso LL) em um nó desbalanceado?",
+        "alternativas": [
+          "Fator de balanceamento do nó desbalanceado = +2 e fator de balanceamento do seu filho esquerdo = +1",
+          "Apenas o fatorial negativo.",
+          "Nenhum dos anteriores.",
+          "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+          "Fator do balanço do nó pai = -2"
+        ],
+        "correta": 0,
+        "explicacao": "Em uma árvore AVL, o fator de balanceamento (altura da subárvore esquerda menos altura da subárvore direita) deve permanecer entre -1 e +1. Quando a inserção provoca um fator de +2 no nó X e o filho esquerdo Y tem fator de +1 (ou 0 imediatamente após a inserção), o caso LL ocorre e a correção é feita por uma rotação simples à direita sobre X. Essa condição garante que a rotação restaure a propriedade de balanceamento mantendo a altura O(log n).",
+        "competencia": "Aplicar e avaliar estruturas de dados avançadas para resolução de problemas computacionais",
+        "habilidade": "Explicar balanceamento de árvores",
+        "objeto_conhecimento": "Árvores AVL e balanceamento",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2472,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:37:28.672479+00:00",
+        "payload": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento",
+          "texto": "[Fonte 1: seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento | Algoritmos e Estruturas de Dados | Árvores AVL e balanceamento]\nÁrvores AVL mantêm restrição sobre a diferença de alturas entre subárvores e usam rotações após atualizações para preservar altura O(log n), garantindo operações de busca e atualização logarítmicas.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Algoritmos e Estruturas de Dados",
+            "subarea": "Árvores",
+            "habilidade": "Explicar balanceamento de árvores",
+            "objeto_conhecimento": "Árvores AVL e balanceamento",
+            "palavras_chave": [
+              "AVL",
+              "rotação",
+              "balanceamento",
+              "árvore"
+            ],
+            "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 42,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento"
+            ],
+            "fontes": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento",
+                "area": "Algoritmos e Estruturas de Dados",
+                "subarea": "Árvores",
+                "objeto_conhecimento": "Árvores AVL e balanceamento",
+                "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+                "score": 41.407424,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "arvores",
+                  "arvores__arvores",
+                  "arvores__avl",
+                  "avl",
+                  "avl__balanceamento",
+                  "balanceamento",
+                  "balanceamento__arvores"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 6,
+            "consulta_normalizada": [
+              "arvores",
+              "avl",
+              "balanceamento",
+              "conceitual",
+              "foco"
+            ],
+            "ranking": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento",
+                "score": 41.407424,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-rvores-binrias-de-busca",
+                "score": 5.842541,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-inteligncia-artificial-rvores-de-deciso",
+                "score": 5.017775,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "rag-estruturas-dados-004",
+                "score": 4.74084,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-ndices-b-tree",
+                "score": 3.762444,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-rvore-geradora-mnima",
+                "score": 3.726334,
+                "area": "Algoritmos e Estruturas de Dados"
+              }
+            ],
+            "query_fingerprint": "410c79bae02b9d5a"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2473,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:37:31.019638+00:00",
+        "payload": {
+          "enunciado": "Em uma árvore AVL, após a inserção de um novo nó, o algoritmo verifica o fator de balanceamento dos nós para decidir se uma rotação é necessária. Qual é a condição necessária para que seja aplicada uma rotação simples à direita (caso LL) em um nó desbalanceado?",
+          "resposta_correta": "Fator de balanceamento do nó desbalanceado = +2 e fator de balanceamento do seu filho esquerdo = +1",
+          "explicacao": "Em uma árvore AVL, o fator de balanceamento (altura da subárvore esquerda menos altura da subárvore direita) deve permanecer entre -1 e +1. Quando a inserção provoca um fator de +2 no nó X e o filho esquerdo Y tem fator de +1 (ou 0 imediatamente após a inserção), o caso LL ocorre e a correção é feita por uma rotação simples à direita sobre X. Essa condição garante que a rotação restaure a propriedade de balanceamento mantendo a altura O(log n).",
+          "competencia": "Aplicar e avaliar estruturas de dados avançadas para resolução de problemas computacionais",
+          "habilidade": "Explicar balanceamento de árvores",
+          "objeto_conhecimento": "Árvores AVL e balanceamento",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1925,
+            "completion_tokens": 791,
+            "total_tokens": 2716
+          }
+        }
+      },
+      {
+        "id": 2474,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:37:31.030808+00:00",
+        "payload": {
+          "enunciado": "Em uma árvore AVL, após a inserção de um novo nó, o algoritmo verifica o fator de balanceamento dos nós para decidir se uma rotação é necessária. Qual é a condição necessária para que seja aplicada uma rotação simples à direita (caso LL) em um nó desbalanceado?",
+          "resposta_correta": "Fator de balanceamento do nó desbalanceado = +2 e fator de balanceamento do seu filho esquerdo = +1",
+          "explicacao": "Em uma árvore AVL, o fator de balanceamento (altura da subárvore esquerda menos altura da subárvore direita) deve permanecer entre -1 e +1. Quando a inserção provoca um fator de +2 no nó X e o filho esquerdo Y tem fator de +1 (ou 0 imediatamente após a inserção), o caso LL ocorre e a correção é feita por uma rotação simples à direita sobre X. Essa condição garante que a rotação restaure a propriedade de balanceamento mantendo a altura O(log n).",
+          "competencia": "Aplicar e avaliar estruturas de dados avançadas para resolução de problemas computacionais",
+          "habilidade": "Explicar balanceamento de árvores",
+          "objeto_conhecimento": "Árvores AVL e balanceamento",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1925,
+            "completion_tokens": 791,
+            "total_tokens": 2716
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2475,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:37:51.509533+00:00",
+        "payload": [
+          {
+            "texto": "Fator do balanço do nó pai = -2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas o fatorial negativo.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Nenhum dos anteriores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"esquerdor\" (similaridade=0.94 com \"esquerdo\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 590,
+              "output_tokens": 65,
+              "total_tokens": 655
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2476,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:37:51.513041+00:00",
+        "payload": {
+          "texto": "Fator do balanço do nó pai = -2",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"esquerdor\" (similaridade=0.94 com \"esquerdo\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 590,
+                "output_tokens": 65,
+                "total_tokens": 655
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2477,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:37:51.518081+00:00",
+        "payload": [
+          {
+            "texto": "Fator do balanço do nó pai = -2",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2478,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:37:51.521903+00:00",
+        "payload": {
+          "texto": "Apenas o fatorial negativo.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"esquerdor\" (similaridade=0.94 com \"esquerdo\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 590,
+                "output_tokens": 65,
+                "total_tokens": 655
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2479,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:37:51.526257+00:00",
+        "payload": [
+          {
+            "texto": "Fator do balanço do nó pai = -2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas o fatorial negativo.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2480,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:37:51.528803+00:00",
+        "payload": {
+          "texto": "Nenhum dos anteriores.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"esquerdor\" (similaridade=0.94 com \"esquerdo\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 590,
+                "output_tokens": 65,
+                "total_tokens": 655
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2481,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:37:51.532927+00:00",
+        "payload": [
+          {
+            "texto": "Fator do balanço do nó pai = -2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas o fatorial negativo.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Nenhum dos anteriores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2482,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:38:17.768094+00:00",
+        "payload": [
+          {
+            "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"esquerda\" (similaridade=0.88 com \"esquerdo\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"balanceamentodo\" (similaridade=0.93 com \"balanceamento\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 1,
+            "evitados": [
+              "Fator do balanço do nó pai = -2",
+              "Apenas o fatorial negativo.",
+              "Nenhum dos anteriores."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 656,
+              "output_tokens": 80,
+              "total_tokens": 736
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2483,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:38:17.771811+00:00",
+        "payload": {
+          "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"esquerda\" (similaridade=0.88 com \"esquerdo\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"balanceamentodo\" (similaridade=0.93 com \"balanceamento\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 1,
+              "evitados": [
+                "Fator do balanço do nó pai = -2",
+                "Apenas o fatorial negativo.",
+                "Nenhum dos anteriores."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 656,
+                "output_tokens": 80,
+                "total_tokens": 736
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 2484,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:38:17.775899+00:00",
+        "payload": [
+          {
+            "texto": "Fator do balanço do nó pai = -2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas o fatorial negativo.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Nenhum dos anteriores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2485,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:38:27.483675+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Fator do balanço do nó pai = -2",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Apenas o fatorial negativo.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Nenhum dos anteriores.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 682,
+            "output_tokens": 9,
+            "total_tokens": 691
+          }
+        }
+      },
+      {
+        "id": 2486,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:38:27.487291+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Fator do balanço do nó pai = -2",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Apenas o fatorial negativo.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Nenhum dos anteriores.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 682,
+            "output_tokens": 9,
+            "total_tokens": 691
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2487,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:38:27.491083+00:00",
+        "payload": {
+          "texto": "Fator do balanço do nó pai = -2",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 682,
+              "output_tokens": 9,
+              "total_tokens": 691
+            }
+          }
+        }
+      },
+      {
+        "id": 2488,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:38:27.493975+00:00",
+        "payload": {
+          "texto": "Apenas o fatorial negativo.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 682,
+              "output_tokens": 9,
+              "total_tokens": 691
+            }
+          }
+        }
+      },
+      {
+        "id": 2489,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:38:27.497778+00:00",
+        "payload": {
+          "texto": "Nenhum dos anteriores.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 682,
+              "output_tokens": 9,
+              "total_tokens": 691
+            }
+          }
+        }
+      },
+      {
+        "id": 2490,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:38:27.500133+00:00",
+        "payload": {
+          "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 682,
+              "output_tokens": 9,
+              "total_tokens": 691
+            }
+          }
+        }
+      },
+      {
+        "id": 2491,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:38:27.503695+00:00",
+        "payload": [
+          {
+            "texto": "Fator do balanço do nó pai = -2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas o fatorial negativo.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Nenhum dos anteriores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "+2 e Fatorial de Balanceamento do Nó Esquerdo=-1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2492,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:38:27.518465+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: desbalanceado",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: nenhum",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2493,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:38:27.525762+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: desbalanceado",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: nenhum",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 3,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 244,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T22:38:27.523146+00:00"
+      },
+      {
+        "id": 245,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: desbalanceado",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:38:27.523266+00:00"
+      },
+      {
+        "id": 246,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: nenhum",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:38:27.523276+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1842,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:02.171971+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-062",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Explicar balanceamento de árvores. Foco conceitual: Árvores AVL e balanceamento.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Explicar balanceamento de árvores",
+          "objeto_conhecimento": "Árvores AVL e balanceamento",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1949,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:37:28.678923+00:00",
+        "evidence": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-rvores-avl-e-balanceamento"
+        }
+      },
+      {
+        "id": 1950,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:37:31.024197+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1925,
+            "completion_tokens": 791,
+            "total_tokens": 2716
+          }
+        }
+      },
+      {
+        "id": 1951,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:38:27.508131+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1952,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "version_id": "53e53317-e183-4455-bad4-84b97c91e7c4",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:38:27.515594+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1953,
+        "request_id": "40410745-3ff8-40d3-b0aa-bf52686da1a3",
+        "version_id": "53e53317-e183-4455-bad4-84b97c91e7c4",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T22:38:27.530356+00:00",
+        "evidence": {
+          "warning_count": 3,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: desbalanceado",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: nenhum",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 3,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[16, 4, 3, 9, 7]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: desbalanceado",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: nenhum",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 3,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 1945.36
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

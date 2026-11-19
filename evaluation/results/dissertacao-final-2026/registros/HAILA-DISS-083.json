@@ -1,0 +1,1825 @@
+{
+  "captured_at_utc": "2026-10-21T23:00:56.135169+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-083",
+    "execution_order": 83,
+    "corpus_id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+    "area": "Redes de Computadores",
+    "subarea": "Camada de Rede",
+    "habilidade": "Comparar algoritmos de roteamento",
+    "objeto_conhecimento": "Vetor de distância e RIP",
+    "dificuldade_alvo": 1,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "Protocolos de vetor de distância trocam estimativas de custo com vizinhos e atualizam rotas com base nessas informações. RIP utiliza contagem de saltos como métrica e possui limitações de escalabilidade e convergência.",
+    "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Vetor de distância e RIP."
+  },
+  "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+  "create_response": {
+    "id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-083",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:53.081063+00:00",
+    "updated_at": "2026-10-21T22:06:53.081063+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-083",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Vetor de distância e RIP.",
+      "dificuldade": 1,
+      "competencia": null,
+      "habilidade": "Comparar algoritmos de roteamento",
+      "objeto_conhecimento": "Vetor de distância e RIP",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+    "version": {
+      "id": "d21d068e-d39e-4703-b79d-c7c99bb792e2",
+      "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:00:56.108362+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um protocolo de roteamento troca tabelas de rotas completas com vizinhos diretamente conectados, utiliza apenas a contagem de saltos como métrica, impõe um limite máximo de 15 saltos para qualquer caminho e atualiza suas informações de roteamento a cada 30 segundos de forma periódica. Qual algoritmo de roteamento de vetor de distância corresponde a essa descrição?",
+        "alternativas": [
+          "BGP",
+          "ICMP",
+          "IGRP",
+          "UDP",
+          "RIP"
+        ],
+        "correta": 4,
+        "explicacao": "RIP (Routing Information Protocol) é um algoritmo de vetor de distância que utiliza a contagem de saltos como única métrica, limita o número máximo de saltos a 15 e realiza atualizações periódicas da tabela de roteamento (geralmente a cada 30 segundos). Esses atributos distinguem RIP de outros protocolos de roteamento, como OSPF (link-state) ou BGP (path-vector).",
+        "competencia": "Analisar e comparar algoritmos de roteamento em redes de computadores",
+        "habilidade": "Comparar algoritmos de roteamento",
+        "objeto_conhecimento": "Vetor de distância e RIP",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 2,
+      "repairs": 1,
+      "rejected_total": 1,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 100.972,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-083",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:06:53.081063+00:00",
+      "updated_at": "2026-10-21T23:00:56.123553+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-083",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Vetor de distância e RIP.",
+        "dificuldade": 1,
+        "competencia": null,
+        "habilidade": "Comparar algoritmos de roteamento",
+        "objeto_conhecimento": "Vetor de distância e RIP",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "d21d068e-d39e-4703-b79d-c7c99bb792e2",
+        "version_number": 1,
+        "created_at": "2026-10-21T23:00:56.108362+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "d21d068e-d39e-4703-b79d-c7c99bb792e2",
+      "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:00:56.108362+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um protocolo de roteamento troca tabelas de rotas completas com vizinhos diretamente conectados, utiliza apenas a contagem de saltos como métrica, impõe um limite máximo de 15 saltos para qualquer caminho e atualiza suas informações de roteamento a cada 30 segundos de forma periódica. Qual algoritmo de roteamento de vetor de distância corresponde a essa descrição?",
+        "alternativas": [
+          "BGP",
+          "ICMP",
+          "IGRP",
+          "UDP",
+          "RIP"
+        ],
+        "correta": 4,
+        "explicacao": "RIP (Routing Information Protocol) é um algoritmo de vetor de distância que utiliza a contagem de saltos como única métrica, limita o número máximo de saltos a 15 e realiza atualizações periódicas da tabela de roteamento (geralmente a cada 30 segundos). Esses atributos distinguem RIP de outros protocolos de roteamento, como OSPF (link-state) ou BGP (path-vector).",
+        "competencia": "Analisar e comparar algoritmos de roteamento em redes de computadores",
+        "habilidade": "Comparar algoritmos de roteamento",
+        "objeto_conhecimento": "Vetor de distância e RIP",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2960,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:59:15.533699+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+          "texto": "[Fonte 1: seed-redes-de-computadores-vetor-de-distncia-e-rip | Redes de Computadores | Vetor de distância e RIP]\nProtocolos de vetor de distância trocam estimativas de custo com vizinhos e atualizam rotas com base nessas informações. RIP utiliza contagem de saltos como métrica e possui limitações de escalabilidade e convergência.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "habilidade": "Comparar algoritmos de roteamento",
+            "objeto_conhecimento": "Vetor de distância e RIP",
+            "palavras_chave": [
+              "RIP",
+              "vetor de distância",
+              "roteamento dinâmico",
+              "métrica",
+              "convergência"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 26,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-vetor-de-distncia-e-rip"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Vetor de distância e RIP",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 36.951842,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "algoritmos",
+                  "algoritmos__roteamento",
+                  "rip",
+                  "roteamento",
+                  "roteamento__vetor_distancia",
+                  "vetor_distancia",
+                  "vetor_distancia__rip"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 5,
+            "consulta_normalizada": [
+              "algoritmos",
+              "conceitual",
+              "foco",
+              "rip",
+              "roteamento",
+              "vetor_distancia"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+                "score": 36.951842,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+                "score": 12.542567,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-bgp-e-roteamento-entre-sistemas-autnomos",
+                "score": 7.395611,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-roteamento-esttico-e-rota-padro",
+                "score": 6.584699,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-roteamento-ip-e-tabela-de-rotas",
+                "score": 6.306926,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "bc1a485ce23ae78d"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2961,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:59:17.818966+00:00",
+        "payload": {
+          "enunciado": "Um protocolo de roteamento troca tabelas de rotas completas com vizinhos diretamente conectados, utiliza apenas a contagem de saltos como métrica, impõe um limite máximo de 15 saltos para qualquer caminho e atualiza suas informações de roteamento a cada 30 segundos de forma periódica. Qual algoritmo de roteamento de vetor de distância corresponde a essa descrição?",
+          "resposta_correta": "RIP",
+          "explicacao": "RIP (Routing Information Protocol) é um algoritmo de vetor de distância que utiliza a contagem de saltos como única métrica, limita o número máximo de saltos a 15 e realiza atualizações periódicas da tabela de roteamento (geralmente a cada 30 segundos). Esses atributos distinguem RIP de outros protocolos de roteamento, como OSPF (link-state) ou BGP (path-vector).",
+          "competencia": "Analisar e comparar algoritmos de roteamento em redes de computadores",
+          "habilidade": "Comparar algoritmos de roteamento",
+          "objeto_conhecimento": "Vetor de distância e RIP",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1930,
+            "completion_tokens": 724,
+            "total_tokens": 2654
+          }
+        }
+      },
+      {
+        "id": 2962,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:59:17.829097+00:00",
+        "payload": {
+          "enunciado": "Um protocolo de roteamento troca tabelas de rotas completas com vizinhos diretamente conectados, utiliza apenas a contagem de saltos como métrica, impõe um limite máximo de 15 saltos para qualquer caminho e atualiza suas informações de roteamento a cada 30 segundos de forma periódica. Qual algoritmo de roteamento de vetor de distância corresponde a essa descrição?",
+          "resposta_correta": "RIP",
+          "explicacao": "RIP (Routing Information Protocol) é um algoritmo de vetor de distância que utiliza a contagem de saltos como única métrica, limita o número máximo de saltos a 15 e realiza atualizações periódicas da tabela de roteamento (geralmente a cada 30 segundos). Esses atributos distinguem RIP de outros protocolos de roteamento, como OSPF (link-state) ou BGP (path-vector).",
+          "competencia": "Analisar e comparar algoritmos de roteamento em redes de computadores",
+          "habilidade": "Comparar algoritmos de roteamento",
+          "objeto_conhecimento": "Vetor de distância e RIP",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1930,
+            "completion_tokens": 724,
+            "total_tokens": 2654
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2963,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:59:29.592257+00:00",
+        "payload": [
+          {
+            "texto": "OSPF",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 585,
+              "output_tokens": 21,
+              "total_tokens": 606
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2964,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:59:29.595290+00:00",
+        "payload": {
+          "texto": "OSPF",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 585,
+                "output_tokens": 21,
+                "total_tokens": 606
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2965,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:59:29.599716+00:00",
+        "payload": [
+          {
+            "texto": "OSPF",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2966,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:59:29.604074+00:00",
+        "payload": {
+          "texto": "ICMP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 585,
+                "output_tokens": 21,
+                "total_tokens": 606
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2967,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:59:29.606505+00:00",
+        "payload": [
+          {
+            "texto": "OSPF",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2968,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:59:29.609276+00:00",
+        "payload": {
+          "texto": "BGP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 585,
+                "output_tokens": 21,
+                "total_tokens": 606
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2969,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:59:29.613253+00:00",
+        "payload": [
+          {
+            "texto": "OSPF",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2970,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:59:29.616443+00:00",
+        "payload": {
+          "texto": "UDP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 585,
+                "output_tokens": 21,
+                "total_tokens": 606
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2971,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:59:29.620659+00:00",
+        "payload": [
+          {
+            "texto": "OSPF",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2972,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:59:52.171644+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "OSPF",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "ICMP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "BGP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "UDP",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": [
+            {
+              "indice": 0,
+              "codigo": "implausivel",
+              "motivo": "Aqui está um exemplo de algoritmo de roteamento que não usa a contagem de saltos como métrica.",
+              "texto": "OSPF"
+            }
+          ]
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 1,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 600,
+            "output_tokens": 55,
+            "total_tokens": 655
+          }
+        }
+      },
+      {
+        "id": 2973,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:59:52.174340+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "OSPF",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "ICMP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "BGP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "UDP",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": [
+            {
+              "indice": 0,
+              "codigo": "implausivel",
+              "motivo": "Aqui está um exemplo de algoritmo de roteamento que não usa a contagem de saltos como métrica.",
+              "texto": "OSPF"
+            }
+          ]
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 1,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 600,
+            "output_tokens": 55,
+            "total_tokens": 655
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2974,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
+        "created_at": "2026-10-21T22:59:52.178144+00:00",
+        "payload": {
+          "texto": "OSPF",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "repair_cycle": 1,
+          "quality_code": "implausivel",
+          "reason": "Aqui está um exemplo de algoritmo de roteamento que não usa a contagem de saltos como métrica.",
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 1,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 55,
+              "total_tokens": 655
+            }
+          }
+        }
+      },
+      {
+        "id": 2975,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:59:52.180830+00:00",
+        "payload": [
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "quality_gate_check": 1,
+          "repair_cycle": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "quality_rejections": 1
+        }
+      },
+      {
+        "id": 2976,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T23:00:14.117971+00:00",
+        "payload": [
+          {
+            "texto": "IGRP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "OSPF (Open Shortest Path First)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "IS-IS (Intermediate System to Intermediate System)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Protocol\" (similaridade=0.94 com \"protocolo\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 3,
+            "evitados": [
+              "OSPF",
+              "ICMP",
+              "BGP",
+              "UDP"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 632,
+              "output_tokens": 40,
+              "total_tokens": 672
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2977,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:00:14.124133+00:00",
+        "payload": {
+          "texto": "IGRP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Protocol\" (similaridade=0.94 com \"protocolo\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "OSPF",
+                "ICMP",
+                "BGP",
+                "UDP"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 632,
+                "output_tokens": 40,
+                "total_tokens": 672
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2978,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:00:14.127875+00:00",
+        "payload": [
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "IGRP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2979,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T23:00:14.133007+00:00",
+        "payload": {
+          "texto": "OSPF (Open Shortest Path First)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Protocol\" (similaridade=0.94 com \"protocolo\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "OSPF",
+                "ICMP",
+                "BGP",
+                "UDP"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 632,
+                "output_tokens": 40,
+                "total_tokens": 672
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2980,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:00:14.135632+00:00",
+        "payload": [
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "IGRP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "OSPF (Open Shortest Path First)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2981,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T23:00:14.142648+00:00",
+        "payload": {
+          "texto": "IS-IS (Intermediate System to Intermediate System)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Protocol\" (similaridade=0.94 com \"protocolo\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "OSPF",
+                "ICMP",
+                "BGP",
+                "UDP"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 632,
+                "output_tokens": 40,
+                "total_tokens": 672
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2982,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:00:14.146671+00:00",
+        "payload": [
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "IGRP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "OSPF (Open Shortest Path First)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "IS-IS (Intermediate System to Intermediate System)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2983,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T23:00:56.081196+00:00",
+        "payload": {
+          "check": 2,
+          "repair_cycle": 1,
+          "candidates": [
+            {
+              "texto": "ICMP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "BGP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "UDP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "IGRP",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 600,
+            "output_tokens": 128,
+            "total_tokens": 728
+          }
+        }
+      },
+      {
+        "id": 2984,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T23:00:56.084082+00:00",
+        "payload": {
+          "check": 2,
+          "repair_cycle": 1,
+          "candidates": [
+            {
+              "texto": "ICMP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "BGP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "UDP",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "IGRP",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 600,
+            "output_tokens": 128,
+            "total_tokens": 728
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2985,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:00:56.087868+00:00",
+        "payload": {
+          "texto": "ICMP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 128,
+              "total_tokens": 728
+            }
+          }
+        }
+      },
+      {
+        "id": 2986,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:00:56.090152+00:00",
+        "payload": {
+          "texto": "BGP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 128,
+              "total_tokens": 728
+            }
+          }
+        }
+      },
+      {
+        "id": 2987,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:00:56.092615+00:00",
+        "payload": {
+          "texto": "UDP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 128,
+              "total_tokens": 728
+            }
+          }
+        }
+      },
+      {
+        "id": 2988,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:00:56.097695+00:00",
+        "payload": {
+          "texto": "IGRP",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 600,
+              "output_tokens": 128,
+              "total_tokens": 728
+            }
+          }
+        }
+      },
+      {
+        "id": 2989,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T23:00:56.101295+00:00",
+        "payload": [
+          {
+            "texto": "ICMP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "BGP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "UDP",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "IGRP",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2990,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T23:00:56.116469+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2991,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T23:00:56.120439+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 2,
+            "repairs": 1,
+            "rejected_total": 1,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1863,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:53.081898+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-083",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Vetor de distância e RIP.",
+          "dificuldade": 1,
+          "competencia": null,
+          "habilidade": "Comparar algoritmos de roteamento",
+          "objeto_conhecimento": "Vetor de distância e RIP",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2054,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:59:15.537052+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-vetor-de-distncia-e-rip"
+        }
+      },
+      {
+        "id": 2055,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:59:17.824843+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1930,
+            "completion_tokens": 724,
+            "total_tokens": 2654
+          }
+        }
+      },
+      {
+        "id": 2056,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T23:00:56.105764+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2057,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "version_id": "d21d068e-d39e-4703-b79d-c7c99bb792e2",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T23:00:56.113617+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 2058,
+        "request_id": "05536d3c-45f1-4951-8b40-6c87c3c71cfa",
+        "version_id": "d21d068e-d39e-4703-b79d-c7c99bb792e2",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T23:00:56.123626+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [
+        {
+          "type": "rejeicao_qualidade",
+          "code": "implausivel",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Aqui está um exemplo de algoritmo de roteamento que não usa a contagem de saltos como métrica.",
+          "repair_target": "DISTRATORES",
+          "candidate": "OSPF",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 1,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 5,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 1,
+        "quality_gate_checks": 2,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 3243.04
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

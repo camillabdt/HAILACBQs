@@ -1,0 +1,1622 @@
+{
+  "captured_at_utc": "2026-10-21T14:18:52.579543+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-012",
+    "execution_order": 12,
+    "corpus_id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+    "area": "Redes de Computadores",
+    "subarea": "Enlace",
+    "habilidade": "Analisar comunicação em redes locais",
+    "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+    "dificuldade_alvo": 2,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "Ethernet usa endereços MAC para entrega de quadros no enlace local. Switches aprendem associações entre endereços MAC e portas e encaminham quadros de acordo com sua tabela de comutação.",
+    "objetivo_pedagogico": "Analisar comunicação em redes locais. Foco conceitual: Ethernet, quadros e endereços MAC."
+  },
+  "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+  "create_response": {
+    "id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-012",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:17:51.472294+00:00",
+    "updated_at": "2026-10-21T14:17:51.472294+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-012",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar comunicação em redes locais. Foco conceitual: Ethernet, quadros e endereços MAC.",
+      "dificuldade": 2,
+      "competencia": null,
+      "habilidade": "Analisar comunicação em redes locais",
+      "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+    "version": {
+      "id": "93864188-f826-4abd-a6eb-25d1a41c9156",
+      "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:18:52.548867+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em uma LAN Ethernet, um switch recebe um quadro cujo endereço MAC de destino não consta em sua tabela de comutação. Qual ação o switch executa por padrão nesse caso?",
+        "alternativas": [
+          "Ele realiza flooding, enviando o quadro por todas as portas exceto a de origem.",
+          "Não há nada que o switch faça neste caso.",
+          "Ele encerra conexões abertas com o destinatario.",
+          "Ele envia um erro ao destinatário.",
+          "Ele bloqueia a porta de origens do quadro recebido."
+        ],
+        "correta": 0,
+        "explicacao": "Quando o switch não tem a associação MAC‑porta para o endereço de destino, ele não pode encaminhar o quadro de forma seletiva. O comportamento padrão definido pelo padrão Ethernet é inundar (flooding) o quadro em todas as interfaces, exceto a porta onde o quadro chegou, garantindo que o dispositivo destinatário o receba e que o switch aprenda a associação MAC‑porta quando o quadro de resposta retornar.",
+        "competencia": "Analisar comunicação em redes locais",
+        "habilidade": "Analisar comunicação em redes locais",
+        "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      }
+    ],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 61.092,
+  "history": {
+    "request": {
+      "id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-012",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:17:51.472294+00:00",
+      "updated_at": "2026-10-21T14:18:52.567656+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-012",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar comunicação em redes locais. Foco conceitual: Ethernet, quadros e endereços MAC.",
+        "dificuldade": 2,
+        "competencia": null,
+        "habilidade": "Analisar comunicação em redes locais",
+        "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "93864188-f826-4abd-a6eb-25d1a41c9156",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:18:52.548867+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "93864188-f826-4abd-a6eb-25d1a41c9156",
+      "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:18:52.548867+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em uma LAN Ethernet, um switch recebe um quadro cujo endereço MAC de destino não consta em sua tabela de comutação. Qual ação o switch executa por padrão nesse caso?",
+        "alternativas": [
+          "Ele realiza flooding, enviando o quadro por todas as portas exceto a de origem.",
+          "Não há nada que o switch faça neste caso.",
+          "Ele encerra conexões abertas com o destinatario.",
+          "Ele envia um erro ao destinatário.",
+          "Ele bloqueia a porta de origens do quadro recebido."
+        ],
+        "correta": 0,
+        "explicacao": "Quando o switch não tem a associação MAC‑porta para o endereço de destino, ele não pode encaminhar o quadro de forma seletiva. O comportamento padrão definido pelo padrão Ethernet é inundar (flooding) o quadro em todas as interfaces, exceto a porta onde o quadro chegou, garantindo que o dispositivo destinatário o receba e que o switch aprenda a associação MAC‑porta quando o quadro de resposta retornar.",
+        "competencia": "Analisar comunicação em redes locais",
+        "habilidade": "Analisar comunicação em redes locais",
+        "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1336,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:17:51.915444+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+          "texto": "[Fonte 1: seed-redes-de-computadores-ethernet-quadros-e-endereos-mac | Redes de Computadores | Ethernet, quadros e endereços MAC]\nEthernet usa endereços MAC para entrega de quadros no enlace local. Switches aprendem associações entre endereços MAC e portas e encaminham quadros de acordo com sua tabela de comutação.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Enlace",
+            "habilidade": "Analisar comunicação em redes locais",
+            "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+            "palavras_chave": [
+              "Ethernet",
+              "MAC",
+              "switch",
+              "quadro",
+              "LAN"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 14,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+                "area": "Redes de Computadores",
+                "subarea": "Enlace",
+                "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 65.444255,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "comunicacao",
+                  "comunicacao__redes",
+                  "enderecos",
+                  "enderecos__mac",
+                  "ethernet",
+                  "ethernet__quadros",
+                  "locais",
+                  "locais__ethernet",
+                  "mac",
+                  "quadros",
+                  "quadros__enderecos",
+                  "redes",
+                  "redes__locais"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 26,
+            "consulta_normalizada": [
+              "comunicacao",
+              "conceitual",
+              "enderecos",
+              "ethernet",
+              "foco",
+              "locais",
+              "mac",
+              "quadros",
+              "redes"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+                "score": 65.444255,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arp-e-resoluo-ipv4-mac",
+                "score": 13.681272,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-portas-e-multiplexao",
+                "score": 9.650158,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 8.660717,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "score": 7.700032,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "score": 7.610704,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+                "score": 7.287805,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-nat-e-traduo-de-endereos",
+                "score": 7.201114,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "0d7a4929c100ecfb"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1337,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:17:55.851677+00:00",
+        "payload": {
+          "enunciado": "Em uma LAN Ethernet, um switch recebe um quadro cujo endereço MAC de destino não consta em sua tabela de comutação. Qual ação o switch executa por padrão nesse caso?",
+          "resposta_correta": "Ele realiza flooding, enviando o quadro por todas as portas exceto a de origem.",
+          "explicacao": "Quando o switch não tem a associação MAC‑porta para o endereço de destino, ele não pode encaminhar o quadro de forma seletiva. O comportamento padrão definido pelo padrão Ethernet é inundar (flooding) o quadro em todas as interfaces, exceto a porta onde o quadro chegou, garantindo que o dispositivo destinatário o receba e que o switch aprenda a associação MAC‑porta quando o quadro de resposta retornar.",
+          "competencia": "Analisar comunicação em redes locais",
+          "habilidade": "Analisar comunicação em redes locais",
+          "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2098,
+            "completion_tokens": 575,
+            "total_tokens": 2673
+          }
+        }
+      },
+      {
+        "id": 1338,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:17:55.858678+00:00",
+        "payload": {
+          "enunciado": "Em uma LAN Ethernet, um switch recebe um quadro cujo endereço MAC de destino não consta em sua tabela de comutação. Qual ação o switch executa por padrão nesse caso?",
+          "resposta_correta": "Ele realiza flooding, enviando o quadro por todas as portas exceto a de origem.",
+          "explicacao": "Quando o switch não tem a associação MAC‑porta para o endereço de destino, ele não pode encaminhar o quadro de forma seletiva. O comportamento padrão definido pelo padrão Ethernet é inundar (flooding) o quadro em todas as interfaces, exceto a porta onde o quadro chegou, garantindo que o dispositivo destinatário o receba e que o switch aprenda a associação MAC‑porta quando o quadro de resposta retornar.",
+          "competencia": "Analisar comunicação em redes locais",
+          "habilidade": "Analisar comunicação em redes locais",
+          "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2098,
+            "completion_tokens": 575,
+            "total_tokens": 2673
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1339,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:18:18.276570+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Não há nada que o switch faça neste caso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 552,
+              "output_tokens": 62,
+              "total_tokens": 614
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "O switch ignora o quadra porque ele está fora do seu domínios.",
+              "motivo": "possivel_deformacao_lexical:quadra~quadro:0.83"
+            }
+          ],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1340,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:18:18.279623+00:00",
+        "payload": {
+          "texto": "Ele envia um erro ao destinatário.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 552,
+                "output_tokens": 62,
+                "total_tokens": 614
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "O switch ignora o quadra porque ele está fora do seu domínios.",
+                "motivo": "possivel_deformacao_lexical:quadra~quadro:0.83"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1341,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:18:18.282825+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1342,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:18:18.285975+00:00",
+        "payload": {
+          "texto": "Ele encerra conexões abertas com o destinatario.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 552,
+                "output_tokens": 62,
+                "total_tokens": 614
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "O switch ignora o quadra porque ele está fora do seu domínios.",
+                "motivo": "possivel_deformacao_lexical:quadra~quadro:0.83"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1343,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:18:18.288143+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1344,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:18:18.291414+00:00",
+        "payload": {
+          "texto": "Não há nada que o switch faça neste caso.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 552,
+                "output_tokens": 62,
+                "total_tokens": 614
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "O switch ignora o quadra porque ele está fora do seu domínios.",
+                "motivo": "possivel_deformacao_lexical:quadra~quadro:0.83"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1345,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:18:18.294395+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Não há nada que o switch faça neste caso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1346,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:18:43.803874+00:00",
+        "payload": [
+          {
+            "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O switch ignora esse quadro porque ele não tem conhecimento dele.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os demais switches na rede ignoram este quadro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"enviado\" (similaridade=0.93 com \"enviando\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 3,
+            "evitados": [
+              "Ele envia um erro ao destinatário.",
+              "Ele encerra conexões abertas com o destinatario.",
+              "Não há nada que o switch faça neste caso."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 622,
+              "output_tokens": 69,
+              "total_tokens": 691
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 1347,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:18:43.807344+00:00",
+        "payload": {
+          "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"enviado\" (similaridade=0.93 com \"enviando\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Ele envia um erro ao destinatário.",
+                "Ele encerra conexões abertas com o destinatario.",
+                "Não há nada que o switch faça neste caso."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 622,
+                "output_tokens": 69,
+                "total_tokens": 691
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1348,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:18:43.810361+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Não há nada que o switch faça neste caso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1349,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T14:18:43.813307+00:00",
+        "payload": {
+          "texto": "O switch ignora esse quadro porque ele não tem conhecimento dele.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"enviado\" (similaridade=0.93 com \"enviando\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Ele envia um erro ao destinatário.",
+                "Ele encerra conexões abertas com o destinatario.",
+                "Não há nada que o switch faça neste caso."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 622,
+                "output_tokens": 69,
+                "total_tokens": 691
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1350,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:18:43.815738+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Não há nada que o switch faça neste caso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O switch ignora esse quadro porque ele não tem conhecimento dele.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1351,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T14:18:43.819798+00:00",
+        "payload": {
+          "texto": "Os demais switches na rede ignoram este quadro.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"enviado\" (similaridade=0.93 com \"enviando\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Ele envia um erro ao destinatário.",
+                "Ele encerra conexões abertas com o destinatario.",
+                "Não há nada que o switch faça neste caso."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 622,
+                "output_tokens": 69,
+                "total_tokens": 691
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1352,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:18:43.822250+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Não há nada que o switch faça neste caso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O switch ignora esse quadro porque ele não tem conhecimento dele.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os demais switches na rede ignoram este quadro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1353,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:18:52.524984+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Ele envia um erro ao destinatário.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ele encerra conexões abertas com o destinatario.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Não há nada que o switch faça neste caso.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 617,
+            "output_tokens": 9,
+            "total_tokens": 626
+          }
+        }
+      },
+      {
+        "id": 1354,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:18:52.528029+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Ele envia um erro ao destinatário.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ele encerra conexões abertas com o destinatario.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Não há nada que o switch faça neste caso.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 617,
+            "output_tokens": 9,
+            "total_tokens": 626
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1355,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:18:52.530953+00:00",
+        "payload": {
+          "texto": "Ele envia um erro ao destinatário.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 617,
+              "output_tokens": 9,
+              "total_tokens": 626
+            }
+          }
+        }
+      },
+      {
+        "id": 1356,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:18:52.533305+00:00",
+        "payload": {
+          "texto": "Ele encerra conexões abertas com o destinatario.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 617,
+              "output_tokens": 9,
+              "total_tokens": 626
+            }
+          }
+        }
+      },
+      {
+        "id": 1357,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:18:52.535925+00:00",
+        "payload": {
+          "texto": "Não há nada que o switch faça neste caso.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 617,
+              "output_tokens": 9,
+              "total_tokens": 626
+            }
+          }
+        }
+      },
+      {
+        "id": 1358,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:18:52.538258+00:00",
+        "payload": {
+          "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 617,
+              "output_tokens": 9,
+              "total_tokens": 626
+            }
+          }
+        }
+      },
+      {
+        "id": 1359,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:18:52.543493+00:00",
+        "payload": [
+          {
+            "texto": "Ele envia um erro ao destinatário.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele encerra conexões abertas com o destinatario.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Não há nada que o switch faça neste caso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ele bloqueia a porta de origens do quadro recebido.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1360,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:18:52.559959+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1361,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:18:52.564928+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 196,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T14:18:52.562571+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1610,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:17:51.473167+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-012",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar comunicação em redes locais. Foco conceitual: Ethernet, quadros e endereços MAC.",
+          "dificuldade": 2,
+          "competencia": null,
+          "habilidade": "Analisar comunicação em redes locais",
+          "objeto_conhecimento": "Ethernet, quadros e endereços MAC",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1611,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:17:51.920076+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac"
+        }
+      },
+      {
+        "id": 1612,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:17:55.855551+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2098,
+            "completion_tokens": 575,
+            "total_tokens": 2673
+          }
+        }
+      },
+      {
+        "id": 1613,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:18:52.546439+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1614,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "version_id": "93864188-f826-4abd-a6eb-25d1a41c9156",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:18:52.552120+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1615,
+        "request_id": "01d1ee2c-926f-4fad-878b-5a4143d6d606",
+        "version_id": "93864188-f826-4abd-a6eb-25d1a41c9156",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:18:52.567760+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[14, 9, 7, 6, 9]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 6,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 61.09
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

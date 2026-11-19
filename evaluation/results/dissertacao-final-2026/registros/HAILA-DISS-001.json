@@ -1,0 +1,1287 @@
+{
+  "captured_at_utc": "2026-10-21T14:05:46.988313+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-001",
+    "execution_order": 1,
+    "corpus_id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+    "area": "Sistemas Operacionais",
+    "subarea": "Arquivos",
+    "habilidade": "Analisar organização de arquivos",
+    "objeto_conhecimento": "Sistemas de arquivos e alocação",
+    "dificuldade_alvo": 1,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+    "texto_base": "Sistemas de arquivos organizam nomes, diretórios, metadados e blocos de armazenamento. Estratégias de alocação e estruturas de índices afetam acesso, fragmentação e recuperação de espaço.",
+    "objetivo_pedagogico": "Analisar organização de arquivos. Foco conceitual: Sistemas de arquivos e alocação."
+  },
+  "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+  "create_response": {
+    "id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-001",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:05:02.655623+00:00",
+    "updated_at": "2026-10-21T14:05:02.655623+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-001",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar organização de arquivos. Foco conceitual: Sistemas de arquivos e alocação.",
+      "dificuldade": 1,
+      "competencia": null,
+      "habilidade": "Analisar organização de arquivos",
+      "objeto_conhecimento": "Sistemas de arquivos e alocação",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+    "version": {
+      "id": "c9460b85-267c-46c6-b625-aa6f9873035c",
+      "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:05:46.943033+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema de arquivos armazena cada novo arquivo procurando o primeiro segmento de blocos livres consecutivos que seja grande o suficiente para conter todo o tamanho do arquivo, reservando esse segmento exclusivamente para o arquivo até que ele seja removido. Considerando essa política de alocação, qual estratégia de alocação de arquivos está sendo empregada?",
+        "alternativas": [
+          "Pilha de espera",
+          "Alocação contígua",
+          "Alocação por blocos",
+          "Tamanho fixo",
+          "Aloque-se alocador sequencial"
+        ],
+        "correta": 1,
+        "explicacao": "A estratégia descrita reserva blocos adjacentes para um arquivo inteiro, buscando o primeiro conjunto contíguo de espaço livre suficiente. Essa é a definição clássica de alocação contígua, que permite acesso direto rápido, mas pode gerar fragmentação externa e dificulta a expansão de arquivos. As demais estratégias – alocação ligada (blocos ligados por ponteiros), alocação indexada (tabela de índices) e alocação por lista de blocos livres – não exigem que os blocos estejam consecutivos, portanto não correspondem ao cenário apresentado.",
+        "competencia": "Competência 1 – Conhecimento",
+        "habilidade": "Analisar organização de arquivos",
+        "objeto_conhecimento": "Sistemas de arquivos e alocação",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: todo",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: todo",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 44.3,
+  "history": {
+    "request": {
+      "id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-001",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T14:05:02.655623+00:00",
+      "updated_at": "2026-10-21T14:05:46.956269+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-001",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar organização de arquivos. Foco conceitual: Sistemas de arquivos e alocação.",
+        "dificuldade": 1,
+        "competencia": null,
+        "habilidade": "Analisar organização de arquivos",
+        "objeto_conhecimento": "Sistemas de arquivos e alocação",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "c9460b85-267c-46c6-b625-aa6f9873035c",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:05:46.943033+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "c9460b85-267c-46c6-b625-aa6f9873035c",
+      "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:05:46.943033+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema de arquivos armazena cada novo arquivo procurando o primeiro segmento de blocos livres consecutivos que seja grande o suficiente para conter todo o tamanho do arquivo, reservando esse segmento exclusivamente para o arquivo até que ele seja removido. Considerando essa política de alocação, qual estratégia de alocação de arquivos está sendo empregada?",
+        "alternativas": [
+          "Pilha de espera",
+          "Alocação contígua",
+          "Alocação por blocos",
+          "Tamanho fixo",
+          "Aloque-se alocador sequencial"
+        ],
+        "correta": 1,
+        "explicacao": "A estratégia descrita reserva blocos adjacentes para um arquivo inteiro, buscando o primeiro conjunto contíguo de espaço livre suficiente. Essa é a definição clássica de alocação contígua, que permite acesso direto rápido, mas pode gerar fragmentação externa e dificulta a expansão de arquivos. As demais estratégias – alocação ligada (blocos ligados por ponteiros), alocação indexada (tabela de índices) e alocação por lista de blocos livres – não exigem que os blocos estejam consecutivos, portanto não correspondem ao cenário apresentado.",
+        "competencia": "Competência 1 – Conhecimento",
+        "habilidade": "Analisar organização de arquivos",
+        "objeto_conhecimento": "Sistemas de arquivos e alocação",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1081,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:05:03.531559+00:00",
+        "payload": {
+          "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+          "texto": "[Fonte 1: seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao | Sistemas Operacionais | Sistemas de arquivos e alocação]\nSistemas de arquivos organizam nomes, diretórios, metadados e blocos de armazenamento. Estratégias de alocação e estruturas de índices afetam acesso, fragmentação e recuperação de espaço.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Sistemas Operacionais",
+            "subarea": "Arquivos",
+            "habilidade": "Analisar organização de arquivos",
+            "objeto_conhecimento": "Sistemas de arquivos e alocação",
+            "palavras_chave": [
+              "sistema de arquivos",
+              "inode",
+              "diretório",
+              "alocação"
+            ],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 81,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao"
+            ],
+            "fontes": [
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "area": "Sistemas Operacionais",
+                "subarea": "Arquivos",
+                "objeto_conhecimento": "Sistemas de arquivos e alocação",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 34.078679,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "alocacao",
+                  "arquivos",
+                  "arquivos__alocacao",
+                  "arquivos__arquivos",
+                  "organizacao",
+                  "organizacao__arquivos"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 2,
+            "consulta_normalizada": [
+              "alocacao",
+              "arquivos",
+              "conceitual",
+              "foco",
+              "organizacao"
+            ],
+            "ranking": [
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "score": 34.078679,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes",
+                "score": 5.976174,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "70261f1cbf8af1cc"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1082,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:05:06.002005+00:00",
+        "payload": {
+          "enunciado": "Um sistema de arquivos armazena cada novo arquivo procurando o primeiro segmento de blocos livres consecutivos que seja grande o suficiente para conter todo o tamanho do arquivo, reservando esse segmento exclusivamente para o arquivo até que ele seja removido. Considerando essa política de alocação, qual estratégia de alocação de arquivos está sendo empregada?",
+          "resposta_correta": "Alocação contígua",
+          "explicacao": "A estratégia descrita reserva blocos adjacentes para um arquivo inteiro, buscando o primeiro conjunto contíguo de espaço livre suficiente. Essa é a definição clássica de alocação contígua, que permite acesso direto rápido, mas pode gerar fragmentação externa e dificulta a expansão de arquivos. As demais estratégias – alocação ligada (blocos ligados por ponteiros), alocação indexada (tabela de índices) e alocação por lista de blocos livres – não exigem que os blocos estejam consecutivos, portanto não correspondem ao cenário apresentado.",
+          "competencia": "Competência 1 – Conhecimento",
+          "habilidade": "Analisar organização de arquivos",
+          "objeto_conhecimento": "Sistemas de arquivos e alocação",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1750,
+            "completion_tokens": 822,
+            "total_tokens": 2572
+          }
+        }
+      },
+      {
+        "id": 1083,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:05:06.015189+00:00",
+        "payload": {
+          "enunciado": "Um sistema de arquivos armazena cada novo arquivo procurando o primeiro segmento de blocos livres consecutivos que seja grande o suficiente para conter todo o tamanho do arquivo, reservando esse segmento exclusivamente para o arquivo até que ele seja removido. Considerando essa política de alocação, qual estratégia de alocação de arquivos está sendo empregada?",
+          "resposta_correta": "Alocação contígua",
+          "explicacao": "A estratégia descrita reserva blocos adjacentes para um arquivo inteiro, buscando o primeiro conjunto contíguo de espaço livre suficiente. Essa é a definição clássica de alocação contígua, que permite acesso direto rápido, mas pode gerar fragmentação externa e dificulta a expansão de arquivos. As demais estratégias – alocação ligada (blocos ligados por ponteiros), alocação indexada (tabela de índices) e alocação por lista de blocos livres – não exigem que os blocos estejam consecutivos, portanto não correspondem ao cenário apresentado.",
+          "competencia": "Competência 1 – Conhecimento",
+          "habilidade": "Analisar organização de arquivos",
+          "objeto_conhecimento": "Sistemas de arquivos e alocação",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1750,
+            "completion_tokens": 822,
+            "total_tokens": 2572
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1084,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:05:37.337724+00:00",
+        "payload": [
+          {
+            "texto": "Alocação por blocos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aloque-se alocador sequencial",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Pilha de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho fixo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 575,
+              "output_tokens": 38,
+              "total_tokens": 613
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1085,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:05:37.342662+00:00",
+        "payload": {
+          "texto": "Alocação por blocos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 575,
+                "output_tokens": 38,
+                "total_tokens": 613
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1086,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:05:37.345635+00:00",
+        "payload": [
+          {
+            "texto": "Alocação por blocos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1087,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:05:37.349670+00:00",
+        "payload": {
+          "texto": "Aloque-se alocador sequencial",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 575,
+                "output_tokens": 38,
+                "total_tokens": 613
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1088,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:05:37.352155+00:00",
+        "payload": [
+          {
+            "texto": "Alocação por blocos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aloque-se alocador sequencial",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1089,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:05:37.355001+00:00",
+        "payload": {
+          "texto": "Pilha de espera",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 575,
+                "output_tokens": 38,
+                "total_tokens": 613
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1090,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:05:37.357879+00:00",
+        "payload": [
+          {
+            "texto": "Alocação por blocos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aloque-se alocador sequencial",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Pilha de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1091,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:05:37.360458+00:00",
+        "payload": {
+          "texto": "Tamanho fixo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 575,
+                "output_tokens": 38,
+                "total_tokens": 613
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1092,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:05:37.362641+00:00",
+        "payload": [
+          {
+            "texto": "Alocação por blocos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aloque-se alocador sequencial",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Pilha de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho fixo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1093,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:05:46.921692+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Alocação por blocos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Aloque-se alocador sequencial",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Pilha de espera",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Tamanho fixo",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 649,
+            "output_tokens": 9,
+            "total_tokens": 658
+          }
+        }
+      },
+      {
+        "id": 1094,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:05:46.924896+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Alocação por blocos",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Aloque-se alocador sequencial",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Pilha de espera",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Tamanho fixo",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 649,
+            "output_tokens": 9,
+            "total_tokens": 658
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1095,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:05:46.927259+00:00",
+        "payload": {
+          "texto": "Alocação por blocos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 649,
+              "output_tokens": 9,
+              "total_tokens": 658
+            }
+          }
+        }
+      },
+      {
+        "id": 1096,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:05:46.929500+00:00",
+        "payload": {
+          "texto": "Aloque-se alocador sequencial",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 649,
+              "output_tokens": 9,
+              "total_tokens": 658
+            }
+          }
+        }
+      },
+      {
+        "id": 1097,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:05:46.931706+00:00",
+        "payload": {
+          "texto": "Pilha de espera",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 649,
+              "output_tokens": 9,
+              "total_tokens": 658
+            }
+          }
+        }
+      },
+      {
+        "id": 1098,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:05:46.934476+00:00",
+        "payload": {
+          "texto": "Tamanho fixo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 649,
+              "output_tokens": 9,
+              "total_tokens": 658
+            }
+          }
+        }
+      },
+      {
+        "id": 1099,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:05:46.937997+00:00",
+        "payload": [
+          {
+            "texto": "Alocação por blocos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aloque-se alocador sequencial",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Pilha de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tamanho fixo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1100,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:05:46.949467+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: todo",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1101,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:05:46.953736+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: todo",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 188,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: todo",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:05:46.951586+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1544,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:05:02.656004+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-001",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar organização de arquivos. Foco conceitual: Sistemas de arquivos e alocação.",
+          "dificuldade": 1,
+          "competencia": null,
+          "habilidade": "Analisar organização de arquivos",
+          "objeto_conhecimento": "Sistemas de arquivos e alocação",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1545,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:05:03.540174+00:00",
+        "evidence": {
+          "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao"
+        }
+      },
+      {
+        "id": 1546,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:05:06.007716+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1750,
+            "completion_tokens": 822,
+            "total_tokens": 2572
+          }
+        }
+      },
+      {
+        "id": 1547,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:05:46.940553+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1548,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "version_id": "c9460b85-267c-46c6-b625-aa6f9873035c",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:05:46.946417+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1549,
+        "request_id": "91427047-169a-4a19-b78d-16c0e0ed276f",
+        "version_id": "c9460b85-267c-46c6-b625-aa6f9873035c",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:05:46.956332+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: todo",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: todo",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 44.3
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

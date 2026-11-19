@@ -1,0 +1,1380 @@
+{
+  "captured_at_utc": "2026-10-21T23:03:38.675298+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-086",
+    "execution_order": 86,
+    "corpus_id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+    "area": "Algoritmos e Estruturas de Dados",
+    "subarea": "Paradigmas",
+    "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+    "objeto_conhecimento": "Programação dinâmica",
+    "dificuldade_alvo": 2,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+    "texto_base": "Programação dinâmica armazena resultados de subproblemas para evitar recomputação quando existe sobreposição de subproblemas e estrutura adequada para combinar soluções parciais.",
+    "objetivo_pedagogico": "Reconhecer subestrutura ótima e sobreposição. Foco conceitual: Programação dinâmica."
+  },
+  "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+  "create_response": {
+    "id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-086",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:07:00.419358+00:00",
+    "updated_at": "2026-10-21T22:07:00.419358+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-086",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Reconhecer subestrutura ótima e sobreposição. Foco conceitual: Programação dinâmica.",
+      "dificuldade": 2,
+      "competencia": null,
+      "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+      "objeto_conhecimento": "Programação dinâmica",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+    "version": {
+      "id": "2d2d91a4-9eff-4af4-82a6-16164ab2f31d",
+      "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:03:38.644708+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere o problema da mochila 0/1, onde se deseja maximizar o valor total dos itens selecionados sem exceder a capacidade da mochila. Uma solução típica usa uma tabela bidimensional T[i][w] que armazena, para cada i (primeiros i itens) e cada w (capacidade w), o valor máximo possível, preenchendo a tabela de forma iterativa a partir de valores de subproblemas menores. Qual característica fundamental desse problema justifica o uso de tal tabela para evitar recomputação de subsoluções?",
+        "alternativas": [
+          "Exclusividade",
+          "Finita",
+          "Complexidade linear",
+          "Sobreposição de subproblemas",
+          "Completo"
+        ],
+        "correta": 3,
+        "explicacao": "No problema da mochila 0/1, diferentes combinações de itens geram subproblemas que se repetem (mesmos pares i e w). Ao armazenar os resultados em T[i][w] evita‑se recomputar essas subsoluções, caracterizando a sobreposição de subproblemas, condição necessária para aplicar programação dinâmica. Embora o problema também possua subestrutura ótima, a questão foca na característica que permite o reaproveitamento de cálculos, ou seja, a sobreposição de subproblemas.",
+        "competencia": "Competência 1 – Aplicar algoritmos e estruturas de dados para projetar soluções eficientes",
+        "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+        "objeto_conhecimento": "Programação dinâmica",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: subproblemas",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: subproblemas",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 26.716,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-086",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T22:07:00.419358+00:00",
+      "updated_at": "2026-10-21T23:03:38.662552+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-086",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Reconhecer subestrutura ótima e sobreposição. Foco conceitual: Programação dinâmica.",
+        "dificuldade": 2,
+        "competencia": null,
+        "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+        "objeto_conhecimento": "Programação dinâmica",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "2d2d91a4-9eff-4af4-82a6-16164ab2f31d",
+        "version_number": 1,
+        "created_at": "2026-10-21T23:03:38.644708+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "2d2d91a4-9eff-4af4-82a6-16164ab2f31d",
+      "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:03:38.644708+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere o problema da mochila 0/1, onde se deseja maximizar o valor total dos itens selecionados sem exceder a capacidade da mochila. Uma solução típica usa uma tabela bidimensional T[i][w] que armazena, para cada i (primeiros i itens) e cada w (capacidade w), o valor máximo possível, preenchendo a tabela de forma iterativa a partir de valores de subproblemas menores. Qual característica fundamental desse problema justifica o uso de tal tabela para evitar recomputação de subsoluções?",
+        "alternativas": [
+          "Exclusividade",
+          "Finita",
+          "Complexidade linear",
+          "Sobreposição de subproblemas",
+          "Completo"
+        ],
+        "correta": 3,
+        "explicacao": "No problema da mochila 0/1, diferentes combinações de itens geram subproblemas que se repetem (mesmos pares i e w). Ao armazenar os resultados em T[i][w] evita‑se recomputar essas subsoluções, caracterizando a sobreposição de subproblemas, condição necessária para aplicar programação dinâmica. Embora o problema também possua subestrutura ótima, a questão foca na característica que permite o reaproveitamento de cálculos, ou seja, a sobreposição de subproblemas.",
+        "competencia": "Competência 1 – Aplicar algoritmos e estruturas de dados para projetar soluções eficientes",
+        "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+        "objeto_conhecimento": "Programação dinâmica",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 3035,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T23:03:12.354267+00:00",
+        "payload": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+          "texto": "[Fonte 1: seed-algoritmos-e-estruturas-de-dados-programao-dinmica | Algoritmos e Estruturas de Dados | Programação dinâmica]\nProgramação dinâmica armazena resultados de subproblemas para evitar recomputação quando existe sobreposição de subproblemas e estrutura adequada para combinar soluções parciais.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Algoritmos e Estruturas de Dados",
+            "subarea": "Paradigmas",
+            "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+            "objeto_conhecimento": "Programação dinâmica",
+            "palavras_chave": [
+              "programação dinâmica",
+              "memoization",
+              "subproblemas",
+              "subestrutura ótima"
+            ],
+            "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 50,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-algoritmos-e-estruturas-de-dados-programao-dinmica"
+            ],
+            "fontes": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+                "area": "Algoritmos e Estruturas de Dados",
+                "subarea": "Paradigmas",
+                "objeto_conhecimento": "Programação dinâmica",
+                "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+                "score": 59.798464,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "dinamica",
+                  "otima",
+                  "otima__sobreposicao",
+                  "programacao",
+                  "programacao__dinamica",
+                  "reconhecer",
+                  "reconhecer__subestrutura",
+                  "sobreposicao",
+                  "sobreposicao__programacao",
+                  "subestrutura",
+                  "subestrutura__otima"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 8,
+            "consulta_normalizada": [
+              "conceitual",
+              "dinamica",
+              "foco",
+              "otima",
+              "programacao",
+              "reconhecer",
+              "sobreposicao",
+              "subestrutura"
+            ],
+            "ranking": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+                "score": 59.798464,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-floyd-warshall",
+                "score": 14.70872,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-tipagem-esttica-e-dinmica",
+                "score": 9.431201,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-redes-de-computadores-dhcp-e-configurao-automtica",
+                "score": 4.161302,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-programao-concorrncia-e-paralelismo",
+                "score": 3.890296,
+                "area": "Programação"
+              },
+              {
+                "id": "seed-programao-recurso-e-pilha-de-chamadas",
+                "score": 3.809016,
+                "area": "Programação"
+              },
+              {
+                "id": "seed-programao-encapsulamento-herana-e-polimorfismo",
+                "score": 3.731902,
+                "area": "Programação"
+              },
+              {
+                "id": "seed-programao-excees-e-fluxo-de-erro",
+                "score": 3.731902,
+                "area": "Programação"
+              }
+            ],
+            "query_fingerprint": "1977c088523aed6f"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 3036,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "STEM",
+        "created_at": "2026-10-21T23:03:14.896258+00:00",
+        "payload": {
+          "enunciado": "Considere o problema da mochila 0/1, onde se deseja maximizar o valor total dos itens selecionados sem exceder a capacidade da mochila. Uma solução típica usa uma tabela bidimensional T[i][w] que armazena, para cada i (primeiros i itens) e cada w (capacidade w), o valor máximo possível, preenchendo a tabela de forma iterativa a partir de valores de subproblemas menores. Qual característica fundamental desse problema justifica o uso de tal tabela para evitar recomputação de subsoluções?",
+          "resposta_correta": "Sobreposição de subproblemas",
+          "explicacao": "No problema da mochila 0/1, diferentes combinações de itens geram subproblemas que se repetem (mesmos pares i e w). Ao armazenar os resultados em T[i][w] evita‑se recomputar essas subsoluções, caracterizando a sobreposição de subproblemas, condição necessária para aplicar programação dinâmica. Embora o problema também possua subestrutura ótima, a questão foca na característica que permite o reaproveitamento de cálculos, ou seja, a sobreposição de subproblemas.",
+          "competencia": "Competência 1 – Aplicar algoritmos e estruturas de dados para projetar soluções eficientes",
+          "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+          "objeto_conhecimento": "Programação dinâmica",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 1003,
+            "total_tokens": 3000
+          }
+        }
+      },
+      {
+        "id": 3037,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T23:03:14.905887+00:00",
+        "payload": {
+          "enunciado": "Considere o problema da mochila 0/1, onde se deseja maximizar o valor total dos itens selecionados sem exceder a capacidade da mochila. Uma solução típica usa uma tabela bidimensional T[i][w] que armazena, para cada i (primeiros i itens) e cada w (capacidade w), o valor máximo possível, preenchendo a tabela de forma iterativa a partir de valores de subproblemas menores. Qual característica fundamental desse problema justifica o uso de tal tabela para evitar recomputação de subsoluções?",
+          "resposta_correta": "Sobreposição de subproblemas",
+          "explicacao": "No problema da mochila 0/1, diferentes combinações de itens geram subproblemas que se repetem (mesmos pares i e w). Ao armazenar os resultados em T[i][w] evita‑se recomputar essas subsoluções, caracterizando a sobreposição de subproblemas, condição necessária para aplicar programação dinâmica. Embora o problema também possua subestrutura ótima, a questão foca na característica que permite o reaproveitamento de cálculos, ou seja, a sobreposição de subproblemas.",
+          "competencia": "Competência 1 – Aplicar algoritmos e estruturas de dados para projetar soluções eficientes",
+          "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+          "objeto_conhecimento": "Programação dinâmica",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 1003,
+            "total_tokens": 3000
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 3038,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T23:03:28.031374+00:00",
+        "payload": [
+          {
+            "texto": "Complexidade linear",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Completo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Exclusividade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Finita",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 624,
+              "output_tokens": 26,
+              "total_tokens": 650
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3039,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:03:28.037672+00:00",
+        "payload": {
+          "texto": "Complexidade linear",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 624,
+                "output_tokens": 26,
+                "total_tokens": 650
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3040,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:03:28.042636+00:00",
+        "payload": [
+          {
+            "texto": "Complexidade linear",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3041,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:03:28.046795+00:00",
+        "payload": {
+          "texto": "Completo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 624,
+                "output_tokens": 26,
+                "total_tokens": 650
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3042,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:03:28.050058+00:00",
+        "payload": [
+          {
+            "texto": "Complexidade linear",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Completo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3043,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:03:28.056172+00:00",
+        "payload": {
+          "texto": "Exclusividade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 624,
+                "output_tokens": 26,
+                "total_tokens": 650
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3044,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:03:28.059630+00:00",
+        "payload": [
+          {
+            "texto": "Complexidade linear",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Completo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Exclusividade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3045,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:03:28.065049+00:00",
+        "payload": {
+          "texto": "Finita",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 624,
+                "output_tokens": 26,
+                "total_tokens": 650
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3046,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:03:28.071562+00:00",
+        "payload": [
+          {
+            "texto": "Complexidade linear",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Completo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Exclusividade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Finita",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3047,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T23:03:38.614263+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Complexidade linear",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Completo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Exclusividade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Finita",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 680,
+            "output_tokens": 9,
+            "total_tokens": 689
+          }
+        }
+      },
+      {
+        "id": 3048,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T23:03:38.619786+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Complexidade linear",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Completo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Exclusividade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Finita",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 680,
+            "output_tokens": 9,
+            "total_tokens": 689
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 3049,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:03:38.623729+00:00",
+        "payload": {
+          "texto": "Complexidade linear",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 680,
+              "output_tokens": 9,
+              "total_tokens": 689
+            }
+          }
+        }
+      },
+      {
+        "id": 3050,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:03:38.626116+00:00",
+        "payload": {
+          "texto": "Completo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 680,
+              "output_tokens": 9,
+              "total_tokens": 689
+            }
+          }
+        }
+      },
+      {
+        "id": 3051,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:03:38.630030+00:00",
+        "payload": {
+          "texto": "Exclusividade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 680,
+              "output_tokens": 9,
+              "total_tokens": 689
+            }
+          }
+        }
+      },
+      {
+        "id": 3052,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:03:38.633028+00:00",
+        "payload": {
+          "texto": "Finita",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 680,
+              "output_tokens": 9,
+              "total_tokens": 689
+            }
+          }
+        }
+      },
+      {
+        "id": 3053,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T23:03:38.637633+00:00",
+        "payload": [
+          {
+            "texto": "Complexidade linear",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Completo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Exclusividade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Finita",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 3054,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T23:03:38.652311+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: subproblemas",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 3055,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T23:03:38.659480+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: subproblemas",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 257,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T23:03:38.656613+00:00"
+      },
+      {
+        "id": 258,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: subproblemas",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T23:03:38.656800+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1866,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:07:00.420252+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-086",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Reconhecer subestrutura ótima e sobreposição. Foco conceitual: Programação dinâmica.",
+          "dificuldade": 2,
+          "competencia": null,
+          "habilidade": "Reconhecer subestrutura ótima e sobreposição",
+          "objeto_conhecimento": "Programação dinâmica",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2069,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T23:03:12.359750+00:00",
+        "evidence": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica"
+        }
+      },
+      {
+        "id": 2070,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T23:03:14.900652+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 1003,
+            "total_tokens": 3000
+          }
+        }
+      },
+      {
+        "id": 2071,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T23:03:38.641965+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2072,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "version_id": "2d2d91a4-9eff-4af4-82a6-16164ab2f31d",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T23:03:38.649268+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2073,
+        "request_id": "bc688ad1-fbce-433e-a2eb-cdcc3f3a3425",
+        "version_id": "2d2d91a4-9eff-4af4-82a6-16164ab2f31d",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T23:03:38.662643+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: subproblemas",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[1, 1, 2, 3, 1]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: subproblemas",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 3398.24
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

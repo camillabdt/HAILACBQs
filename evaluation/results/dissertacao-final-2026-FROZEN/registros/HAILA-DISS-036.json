@@ -1,0 +1,1383 @@
+{
+  "captured_at_utc": "2026-10-21T18:58:35.854670+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-036",
+    "execution_order": 36,
+    "corpus_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+    "area": "Arquitetura e Organização de Computadores",
+    "subarea": "Memória",
+    "habilidade": "Explicar desempenho da hierarquia",
+    "objeto_conhecimento": "Hierarquia de memória e localidade",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+    "texto_base": "Hierarquias combinam níveis pequenos e rápidos com níveis maiores e mais lentos. Localidade temporal e espacial permite que caches mantenham dados e instruções com alta probabilidade de reutilização.",
+    "objetivo_pedagogico": "Explicar desempenho da hierarquia. Foco conceitual: Hierarquia de memória e localidade."
+  },
+  "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+  "create_response": {
+    "id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-036",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T18:56:52.394936+00:00",
+    "updated_at": "2026-10-21T18:56:52.394936+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-036",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Explicar desempenho da hierarquia. Foco conceitual: Hierarquia de memória e localidade.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Explicar desempenho da hierarquia",
+      "objeto_conhecimento": "Hierarquia de memória e localidade",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+    "version": {
+      "id": "0cdcc4cd-e75d-4860-b440-f8e2cb943888",
+      "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+      "version_number": 1,
+      "created_at": "2026-10-21T18:58:35.778768+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um programa contém um laço interno que, durante cada iteração, lê o mesmo elemento de um vetor pequeno milhares de vezes antes de avançar para o próximo elemento. Em outra parte do código, um algoritmo percorre sequencialmente um arquivo grande, acessando cada registro apenas uma vez. Considerando apenas o padrão de acesso do laço interno, qual nível da hierarquia de memória é mais efetivamente beneficiado pela característica predominante desse padrão?",
+        "alternativas": [
+          "Lixeira de Memória Ram",
+          "Cache de nível L1 (cache de dados)",
+          "Memória RAM",
+          "Cache de Nível L3 (cache principal)",
+          "Cache Virtual"
+        ],
+        "correta": 1,
+        "explicacao": "O laço interno reutiliza o mesmo elemento repetidamente, explorando fortemente a localidade temporal. A memória mais próxima ao processador, o cache L1, é projetada para capturar rapidamente dados com alta taxa de reutilização, reduzindo o número de acessos à memória principal. Assim, esse padrão de acesso maximiza o ganho de desempenho no cache de nível L1.",
+        "competencia": "Analisar o impacto da localidade de referência no desempenho da hierarquia de memória",
+        "habilidade": "Explicar desempenho da hierarquia",
+        "objeto_conhecimento": "Hierarquia de memória e localidade",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 103.428,
+  "history": {
+    "request": {
+      "id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-036",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T18:56:52.394936+00:00",
+      "updated_at": "2026-10-21T18:58:35.823950+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-036",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Explicar desempenho da hierarquia. Foco conceitual: Hierarquia de memória e localidade.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Explicar desempenho da hierarquia",
+        "objeto_conhecimento": "Hierarquia de memória e localidade",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "0cdcc4cd-e75d-4860-b440-f8e2cb943888",
+        "version_number": 1,
+        "created_at": "2026-10-21T18:58:35.778768+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "0cdcc4cd-e75d-4860-b440-f8e2cb943888",
+      "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+      "version_number": 1,
+      "created_at": "2026-10-21T18:58:35.778768+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um programa contém um laço interno que, durante cada iteração, lê o mesmo elemento de um vetor pequeno milhares de vezes antes de avançar para o próximo elemento. Em outra parte do código, um algoritmo percorre sequencialmente um arquivo grande, acessando cada registro apenas uma vez. Considerando apenas o padrão de acesso do laço interno, qual nível da hierarquia de memória é mais efetivamente beneficiado pela característica predominante desse padrão?",
+        "alternativas": [
+          "Lixeira de Memória Ram",
+          "Cache de nível L1 (cache de dados)",
+          "Memória RAM",
+          "Cache de Nível L3 (cache principal)",
+          "Cache Virtual"
+        ],
+        "correta": 1,
+        "explicacao": "O laço interno reutiliza o mesmo elemento repetidamente, explorando fortemente a localidade temporal. A memória mais próxima ao processador, o cache L1, é projetada para capturar rapidamente dados com alta taxa de reutilização, reduzindo o número de acessos à memória principal. Assim, esse padrão de acesso maximiza o ganho de desempenho no cache de nível L1.",
+        "competencia": "Analisar o impacto da localidade de referência no desempenho da hierarquia de memória",
+        "habilidade": "Explicar desempenho da hierarquia",
+        "objeto_conhecimento": "Hierarquia de memória e localidade",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1877,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T18:56:53.440156+00:00",
+        "payload": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+          "texto": "[Fonte 1: seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade | Arquitetura e Organização de Computadores | Hierarquia de memória e localidade]\nHierarquias combinam níveis pequenos e rápidos com níveis maiores e mais lentos. Localidade temporal e espacial permite que caches mantenham dados e instruções com alta probabilidade de reutilização.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Arquitetura e Organização de Computadores",
+            "subarea": "Memória",
+            "habilidade": "Explicar desempenho da hierarquia",
+            "objeto_conhecimento": "Hierarquia de memória e localidade",
+            "palavras_chave": [
+              "cache",
+              "localidade",
+              "memória",
+              "hierarquia"
+            ],
+            "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 85,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+            ],
+            "fontes": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+                "area": "Arquitetura e Organização de Computadores",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Hierarquia de memória e localidade",
+                "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+                "score": 40.6861,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "desempenho",
+                  "desempenho__hierarquia",
+                  "hierarquia",
+                  "hierarquia__hierarquia",
+                  "hierarquia__memoria",
+                  "localidade",
+                  "memoria",
+                  "memoria__localidade"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 11,
+            "consulta_normalizada": [
+              "conceitual",
+              "desempenho",
+              "foco",
+              "hierarquia",
+              "localidade",
+              "memoria"
+            ],
+            "ranking": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+                "score": 40.6861,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "rag-so-memoria-002",
+                "score": 7.017059,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-de-ordenao",
+                "score": 5.644527,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 4.289617,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+                "score": 4.198458,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 3.366279,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 3.366279,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-ciclo-de-instruo-e-datapath",
+                "score": 3.332968,
+                "area": "Arquitetura e Organização de Computadores"
+              }
+            ],
+            "query_fingerprint": "704742b94130835b"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1878,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "STEM",
+        "created_at": "2026-10-21T18:56:55.951674+00:00",
+        "payload": {
+          "enunciado": "Um programa contém um laço interno que, durante cada iteração, lê o mesmo elemento de um vetor pequeno milhares de vezes antes de avançar para o próximo elemento. Em outra parte do código, um algoritmo percorre sequencialmente um arquivo grande, acessando cada registro apenas uma vez. Considerando apenas o padrão de acesso do laço interno, qual nível da hierarquia de memória é mais efetivamente beneficiado pela característica predominante desse padrão?",
+          "resposta_correta": "Cache de nível L1 (cache de dados)",
+          "explicacao": "O laço interno reutiliza o mesmo elemento repetidamente, explorando fortemente a localidade temporal. A memória mais próxima ao processador, o cache L1, é projetada para capturar rapidamente dados com alta taxa de reutilização, reduzindo o número de acessos à memória principal. Assim, esse padrão de acesso maximiza o ganho de desempenho no cache de nível L1.",
+          "competencia": "Analisar o impacto da localidade de referência no desempenho da hierarquia de memória",
+          "habilidade": "Explicar desempenho da hierarquia",
+          "objeto_conhecimento": "Hierarquia de memória e localidade",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2010,
+            "completion_tokens": 635,
+            "total_tokens": 2645
+          }
+        }
+      },
+      {
+        "id": 1879,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T18:56:55.965226+00:00",
+        "payload": {
+          "enunciado": "Um programa contém um laço interno que, durante cada iteração, lê o mesmo elemento de um vetor pequeno milhares de vezes antes de avançar para o próximo elemento. Em outra parte do código, um algoritmo percorre sequencialmente um arquivo grande, acessando cada registro apenas uma vez. Considerando apenas o padrão de acesso do laço interno, qual nível da hierarquia de memória é mais efetivamente beneficiado pela característica predominante desse padrão?",
+          "resposta_correta": "Cache de nível L1 (cache de dados)",
+          "explicacao": "O laço interno reutiliza o mesmo elemento repetidamente, explorando fortemente a localidade temporal. A memória mais próxima ao processador, o cache L1, é projetada para capturar rapidamente dados com alta taxa de reutilização, reduzindo o número de acessos à memória principal. Assim, esse padrão de acesso maximiza o ganho de desempenho no cache de nível L1.",
+          "competencia": "Analisar o impacto da localidade de referência no desempenho da hierarquia de memória",
+          "habilidade": "Explicar desempenho da hierarquia",
+          "objeto_conhecimento": "Hierarquia de memória e localidade",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2010,
+            "completion_tokens": 635,
+            "total_tokens": 2645
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1880,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T18:57:39.588029+00:00",
+        "payload": [
+          {
+            "texto": "Memória RAM",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache Virtual",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"nivel\" para termo existente na questão",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"caché\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 608,
+              "output_tokens": 38,
+              "total_tokens": 646
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1881,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T18:57:39.597820+00:00",
+        "payload": {
+          "texto": "Memória RAM",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"nivel\" para termo existente na questão",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"caché\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 608,
+                "output_tokens": 38,
+                "total_tokens": 646
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1882,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T18:57:39.603058+00:00",
+        "payload": [
+          {
+            "texto": "Memória RAM",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1883,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T18:57:39.612188+00:00",
+        "payload": {
+          "texto": "Cache Virtual",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"nivel\" para termo existente na questão",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"caché\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 608,
+                "output_tokens": 38,
+                "total_tokens": 646
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1884,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T18:57:39.618193+00:00",
+        "payload": [
+          {
+            "texto": "Memória RAM",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache Virtual",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1885,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T18:58:15.892981+00:00",
+        "payload": [
+          {
+            "texto": "Cache de Nível L3 (cache principal)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Lixeira de Memória Ram",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"nivel\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "Memória RAM",
+              "Cache Virtual"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 649,
+              "output_tokens": 36,
+              "total_tokens": 685
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 1886,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T18:58:15.902412+00:00",
+        "payload": {
+          "texto": "Cache de Nível L3 (cache principal)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"nivel\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Memória RAM",
+                "Cache Virtual"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 649,
+                "output_tokens": 36,
+                "total_tokens": 685
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1887,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T18:58:15.906906+00:00",
+        "payload": [
+          {
+            "texto": "Memória RAM",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache Virtual",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache de Nível L3 (cache principal)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1888,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T18:58:15.915040+00:00",
+        "payload": {
+          "texto": "Lixeira de Memória Ram",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"nivel\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Memória RAM",
+                "Cache Virtual"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 649,
+                "output_tokens": 36,
+                "total_tokens": 685
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1889,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T18:58:15.919050+00:00",
+        "payload": [
+          {
+            "texto": "Memória RAM",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache Virtual",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache de Nível L3 (cache principal)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Lixeira de Memória Ram",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1890,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T18:58:35.720583+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Memória RAM",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cache Virtual",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cache de Nível L3 (cache principal)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Lixeira de Memória Ram",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 639,
+            "output_tokens": 9,
+            "total_tokens": 648
+          }
+        }
+      },
+      {
+        "id": 1891,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T18:58:35.729571+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Memória RAM",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cache Virtual",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cache de Nível L3 (cache principal)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Lixeira de Memória Ram",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 639,
+            "output_tokens": 9,
+            "total_tokens": 648
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1892,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T18:58:35.733955+00:00",
+        "payload": {
+          "texto": "Memória RAM",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 639,
+              "output_tokens": 9,
+              "total_tokens": 648
+            }
+          }
+        }
+      },
+      {
+        "id": 1893,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T18:58:35.740465+00:00",
+        "payload": {
+          "texto": "Cache Virtual",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 639,
+              "output_tokens": 9,
+              "total_tokens": 648
+            }
+          }
+        }
+      },
+      {
+        "id": 1894,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T18:58:35.745764+00:00",
+        "payload": {
+          "texto": "Cache de Nível L3 (cache principal)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 639,
+              "output_tokens": 9,
+              "total_tokens": 648
+            }
+          }
+        }
+      },
+      {
+        "id": 1895,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T18:58:35.753325+00:00",
+        "payload": {
+          "texto": "Lixeira de Memória Ram",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 639,
+              "output_tokens": 9,
+              "total_tokens": 648
+            }
+          }
+        }
+      },
+      {
+        "id": 1896,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T18:58:35.765637+00:00",
+        "payload": [
+          {
+            "texto": "Memória RAM",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache Virtual",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cache de Nível L3 (cache principal)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Lixeira de Memória Ram",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1897,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T18:58:35.791689+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1898,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T18:58:35.810033+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 224,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T18:58:35.795615+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1754,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T18:56:52.395903+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-036",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Explicar desempenho da hierarquia. Foco conceitual: Hierarquia de memória e localidade.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Explicar desempenho da hierarquia",
+          "objeto_conhecimento": "Hierarquia de memória e localidade",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1755,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T18:56:53.448146+00:00",
+        "evidence": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+        }
+      },
+      {
+        "id": 1756,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T18:56:55.958809+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2010,
+            "completion_tokens": 635,
+            "total_tokens": 2645
+          }
+        }
+      },
+      {
+        "id": 1757,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T18:58:35.772112+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1758,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "version_id": "0cdcc4cd-e75d-4860-b440-f8e2cb943888",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T18:58:35.784505+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1759,
+        "request_id": "ee98b8f3-f876-493b-b2ed-c15f0fbcdb00",
+        "version_id": "0cdcc4cd-e75d-4860-b440-f8e2cb943888",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T18:58:35.824319+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[4, 7, 2, 6, 2]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 103.43
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

@@ -1,0 +1,1271 @@
+{
+  "captured_at_utc": "2026-10-21T14:08:32.600454+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-004",
+    "execution_order": 4,
+    "corpus_id": "rag-algoritmos-complexidade-003",
+    "area": "Algoritmos e Estruturas de Dados",
+    "subarea": null,
+    "habilidade": "Analisar eficiência computacional",
+    "objeto_conhecimento": "Complexidade de algoritmos",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": true,
+    "componente_inferido": true,
+    "corpus_ano": 2024,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": null,
+    "origem": null,
+    "referencia": "CORMEN, T. H. et al. Algoritmos: Teoria e Prática.",
+    "texto_base": "A análise assintótica descreve como o consumo de tempo ou espaço de um algoritmo cresce em função do tamanho da entrada. As notações O, Omega e Theta expressam limites assintóticos. A escolha da estrutura de dados e as propriedades da entrada podem alterar significativamente o desempenho observado.",
+    "objetivo_pedagogico": "Analisar eficiência computacional. Foco conceitual: Complexidade de algoritmos."
+  },
+  "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+  "create_response": {
+    "id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-004",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:07:35.378421+00:00",
+    "updated_at": "2026-10-21T14:07:35.378421+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-004",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar eficiência computacional. Foco conceitual: Complexidade de algoritmos.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Analisar eficiência computacional",
+      "objeto_conhecimento": "Complexidade de algoritmos",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+    "version": {
+      "id": "803db7e7-809b-48f3-8134-86c600dbf641",
+      "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:08:32.581670+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um algoritmo recebe como entrada um vetor A de n elementos inteiros e executa o seguinte procedimento:\n\nfor i de 1 até n:\n    for j de i até n:\n        if A[i] > A[j] then troca A[i] e A[j]\n\nConsiderando que comparações e trocas têm custo constante, qual notação assintótica descreve o número máximo de iterações realizadas pelo algoritmo em função de n?",
+        "alternativas": [
+          "Θ(n^2)",
+          "O(n)",
+          "Ω(n log n)",
+          "Θ(n)",
+          "O(1)"
+        ],
+        "correta": 0,
+        "explicacao": "O laço externo executa n vezes. Para cada i, o laço interno executa (n - i + 1) iterações. O total de iterações é Σ_{i=1}^{n} (n - i + 1) = n(n+1)/2, que cresce proporcionalmente a n^2. Assim, o tempo de execução no pior caso é limitado inferior e superior por funções lineares em n^2, caracterizando Θ(n^2).",
+        "competencia": "Competência 1 – Aplicar fundamentos teóricos da computação na análise de desempenho de algoritmos.",
+        "habilidade": "Analisar eficiência computacional",
+        "objeto_conhecimento": "Complexidade de algoritmos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-algoritmos-complexidade-003",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 57.21,
+  "history": {
+    "request": {
+      "id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-004",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T14:07:35.378421+00:00",
+      "updated_at": "2026-10-21T14:08:32.592325+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-004",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar eficiência computacional. Foco conceitual: Complexidade de algoritmos.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Analisar eficiência computacional",
+        "objeto_conhecimento": "Complexidade de algoritmos",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "803db7e7-809b-48f3-8134-86c600dbf641",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:08:32.581670+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "803db7e7-809b-48f3-8134-86c600dbf641",
+      "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:08:32.581670+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um algoritmo recebe como entrada um vetor A de n elementos inteiros e executa o seguinte procedimento:\n\nfor i de 1 até n:\n    for j de i até n:\n        if A[i] > A[j] then troca A[i] e A[j]\n\nConsiderando que comparações e trocas têm custo constante, qual notação assintótica descreve o número máximo de iterações realizadas pelo algoritmo em função de n?",
+        "alternativas": [
+          "Θ(n^2)",
+          "O(n)",
+          "Ω(n log n)",
+          "Θ(n)",
+          "O(1)"
+        ],
+        "correta": 0,
+        "explicacao": "O laço externo executa n vezes. Para cada i, o laço interno executa (n - i + 1) iterações. O total de iterações é Σ_{i=1}^{n} (n - i + 1) = n(n+1)/2, que cresce proporcionalmente a n^2. Assim, o tempo de execução no pior caso é limitado inferior e superior por funções lineares em n^2, caracterizando Θ(n^2).",
+        "competencia": "Competência 1 – Aplicar fundamentos teóricos da computação na análise de desempenho de algoritmos.",
+        "habilidade": "Analisar eficiência computacional",
+        "objeto_conhecimento": "Complexidade de algoritmos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-algoritmos-complexidade-003",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1146,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:07:35.787320+00:00",
+        "payload": {
+          "id": "rag-algoritmos-complexidade-003",
+          "texto": "[Fonte 1: rag-algoritmos-complexidade-003 | Algoritmos e Estruturas de Dados | Complexidade de algoritmos]\nA análise assintótica descreve como o consumo de tempo ou espaço de um algoritmo cresce em função do tamanho da entrada. As notações O, Omega e Theta expressam limites assintóticos. A escolha da estrutura de dados e as propriedades da entrada podem alterar significativamente o desempenho observado.\n\n[Fonte 2: seed-algoritmos-e-estruturas-de-dados-complexidade-assinttica-e-big-o | Algoritmos e Estruturas de Dados | Complexidade assintótica e Big-O]\nNotações assintóticas descrevem o crescimento do custo de um algoritmo quando o tamanho da entrada aumenta. Big-O fornece um limite superior assintótico; Θ caracteriza crescimento assintoticamente justo quando limites superior e inferior coincidem.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Algoritmos e Estruturas de Dados",
+            "subarea": null,
+            "habilidade": "Analisar eficiência computacional",
+            "objeto_conhecimento": "Complexidade de algoritmos",
+            "palavras_chave": [],
+            "referencia": "CORMEN, T. H. et al. Algoritmos: Teoria e Prática.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 3,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Algoritmos e Estruturas de Dados",
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-algoritmos-complexidade-003",
+              "seed-algoritmos-e-estruturas-de-dados-complexidade-assinttica-e-big-o"
+            ],
+            "fontes": [
+              {
+                "id": "rag-algoritmos-complexidade-003",
+                "area": "Algoritmos e Estruturas de Dados",
+                "subarea": null,
+                "objeto_conhecimento": "Complexidade de algoritmos",
+                "referencia": "CORMEN, T. H. et al. Algoritmos: Teoria e Prática.",
+                "score": 31.747954,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "algoritmos",
+                  "complexidade",
+                  "complexidade__algoritmos",
+                  "computacional",
+                  "computacional__complexidade",
+                  "eficiencia",
+                  "eficiencia__computacional"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-complexidade-assinttica-e-big-o",
+                "area": "Algoritmos e Estruturas de Dados",
+                "subarea": "Análise",
+                "objeto_conhecimento": "Complexidade assintótica e Big-O",
+                "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+                "score": 13.616478,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "algoritmos",
+                  "complexidade",
+                  "eficiencia"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 22,
+            "consulta_normalizada": [
+              "algoritmos",
+              "complexidade",
+              "computacional",
+              "conceitual",
+              "eficiencia",
+              "foco"
+            ],
+            "ranking": [
+              {
+                "id": "rag-algoritmos-complexidade-003",
+                "score": 31.747954,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-complexidade-assinttica-e-big-o",
+                "score": 13.616478,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-teoria-da-computao-p-np-e-reduo",
+                "score": 6.160336,
+                "area": "Teoria da Computação"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+                "score": 6.069569,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-de-ordenao",
+                "score": 5.971303,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-pilhas-e-filas",
+                "score": 5.070665,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-busca-binria",
+                "score": 5.017518,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+                "score": 4.99198,
+                "area": "Algoritmos e Estruturas de Dados"
+              }
+            ],
+            "query_fingerprint": "6b7dcd594e08ebca"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1147,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:07:38.358825+00:00",
+        "payload": {
+          "enunciado": "Um algoritmo recebe como entrada um vetor A de n elementos inteiros e executa o seguinte procedimento:\n\nfor i de 1 até n:\n    for j de i até n:\n        if A[i] > A[j] then troca A[i] e A[j]\n\nConsiderando que comparações e trocas têm custo constante, qual notação assintótica descreve o número máximo de iterações realizadas pelo algoritmo em função de n?",
+          "resposta_correta": "Θ(n^2)",
+          "explicacao": "O laço externo executa n vezes. Para cada i, o laço interno executa (n - i + 1) iterações. O total de iterações é Σ_{i=1}^{n} (n - i + 1) = n(n+1)/2, que cresce proporcionalmente a n^2. Assim, o tempo de execução no pior caso é limitado inferior e superior por funções lineares em n^2, caracterizando Θ(n^2).",
+          "competencia": "Competência 1 – Aplicar fundamentos teóricos da computação na análise de desempenho de algoritmos.",
+          "habilidade": "Analisar eficiência computacional",
+          "objeto_conhecimento": "Complexidade de algoritmos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2230,
+            "completion_tokens": 878,
+            "total_tokens": 3108
+          }
+        }
+      },
+      {
+        "id": 1148,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:38.368466+00:00",
+        "payload": {
+          "enunciado": "Um algoritmo recebe como entrada um vetor A de n elementos inteiros e executa o seguinte procedimento:\n\nfor i de 1 até n:\n    for j de i até n:\n        if A[i] > A[j] then troca A[i] e A[j]\n\nConsiderando que comparações e trocas têm custo constante, qual notação assintótica descreve o número máximo de iterações realizadas pelo algoritmo em função de n?",
+          "resposta_correta": "Θ(n^2)",
+          "explicacao": "O laço externo executa n vezes. Para cada i, o laço interno executa (n - i + 1) iterações. O total de iterações é Σ_{i=1}^{n} (n - i + 1) = n(n+1)/2, que cresce proporcionalmente a n^2. Assim, o tempo de execução no pior caso é limitado inferior e superior por funções lineares em n^2, caracterizando Θ(n^2).",
+          "competencia": "Competência 1 – Aplicar fundamentos teóricos da computação na análise de desempenho de algoritmos.",
+          "habilidade": "Analisar eficiência computacional",
+          "objeto_conhecimento": "Complexidade de algoritmos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2230,
+            "completion_tokens": 878,
+            "total_tokens": 3108
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1149,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:07:51.078957+00:00",
+        "payload": [
+          {
+            "texto": "O(1)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ω(n log n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Θ(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 596,
+              "output_tokens": 26,
+              "total_tokens": 622
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1150,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:51.082037+00:00",
+        "payload": {
+          "texto": "O(1)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 596,
+                "output_tokens": 26,
+                "total_tokens": 622
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1151,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:51.085557+00:00",
+        "payload": [
+          {
+            "texto": "O(1)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1152,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:51.088805+00:00",
+        "payload": {
+          "texto": "Ω(n log n)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 596,
+                "output_tokens": 26,
+                "total_tokens": 622
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1153,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:51.091139+00:00",
+        "payload": [
+          {
+            "texto": "O(1)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ω(n log n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1154,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:51.093898+00:00",
+        "payload": {
+          "texto": "O(n)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 596,
+                "output_tokens": 26,
+                "total_tokens": 622
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1155,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:51.096258+00:00",
+        "payload": [
+          {
+            "texto": "O(1)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ω(n log n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1156,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:07:51.099224+00:00",
+        "payload": {
+          "texto": "Θ(n)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 596,
+                "output_tokens": 26,
+                "total_tokens": 622
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1157,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:07:51.101447+00:00",
+        "payload": [
+          {
+            "texto": "O(1)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ω(n log n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Θ(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1158,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:08:32.559058+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "O(1)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ω(n log n)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "O(n)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Θ(n)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 634,
+            "output_tokens": 128,
+            "total_tokens": 762
+          }
+        }
+      },
+      {
+        "id": 1159,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:08:32.562957+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "O(1)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ω(n log n)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "O(n)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Θ(n)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 634,
+            "output_tokens": 128,
+            "total_tokens": 762
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1160,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:08:32.565519+00:00",
+        "payload": {
+          "texto": "O(1)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 634,
+              "output_tokens": 128,
+              "total_tokens": 762
+            }
+          }
+        }
+      },
+      {
+        "id": 1161,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:08:32.568364+00:00",
+        "payload": {
+          "texto": "Ω(n log n)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 634,
+              "output_tokens": 128,
+              "total_tokens": 762
+            }
+          }
+        }
+      },
+      {
+        "id": 1162,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:08:32.570750+00:00",
+        "payload": {
+          "texto": "O(n)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 634,
+              "output_tokens": 128,
+              "total_tokens": 762
+            }
+          }
+        }
+      },
+      {
+        "id": 1163,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:08:32.573436+00:00",
+        "payload": {
+          "texto": "Θ(n)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 634,
+              "output_tokens": 128,
+              "total_tokens": 762
+            }
+          }
+        }
+      },
+      {
+        "id": 1164,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:08:32.576910+00:00",
+        "payload": [
+          {
+            "texto": "O(1)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ω(n log n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Θ(n)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1165,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:08:32.586818+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1166,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:08:32.589550+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1562,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:07:35.379125+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-004",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar eficiência computacional. Foco conceitual: Complexidade de algoritmos.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Analisar eficiência computacional",
+          "objeto_conhecimento": "Complexidade de algoritmos",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1563,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:07:35.791179+00:00",
+        "evidence": {
+          "id": "rag-algoritmos-complexidade-003"
+        }
+      },
+      {
+        "id": 1564,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:07:38.362975+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2230,
+            "completion_tokens": 878,
+            "total_tokens": 3108
+          }
+        }
+      },
+      {
+        "id": 1565,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:08:32.579450+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1566,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "version_id": "803db7e7-809b-48f3-8134-86c600dbf641",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:08:32.584489+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1567,
+        "request_id": "948daf93-6edc-4f13-9158-4ff139f6f43d",
+        "version_id": "803db7e7-809b-48f3-8134-86c600dbf641",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T14:08:32.592383+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 57.21
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

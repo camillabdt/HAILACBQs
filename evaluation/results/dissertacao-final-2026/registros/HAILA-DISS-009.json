@@ -1,0 +1,1426 @@
+{
+  "captured_at_utc": "2026-10-21T14:16:27.519980+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-009",
+    "execution_order": 9,
+    "corpus_id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+    "area": "Redes de Computadores",
+    "subarea": "Camada de Rede",
+    "habilidade": "Comparar algoritmos de roteamento",
+    "objeto_conhecimento": "Estado de enlace e OSPF",
+    "dificuldade_alvo": 2,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "Protocolos de estado de enlace disseminam informações da topologia para que roteadores calculem caminhos. OSPF utiliza uma visão do estado de enlaces e cálculo de menor caminho dentro de uma área.",
+    "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Estado de enlace e OSPF."
+  },
+  "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+  "create_response": {
+    "id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-009",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:14:08.889387+00:00",
+    "updated_at": "2026-10-21T14:14:08.889387+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-009",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Estado de enlace e OSPF.",
+      "dificuldade": 2,
+      "competencia": null,
+      "habilidade": "Comparar algoritmos de roteamento",
+      "objeto_conhecimento": "Estado de enlace e OSPF",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+    "version": {
+      "id": "34a36fd0-18de-45e1-85fd-3dcca49c28a7",
+      "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:16:27.490679+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa possui uma rede corporativa dividida em duas áreas OSPF, Área 0 e Área 1, interconectadas por um roteador ABR. Cada roteador mantém uma base de dados de estado de enlace e utiliza o algoritmo de Dijkstra para calcular a árvore de menor custo dentro de sua área. Considere que o tráfego entre duas sub‑redes localizadas na Área 1 deve percorrer o caminho de menor custo total, levando em conta apenas os custos configurados nas interfaces OSPF. Qual afirmação descreve corretamente a característica fundamental que permite ao OSPF garantir esse caminho de menor custo dentro da mesma área?",
+        "alternativas": [
+          "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+          "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+          "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+          "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+          "OSPF utiliza o algoritmo de Dijkstra sobre a base de dados de estado de enlace para determinar o caminho de menor custo dentro da área."
+        ],
+        "correta": 4,
+        "explicacao": "Protocolos de estado de enlace, como OSPF, disseminam informações completas da topologia para todos os roteadores da área. Cada roteador constrói uma base de dados de estado de enlace idêntica e, a partir dela, executa o algoritmo de Dijkstra (menor caminho) para gerar a árvore de caminhos de menor custo. Essa combinação garante que todos os roteadores escolham o mesmo caminho ótimo dentro da área, independentemente da origem ou destino da comunicação.",
+        "competencia": "Analisar e comparar protocolos de roteamento em ambientes de redes de computadores.",
+        "habilidade": "Comparar algoritmos de roteamento",
+        "objeto_conhecimento": "Estado de enlace e OSPF",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 138.615,
+  "history": {
+    "request": {
+      "id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-009",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:14:08.889387+00:00",
+      "updated_at": "2026-10-21T14:16:27.508818+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-009",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Estado de enlace e OSPF.",
+        "dificuldade": 2,
+        "competencia": null,
+        "habilidade": "Comparar algoritmos de roteamento",
+        "objeto_conhecimento": "Estado de enlace e OSPF",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "34a36fd0-18de-45e1-85fd-3dcca49c28a7",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:16:27.490679+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "34a36fd0-18de-45e1-85fd-3dcca49c28a7",
+      "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:16:27.490679+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa possui uma rede corporativa dividida em duas áreas OSPF, Área 0 e Área 1, interconectadas por um roteador ABR. Cada roteador mantém uma base de dados de estado de enlace e utiliza o algoritmo de Dijkstra para calcular a árvore de menor custo dentro de sua área. Considere que o tráfego entre duas sub‑redes localizadas na Área 1 deve percorrer o caminho de menor custo total, levando em conta apenas os custos configurados nas interfaces OSPF. Qual afirmação descreve corretamente a característica fundamental que permite ao OSPF garantir esse caminho de menor custo dentro da mesma área?",
+        "alternativas": [
+          "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+          "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+          "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+          "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+          "OSPF utiliza o algoritmo de Dijkstra sobre a base de dados de estado de enlace para determinar o caminho de menor custo dentro da área."
+        ],
+        "correta": 4,
+        "explicacao": "Protocolos de estado de enlace, como OSPF, disseminam informações completas da topologia para todos os roteadores da área. Cada roteador constrói uma base de dados de estado de enlace idêntica e, a partir dela, executa o algoritmo de Dijkstra (menor caminho) para gerar a árvore de caminhos de menor custo. Essa combinação garante que todos os roteadores escolham o mesmo caminho ótimo dentro da área, independentemente da origem ou destino da comunicação.",
+        "competencia": "Analisar e comparar protocolos de roteamento em ambientes de redes de computadores.",
+        "habilidade": "Comparar algoritmos de roteamento",
+        "objeto_conhecimento": "Estado de enlace e OSPF",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1272,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:14:09.275185+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+          "texto": "[Fonte 1: seed-redes-de-computadores-estado-de-enlace-e-ospf | Redes de Computadores | Estado de enlace e OSPF]\nProtocolos de estado de enlace disseminam informações da topologia para que roteadores calculem caminhos. OSPF utiliza uma visão do estado de enlaces e cálculo de menor caminho dentro de uma área.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "habilidade": "Comparar algoritmos de roteamento",
+            "objeto_conhecimento": "Estado de enlace e OSPF",
+            "palavras_chave": [
+              "OSPF",
+              "estado de enlace",
+              "Dijkstra",
+              "roteamento dinâmico",
+              "menor caminho"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 27,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-estado-de-enlace-e-ospf"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Estado de enlace e OSPF",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 36.951842,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "algoritmos",
+                  "algoritmos__roteamento",
+                  "estado_enlace",
+                  "estado_enlace__ospf",
+                  "ospf",
+                  "roteamento",
+                  "roteamento__estado_enlace"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 5,
+            "consulta_normalizada": [
+              "algoritmos",
+              "conceitual",
+              "estado_enlace",
+              "foco",
+              "ospf",
+              "roteamento"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-estado-de-enlace-e-ospf",
+                "score": 36.951842,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-vetor-de-distncia-e-rip",
+                "score": 12.542567,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-bgp-e-roteamento-entre-sistemas-autnomos",
+                "score": 7.395611,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-roteamento-esttico-e-rota-padro",
+                "score": 6.584699,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-roteamento-ip-e-tabela-de-rotas",
+                "score": 6.306926,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "8701b570befa94ce"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1273,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:14:11.779722+00:00",
+        "payload": {
+          "enunciado": "Uma empresa possui uma rede corporativa dividida em duas áreas OSPF, Área 0 e Área 1, interconectadas por um roteador ABR. Cada roteador mantém uma base de dados de estado de enlace e utiliza o algoritmo de Dijkstra para calcular a árvore de menor custo dentro de sua área. Considere que o tráfego entre duas sub‑redes localizadas na Área 1 deve percorrer o caminho de menor custo total, levando em conta apenas os custos configurados nas interfaces OSPF. Qual afirmação descreve corretamente a característica fundamental que permite ao OSPF garantir esse caminho de menor custo dentro da mesma área?",
+          "resposta_correta": "OSPF utiliza o algoritmo de Dijkstra sobre a base de dados de estado de enlace para determinar o caminho de menor custo dentro da área.",
+          "explicacao": "Protocolos de estado de enlace, como OSPF, disseminam informações completas da topologia para todos os roteadores da área. Cada roteador constrói uma base de dados de estado de enlace idêntica e, a partir dela, executa o algoritmo de Dijkstra (menor caminho) para gerar a árvore de caminhos de menor custo. Essa combinação garante que todos os roteadores escolham o mesmo caminho ótimo dentro da área, independentemente da origem ou destino da comunicação.",
+          "competencia": "Analisar e comparar protocolos de roteamento em ambientes de redes de computadores.",
+          "habilidade": "Comparar algoritmos de roteamento",
+          "objeto_conhecimento": "Estado de enlace e OSPF",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1928,
+            "completion_tokens": 905,
+            "total_tokens": 2833
+          }
+        }
+      },
+      {
+        "id": 1274,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:14:11.786313+00:00",
+        "payload": {
+          "enunciado": "Uma empresa possui uma rede corporativa dividida em duas áreas OSPF, Área 0 e Área 1, interconectadas por um roteador ABR. Cada roteador mantém uma base de dados de estado de enlace e utiliza o algoritmo de Dijkstra para calcular a árvore de menor custo dentro de sua área. Considere que o tráfego entre duas sub‑redes localizadas na Área 1 deve percorrer o caminho de menor custo total, levando em conta apenas os custos configurados nas interfaces OSPF. Qual afirmação descreve corretamente a característica fundamental que permite ao OSPF garantir esse caminho de menor custo dentro da mesma área?",
+          "resposta_correta": "OSPF utiliza o algoritmo de Dijkstra sobre a base de dados de estado de enlace para determinar o caminho de menor custo dentro da área.",
+          "explicacao": "Protocolos de estado de enlace, como OSPF, disseminam informações completas da topologia para todos os roteadores da área. Cada roteador constrói uma base de dados de estado de enlace idêntica e, a partir dela, executa o algoritmo de Dijkstra (menor caminho) para gerar a árvore de caminhos de menor custo. Essa combinação garante que todos os roteadores escolham o mesmo caminho ótimo dentro da área, independentemente da origem ou destino da comunicação.",
+          "competencia": "Analisar e comparar protocolos de roteamento em ambientes de redes de computadores.",
+          "habilidade": "Comparar algoritmos de roteamento",
+          "objeto_conhecimento": "Estado de enlace e OSPF",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1928,
+            "completion_tokens": 905,
+            "total_tokens": 2833
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1275,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:14:54.626898+00:00",
+        "payload": [
+          {
+            "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadores\" (similaridade=0.89 com \"roteador\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadora\" (similaridade=0.94 com \"roteador\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 680,
+              "output_tokens": 152,
+              "total_tokens": 832
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1276,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:14:54.633308+00:00",
+        "payload": {
+          "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadores\" (similaridade=0.89 com \"roteador\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadora\" (similaridade=0.94 com \"roteador\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 680,
+                "output_tokens": 152,
+                "total_tokens": 832
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1277,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:14:54.655299+00:00",
+        "payload": [
+          {
+            "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1278,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:14:54.666252+00:00",
+        "payload": {
+          "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadores\" (similaridade=0.89 com \"roteador\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadora\" (similaridade=0.94 com \"roteador\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 680,
+                "output_tokens": 152,
+                "total_tokens": 832
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1279,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:14:54.669874+00:00",
+        "payload": [
+          {
+            "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1280,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:15:38.180809+00:00",
+        "payload": [
+          {
+            "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadores\" (similaridade=0.89 com \"roteador\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadora\" (similaridade=0.94 com \"roteador\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+              "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 776,
+              "output_tokens": 144,
+              "total_tokens": 920
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 1281,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:15:38.187580+00:00",
+        "payload": {
+          "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadores\" (similaridade=0.89 com \"roteador\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadora\" (similaridade=0.94 com \"roteador\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+                "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 776,
+                "output_tokens": 144,
+                "total_tokens": 920
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1282,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:15:38.190092+00:00",
+        "payload": [
+          {
+            "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1283,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:15:38.195390+00:00",
+        "payload": {
+          "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadores\" (similaridade=0.89 com \"roteador\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"roteadora\" (similaridade=0.94 com \"roteador\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+                "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 776,
+                "output_tokens": 144,
+                "total_tokens": 920
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1284,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:15:38.198304+00:00",
+        "payload": [
+          {
+            "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1285,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:16:27.448756+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 841,
+            "output_tokens": 128,
+            "total_tokens": 969
+          }
+        }
+      },
+      {
+        "id": 1286,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:16:27.455429+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 841,
+            "output_tokens": 128,
+            "total_tokens": 969
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1287,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:16:27.458574+00:00",
+        "payload": {
+          "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 841,
+              "output_tokens": 128,
+              "total_tokens": 969
+            }
+          }
+        }
+      },
+      {
+        "id": 1288,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:16:27.461817+00:00",
+        "payload": {
+          "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 841,
+              "output_tokens": 128,
+              "total_tokens": 969
+            }
+          }
+        }
+      },
+      {
+        "id": 1289,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:16:27.465392+00:00",
+        "payload": {
+          "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 841,
+              "output_tokens": 128,
+              "total_tokens": 969
+            }
+          }
+        }
+      },
+      {
+        "id": 1290,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:16:27.468121+00:00",
+        "payload": {
+          "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 841,
+              "output_tokens": 128,
+              "total_tokens": 969
+            }
+          }
+        }
+      },
+      {
+        "id": 1291,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:16:27.484645+00:00",
+        "payload": [
+          {
+            "texto": "O roteamento via BGP é proibido nos casos onde há conexões OSPF entre redes locais das mesmas áreas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Para evitar problemas de conflito de prioridades entre máquinas operadoras de serviços, o usuário tem acesso aos valores de precedência definidos pelos administradores.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "As rotas calculadas pelo Roteador Principal (RP) são transmitidas através das interfaces OSPFP destinadas ao Roteiro Secundário (SP).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os cálculos de estabilidade de borda (BFD) podem ser realizados diretamente entre as interfaces OSPFL da Área 2 e da Área I.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1292,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:16:27.498866+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1293,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:16:27.506023+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 192,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T14:16:27.503045+00:00"
+      },
+      {
+        "id": 193,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:16:27.503254+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1592,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:14:08.890191+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-009",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Comparar algoritmos de roteamento. Foco conceitual: Estado de enlace e OSPF.",
+          "dificuldade": 2,
+          "competencia": null,
+          "habilidade": "Comparar algoritmos de roteamento",
+          "objeto_conhecimento": "Estado de enlace e OSPF",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1593,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:14:09.278853+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-estado-de-enlace-e-ospf"
+        }
+      },
+      {
+        "id": 1594,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:14:11.782972+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1928,
+            "completion_tokens": 905,
+            "total_tokens": 2833
+          }
+        }
+      },
+      {
+        "id": 1595,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:16:27.487956+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1596,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "version_id": "34a36fd0-18de-45e1-85fd-3dcca49c28a7",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:16:27.494661+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1597,
+        "request_id": "60734a58-229e-4fd7-8477-51ba8ff7d523",
+        "version_id": "34a36fd0-18de-45e1-85fd-3dcca49c28a7",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:16:27.508919+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[22, 18, 18, 23, 25]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: algoritmo, base, caminho, custo, dados, dentro, dijkstra, enlace, estado, menor, utiliza",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 138.62
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

@@ -1,0 +1,1666 @@
+{
+  "captured_at_utc": "2026-10-21T14:26:17.427814+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-020",
+    "execution_order": 20,
+    "corpus_id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+    "area": "Algoritmos e Estruturas de Dados",
+    "subarea": "Paradigmas",
+    "habilidade": "Analisar escolhas locais",
+    "objeto_conhecimento": "Algoritmos gulosos",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+    "texto_base": "Algoritmos gulosos constroem uma solução por escolhas localmente melhores. Sua correção exige propriedades específicas do problema; uma estratégia gulosa não é automaticamente ótima em qualquer contexto.",
+    "objetivo_pedagogico": "Analisar escolhas locais. Foco conceitual: Algoritmos gulosos."
+  },
+  "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+  "create_response": {
+    "id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-020",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:25:31.388868+00:00",
+    "updated_at": "2026-10-21T14:25:31.388868+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-020",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar escolhas locais. Foco conceitual: Algoritmos gulosos.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Analisar escolhas locais",
+      "objeto_conhecimento": "Algoritmos gulosos",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+    "version": {
+      "id": "feebb6f1-8fef-4a9d-8223-eeab1e6fc2cf",
+      "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:26:17.404420+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um algoritmo guloso propõe ordenar as tarefas de um único processador de acordo com a razão entre o tempo de execução e o peso de cada tarefa, de modo a minimizar a soma ponderada dos tempos de conclusão. Para garantir que essa estratégia produz sempre uma solução ótima, qual propriedade fundamental deve ser demonstrada?",
+        "alternativas": [
+          "Propriedades das funções objetivo",
+          "Avaliação eficiente de todas as sequências",
+          "Propriedárias da distribuição uniforme",
+          "Proposição de problemas NP-completos",
+          "Propriedade da escolha ótima"
+        ],
+        "correta": 4,
+        "explicacao": "A corretude de um algoritmo guloso depende de duas condições: subestrutura ótima e escolha ótima. A escolha ótima assegura que uma solução ótima para o problema original contém uma escolha local ótima que pode ser feita de forma independente. Demonstrar que a ordenação por razão tempo/peso satisfaz a propriedade da escolha ótima prova que, ao escolher a tarefa com menor razão em cada passo, a solução parcial pode ser estendida a uma solução global ótima. Sem essa demonstração, a estratégia pode gerar soluções subótimas, ainda que a subestrutura seja ótima.",
+        "competencia": "Aplicar conceitos de algoritmos e estruturas de dados para analisar e justificar a adequação de estratégias de solução a problemas específicos.",
+        "habilidade": "Analisar escolhas locais",
+        "objeto_conhecimento": "Algoritmos gulosos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: otima",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: sempre",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: otima",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: sempre",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 46.026,
+  "history": {
+    "request": {
+      "id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-020",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:25:31.388868+00:00",
+      "updated_at": "2026-10-21T14:26:17.418406+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-020",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar escolhas locais. Foco conceitual: Algoritmos gulosos.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Analisar escolhas locais",
+        "objeto_conhecimento": "Algoritmos gulosos",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "feebb6f1-8fef-4a9d-8223-eeab1e6fc2cf",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:26:17.404420+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "feebb6f1-8fef-4a9d-8223-eeab1e6fc2cf",
+      "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:26:17.404420+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um algoritmo guloso propõe ordenar as tarefas de um único processador de acordo com a razão entre o tempo de execução e o peso de cada tarefa, de modo a minimizar a soma ponderada dos tempos de conclusão. Para garantir que essa estratégia produz sempre uma solução ótima, qual propriedade fundamental deve ser demonstrada?",
+        "alternativas": [
+          "Propriedades das funções objetivo",
+          "Avaliação eficiente de todas as sequências",
+          "Propriedárias da distribuição uniforme",
+          "Proposição de problemas NP-completos",
+          "Propriedade da escolha ótima"
+        ],
+        "correta": 4,
+        "explicacao": "A corretude de um algoritmo guloso depende de duas condições: subestrutura ótima e escolha ótima. A escolha ótima assegura que uma solução ótima para o problema original contém uma escolha local ótima que pode ser feita de forma independente. Demonstrar que a ordenação por razão tempo/peso satisfaz a propriedade da escolha ótima prova que, ao escolher a tarefa com menor razão em cada passo, a solução parcial pode ser estendida a uma solução global ótima. Sem essa demonstração, a estratégia pode gerar soluções subótimas, ainda que a subestrutura seja ótima.",
+        "competencia": "Aplicar conceitos de algoritmos e estruturas de dados para analisar e justificar a adequação de estratégias de solução a problemas específicos.",
+        "habilidade": "Analisar escolhas locais",
+        "objeto_conhecimento": "Algoritmos gulosos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1519,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:25:31.774686+00:00",
+        "payload": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+          "texto": "[Fonte 1: seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos | Algoritmos e Estruturas de Dados | Algoritmos gulosos]\nAlgoritmos gulosos constroem uma solução por escolhas localmente melhores. Sua correção exige propriedades específicas do problema; uma estratégia gulosa não é automaticamente ótima em qualquer contexto.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Algoritmos e Estruturas de Dados",
+            "subarea": "Paradigmas",
+            "habilidade": "Analisar escolhas locais",
+            "objeto_conhecimento": "Algoritmos gulosos",
+            "palavras_chave": [
+              "greedy",
+              "guloso",
+              "escolha local",
+              "otimalidade"
+            ],
+            "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 51,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos"
+            ],
+            "fontes": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+                "area": "Algoritmos e Estruturas de Dados",
+                "subarea": "Paradigmas",
+                "objeto_conhecimento": "Algoritmos gulosos",
+                "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+                "score": 35.78659,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "algoritmos",
+                  "algoritmos__gulosos",
+                  "escolhas",
+                  "escolhas__locais",
+                  "gulosos",
+                  "locais",
+                  "locais__algoritmos"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 20,
+            "consulta_normalizada": [
+              "algoritmos",
+              "conceitual",
+              "escolhas",
+              "foco",
+              "gulosos",
+              "locais"
+            ],
+            "ranking": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+                "score": 35.78659,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-de-ordenao",
+                "score": 7.564954,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "rag-algoritmos-complexidade-003",
+                "score": 3.802091,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-complexidade-assinttica-e-big-o",
+                "score": 3.339203,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-dijkstra-e-menores-caminhos",
+                "score": 2.969205,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-pilhas-e-filas",
+                "score": 2.820665,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-busca-binria",
+                "score": 2.767518,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-programao-dinmica",
+                "score": 2.74198,
+                "area": "Algoritmos e Estruturas de Dados"
+              }
+            ],
+            "query_fingerprint": "38d3a33d7a6a0950"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1520,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:25:34.071298+00:00",
+        "payload": {
+          "enunciado": "Um algoritmo guloso propõe ordenar as tarefas de um único processador de acordo com a razão entre o tempo de execução e o peso de cada tarefa, de modo a minimizar a soma ponderada dos tempos de conclusão. Para garantir que essa estratégia produz sempre uma solução ótima, qual propriedade fundamental deve ser demonstrada?",
+          "resposta_correta": "Propriedade da escolha ótima",
+          "explicacao": "A corretude de um algoritmo guloso depende de duas condições: subestrutura ótima e escolha ótima. A escolha ótima assegura que uma solução ótima para o problema original contém uma escolha local ótima que pode ser feita de forma independente. Demonstrar que a ordenação por razão tempo/peso satisfaz a propriedade da escolha ótima prova que, ao escolher a tarefa com menor razão em cada passo, a solução parcial pode ser estendida a uma solução global ótima. Sem essa demonstração, a estratégia pode gerar soluções subótimas, ainda que a subestrutura seja ótima.",
+          "competencia": "Aplicar conceitos de algoritmos e estruturas de dados para analisar e justificar a adequação de estratégias de solução a problemas específicos.",
+          "habilidade": "Analisar escolhas locais",
+          "objeto_conhecimento": "Algoritmos gulosos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2046,
+            "completion_tokens": 728,
+            "total_tokens": 2774
+          }
+        }
+      },
+      {
+        "id": 1521,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:25:34.081281+00:00",
+        "payload": {
+          "enunciado": "Um algoritmo guloso propõe ordenar as tarefas de um único processador de acordo com a razão entre o tempo de execução e o peso de cada tarefa, de modo a minimizar a soma ponderada dos tempos de conclusão. Para garantir que essa estratégia produz sempre uma solução ótima, qual propriedade fundamental deve ser demonstrada?",
+          "resposta_correta": "Propriedade da escolha ótima",
+          "explicacao": "A corretude de um algoritmo guloso depende de duas condições: subestrutura ótima e escolha ótima. A escolha ótima assegura que uma solução ótima para o problema original contém uma escolha local ótima que pode ser feita de forma independente. Demonstrar que a ordenação por razão tempo/peso satisfaz a propriedade da escolha ótima prova que, ao escolher a tarefa com menor razão em cada passo, a solução parcial pode ser estendida a uma solução global ótima. Sem essa demonstração, a estratégia pode gerar soluções subótimas, ainda que a subestrutura seja ótima.",
+          "competencia": "Aplicar conceitos de algoritmos e estruturas de dados para analisar e justificar a adequação de estratégias de solução a problemas específicos.",
+          "habilidade": "Analisar escolhas locais",
+          "objeto_conhecimento": "Algoritmos gulosos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2046,
+            "completion_tokens": 728,
+            "total_tokens": 2774
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1522,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:25:52.026484+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Avaliação eficiente de todas as sequências",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"tarefadas\" (similaridade=0.88 com \"tarefas\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 579,
+              "output_tokens": 53,
+              "total_tokens": 632
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1523,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:25:52.030295+00:00",
+        "payload": {
+          "texto": "Propriedades das funções objetivo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"tarefadas\" (similaridade=0.88 com \"tarefas\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 579,
+                "output_tokens": 53,
+                "total_tokens": 632
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1524,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:25:52.032746+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1525,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:25:52.035713+00:00",
+        "payload": {
+          "texto": "Propriedárias da distribuição uniforme",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"tarefadas\" (similaridade=0.88 com \"tarefas\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 579,
+                "output_tokens": 53,
+                "total_tokens": 632
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1526,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:25:52.038942+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1527,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:25:52.041953+00:00",
+        "payload": {
+          "texto": "Avaliação eficiente de todas as sequências",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"tarefadas\" (similaridade=0.88 com \"tarefas\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 579,
+                "output_tokens": 53,
+                "total_tokens": 632
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1528,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:25:52.044498+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Avaliação eficiente de todas as sequências",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1529,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:26:08.082841+00:00",
+        "payload": [
+          {
+            "texto": "Proposição de problemas NP-completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Teorema da dualidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Relação de equivalência",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tecnica de busca local",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "Propriedades das funções objetivo",
+              "Propriedárias da distribuição uniforme",
+              "Avaliação eficiente de todas as sequências"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 643,
+              "output_tokens": 40,
+              "total_tokens": 683
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 1530,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:26:08.086428+00:00",
+        "payload": {
+          "texto": "Proposição de problemas NP-completos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Propriedades das funções objetivo",
+                "Propriedárias da distribuição uniforme",
+                "Avaliação eficiente de todas as sequências"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 40,
+                "total_tokens": 683
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1531,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:08.088799+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Avaliação eficiente de todas as sequências",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Proposição de problemas NP-completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1532,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T14:26:08.091479+00:00",
+        "payload": {
+          "texto": "Teorema da dualidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Propriedades das funções objetivo",
+                "Propriedárias da distribuição uniforme",
+                "Avaliação eficiente de todas as sequências"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 40,
+                "total_tokens": 683
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1533,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:08.094363+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Avaliação eficiente de todas as sequências",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Proposição de problemas NP-completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Teorema da dualidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1534,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T14:26:08.097164+00:00",
+        "payload": {
+          "texto": "Relação de equivalência",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Propriedades das funções objetivo",
+                "Propriedárias da distribuição uniforme",
+                "Avaliação eficiente de todas as sequências"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 40,
+                "total_tokens": 683
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1535,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:26:08.099264+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Avaliação eficiente de todas as sequências",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Proposição de problemas NP-completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Teorema da dualidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Relação de equivalência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1536,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_UNUSED_CAPACITY",
+        "created_at": "2026-10-21T14:26:08.101327+00:00",
+        "payload": {
+          "texto": "Tecnica de busca local",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 3,
+          "reason": "candidate_bank_capacity_reached",
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1537,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:26:17.379700+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Propriedades das funções objetivo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Propriedárias da distribuição uniforme",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Avaliação eficiente de todas as sequências",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Proposição de problemas NP-completos",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 678,
+            "output_tokens": 9,
+            "total_tokens": 687
+          }
+        }
+      },
+      {
+        "id": 1538,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:26:17.384312+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Propriedades das funções objetivo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Propriedárias da distribuição uniforme",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Avaliação eficiente de todas as sequências",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Proposição de problemas NP-completos",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 678,
+            "output_tokens": 9,
+            "total_tokens": 687
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1539,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:17.387166+00:00",
+        "payload": {
+          "texto": "Propriedades das funções objetivo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 678,
+              "output_tokens": 9,
+              "total_tokens": 687
+            }
+          }
+        }
+      },
+      {
+        "id": 1540,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:17.389343+00:00",
+        "payload": {
+          "texto": "Propriedárias da distribuição uniforme",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 678,
+              "output_tokens": 9,
+              "total_tokens": 687
+            }
+          }
+        }
+      },
+      {
+        "id": 1541,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:17.391619+00:00",
+        "payload": {
+          "texto": "Avaliação eficiente de todas as sequências",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 678,
+              "output_tokens": 9,
+              "total_tokens": 687
+            }
+          }
+        }
+      },
+      {
+        "id": 1542,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:26:17.394211+00:00",
+        "payload": {
+          "texto": "Proposição de problemas NP-completos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 678,
+              "output_tokens": 9,
+              "total_tokens": 687
+            }
+          }
+        }
+      },
+      {
+        "id": 1543,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:26:17.398810+00:00",
+        "payload": [
+          {
+            "texto": "Propriedades das funções objetivo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Propriedárias da distribuição uniforme",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Avaliação eficiente de todas as sequências",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Proposição de problemas NP-completos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1544,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:26:17.410567+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: otima",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: sempre",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1545,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:26:17.415686+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: otima",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: sempre",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 204,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: otima",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:26:17.412981+00:00"
+      },
+      {
+        "id": 205,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: sempre",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:26:17.413113+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1658,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:25:31.389715+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-020",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar escolhas locais. Foco conceitual: Algoritmos gulosos.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Analisar escolhas locais",
+          "objeto_conhecimento": "Algoritmos gulosos",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1659,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:25:31.778889+00:00",
+        "evidence": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos"
+        }
+      },
+      {
+        "id": 1660,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:25:34.076272+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2046,
+            "completion_tokens": 728,
+            "total_tokens": 2774
+          }
+        }
+      },
+      {
+        "id": 1661,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:26:17.401780+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1662,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "version_id": "feebb6f1-8fef-4a9d-8223-eeab1e6fc2cf",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:26:17.407862+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1663,
+        "request_id": "3f4a11be-df28-486b-baa5-7c42f0b7172a",
+        "version_id": "feebb6f1-8fef-4a9d-8223-eeab1e6fc2cf",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:26:17.418476+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: otima",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: sempre",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: otima",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: sempre",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 46.03
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

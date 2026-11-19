@@ -1,0 +1,1385 @@
+{
+  "captured_at_utc": "2026-10-21T14:37:00.562379+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-025",
+    "execution_order": 25,
+    "corpus_id": "seed-sistemas-distribudos-replicao-e-consistncia",
+    "area": "Sistemas Distribuídos",
+    "subarea": "Replicação",
+    "habilidade": "Analisar cópias de dados",
+    "objeto_conhecimento": "Replicação e consistência",
+    "dificuldade_alvo": 2,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+    "texto_base": "Replicação aumenta disponibilidade e desempenho, mas exige definir como e quando cópias convergem. Modelos de consistência estabelecem quais valores operações concorrentes podem observar.",
+    "objetivo_pedagogico": "Analisar cópias de dados. Foco conceitual: Replicação e consistência."
+  },
+  "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+  "create_response": {
+    "id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-025",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:35:51.812055+00:00",
+    "updated_at": "2026-10-21T14:35:51.812055+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-025",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar cópias de dados. Foco conceitual: Replicação e consistência.",
+      "dificuldade": 2,
+      "competencia": null,
+      "habilidade": "Analisar cópias de dados",
+      "objeto_conhecimento": "Replicação e consistência",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+    "version": {
+      "id": "0f81fff8-56da-42da-828e-bb15b0407628",
+      "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:37:00.524441+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um serviço de armazenamento de chave‑valor é implementado em três nós. O nó A atua como primário; todas as operações de gravação são enviadas primeiro ao nó A, que as persiste e, em seguida, as propaga de forma assíncrona para os nós B e C. As leituras podem ser atendidas por qualquer um dos três nós, independentemente de estarem ou não atualizados com a última gravação. Considerando esse mecanismo de replicação, qual modelo de consistência descreve adequadamente o comportamento observado?",
+        "alternativas": [
+          "Confiabilidade",
+          "Transparência",
+          "Tolerância a falhas",
+          "Sem conflito",
+          "Consistência eventual"
+        ],
+        "correta": 4,
+        "explicacao": "Na replicação primário‑backup descrita, as escritas são confirmadas antes da propagação assíncrona, de modo que nem todos os nós refletem imediatamente a atualização. Como as leituras podem ser atendidas por réplicas desatualizadas e o sistema garante que, eventualmente, todas as cópias convergirão para o mesmo valor, o modelo que melhor caracteriza esse comportamento é a consistência eventual. Esse modelo permite divergência temporária entre réplicas, mas assegura convergência ao longo do tempo, diferentemente de consistência forte, linearizável ou sequencial.",
+        "competencia": "Analisar e projetar sistemas distribuídos",
+        "habilidade": "Analisar cópias de dados",
+        "objeto_conhecimento": "Replicação e consistência",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-distribudos-replicao-e-consistncia",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: consistencia",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: consistencia",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 68.732,
+  "history": {
+    "request": {
+      "id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-025",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:35:51.812055+00:00",
+      "updated_at": "2026-10-21T14:37:00.548481+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-025",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar cópias de dados. Foco conceitual: Replicação e consistência.",
+        "dificuldade": 2,
+        "competencia": null,
+        "habilidade": "Analisar cópias de dados",
+        "objeto_conhecimento": "Replicação e consistência",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "0f81fff8-56da-42da-828e-bb15b0407628",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:37:00.524441+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "0f81fff8-56da-42da-828e-bb15b0407628",
+      "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:37:00.524441+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um serviço de armazenamento de chave‑valor é implementado em três nós. O nó A atua como primário; todas as operações de gravação são enviadas primeiro ao nó A, que as persiste e, em seguida, as propaga de forma assíncrona para os nós B e C. As leituras podem ser atendidas por qualquer um dos três nós, independentemente de estarem ou não atualizados com a última gravação. Considerando esse mecanismo de replicação, qual modelo de consistência descreve adequadamente o comportamento observado?",
+        "alternativas": [
+          "Confiabilidade",
+          "Transparência",
+          "Tolerância a falhas",
+          "Sem conflito",
+          "Consistência eventual"
+        ],
+        "correta": 4,
+        "explicacao": "Na replicação primário‑backup descrita, as escritas são confirmadas antes da propagação assíncrona, de modo que nem todos os nós refletem imediatamente a atualização. Como as leituras podem ser atendidas por réplicas desatualizadas e o sistema garante que, eventualmente, todas as cópias convergirão para o mesmo valor, o modelo que melhor caracteriza esse comportamento é a consistência eventual. Esse modelo permite divergência temporária entre réplicas, mas assegura convergência ao longo do tempo, diferentemente de consistência forte, linearizável ou sequencial.",
+        "competencia": "Analisar e projetar sistemas distribuídos",
+        "habilidade": "Analisar cópias de dados",
+        "objeto_conhecimento": "Replicação e consistência",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-distribudos-replicao-e-consistncia",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1638,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:35:52.198742+00:00",
+        "payload": {
+          "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+          "texto": "[Fonte 1: seed-sistemas-distribudos-replicao-e-consistncia | Sistemas Distribuídos | Replicação e consistência]\nReplicação aumenta disponibilidade e desempenho, mas exige definir como e quando cópias convergem. Modelos de consistência estabelecem quais valores operações concorrentes podem observar.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Sistemas Distribuídos",
+            "subarea": "Replicação",
+            "habilidade": "Analisar cópias de dados",
+            "objeto_conhecimento": "Replicação e consistência",
+            "palavras_chave": [
+              "replicação",
+              "consistência",
+              "réplica",
+              "convergência"
+            ],
+            "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 118,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Distribuídos",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-sistemas-distribudos-replicao-e-consistncia"
+            ],
+            "fontes": [
+              {
+                "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+                "area": "Sistemas Distribuídos",
+                "subarea": "Replicação",
+                "objeto_conhecimento": "Replicação e consistência",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+                "score": 34.123183,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "consistencia",
+                  "copias",
+                  "copias__replicacao",
+                  "replicacao",
+                  "replicacao__consistencia"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 8,
+            "consulta_normalizada": [
+              "conceitual",
+              "consistencia",
+              "copias",
+              "foco",
+              "replicacao"
+            ],
+            "ranking": [
+              {
+                "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+                "score": 34.123183,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-microsservios-e-comunicao",
+                "score": 6.047639,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "rag-distribuidos-microsservicos-012",
+                "score": 5.855583,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-banco-de-dados-modelos-nosql-e-consistncia",
+                "score": 5.248934,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-propriedades-acid",
+                "score": 4.646578,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-engenharia-de-software-elicitao-e-validao-de-requisitos",
+                "score": 3.717745,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-engenharia-de-software-rastreabilidade-e-mudana",
+                "score": 3.717745,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "rag-bd-transacoes-005",
+                "score": 2.826549,
+                "area": "Banco de Dados"
+              }
+            ],
+            "query_fingerprint": "9fbc15e780f7ea4b"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1639,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:35:54.312752+00:00",
+        "payload": {
+          "enunciado": "Um serviço de armazenamento de chave‑valor é implementado em três nós. O nó A atua como primário; todas as operações de gravação são enviadas primeiro ao nó A, que as persiste e, em seguida, as propaga de forma assíncrona para os nós B e C. As leituras podem ser atendidas por qualquer um dos três nós, independentemente de estarem ou não atualizados com a última gravação. Considerando esse mecanismo de replicação, qual modelo de consistência descreve adequadamente o comportamento observado?",
+          "resposta_correta": "Consistência eventual",
+          "explicacao": "Na replicação primário‑backup descrita, as escritas são confirmadas antes da propagação assíncrona, de modo que nem todos os nós refletem imediatamente a atualização. Como as leituras podem ser atendidas por réplicas desatualizadas e o sistema garante que, eventualmente, todas as cópias convergirão para o mesmo valor, o modelo que melhor caracteriza esse comportamento é a consistência eventual. Esse modelo permite divergência temporária entre réplicas, mas assegura convergência ao longo do tempo, diferentemente de consistência forte, linearizável ou sequencial.",
+          "competencia": "Analisar e projetar sistemas distribuídos",
+          "habilidade": "Analisar cópias de dados",
+          "objeto_conhecimento": "Replicação e consistência",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1916,
+            "completion_tokens": 634,
+            "total_tokens": 2550
+          }
+        }
+      },
+      {
+        "id": 1640,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:35:54.326358+00:00",
+        "payload": {
+          "enunciado": "Um serviço de armazenamento de chave‑valor é implementado em três nós. O nó A atua como primário; todas as operações de gravação são enviadas primeiro ao nó A, que as persiste e, em seguida, as propaga de forma assíncrona para os nós B e C. As leituras podem ser atendidas por qualquer um dos três nós, independentemente de estarem ou não atualizados com a última gravação. Considerando esse mecanismo de replicação, qual modelo de consistência descreve adequadamente o comportamento observado?",
+          "resposta_correta": "Consistência eventual",
+          "explicacao": "Na replicação primário‑backup descrita, as escritas são confirmadas antes da propagação assíncrona, de modo que nem todos os nós refletem imediatamente a atualização. Como as leituras podem ser atendidas por réplicas desatualizadas e o sistema garante que, eventualmente, todas as cópias convergirão para o mesmo valor, o modelo que melhor caracteriza esse comportamento é a consistência eventual. Esse modelo permite divergência temporária entre réplicas, mas assegura convergência ao longo do tempo, diferentemente de consistência forte, linearizável ou sequencial.",
+          "competencia": "Analisar e projetar sistemas distribuídos",
+          "habilidade": "Analisar cópias de dados",
+          "objeto_conhecimento": "Replicação e consistência",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1916,
+            "completion_tokens": 634,
+            "total_tokens": 2550
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1641,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:36:07.868335+00:00",
+        "payload": [
+          {
+            "texto": "Transparência",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Confiabilidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistêcia\" (similaridade=0.96 com \"consistencia\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistênica\" (similaridade=0.92 com \"consistencia\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 621,
+              "output_tokens": 32,
+              "total_tokens": 653
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1642,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:36:07.874958+00:00",
+        "payload": {
+          "texto": "Transparência",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistêcia\" (similaridade=0.96 com \"consistencia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistênica\" (similaridade=0.92 com \"consistencia\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 621,
+                "output_tokens": 32,
+                "total_tokens": 653
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1643,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:36:07.877597+00:00",
+        "payload": [
+          {
+            "texto": "Transparência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1644,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:36:07.882417+00:00",
+        "payload": {
+          "texto": "Confiabilidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistêcia\" (similaridade=0.96 com \"consistencia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistênica\" (similaridade=0.92 com \"consistencia\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 621,
+                "output_tokens": 32,
+                "total_tokens": 653
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1645,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:36:07.887800+00:00",
+        "payload": [
+          {
+            "texto": "Transparência",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Confiabilidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1646,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:36:23.297576+00:00",
+        "payload": [
+          {
+            "texto": "Tolerância a falhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Sem conflito",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistêcia\" (similaridade=0.96 com \"consistencia\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistênica\" (similaridade=0.92 com \"consistencia\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "Transparência",
+              "Confiabilidade"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 663,
+              "output_tokens": 34,
+              "total_tokens": 697
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 1647,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:36:23.306143+00:00",
+        "payload": {
+          "texto": "Tolerância a falhas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistêcia\" (similaridade=0.96 com \"consistencia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistênica\" (similaridade=0.92 com \"consistencia\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Transparência",
+                "Confiabilidade"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 663,
+                "output_tokens": 34,
+                "total_tokens": 697
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1648,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:36:23.314931+00:00",
+        "payload": [
+          {
+            "texto": "Transparência",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Confiabilidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tolerância a falhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1649,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:36:23.321632+00:00",
+        "payload": {
+          "texto": "Sem conflito",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistêcia\" (similaridade=0.96 com \"consistencia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Consistênica\" (similaridade=0.92 com \"consistencia\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Transparência",
+                "Confiabilidade"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 663,
+                "output_tokens": 34,
+                "total_tokens": 697
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1650,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:36:23.325425+00:00",
+        "payload": [
+          {
+            "texto": "Transparência",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Confiabilidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tolerância a falhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Sem conflito",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1651,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:37:00.489668+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Transparência",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Confiabilidade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Tolerância a falhas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Sem conflito",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 689,
+            "output_tokens": 128,
+            "total_tokens": 817
+          }
+        }
+      },
+      {
+        "id": 1652,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:37:00.494124+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Transparência",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Confiabilidade",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Tolerância a falhas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Sem conflito",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 689,
+            "output_tokens": 128,
+            "total_tokens": 817
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1653,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:37:00.499160+00:00",
+        "payload": {
+          "texto": "Transparência",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 128,
+              "total_tokens": 817
+            }
+          }
+        }
+      },
+      {
+        "id": 1654,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:37:00.502279+00:00",
+        "payload": {
+          "texto": "Confiabilidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 128,
+              "total_tokens": 817
+            }
+          }
+        }
+      },
+      {
+        "id": 1655,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:37:00.506745+00:00",
+        "payload": {
+          "texto": "Tolerância a falhas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 128,
+              "total_tokens": 817
+            }
+          }
+        }
+      },
+      {
+        "id": 1656,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:37:00.510734+00:00",
+        "payload": {
+          "texto": "Sem conflito",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 128,
+              "total_tokens": 817
+            }
+          }
+        }
+      },
+      {
+        "id": 1657,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:37:00.517052+00:00",
+        "payload": [
+          {
+            "texto": "Transparência",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Confiabilidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Tolerância a falhas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Sem conflito",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1658,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:37:00.536027+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: consistencia",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1659,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:37:00.543229+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: consistencia",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 213,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: consistencia",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:37:00.540428+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1688,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:35:51.812946+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-025",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar cópias de dados. Foco conceitual: Replicação e consistência.",
+          "dificuldade": 2,
+          "competencia": null,
+          "habilidade": "Analisar cópias de dados",
+          "objeto_conhecimento": "Replicação e consistência",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1689,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:35:52.204415+00:00",
+        "evidence": {
+          "id": "seed-sistemas-distribudos-replicao-e-consistncia"
+        }
+      },
+      {
+        "id": 1690,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:35:54.319829+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1916,
+            "completion_tokens": 634,
+            "total_tokens": 2550
+          }
+        }
+      },
+      {
+        "id": 1691,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:37:00.520817+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1692,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "version_id": "0f81fff8-56da-42da-828e-bb15b0407628",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:37:00.531339+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1693,
+        "request_id": "2433b23c-d6ac-4a29-888d-bf73a1991b70",
+        "version_id": "0f81fff8-56da-42da-828e-bb15b0407628",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:37:00.548659+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: consistencia",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: consistencia",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 68.74
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

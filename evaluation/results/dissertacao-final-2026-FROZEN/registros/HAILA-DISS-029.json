@@ -1,0 +1,1443 @@
+{
+  "captured_at_utc": "2026-10-21T14:42:04.575951+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-029",
+    "execution_order": 29,
+    "corpus_id": "rag-seguranca-008",
+    "area": "Segurança da Informação",
+    "subarea": null,
+    "habilidade": "Analisar controles de segurança",
+    "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": true,
+    "componente_inferido": true,
+    "corpus_ano": 2024,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": null,
+    "origem": null,
+    "referencia": "STALLINGS, W.; BROWN, L. Segurança de Computadores.",
+    "texto_base": "A segurança da informação procura preservar confidencialidade, integridade e disponibilidade. Autenticação confirma identidades, autorização limita operações e auditoria registra eventos relevantes. Controles preventivos, detectivos e corretivos devem ser combinados de acordo com riscos, ameaças e vulnerabilidades.",
+    "objetivo_pedagogico": "Analisar controles de segurança. Foco conceitual: Confidencialidade, integridade e disponibilidade."
+  },
+  "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+  "create_response": {
+    "id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-029",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:40:49.233194+00:00",
+    "updated_at": "2026-10-21T14:40:49.233194+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-029",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar controles de segurança. Foco conceitual: Confidencialidade, integridade e disponibilidade.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Analisar controles de segurança",
+      "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+    "version": {
+      "id": "a371c963-13ba-469e-bed0-9f6165ee2ed5",
+      "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:42:04.525996+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma organização adotou três medidas de segurança para proteger seus ativos de informação:\nI. Todos os arquivos armazenados em seus servidores são protegidos por um algoritmo de cifra simétrica, sendo a chave de descriptografia mantida em um módulo de hardware separado.\nII. Antes de cada processamento crítico, o sistema calcula e compara um código de verificação (hash) dos arquivos com o valor armazenado previamente, rejeitando o processamento caso haja divergência.\nIII. Os serviços críticos são executados em dois servidores idênticos em data centers diferentes; se um falhar, o outro assume automaticamente a carga de trabalho.\nConsiderando os princípios da segurança da informação (confidencialidade, integridade e disponibilidade), qual dessas medidas contribui principalmente para a garantia da confidencialidade dos dados?",
+        "alternativas": [
+          "Verificação de hash antes de execução de processo",
+          "Execução de serviço em dois computadores",
+          "Proteção dos arquivos por cifra simétrica",
+          "Disparo automático de backup",
+          "Cálculo de hashes nos sistemas"
+        ],
+        "correta": 2,
+        "explicacao": "A confidencialidade visa impedir o acesso não autorizado à informação. A medida I utiliza criptografia (cifra simétrica) para tornar os dados ilegíveis a quem não possui a chave, atendendo diretamente ao princípio de confidencialidade. O hash da medida II tem como objetivo detectar alterações, caracterizando integridade. A redundância da medida III visa manter o serviço operacional, correspondendo à disponibilidade.",
+        "competencia": "Analisar e avaliar controles de segurança da informação em relação aos princípios da confidencialidade, integridade e disponibilidade",
+        "habilidade": "Analisar controles de segurança",
+        "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-seguranca-008",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: todos",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: todos",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 75.319,
+  "history": {
+    "request": {
+      "id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-029",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:40:49.233194+00:00",
+      "updated_at": "2026-10-21T14:42:04.553955+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-029",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar controles de segurança. Foco conceitual: Confidencialidade, integridade e disponibilidade.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Analisar controles de segurança",
+        "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "a371c963-13ba-469e-bed0-9f6165ee2ed5",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:42:04.525996+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "a371c963-13ba-469e-bed0-9f6165ee2ed5",
+      "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:42:04.525996+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma organização adotou três medidas de segurança para proteger seus ativos de informação:\nI. Todos os arquivos armazenados em seus servidores são protegidos por um algoritmo de cifra simétrica, sendo a chave de descriptografia mantida em um módulo de hardware separado.\nII. Antes de cada processamento crítico, o sistema calcula e compara um código de verificação (hash) dos arquivos com o valor armazenado previamente, rejeitando o processamento caso haja divergência.\nIII. Os serviços críticos são executados em dois servidores idênticos em data centers diferentes; se um falhar, o outro assume automaticamente a carga de trabalho.\nConsiderando os princípios da segurança da informação (confidencialidade, integridade e disponibilidade), qual dessas medidas contribui principalmente para a garantia da confidencialidade dos dados?",
+        "alternativas": [
+          "Verificação de hash antes de execução de processo",
+          "Execução de serviço em dois computadores",
+          "Proteção dos arquivos por cifra simétrica",
+          "Disparo automático de backup",
+          "Cálculo de hashes nos sistemas"
+        ],
+        "correta": 2,
+        "explicacao": "A confidencialidade visa impedir o acesso não autorizado à informação. A medida I utiliza criptografia (cifra simétrica) para tornar os dados ilegíveis a quem não possui a chave, atendendo diretamente ao princípio de confidencialidade. O hash da medida II tem como objetivo detectar alterações, caracterizando integridade. A redundância da medida III visa manter o serviço operacional, correspondendo à disponibilidade.",
+        "competencia": "Analisar e avaliar controles de segurança da informação em relação aos princípios da confidencialidade, integridade e disponibilidade",
+        "habilidade": "Analisar controles de segurança",
+        "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-seguranca-008",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1728,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:40:49.640463+00:00",
+        "payload": {
+          "id": "rag-seguranca-008",
+          "texto": "[Fonte 1: rag-seguranca-008 | Segurança da Informação | Confidencialidade, integridade e disponibilidade]\nA segurança da informação procura preservar confidencialidade, integridade e disponibilidade. Autenticação confirma identidades, autorização limita operações e auditoria registra eventos relevantes. Controles preventivos, detectivos e corretivos devem ser combinados de acordo com riscos, ameaças e vulnerabilidades.\n\n[Fonte 2: seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade | Segurança da Informação | Confidencialidade, integridade e disponibilidade]\nConfidencialidade limita acesso indevido à informação; integridade protege contra alteração não autorizada; disponibilidade busca manter serviços e dados acessíveis quando necessários.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Segurança da Informação",
+            "subarea": null,
+            "habilidade": "Analisar controles de segurança",
+            "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+            "palavras_chave": [],
+            "referencia": "STALLINGS, W.; BROWN, L. Segurança de Computadores.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 8,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-seguranca-008",
+              "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade"
+            ],
+            "fontes": [
+              {
+                "id": "rag-seguranca-008",
+                "area": "Segurança da Informação",
+                "subarea": null,
+                "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+                "referencia": "STALLINGS, W.; BROWN, L. Segurança de Computadores.",
+                "score": 43.541309,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "confidencialidade",
+                  "confidencialidade__integridade",
+                  "controles",
+                  "controles__seguranca",
+                  "disponibilidade",
+                  "integridade",
+                  "integridade__disponibilidade",
+                  "seguranca",
+                  "seguranca__confidencialidade"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade",
+                "area": "Segurança da Informação",
+                "subarea": "Fundamentos",
+                "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 36.064606,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "confidencialidade",
+                  "confidencialidade__integridade",
+                  "disponibilidade",
+                  "integridade",
+                  "integridade__disponibilidade",
+                  "seguranca",
+                  "seguranca__confidencialidade"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 9,
+            "consulta_normalizada": [
+              "conceitual",
+              "confidencialidade",
+              "controles",
+              "disponibilidade",
+              "foco",
+              "integridade",
+              "seguranca"
+            ],
+            "ranking": [
+              {
+                "id": "rag-seguranca-008",
+                "score": 43.541309,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade",
+                "score": 36.064606,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "score": 7.068436,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais",
+                "score": 6.697607,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-redes-de-computadores-tls-e-proteo-do-transporte",
+                "score": 4.364071,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+                "score": 4.315177,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-operacionais-regio-crtica-mutex-e-semforo",
+                "score": 4.08704,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-bd-modelagem-006",
+                "score": 4.003867,
+                "area": "Banco de Dados"
+              }
+            ],
+            "query_fingerprint": "d8e74d330f4796f4"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1729,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:40:53.119983+00:00",
+        "payload": {
+          "enunciado": "Uma organização adotou três medidas de segurança para proteger seus ativos de informação:\nI. Todos os arquivos armazenados em seus servidores são protegidos por um algoritmo de cifra simétrica, sendo a chave de descriptografia mantida em um módulo de hardware separado.\nII. Antes de cada processamento crítico, o sistema calcula e compara um código de verificação (hash) dos arquivos com o valor armazenado previamente, rejeitando o processamento caso haja divergência.\nIII. Os serviços críticos são executados em dois servidores idênticos em data centers diferentes; se um falhar, o outro assume automaticamente a carga de trabalho.\nConsiderando os princípios da segurança da informação (confidencialidade, integridade e disponibilidade), qual dessas medidas contribui principalmente para a garantia da confidencialidade dos dados?",
+          "resposta_correta": "Proteção dos arquivos por cifra simétrica",
+          "explicacao": "A confidencialidade visa impedir o acesso não autorizado à informação. A medida I utiliza criptografia (cifra simétrica) para tornar os dados ilegíveis a quem não possui a chave, atendendo diretamente ao princípio de confidencialidade. O hash da medida II tem como objetivo detectar alterações, caracterizando integridade. A redundância da medida III visa manter o serviço operacional, correspondendo à disponibilidade.",
+          "competencia": "Analisar e avaliar controles de segurança da informação em relação aos princípios da confidencialidade, integridade e disponibilidade",
+          "habilidade": "Analisar controles de segurança",
+          "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2154,
+            "completion_tokens": 1090,
+            "total_tokens": 3244
+          }
+        }
+      },
+      {
+        "id": 1730,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:40:53.133091+00:00",
+        "payload": {
+          "enunciado": "Uma organização adotou três medidas de segurança para proteger seus ativos de informação:\nI. Todos os arquivos armazenados em seus servidores são protegidos por um algoritmo de cifra simétrica, sendo a chave de descriptografia mantida em um módulo de hardware separado.\nII. Antes de cada processamento crítico, o sistema calcula e compara um código de verificação (hash) dos arquivos com o valor armazenado previamente, rejeitando o processamento caso haja divergência.\nIII. Os serviços críticos são executados em dois servidores idênticos em data centers diferentes; se um falhar, o outro assume automaticamente a carga de trabalho.\nConsiderando os princípios da segurança da informação (confidencialidade, integridade e disponibilidade), qual dessas medidas contribui principalmente para a garantia da confidencialidade dos dados?",
+          "resposta_correta": "Proteção dos arquivos por cifra simétrica",
+          "explicacao": "A confidencialidade visa impedir o acesso não autorizado à informação. A medida I utiliza criptografia (cifra simétrica) para tornar os dados ilegíveis a quem não possui a chave, atendendo diretamente ao princípio de confidencialidade. O hash da medida II tem como objetivo detectar alterações, caracterizando integridade. A redundância da medida III visa manter o serviço operacional, correspondendo à disponibilidade.",
+          "competencia": "Analisar e avaliar controles de segurança da informação em relação aos princípios da confidencialidade, integridade e disponibilidade",
+          "habilidade": "Analisar controles de segurança",
+          "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2154,
+            "completion_tokens": 1090,
+            "total_tokens": 3244
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1731,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:41:10.304042+00:00",
+        "payload": [
+          {
+            "texto": "Verificação de hash antes de execução de processo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"servidor\" (similaridade=0.89 com \"servidores\")",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"simetrica\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 1,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 702,
+              "output_tokens": 44,
+              "total_tokens": 746
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1732,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:41:10.311527+00:00",
+        "payload": {
+          "texto": "Verificação de hash antes de execução de processo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"servidor\" (similaridade=0.89 com \"servidores\")",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"simetrica\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 1,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 702,
+                "output_tokens": 44,
+                "total_tokens": 746
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 1733,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:41:10.314142+00:00",
+        "payload": [
+          {
+            "texto": "Verificação de hash antes de execução de processo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1734,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:41:26.702735+00:00",
+        "payload": [
+          {
+            "texto": "Cálculo de hashes nos sistemas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Execução de serviço em dois computadores",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Disparo automático de backup",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 3,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 3,
+            "candidatos_gerados": 3,
+            "evitados": [
+              "Verificação de hash antes de execução de processo"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 746,
+              "output_tokens": 34,
+              "total_tokens": 780
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 3
+        }
+      },
+      {
+        "id": 1735,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:41:26.708814+00:00",
+        "payload": {
+          "texto": "Cálculo de hashes nos sistemas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Verificação de hash antes de execução de processo"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 746,
+                "output_tokens": 34,
+                "total_tokens": 780
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1736,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:41:26.711323+00:00",
+        "payload": [
+          {
+            "texto": "Verificação de hash antes de execução de processo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cálculo de hashes nos sistemas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1737,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:41:26.718498+00:00",
+        "payload": {
+          "texto": "Execução de serviço em dois computadores",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Verificação de hash antes de execução de processo"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 746,
+                "output_tokens": 34,
+                "total_tokens": 780
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1738,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:41:26.722275+00:00",
+        "payload": [
+          {
+            "texto": "Verificação de hash antes de execução de processo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cálculo de hashes nos sistemas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Execução de serviço em dois computadores",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1739,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:41:26.730896+00:00",
+        "payload": {
+          "texto": "Disparo automático de backup",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Verificação de hash antes de execução de processo"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 746,
+                "output_tokens": 34,
+                "total_tokens": 780
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1740,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:41:26.733896+00:00",
+        "payload": [
+          {
+            "texto": "Verificação de hash antes de execução de processo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cálculo de hashes nos sistemas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Execução de serviço em dois computadores",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Disparo automático de backup",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1741,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:42:04.492887+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Verificação de hash antes de execução de processo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cálculo de hashes nos sistemas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Execução de serviço em dois computadores",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Disparo automático de backup",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 746,
+            "output_tokens": 128,
+            "total_tokens": 874
+          }
+        }
+      },
+      {
+        "id": 1742,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:42:04.497256+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Verificação de hash antes de execução de processo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cálculo de hashes nos sistemas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Execução de serviço em dois computadores",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Disparo automático de backup",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 746,
+            "output_tokens": 128,
+            "total_tokens": 874
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1743,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:42:04.501408+00:00",
+        "payload": {
+          "texto": "Verificação de hash antes de execução de processo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 746,
+              "output_tokens": 128,
+              "total_tokens": 874
+            }
+          }
+        }
+      },
+      {
+        "id": 1744,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:42:04.504093+00:00",
+        "payload": {
+          "texto": "Cálculo de hashes nos sistemas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 746,
+              "output_tokens": 128,
+              "total_tokens": 874
+            }
+          }
+        }
+      },
+      {
+        "id": 1745,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:42:04.506592+00:00",
+        "payload": {
+          "texto": "Execução de serviço em dois computadores",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 746,
+              "output_tokens": 128,
+              "total_tokens": 874
+            }
+          }
+        }
+      },
+      {
+        "id": 1746,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:42:04.511290+00:00",
+        "payload": {
+          "texto": "Disparo automático de backup",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 746,
+              "output_tokens": 128,
+              "total_tokens": 874
+            }
+          }
+        }
+      },
+      {
+        "id": 1747,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:42:04.517962+00:00",
+        "payload": [
+          {
+            "texto": "Verificação de hash antes de execução de processo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cálculo de hashes nos sistemas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Execução de serviço em dois computadores",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Disparo automático de backup",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1748,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:42:04.537192+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: todos",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1749,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:42:04.545953+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: todos",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 218,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:42:04.540714+00:00"
+      },
+      {
+        "id": 219,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: todos",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:42:04.541059+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1712,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:40:49.234005+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-029",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar controles de segurança. Foco conceitual: Confidencialidade, integridade e disponibilidade.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Analisar controles de segurança",
+          "objeto_conhecimento": "Confidencialidade, integridade e disponibilidade",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1713,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:40:49.646748+00:00",
+        "evidence": {
+          "id": "rag-seguranca-008"
+        }
+      },
+      {
+        "id": 1714,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:40:53.126520+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2154,
+            "completion_tokens": 1090,
+            "total_tokens": 3244
+          }
+        }
+      },
+      {
+        "id": 1715,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:42:04.522870+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1716,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "version_id": "a371c963-13ba-469e-bed0-9f6165ee2ed5",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:42:04.532759+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1717,
+        "request_id": "0e96d72c-9dc1-4781-b570-53c4c7abf7a6",
+        "version_id": "a371c963-13ba-469e-bed0-9f6165ee2ed5",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:42:04.554515+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: todos",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: arquivos, cifra, simetrica",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: todos",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 75.32
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

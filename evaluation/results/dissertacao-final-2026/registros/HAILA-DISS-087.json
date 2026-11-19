@@ -1,0 +1,1286 @@
+{
+  "captured_at_utc": "2026-10-21T23:04:22.219089+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-087",
+    "execution_order": 87,
+    "corpus_id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+    "area": "Arquitetura e Organização de Computadores",
+    "subarea": "Paralelismo",
+    "habilidade": "Relacionar hardware paralelo e software",
+    "objeto_conhecimento": "Multicore e paralelismo",
+    "dificuldade_alvo": 1,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+    "texto_base": "Processadores multicore executam fluxos simultaneamente, mas ganho depende da fração paralelizável, comunicação e sincronização. Paralelismo não elimina gargalos sequenciais ou contenção por recursos compartilhados.",
+    "objetivo_pedagogico": "Relacionar hardware paralelo e software. Foco conceitual: Multicore e paralelismo."
+  },
+  "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+  "create_response": {
+    "id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-087",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:07:02.867872+00:00",
+    "updated_at": "2026-10-21T22:07:02.867872+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-087",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Relacionar hardware paralelo e software. Foco conceitual: Multicore e paralelismo.",
+      "dificuldade": 1,
+      "competencia": null,
+      "habilidade": "Relacionar hardware paralelo e software",
+      "objeto_conhecimento": "Multicore e paralelismo",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+    "version": {
+      "id": "ada060b2-68f6-4852-a935-877e190539aa",
+      "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:04:22.179278+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um programa executa 70% de seu tempo de processamento em trechos que podem ser paralelizados e 30% permanece sequencial. Ele será executado em um processador de 8 núcleos idênticos, sem sobrecarga de comunicação ou sincronização. Qual é o ganho máximo de desempenho (speedup) previsto pela Lei de Amdahl para esse cenário?",
+        "alternativas": [
+          "1,50",
+          "~ ~ 1",
+          "≈ 4,00",
+          "≈ 2,58",
+          "~ 2"
+        ],
+        "correta": 3,
+        "explicacao": "A Lei de Amdahl define speedup = 1 / ((1‑p) + p/N), onde p é a fração paralelizável (0,70) e N o número de núcleos (8). Substituindo: speedup = 1 / (0,30 + 0,70/8) = 1 / (0,30 + 0,0875) = 1 / 0,3875 ≈ 2,58. Assim, mesmo com 8 núcleos, o ganho máximo é de aproximadamente 2,58 vezes, limitando‑se pelo componente sequencial.",
+        "competencia": "Analisar arquiteturas de processadores e suas implicações no desempenho de software paralelo",
+        "habilidade": "Relacionar hardware paralelo e software",
+        "objeto_conhecimento": "Multicore e paralelismo",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 41.482,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-087",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:07:02.867872+00:00",
+      "updated_at": "2026-10-21T23:04:22.196574+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-087",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Relacionar hardware paralelo e software. Foco conceitual: Multicore e paralelismo.",
+        "dificuldade": 1,
+        "competencia": null,
+        "habilidade": "Relacionar hardware paralelo e software",
+        "objeto_conhecimento": "Multicore e paralelismo",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "ada060b2-68f6-4852-a935-877e190539aa",
+        "version_number": 1,
+        "created_at": "2026-10-21T23:04:22.179278+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "ada060b2-68f6-4852-a935-877e190539aa",
+      "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:04:22.179278+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um programa executa 70% de seu tempo de processamento em trechos que podem ser paralelizados e 30% permanece sequencial. Ele será executado em um processador de 8 núcleos idênticos, sem sobrecarga de comunicação ou sincronização. Qual é o ganho máximo de desempenho (speedup) previsto pela Lei de Amdahl para esse cenário?",
+        "alternativas": [
+          "1,50",
+          "~ ~ 1",
+          "≈ 4,00",
+          "≈ 2,58",
+          "~ 2"
+        ],
+        "correta": 3,
+        "explicacao": "A Lei de Amdahl define speedup = 1 / ((1‑p) + p/N), onde p é a fração paralelizável (0,70) e N o número de núcleos (8). Substituindo: speedup = 1 / (0,30 + 0,70/8) = 1 / (0,30 + 0,0875) = 1 / 0,3875 ≈ 2,58. Assim, mesmo com 8 núcleos, o ganho máximo é de aproximadamente 2,58 vezes, limitando‑se pelo componente sequencial.",
+        "competencia": "Analisar arquiteturas de processadores e suas implicações no desempenho de software paralelo",
+        "habilidade": "Relacionar hardware paralelo e software",
+        "objeto_conhecimento": "Multicore e paralelismo",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 3056,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T23:03:41.129177+00:00",
+        "payload": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+          "texto": "[Fonte 1: seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo | Arquitetura e Organização de Computadores | Multicore e paralelismo]\nProcessadores multicore executam fluxos simultaneamente, mas ganho depende da fração paralelizável, comunicação e sincronização. Paralelismo não elimina gargalos sequenciais ou contenção por recursos compartilhados.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Arquitetura e Organização de Computadores",
+            "subarea": "Paralelismo",
+            "habilidade": "Relacionar hardware paralelo e software",
+            "objeto_conhecimento": "Multicore e paralelismo",
+            "palavras_chave": [
+              "multicore",
+              "paralelismo",
+              "Amdahl",
+              "sincronização"
+            ],
+            "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 88,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Arquitetura e Organização de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo"
+            ],
+            "fontes": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+                "area": "Arquitetura e Organização de Computadores",
+                "subarea": "Paralelismo",
+                "objeto_conhecimento": "Multicore e paralelismo",
+                "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+                "score": 51.424691,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "hardware",
+                  "hardware__paralelo",
+                  "multicore",
+                  "multicore__paralelismo",
+                  "paralelismo",
+                  "paralelismo__relacionar",
+                  "paralelo",
+                  "paralelo__multicore",
+                  "relacionar",
+                  "relacionar__hardware"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 4,
+            "consulta_normalizada": [
+              "conceitual",
+              "foco",
+              "hardware",
+              "multicore",
+              "paralelismo",
+              "paralelo",
+              "relacionar"
+            ],
+            "ranking": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+                "score": 51.424691,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-pipeline-e-hazards",
+                "score": 6.68369,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-programao-concorrncia-e-paralelismo",
+                "score": 6.341832,
+                "area": "Programação"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 5.61112,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "b53550d8eb72f8c3"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 3057,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "STEM",
+        "created_at": "2026-10-21T23:03:43.747292+00:00",
+        "payload": {
+          "enunciado": "Um programa executa 70% de seu tempo de processamento em trechos que podem ser paralelizados e 30% permanece sequencial. Ele será executado em um processador de 8 núcleos idênticos, sem sobrecarga de comunicação ou sincronização. Qual é o ganho máximo de desempenho (speedup) previsto pela Lei de Amdahl para esse cenário?",
+          "resposta_correta": "≈ 2,58",
+          "explicacao": "A Lei de Amdahl define speedup = 1 / ((1‑p) + p/N), onde p é a fração paralelizável (0,70) e N o número de núcleos (8). Substituindo: speedup = 1 / (0,30 + 0,70/8) = 1 / (0,30 + 0,0875) = 1 / 0,3875 ≈ 2,58. Assim, mesmo com 8 núcleos, o ganho máximo é de aproximadamente 2,58 vezes, limitando‑se pelo componente sequencial.",
+          "competencia": "Analisar arquiteturas de processadores e suas implicações no desempenho de software paralelo",
+          "habilidade": "Relacionar hardware paralelo e software",
+          "objeto_conhecimento": "Multicore e paralelismo",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1893,
+            "completion_tokens": 765,
+            "total_tokens": 2658
+          }
+        }
+      },
+      {
+        "id": 3058,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T23:03:43.755897+00:00",
+        "payload": {
+          "enunciado": "Um programa executa 70% de seu tempo de processamento em trechos que podem ser paralelizados e 30% permanece sequencial. Ele será executado em um processador de 8 núcleos idênticos, sem sobrecarga de comunicação ou sincronização. Qual é o ganho máximo de desempenho (speedup) previsto pela Lei de Amdahl para esse cenário?",
+          "resposta_correta": "≈ 2,58",
+          "explicacao": "A Lei de Amdahl define speedup = 1 / ((1‑p) + p/N), onde p é a fração paralelizável (0,70) e N o número de núcleos (8). Substituindo: speedup = 1 / (0,30 + 0,70/8) = 1 / (0,30 + 0,0875) = 1 / 0,3875 ≈ 2,58. Assim, mesmo com 8 núcleos, o ganho máximo é de aproximadamente 2,58 vezes, limitando‑se pelo componente sequencial.",
+          "competencia": "Analisar arquiteturas de processadores e suas implicações no desempenho de software paralelo",
+          "habilidade": "Relacionar hardware paralelo e software",
+          "objeto_conhecimento": "Multicore e paralelismo",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1893,
+            "completion_tokens": 765,
+            "total_tokens": 2658
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 3059,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-10-21T23:03:56.805388+00:00",
+        "payload": {
+          "message": "Qwen não produziu candidato novo utilizável nesta rodada; amostras=1; inicios=['{\"distratos\": [\"≈ 1,69\", \"≈ 3,33\", \"∞\", \"Não existe\"}']",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 1,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 3060,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T23:04:11.907684+00:00",
+        "payload": [
+          {
+            "texto": "≈ 4,00",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1,50",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ 2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ ~ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distrATOrios->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "distratos",
+              "≈ 1,69",
+              "≈ 3,33",
+              ","
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 643,
+              "output_tokens": 30,
+              "total_tokens": 673
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 2,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3061,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:04:11.910914+00:00",
+        "payload": {
+          "texto": "≈ 4,00",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "≈ 1,69",
+                "≈ 3,33",
+                ","
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 30,
+                "total_tokens": 673
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3062,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:04:11.915944+00:00",
+        "payload": [
+          {
+            "texto": "≈ 4,00",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3063,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:04:11.919195+00:00",
+        "payload": {
+          "texto": "1,50",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "≈ 1,69",
+                "≈ 3,33",
+                ","
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 30,
+                "total_tokens": 673
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3064,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:04:11.923934+00:00",
+        "payload": [
+          {
+            "texto": "≈ 4,00",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1,50",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3065,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:04:11.927436+00:00",
+        "payload": {
+          "texto": "~ 2",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "≈ 1,69",
+                "≈ 3,33",
+                ","
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 30,
+                "total_tokens": 673
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3066,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:04:11.934417+00:00",
+        "payload": [
+          {
+            "texto": "≈ 4,00",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1,50",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ 2",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3067,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:04:11.938328+00:00",
+        "payload": {
+          "texto": "~ ~ 1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "distratos",
+                "≈ 1,69",
+                "≈ 3,33",
+                ","
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 30,
+                "total_tokens": 673
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3068,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:04:11.942184+00:00",
+        "payload": [
+          {
+            "texto": "≈ 4,00",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1,50",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ 2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ ~ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3069,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T23:04:22.150047+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "≈ 4,00",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "1,50",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "~ 2",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "~ ~ 1",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 667,
+            "output_tokens": 9,
+            "total_tokens": 676
+          }
+        }
+      },
+      {
+        "id": 3070,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T23:04:22.155063+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "≈ 4,00",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "1,50",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "~ 2",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "~ ~ 1",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 667,
+            "output_tokens": 9,
+            "total_tokens": 676
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 3071,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:04:22.157897+00:00",
+        "payload": {
+          "texto": "≈ 4,00",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 667,
+              "output_tokens": 9,
+              "total_tokens": 676
+            }
+          }
+        }
+      },
+      {
+        "id": 3072,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:04:22.161749+00:00",
+        "payload": {
+          "texto": "1,50",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 667,
+              "output_tokens": 9,
+              "total_tokens": 676
+            }
+          }
+        }
+      },
+      {
+        "id": 3073,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:04:22.164031+00:00",
+        "payload": {
+          "texto": "~ 2",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 667,
+              "output_tokens": 9,
+              "total_tokens": 676
+            }
+          }
+        }
+      },
+      {
+        "id": 3074,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:04:22.168283+00:00",
+        "payload": {
+          "texto": "~ ~ 1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 667,
+              "output_tokens": 9,
+              "total_tokens": 676
+            }
+          }
+        }
+      },
+      {
+        "id": 3075,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T23:04:22.172058+00:00",
+        "payload": [
+          {
+            "texto": "≈ 4,00",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1,50",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ 2",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "~ ~ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 3076,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T23:04:22.187937+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 3077,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T23:04:22.191007+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1867,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:07:02.868636+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-087",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Relacionar hardware paralelo e software. Foco conceitual: Multicore e paralelismo.",
+          "dificuldade": 1,
+          "competencia": null,
+          "habilidade": "Relacionar hardware paralelo e software",
+          "objeto_conhecimento": "Multicore e paralelismo",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2074,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T23:03:41.140528+00:00",
+        "evidence": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo"
+        }
+      },
+      {
+        "id": 2075,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T23:03:43.752462+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1893,
+            "completion_tokens": 765,
+            "total_tokens": 2658
+          }
+        }
+      },
+      {
+        "id": 2076,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T23:04:22.176495+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2077,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "version_id": "ada060b2-68f6-4852-a935-877e190539aa",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T23:04:22.184679+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2078,
+        "request_id": "6d7c26dd-ed53-4d15-b4f7-12a9315e0213",
+        "version_id": "ada060b2-68f6-4852-a935-877e190539aa",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T23:04:22.196759+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 3439.33
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

@@ -1,0 +1,1494 @@
+{
+  "captured_at_utc": "2026-10-21T22:56:58.995963+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-081",
+    "execution_order": 81,
+    "corpus_id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+    "area": "Redes de Computadores",
+    "subarea": "Aplicação",
+    "habilidade": "Analisar comunicação Web",
+    "objeto_conhecimento": "HTTP e modelo requisição-resposta",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "HTTP organiza a comunicação Web em requisições e respostas. Métodos como GET e POST expressam operações, códigos de status indicam resultados e versões modernas podem reutilizar ou multiplexar conexões.",
+    "objetivo_pedagogico": "Analisar comunicação Web. Foco conceitual: HTTP e modelo requisição-resposta."
+  },
+  "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+  "create_response": {
+    "id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-081",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:48.236523+00:00",
+    "updated_at": "2026-10-21T22:06:48.236523+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-081",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar comunicação Web. Foco conceitual: HTTP e modelo requisição-resposta.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Analisar comunicação Web",
+      "objeto_conhecimento": "HTTP e modelo requisição-resposta",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+    "version": {
+      "id": "79bf9db8-2336-4b62-9aaa-f879687ce57f",
+      "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:56:58.947261+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente web envia uma requisição HTTP POST ao recurso \"/api/pedidos\" contendo os dados de um novo pedido. O servidor processa a requisição, cria o pedido e devolve a resposta ao cliente. Considerando o modelo de requisição‑resposta do HTTP, qual afirmação descreve corretamente a semântica do método POST utilizado nessa situação?",
+        "alternativas": [
+          "POST é imperativo e não causa nenhum efeito no servidor.",
+          "POST não causa efeito nos dados enviados pelo cliente",
+          "POST não é idempotente e pode gerar efeitos colaterais no servidor",
+          "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+          "POST não causará efeito algum na aplicação do cliente."
+        ],
+        "correta": 2,
+        "explicacao": "O método POST solicita que o servidor processe a entidade enviada, normalmente criando um novo recurso ou executando uma operação que produz efeitos colaterais. Por definição, POST não é seguro (pode mudar o estado do servidor) nem idempotente (repetir a mesma requisição pode criar recursos adicionais). Assim, a afirmação correta é que POST não é idempotente e pode gerar efeitos colaterais. Outros métodos, como GET, são seguros e idempotentes, enquanto PUT é idempotente mas não seguro, e DELETE é idempotente mas pode ter efeitos colaterais, o que evidencia os erros conceituais típicos que geram distractores.",
+        "competencia": "Analisar e interpretar protocolos de aplicação na Web, avaliando suas propriedades e impactos na arquitetura cliente‑servidor",
+        "habilidade": "Analisar comunicação Web",
+        "objeto_conhecimento": "HTTP e modelo requisição‑resposta",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: nenhum",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_termo_absoluto",
+        "etapa": "DETERMINISTICA",
+        "campo": "questao",
+        "evidencia": "termos absolutos encontrados: nenhum",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 5,
+    "active_distractors": 4,
+    "reserve_distractors": 1,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 1
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 66.814,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-081",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:06:48.236523+00:00",
+      "updated_at": "2026-10-21T22:56:58.970986+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-081",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar comunicação Web. Foco conceitual: HTTP e modelo requisição-resposta.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Analisar comunicação Web",
+        "objeto_conhecimento": "HTTP e modelo requisição-resposta",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "79bf9db8-2336-4b62-9aaa-f879687ce57f",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:56:58.947261+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "79bf9db8-2336-4b62-9aaa-f879687ce57f",
+      "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:56:58.947261+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente web envia uma requisição HTTP POST ao recurso \"/api/pedidos\" contendo os dados de um novo pedido. O servidor processa a requisição, cria o pedido e devolve a resposta ao cliente. Considerando o modelo de requisição‑resposta do HTTP, qual afirmação descreve corretamente a semântica do método POST utilizado nessa situação?",
+        "alternativas": [
+          "POST é imperativo e não causa nenhum efeito no servidor.",
+          "POST não causa efeito nos dados enviados pelo cliente",
+          "POST não é idempotente e pode gerar efeitos colaterais no servidor",
+          "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+          "POST não causará efeito algum na aplicação do cliente."
+        ],
+        "correta": 2,
+        "explicacao": "O método POST solicita que o servidor processe a entidade enviada, normalmente criando um novo recurso ou executando uma operação que produz efeitos colaterais. Por definição, POST não é seguro (pode mudar o estado do servidor) nem idempotente (repetir a mesma requisição pode criar recursos adicionais). Assim, a afirmação correta é que POST não é idempotente e pode gerar efeitos colaterais. Outros métodos, como GET, são seguros e idempotentes, enquanto PUT é idempotente mas não seguro, e DELETE é idempotente mas pode ter efeitos colaterais, o que evidencia os erros conceituais típicos que geram distractores.",
+        "competencia": "Analisar e interpretar protocolos de aplicação na Web, avaliando suas propriedades e impactos na arquitetura cliente‑servidor",
+        "habilidade": "Analisar comunicação Web",
+        "objeto_conhecimento": "HTTP e modelo requisição‑resposta",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2897,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:55:52.551395+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+          "texto": "[Fonte 1: seed-redes-de-computadores-http-e-modelo-requisio-resposta | Redes de Computadores | HTTP e modelo requisição-resposta]\nHTTP organiza a comunicação Web em requisições e respostas. Métodos como GET e POST expressam operações, códigos de status indicam resultados e versões modernas podem reutilizar ou multiplexar conexões.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Aplicação",
+            "habilidade": "Analisar comunicação Web",
+            "objeto_conhecimento": "HTTP e modelo requisição-resposta",
+            "palavras_chave": [
+              "HTTP",
+              "HTTPS",
+              "GET",
+              "POST",
+              "status HTTP"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 34,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-http-e-modelo-requisio-resposta"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+                "area": "Redes de Computadores",
+                "subarea": "Aplicação",
+                "objeto_conhecimento": "HTTP e modelo requisição-resposta",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 54.898605,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "comunicacao",
+                  "comunicacao__web",
+                  "http",
+                  "http__modelo",
+                  "modelo",
+                  "modelo__requisicao",
+                  "requisicao",
+                  "requisicao__resposta",
+                  "resposta",
+                  "web",
+                  "web__http"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "comunicacao",
+              "conceitual",
+              "foco",
+              "http",
+              "modelo",
+              "requisicao",
+              "resposta",
+              "web"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta",
+                "score": 54.898605,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-tls-e-proteo-do-transporte",
+                "score": 6.94108,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "rag-redes-transporte-007",
+                "score": 5.54379,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-portas-e-multiplexao",
+                "score": 4.875972,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-ethernet-quadros-e-endereos-mac",
+                "score": 4.809526,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-udp-e-comunicao-sem-conexo",
+                "score": 4.686236,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+                "score": 4.657247,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "9f95fc802b6f1abe"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2898,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:55:56.006478+00:00",
+        "payload": {
+          "enunciado": "Um cliente web envia uma requisição HTTP POST ao recurso \"/api/pedidos\" contendo os dados de um novo pedido. O servidor processa a requisição, cria o pedido e devolve a resposta ao cliente. Considerando o modelo de requisição‑resposta do HTTP, qual afirmação descreve corretamente a semântica do método POST utilizado nessa situação?",
+          "resposta_correta": "POST não é idempotente e pode gerar efeitos colaterais no servidor",
+          "explicacao": "O método POST solicita que o servidor processe a entidade enviada, normalmente criando um novo recurso ou executando uma operação que produz efeitos colaterais. Por definição, POST não é seguro (pode mudar o estado do servidor) nem idempotente (repetir a mesma requisição pode criar recursos adicionais). Assim, a afirmação correta é que POST não é idempotente e pode gerar efeitos colaterais. Outros métodos, como GET, são seguros e idempotentes, enquanto PUT é idempotente mas não seguro, e DELETE é idempotente mas pode ter efeitos colaterais, o que evidencia os erros conceituais típicos que geram distractores.",
+          "competencia": "Analisar e interpretar protocolos de aplicação na Web, avaliando suas propriedades e impactos na arquitetura cliente‑servidor",
+          "habilidade": "Analisar comunicação Web",
+          "objeto_conhecimento": "HTTP e modelo requisição‑resposta",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1996,
+            "completion_tokens": 1273,
+            "total_tokens": 3269
+          }
+        }
+      },
+      {
+        "id": 2899,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:55:56.019470+00:00",
+        "payload": {
+          "enunciado": "Um cliente web envia uma requisição HTTP POST ao recurso \"/api/pedidos\" contendo os dados de um novo pedido. O servidor processa a requisição, cria o pedido e devolve a resposta ao cliente. Considerando o modelo de requisição‑resposta do HTTP, qual afirmação descreve corretamente a semântica do método POST utilizado nessa situação?",
+          "resposta_correta": "POST não é idempotente e pode gerar efeitos colaterais no servidor",
+          "explicacao": "O método POST solicita que o servidor processe a entidade enviada, normalmente criando um novo recurso ou executando uma operação que produz efeitos colaterais. Por definição, POST não é seguro (pode mudar o estado do servidor) nem idempotente (repetir a mesma requisição pode criar recursos adicionais). Assim, a afirmação correta é que POST não é idempotente e pode gerar efeitos colaterais. Outros métodos, como GET, são seguros e idempotentes, enquanto PUT é idempotente mas não seguro, e DELETE é idempotente mas pode ter efeitos colaterais, o que evidencia os erros conceituais típicos que geram distractores.",
+          "competencia": "Analisar e interpretar protocolos de aplicação na Web, avaliando suas propriedades e impactos na arquitetura cliente‑servidor",
+          "habilidade": "Analisar comunicação Web",
+          "objeto_conhecimento": "HTTP e modelo requisição‑resposta",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1996,
+            "completion_tokens": 1273,
+            "total_tokens": 3269
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2900,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:56:18.791643+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causará efeito algum na aplicação do cliente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 594,
+              "output_tokens": 72,
+              "total_tokens": 666
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2901,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:56:18.795421+00:00",
+        "payload": {
+          "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 594,
+                "output_tokens": 72,
+                "total_tokens": 666
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2902,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:56:18.799265+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2903,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:56:18.802546+00:00",
+        "payload": {
+          "texto": "POST não causará efeito algum na aplicação do cliente.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 594,
+                "output_tokens": 72,
+                "total_tokens": 666
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2904,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:56:18.807491+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causará efeito algum na aplicação do cliente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2905,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:56:18.811015+00:00",
+        "payload": {
+          "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 594,
+                "output_tokens": 72,
+                "total_tokens": 666
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2906,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:56:18.815429+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causará efeito algum na aplicação do cliente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2907,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:56:48.281744+00:00",
+        "payload": [
+          {
+            "texto": "POST não causa efeito nos dados enviados pelo cliente",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas métodos GET podem causar efeito colateral nos dados recebidos pelo servidor",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"semantica\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "POST é imperativo e não causa nenhum efeito no servidor.",
+              "POST não causará efeito algum na aplicação do cliente.",
+              "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 674,
+              "output_tokens": 91,
+              "total_tokens": 765
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2908,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:56:48.289191+00:00",
+        "payload": {
+          "texto": "POST não causa efeito nos dados enviados pelo cliente",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"semantica\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "POST é imperativo e não causa nenhum efeito no servidor.",
+                "POST não causará efeito algum na aplicação do cliente.",
+                "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 674,
+                "output_tokens": 91,
+                "total_tokens": 765
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2909,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:56:48.293488+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causará efeito algum na aplicação do cliente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causa efeito nos dados enviados pelo cliente",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2910,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T22:56:48.300358+00:00",
+        "payload": {
+          "texto": "Apenas métodos GET podem causar efeito colateral nos dados recebidos pelo servidor",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"idêmpotente\" para termo existente na questão",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"semantica\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "POST é imperativo e não causa nenhum efeito no servidor.",
+                "POST não causará efeito algum na aplicação do cliente.",
+                "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 674,
+                "output_tokens": 91,
+                "total_tokens": 765
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2911,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:56:48.316112+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causará efeito algum na aplicação do cliente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causa efeito nos dados enviados pelo cliente",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Apenas métodos GET podem causar efeito colateral nos dados recebidos pelo servidor",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2912,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:56:58.910645+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "POST não causará efeito algum na aplicação do cliente.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "POST não causa efeito nos dados enviados pelo cliente",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 729,
+            "output_tokens": 9,
+            "total_tokens": 738
+          }
+        }
+      },
+      {
+        "id": 2913,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:56:58.914593+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "POST não causará efeito algum na aplicação do cliente.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "POST não causa efeito nos dados enviados pelo cliente",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 729,
+            "output_tokens": 9,
+            "total_tokens": 738
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2914,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:56:58.918359+00:00",
+        "payload": {
+          "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 729,
+              "output_tokens": 9,
+              "total_tokens": 738
+            }
+          }
+        }
+      },
+      {
+        "id": 2915,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:56:58.923085+00:00",
+        "payload": {
+          "texto": "POST não causará efeito algum na aplicação do cliente.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 729,
+              "output_tokens": 9,
+              "total_tokens": 738
+            }
+          }
+        }
+      },
+      {
+        "id": 2916,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:56:58.926190+00:00",
+        "payload": {
+          "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 729,
+              "output_tokens": 9,
+              "total_tokens": 738
+            }
+          }
+        }
+      },
+      {
+        "id": 2917,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:56:58.930490+00:00",
+        "payload": {
+          "texto": "POST não causa efeito nos dados enviados pelo cliente",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 729,
+              "output_tokens": 9,
+              "total_tokens": 738
+            }
+          }
+        }
+      },
+      {
+        "id": 2918,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:56:58.938009+00:00",
+        "payload": [
+          {
+            "texto": "POST é imperativo e não causa nenhum efeito no servidor.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causará efeito algum na aplicação do cliente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "O uso do método GET junto ao endpoint '/api/pedido' é mais seguro.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "POST não causa efeito nos dados enviados pelo cliente",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2919,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:56:58.956126+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_termo_absoluto",
+            "etapa": "DETERMINISTICA",
+            "campo": "questao",
+            "evidencia": "termos absolutos encontrados: nenhum",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2920,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:56:58.963426+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_termo_absoluto",
+              "etapa": "DETERMINISTICA",
+              "campo": "questao",
+              "evidencia": "termos absolutos encontrados: nenhum",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 1
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 256,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "code": "iwf_termo_absoluto",
+        "stage": "DETERMINISTICA",
+        "field": "questao",
+        "evidence": "termos absolutos encontrados: nenhum",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:56:58.959088+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1861,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:48.237376+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-081",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar comunicação Web. Foco conceitual: HTTP e modelo requisição-resposta.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Analisar comunicação Web",
+          "objeto_conhecimento": "HTTP e modelo requisição-resposta",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2044,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:55:52.557620+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-http-e-modelo-requisio-resposta"
+        }
+      },
+      {
+        "id": 2045,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:55:56.012042+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1996,
+            "completion_tokens": 1273,
+            "total_tokens": 3269
+          }
+        }
+      },
+      {
+        "id": 2046,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:56:58.944844+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2047,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "version_id": "79bf9db8-2336-4b62-9aaa-f879687ce57f",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:56:58.952729+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2048,
+        "request_id": "f4fe3bd6-3a66-44ca-9a74-a0dd8c2e7464",
+        "version_id": "79bf9db8-2336-4b62-9aaa-f879687ce57f",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T22:56:58.971518+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: nenhum",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_termo_absoluto",
+          "stage": "DETERMINISTICA",
+          "field": "questao",
+          "evidence": "termos absolutos encontrados: nenhum",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 3010.73
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

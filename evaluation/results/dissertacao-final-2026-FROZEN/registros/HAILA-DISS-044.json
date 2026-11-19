@@ -1,0 +1,1522 @@
+{
+  "captured_at_utc": "2026-10-21T19:10:36.431530+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-044",
+    "execution_order": 44,
+    "corpus_id": "rag-so-concorrencia-001",
+    "area": "Sistemas Operacionais",
+    "subarea": null,
+    "habilidade": "Analisar sincronização e concorrência",
+    "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": true,
+    "componente_inferido": true,
+    "corpus_ano": 2024,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": null,
+    "origem": null,
+    "referencia": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos.",
+    "texto_base": "Em sistemas concorrentes, uma condição de corrida ocorre quando o resultado depende da ordem de execução de operações sobre estado compartilhado. A região crítica deve ser protegida por mecanismos de exclusão mútua, como mutexes ou semáforos. A sincronização correta também precisa evitar deadlock, espera indefinida e inversão de prioridade.",
+    "objetivo_pedagogico": "Analisar sincronização e concorrência. Foco conceitual: Concorrência, condições de corrida, mutexes e semáforos."
+  },
+  "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+  "create_response": {
+    "id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-044",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T19:08:57.218984+00:00",
+    "updated_at": "2026-10-21T19:08:57.218984+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-044",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar sincronização e concorrência. Foco conceitual: Concorrência, condições de corrida, mutexes e semáforos.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Analisar sincronização e concorrência",
+      "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+    "version": {
+      "id": "c2d97df0-9899-4972-94be-3ed761f6fd38",
+      "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:10:36.374315+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em um programa multithread, duas threads executam simultaneamente a função incrementa(), que lê um contador global, soma 1 e grava o novo valor. Cada thread recebe um identificador distinto e, antes de chamar incrementa(), o sistema operacional cria um objeto de sincronização que permite que apenas uma thread acesse a região crítica por vez, mas não há verificação explícita de prioridade nem uso de operações atômicas. Qual mecanismo de exclusão mútua baseado em bloqueio deve ser empregado para garantir que a região crítica seja executada sem risco de condição de corrida?",
+        "alternativas": [
+          "Lógica de tempo contínuo",
+          "Meio compartilhamento de memória virtual (MMU)",
+          "Mecanismo de espera (wait)",
+          "Semáforo binário",
+          "Fila de espera"
+        ],
+        "correta": 3,
+        "explicacao": "Um semáforo binário tem valor máximo 1 e funciona como um bloqueio que impede a entrada simultânea de múltiplas threads na região crítica, eliminando a condição de corrida. Diferente de um mutex, ele não requer que o mesmo thread realize a liberação, e não envolve contadores de recursos múltiplos, atendendo exatamente ao requisito descrito. O uso de spinlock, ausência de sincronização ou de operações atômicas não impediria a corrida, enquanto um mutex ou monitor introduziria requisitos de propriedade que não foram especificados.",
+        "competencia": "Analisar e aplicar mecanismos de sincronização para evitar condições de corrida",
+        "habilidade": "Analisar sincronização e concorrência",
+        "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-so-concorrencia-001",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 99.178,
+  "history": {
+    "request": {
+      "id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-044",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T19:08:57.218984+00:00",
+      "updated_at": "2026-10-21T19:10:36.403400+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-044",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar sincronização e concorrência. Foco conceitual: Concorrência, condições de corrida, mutexes e semáforos.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Analisar sincronização e concorrência",
+        "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "c2d97df0-9899-4972-94be-3ed761f6fd38",
+        "version_number": 1,
+        "created_at": "2026-10-21T19:10:36.374315+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "c2d97df0-9899-4972-94be-3ed761f6fd38",
+      "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:10:36.374315+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em um programa multithread, duas threads executam simultaneamente a função incrementa(), que lê um contador global, soma 1 e grava o novo valor. Cada thread recebe um identificador distinto e, antes de chamar incrementa(), o sistema operacional cria um objeto de sincronização que permite que apenas uma thread acesse a região crítica por vez, mas não há verificação explícita de prioridade nem uso de operações atômicas. Qual mecanismo de exclusão mútua baseado em bloqueio deve ser empregado para garantir que a região crítica seja executada sem risco de condição de corrida?",
+        "alternativas": [
+          "Lógica de tempo contínuo",
+          "Meio compartilhamento de memória virtual (MMU)",
+          "Mecanismo de espera (wait)",
+          "Semáforo binário",
+          "Fila de espera"
+        ],
+        "correta": 3,
+        "explicacao": "Um semáforo binário tem valor máximo 1 e funciona como um bloqueio que impede a entrada simultânea de múltiplas threads na região crítica, eliminando a condição de corrida. Diferente de um mutex, ele não requer que o mesmo thread realize a liberação, e não envolve contadores de recursos múltiplos, atendendo exatamente ao requisito descrito. O uso de spinlock, ausência de sincronização ou de operações atômicas não impediria a corrida, enquanto um mutex ou monitor introduziria requisitos de propriedade que não foram especificados.",
+        "competencia": "Analisar e aplicar mecanismos de sincronização para evitar condições de corrida",
+        "habilidade": "Analisar sincronização e concorrência",
+        "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-so-concorrencia-001",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2054,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T19:08:58.478155+00:00",
+        "payload": {
+          "id": "rag-so-concorrencia-001",
+          "texto": "[Fonte 1: rag-so-concorrencia-001 | Sistemas Operacionais | Concorrência, condições de corrida, mutexes e semáforos]\nEm sistemas concorrentes, uma condição de corrida ocorre quando o resultado depende da ordem de execução de operações sobre estado compartilhado. A região crítica deve ser protegida por mecanismos de exclusão mútua, como mutexes ou semáforos. A sincronização correta também precisa evitar deadlock, espera indefinida e inversão de prioridade.\n\n[Fonte 2: seed-sistemas-operacionais-regio-crtica-mutex-e-semforo | Sistemas Operacionais | Região crítica, mutex e semáforo]\nRegiões críticas acessam estado compartilhado e precisam de exclusão adequada para evitar condições de corrida. Mutexes fornecem exclusão mútua; semáforos podem controlar disponibilidade de recursos e sincronização entre fluxos.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "habilidade": "Analisar sincronização e concorrência",
+            "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+            "palavras_chave": [],
+            "referencia": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 1,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-so-concorrencia-001",
+              "seed-sistemas-operacionais-regio-crtica-mutex-e-semforo"
+            ],
+            "fontes": [
+              {
+                "id": "rag-so-concorrencia-001",
+                "area": "Sistemas Operacionais",
+                "subarea": null,
+                "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+                "referencia": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos.",
+                "score": 53.589939,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "concorrencia",
+                  "concorrencia__concorrencia",
+                  "concorrencia__condicao_corrida",
+                  "condicao_corrida",
+                  "condicao_corrida__mutexes",
+                  "mutexes",
+                  "mutexes__semaforos",
+                  "semaforos",
+                  "semaforos__sincronizacao",
+                  "sincronizacao",
+                  "sincronizacao__concorrencia"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-sistemas-operacionais-regio-crtica-mutex-e-semforo",
+                "area": "Sistemas Operacionais",
+                "subarea": "Sincronização",
+                "objeto_conhecimento": "Região crítica, mutex e semáforo",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 23.586985,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "condicao_corrida",
+                  "condicao_corrida__mutexes",
+                  "mutexes",
+                  "semaforos",
+                  "sincronizacao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 3,
+            "consulta_normalizada": [
+              "conceitual",
+              "concorrencia",
+              "condicao_corrida",
+              "foco",
+              "mutexes",
+              "semaforos",
+              "sincronizacao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-so-concorrencia-001",
+                "score": 53.589939,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-regio-crtica-mutex-e-semforo",
+                "score": 23.586985,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-programao-concorrncia-e-paralelismo",
+                "score": 19.771032,
+                "area": "Programação"
+              }
+            ],
+            "query_fingerprint": "e099dd0513a06089"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2055,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "STEM",
+        "created_at": "2026-10-21T19:09:01.686196+00:00",
+        "payload": {
+          "enunciado": "Em um programa multithread, duas threads executam simultaneamente a função incrementa(), que lê um contador global, soma 1 e grava o novo valor. Cada thread recebe um identificador distinto e, antes de chamar incrementa(), o sistema operacional cria um objeto de sincronização que permite que apenas uma thread acesse a região crítica por vez, mas não há verificação explícita de prioridade nem uso de operações atômicas. Qual mecanismo de exclusão mútua baseado em bloqueio deve ser empregado para garantir que a região crítica seja executada sem risco de condição de corrida?",
+          "resposta_correta": "Semáforo binário",
+          "explicacao": "Um semáforo binário tem valor máximo 1 e funciona como um bloqueio que impede a entrada simultânea de múltiplas threads na região crítica, eliminando a condição de corrida. Diferente de um mutex, ele não requer que o mesmo thread realize a liberação, e não envolve contadores de recursos múltiplos, atendendo exatamente ao requisito descrito. O uso de spinlock, ausência de sincronização ou de operações atômicas não impediria a corrida, enquanto um mutex ou monitor introduziria requisitos de propriedade que não foram especificados.",
+          "competencia": "Analisar e aplicar mecanismos de sincronização para evitar condições de corrida",
+          "habilidade": "Analisar sincronização e concorrência",
+          "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2044,
+            "completion_tokens": 1022,
+            "total_tokens": 3066
+          }
+        }
+      },
+      {
+        "id": 2056,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T19:09:01.706613+00:00",
+        "payload": {
+          "enunciado": "Em um programa multithread, duas threads executam simultaneamente a função incrementa(), que lê um contador global, soma 1 e grava o novo valor. Cada thread recebe um identificador distinto e, antes de chamar incrementa(), o sistema operacional cria um objeto de sincronização que permite que apenas uma thread acesse a região crítica por vez, mas não há verificação explícita de prioridade nem uso de operações atômicas. Qual mecanismo de exclusão mútua baseado em bloqueio deve ser empregado para garantir que a região crítica seja executada sem risco de condição de corrida?",
+          "resposta_correta": "Semáforo binário",
+          "explicacao": "Um semáforo binário tem valor máximo 1 e funciona como um bloqueio que impede a entrada simultânea de múltiplas threads na região crítica, eliminando a condição de corrida. Diferente de um mutex, ele não requer que o mesmo thread realize a liberação, e não envolve contadores de recursos múltiplos, atendendo exatamente ao requisito descrito. O uso de spinlock, ausência de sincronização ou de operações atômicas não impediria a corrida, enquanto um mutex ou monitor introduziria requisitos de propriedade que não foram especificados.",
+          "competencia": "Analisar e aplicar mecanismos de sincronização para evitar condições de corrida",
+          "habilidade": "Analisar sincronização e concorrência",
+          "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2044,
+            "completion_tokens": 1022,
+            "total_tokens": 3066
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2057,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:09:42.020763+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Meio compartilhamento de memória virtual (MMU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 3,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 635,
+              "output_tokens": 43,
+              "total_tokens": 678
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2058,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:09:42.031217+00:00",
+        "payload": {
+          "texto": "Lógica de tempo contínuo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 635,
+                "output_tokens": 43,
+                "total_tokens": 678
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2059,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:09:42.035100+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2060,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:09:42.044988+00:00",
+        "payload": {
+          "texto": "Mecanismo de espera (wait)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 635,
+                "output_tokens": 43,
+                "total_tokens": 678
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2061,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:09:42.049816+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2062,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:09:42.061715+00:00",
+        "payload": {
+          "texto": "Meio compartilhamento de memória virtual (MMU)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 3,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 635,
+                "output_tokens": 43,
+                "total_tokens": 678
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2063,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:09:42.066110+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Meio compartilhamento de memória virtual (MMU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2064,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:10:14.153866+00:00",
+        "payload": [
+          {
+            "texto": "Fila de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Bloqueio de fila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Monitor",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"Semaforo\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 3,
+            "evitados": [
+              "Lógica de tempo contínuo",
+              "Mecanismo de espera (wait)",
+              "Meio compartilhamento de memória virtual (MMU)"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 704,
+              "output_tokens": 29,
+              "total_tokens": 733
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2065,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:10:14.165015+00:00",
+        "payload": {
+          "texto": "Fila de espera",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"Semaforo\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Lógica de tempo contínuo",
+                "Mecanismo de espera (wait)",
+                "Meio compartilhamento de memória virtual (MMU)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 704,
+                "output_tokens": 29,
+                "total_tokens": 733
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2066,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:10:14.171174+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Meio compartilhamento de memória virtual (MMU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Fila de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2067,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T19:10:14.181731+00:00",
+        "payload": {
+          "texto": "Bloqueio de fila",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"Semaforo\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Lógica de tempo contínuo",
+                "Mecanismo de espera (wait)",
+                "Meio compartilhamento de memória virtual (MMU)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 704,
+                "output_tokens": 29,
+                "total_tokens": 733
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2068,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:10:14.186772+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Meio compartilhamento de memória virtual (MMU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Fila de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Bloqueio de fila",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2069,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T19:10:14.194865+00:00",
+        "payload": {
+          "texto": "Monitor",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"Semaforo\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Lógica de tempo contínuo",
+                "Mecanismo de espera (wait)",
+                "Meio compartilhamento de memória virtual (MMU)"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 704,
+                "output_tokens": 29,
+                "total_tokens": 733
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2070,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:10:14.201924+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Meio compartilhamento de memória virtual (MMU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Fila de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Bloqueio de fila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Monitor",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2071,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T19:10:36.306049+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Lógica de tempo contínuo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Mecanismo de espera (wait)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Meio compartilhamento de memória virtual (MMU)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Fila de espera",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 728,
+            "output_tokens": 9,
+            "total_tokens": 737
+          }
+        }
+      },
+      {
+        "id": 2072,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T19:10:36.317847+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Lógica de tempo contínuo",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Mecanismo de espera (wait)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Meio compartilhamento de memória virtual (MMU)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Fila de espera",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 728,
+            "output_tokens": 9,
+            "total_tokens": 737
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2073,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:10:36.327540+00:00",
+        "payload": {
+          "texto": "Lógica de tempo contínuo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 728,
+              "output_tokens": 9,
+              "total_tokens": 737
+            }
+          }
+        }
+      },
+      {
+        "id": 2074,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:10:36.333409+00:00",
+        "payload": {
+          "texto": "Mecanismo de espera (wait)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 728,
+              "output_tokens": 9,
+              "total_tokens": 737
+            }
+          }
+        }
+      },
+      {
+        "id": 2075,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:10:36.340037+00:00",
+        "payload": {
+          "texto": "Meio compartilhamento de memória virtual (MMU)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 728,
+              "output_tokens": 9,
+              "total_tokens": 737
+            }
+          }
+        }
+      },
+      {
+        "id": 2076,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:10:36.345153+00:00",
+        "payload": {
+          "texto": "Fila de espera",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 728,
+              "output_tokens": 9,
+              "total_tokens": 737
+            }
+          }
+        }
+      },
+      {
+        "id": 2077,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T19:10:36.360688+00:00",
+        "payload": [
+          {
+            "texto": "Lógica de tempo contínuo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Mecanismo de espera (wait)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Meio compartilhamento de memória virtual (MMU)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Fila de espera",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2078,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T19:10:36.388895+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2079,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T19:10:36.395827+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1802,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T19:08:57.219906+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-044",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar sincronização e concorrência. Foco conceitual: Concorrência, condições de corrida, mutexes e semáforos.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Analisar sincronização e concorrência",
+          "objeto_conhecimento": "Concorrência, condições de corrida, mutexes e semáforos",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1803,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T19:08:58.485342+00:00",
+        "evidence": {
+          "id": "rag-so-concorrencia-001"
+        }
+      },
+      {
+        "id": 1804,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T19:09:01.692401+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2044,
+            "completion_tokens": 1022,
+            "total_tokens": 3066
+          }
+        }
+      },
+      {
+        "id": 1805,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T19:10:36.369793+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1806,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "version_id": "c2d97df0-9899-4972-94be-3ed761f6fd38",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T19:10:36.381919+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1807,
+        "request_id": "24253dcb-17b2-4185-b873-fd73dc39fc77",
+        "version_id": "c2d97df0-9899-4972-94be-3ed761f6fd38",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T19:10:36.403647+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 6,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 99.18
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

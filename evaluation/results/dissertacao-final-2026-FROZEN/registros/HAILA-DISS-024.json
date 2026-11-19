@@ -1,0 +1,1434 @@
+{
+  "captured_at_utc": "2026-10-21T14:35:49.789272+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-024",
+    "execution_order": 24,
+    "corpus_id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+    "area": "Segurança da Informação",
+    "subarea": "PKI",
+    "habilidade": "Explicar confiança em certificados",
+    "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+    "texto_base": "Certificados associam identidades a chaves públicas por meio de assinaturas de autoridades certificadoras. Cadeias de confiança permitem verificar se um certificado apresentado deriva de uma raiz confiável.",
+    "objetivo_pedagogico": "Explicar confiança em certificados. Foco conceitual: Certificados e infraestrutura de chaves públicas."
+  },
+  "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+  "create_response": {
+    "id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-024",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:33:39.257961+00:00",
+    "updated_at": "2026-10-21T14:33:39.257961+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-024",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Explicar confiança em certificados. Foco conceitual: Certificados e infraestrutura de chaves públicas.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Explicar confiança em certificados",
+      "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+    "version": {
+      "id": "d6bbb045-fa96-454f-8ba4-f31e6ce9890b",
+      "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:35:49.748741+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente estabelece uma conexão TLS com um servidor cujo certificado foi assinado por uma autoridade certificadora intermediária, e esta, por sua vez, foi assinada por uma autoridade certificadora raiz já presente no repositório de confiança do sistema operacional. Qual afirmação descreve corretamente a função da autoridade certificadora raiz nesse processo de verificação da confiança?",
+        "alternativas": [
+          "A autoridade certificadora raiz fornece a chave pública que permite verificar a assinatura da autoridade intermediária, encerrando a cadeia de confiança até um ponto de confiança pré‑estabelecido.",
+          "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+          "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+          "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+          "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais."
+        ],
+        "correta": 0,
+        "explicacao": "A cadeia de confiança começa no certificado raiz, que é auto‑assinado e confiado pelo cliente. O cliente usa a chave pública da raiz para validar a assinatura da autoridade intermediária; ao confirmar essa assinatura, o cliente aceita a autoridade intermediária como confiável e, consequentemente, pode validar o certificado do servidor assinado por ela. Assim, a raiz não verifica diretamente o certificado do servidor, mas ancoram a confiança ao validar a assinatura da intermediária. Erros comuns incluem acreditar que a raiz verifica diretamente o certificado do servidor, que a raiz verifica listas de revogação de certificados intermediários ou que a confiança depende apenas da validade temporal do certificado do servidor.",
+        "competencia": "Aplicar conceitos de segurança da informação para analisar a confiança em infraestruturas de chave pública.",
+        "habilidade": "Explicar confiança em certificados",
+        "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 130.515,
+  "history": {
+    "request": {
+      "id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-024",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-10-21T14:33:39.257961+00:00",
+      "updated_at": "2026-10-21T14:35:49.780026+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-024",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Explicar confiança em certificados. Foco conceitual: Certificados e infraestrutura de chaves públicas.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Explicar confiança em certificados",
+        "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "d6bbb045-fa96-454f-8ba4-f31e6ce9890b",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:35:49.748741+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "d6bbb045-fa96-454f-8ba4-f31e6ce9890b",
+      "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:35:49.748741+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um cliente estabelece uma conexão TLS com um servidor cujo certificado foi assinado por uma autoridade certificadora intermediária, e esta, por sua vez, foi assinada por uma autoridade certificadora raiz já presente no repositório de confiança do sistema operacional. Qual afirmação descreve corretamente a função da autoridade certificadora raiz nesse processo de verificação da confiança?",
+        "alternativas": [
+          "A autoridade certificadora raiz fornece a chave pública que permite verificar a assinatura da autoridade intermediária, encerrando a cadeia de confiança até um ponto de confiança pré‑estabelecido.",
+          "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+          "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+          "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+          "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais."
+        ],
+        "correta": 0,
+        "explicacao": "A cadeia de confiança começa no certificado raiz, que é auto‑assinado e confiado pelo cliente. O cliente usa a chave pública da raiz para validar a assinatura da autoridade intermediária; ao confirmar essa assinatura, o cliente aceita a autoridade intermediária como confiável e, consequentemente, pode validar o certificado do servidor assinado por ela. Assim, a raiz não verifica diretamente o certificado do servidor, mas ancoram a confiança ao validar a assinatura da intermediária. Erros comuns incluem acreditar que a raiz verifica diretamente o certificado do servidor, que a raiz verifica listas de revogação de certificados intermediários ou que a confiança depende apenas da validade temporal do certificado do servidor.",
+        "competencia": "Aplicar conceitos de segurança da informação para analisar a confiança em infraestruturas de chave pública.",
+        "habilidade": "Explicar confiança em certificados",
+        "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1615,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:33:39.652100+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+          "texto": "[Fonte 1: seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas | Segurança da Informação | Certificados e infraestrutura de chaves públicas]\nCertificados associam identidades a chaves públicas por meio de assinaturas de autoridades certificadoras. Cadeias de confiança permitem verificar se um certificado apresentado deriva de uma raiz confiável.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "PKI",
+            "habilidade": "Explicar confiança em certificados",
+            "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+            "palavras_chave": [
+              "PKI",
+              "certificado",
+              "CA",
+              "cadeia de confiança"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 106,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+                "area": "Segurança da Informação",
+                "subarea": "PKI",
+                "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 55.035566,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "certificados",
+                  "certificados__certificados",
+                  "certificados__infraestrutura",
+                  "chaves",
+                  "chaves__publicas",
+                  "confianca",
+                  "confianca__certificados",
+                  "infraestrutura",
+                  "infraestrutura__chaves",
+                  "publicas"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 2,
+            "consulta_normalizada": [
+              "certificados",
+              "chaves",
+              "conceitual",
+              "confianca",
+              "foco",
+              "infraestrutura",
+              "publicas"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+                "score": 55.035566,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-redes-de-computadores-tls-e-proteo-do-transporte",
+                "score": 7.734707,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "5528b73d18a38d94"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1616,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:33:41.601230+00:00",
+        "payload": {
+          "enunciado": "Um cliente estabelece uma conexão TLS com um servidor cujo certificado foi assinado por uma autoridade certificadora intermediária, e esta, por sua vez, foi assinada por uma autoridade certificadora raiz já presente no repositório de confiança do sistema operacional. Qual afirmação descreve corretamente a função da autoridade certificadora raiz nesse processo de verificação da confiança?",
+          "resposta_correta": "A autoridade certificadora raiz fornece a chave pública que permite verificar a assinatura da autoridade intermediária, encerrando a cadeia de confiança até um ponto de confiança pré‑estabelecido.",
+          "explicacao": "A cadeia de confiança começa no certificado raiz, que é auto‑assinado e confiado pelo cliente. O cliente usa a chave pública da raiz para validar a assinatura da autoridade intermediária; ao confirmar essa assinatura, o cliente aceita a autoridade intermediária como confiável e, consequentemente, pode validar o certificado do servidor assinado por ela. Assim, a raiz não verifica diretamente o certificado do servidor, mas ancoram a confiança ao validar a assinatura da intermediária. Erros comuns incluem acreditar que a raiz verifica diretamente o certificado do servidor, que a raiz verifica listas de revogação de certificados intermediários ou que a confiança depende apenas da validade temporal do certificado do servidor.",
+          "competencia": "Aplicar conceitos de segurança da informação para analisar a confiança em infraestruturas de chave pública.",
+          "habilidade": "Explicar confiança em certificados",
+          "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1773,
+            "completion_tokens": 637,
+            "total_tokens": 2410
+          }
+        }
+      },
+      {
+        "id": 1617,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:33:41.614413+00:00",
+        "payload": {
+          "enunciado": "Um cliente estabelece uma conexão TLS com um servidor cujo certificado foi assinado por uma autoridade certificadora intermediária, e esta, por sua vez, foi assinada por uma autoridade certificadora raiz já presente no repositório de confiança do sistema operacional. Qual afirmação descreve corretamente a função da autoridade certificadora raiz nesse processo de verificação da confiança?",
+          "resposta_correta": "A autoridade certificadora raiz fornece a chave pública que permite verificar a assinatura da autoridade intermediária, encerrando a cadeia de confiança até um ponto de confiança pré‑estabelecido.",
+          "explicacao": "A cadeia de confiança começa no certificado raiz, que é auto‑assinado e confiado pelo cliente. O cliente usa a chave pública da raiz para validar a assinatura da autoridade intermediária; ao confirmar essa assinatura, o cliente aceita a autoridade intermediária como confiável e, consequentemente, pode validar o certificado do servidor assinado por ela. Assim, a raiz não verifica diretamente o certificado do servidor, mas ancoram a confiança ao validar a assinatura da intermediária. Erros comuns incluem acreditar que a raiz verifica diretamente o certificado do servidor, que a raiz verifica listas de revogação de certificados intermediários ou que a confiança depende apenas da validade temporal do certificado do servidor.",
+          "competencia": "Aplicar conceitos de segurança da informação para analisar a confiança em infraestruturas de chave pública.",
+          "habilidade": "Explicar confiança em certificados",
+          "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1773,
+            "completion_tokens": 637,
+            "total_tokens": 2410
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1618,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:34:16.794773+00:00",
+        "payload": [
+          {
+            "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"intermedia\" (similaridade=0.87 com \"intermediaria\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"certificadoras\" (similaridade=0.88 com \"certificado\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 636,
+              "output_tokens": 126,
+              "total_tokens": 762
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1619,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:34:16.802279+00:00",
+        "payload": {
+          "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"intermedia\" (similaridade=0.87 com \"intermediaria\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"certificadoras\" (similaridade=0.88 com \"certificado\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 636,
+                "output_tokens": 126,
+                "total_tokens": 762
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1620,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:34:16.806398+00:00",
+        "payload": [
+          {
+            "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1621,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:34:16.811148+00:00",
+        "payload": {
+          "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"intermedia\" (similaridade=0.87 com \"intermediaria\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"certificadoras\" (similaridade=0.88 com \"certificado\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 636,
+                "output_tokens": 126,
+                "total_tokens": 762
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1622,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:34:16.815828+00:00",
+        "payload": [
+          {
+            "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1623,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-10-21T14:35:00.835319+00:00",
+        "payload": {
+          "message": "Qwen não produziu candidato novo utilizável nesta rodada; amostras=1; inicios=['{\"distratos\": [\"O cliente pode usar o certificado digital fornecido pela autoridade intermedia na tentativa de acesso ao site, pois este último possui uma assinata válida.\", \"O cli']",
+          "missing": 2
+        },
+        "provenance": {
+          "round": 2,
+          "pool_size": 2
+        }
+      },
+      {
+        "id": 1624,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:35:39.276467+00:00",
+        "payload": [
+          {
+            "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distrATOrios->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"certificadoras\" (similaridade=0.88 com \"certificado\")",
+              "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"repositorio\" para termo existente na questão"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "distratos",
+              "O cliente pode usar o certificado digital fornecido pela autoridade intermedia na tentativa de acesso ao site, pois este último possui uma assinata válida.",
+              "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+              "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 757,
+              "output_tokens": 132,
+              "total_tokens": 889
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 3,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 1625,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:35:39.290784+00:00",
+        "payload": {
+          "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"certificadoras\" (similaridade=0.88 com \"certificado\")",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"repositorio\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "distratos",
+                "O cliente pode usar o certificado digital fornecido pela autoridade intermedia na tentativa de acesso ao site, pois este último possui uma assinata válida.",
+                "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+                "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 757,
+                "output_tokens": 132,
+                "total_tokens": 889
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1626,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:35:39.295665+00:00",
+        "payload": [
+          {
+            "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1627,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:35:39.308438+00:00",
+        "payload": {
+          "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distrATOrios->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"certificadoras\" (similaridade=0.88 com \"certificado\")",
+                "amostra_1:candidato_lexical_descartado:forma ortográfica suspeita \"repositorio\" para termo existente na questão"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "distratos",
+                "O cliente pode usar o certificado digital fornecido pela autoridade intermedia na tentativa de acesso ao site, pois este último possui uma assinata válida.",
+                "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+                "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 757,
+                "output_tokens": 132,
+                "total_tokens": 889
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 1628,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:35:39.313578+00:00",
+        "payload": [
+          {
+            "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1629,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:35:49.672820+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 822,
+            "output_tokens": 9,
+            "total_tokens": 831
+          }
+        }
+      },
+      {
+        "id": 1630,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:35:49.711667+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 822,
+            "output_tokens": 9,
+            "total_tokens": 831
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1631,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:35:49.716663+00:00",
+        "payload": {
+          "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 822,
+              "output_tokens": 9,
+              "total_tokens": 831
+            }
+          }
+        }
+      },
+      {
+        "id": 1632,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:35:49.719764+00:00",
+        "payload": {
+          "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 822,
+              "output_tokens": 9,
+              "total_tokens": 831
+            }
+          }
+        }
+      },
+      {
+        "id": 1633,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:35:49.725100+00:00",
+        "payload": {
+          "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 822,
+              "output_tokens": 9,
+              "total_tokens": 831
+            }
+          }
+        }
+      },
+      {
+        "id": 1634,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:35:49.728052+00:00",
+        "payload": {
+          "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 822,
+              "output_tokens": 9,
+              "total_tokens": 831
+            }
+          }
+        }
+      },
+      {
+        "id": 1635,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:35:49.739001+00:00",
+        "payload": [
+          {
+            "texto": "A autorização dos dois passos de assinaturas é feita através das chaves públicas conhecidas pelos sistemas operacionais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os clientes podem acessar qualquer site protegidos por SSL usando apenas seu navegador.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Se algum dos pontos de confience forem comprometidos, isso resultará em uma falha total na segurança dos serviços web.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Neste caso, a autenticação do usuário é realizada utilizando a chave privada da autoridades intermediária.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1636,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:35:49.765173+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1637,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:35:49.774221+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 211,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T14:35:49.771374+00:00"
+      },
+      {
+        "id": 212,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T14:35:49.771494+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1682,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:33:39.258866+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-024",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Explicar confiança em certificados. Foco conceitual: Certificados e infraestrutura de chaves públicas.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Explicar confiança em certificados",
+          "objeto_conhecimento": "Certificados e infraestrutura de chaves públicas",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1683,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:33:39.660176+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas"
+        }
+      },
+      {
+        "id": 1684,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:33:41.607092+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1773,
+            "completion_tokens": 637,
+            "total_tokens": 2410
+          }
+        }
+      },
+      {
+        "id": 1685,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:35:49.744653+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1686,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "version_id": "d6bbb045-fa96-454f-8ba4-f31e6ce9890b",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:35:49.756988+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1687,
+        "request_id": "a1c03230-ff76-4fd6-bc0a-7a6741781a6b",
+        "version_id": "d6bbb045-fa96-454f-8ba4-f31e6ce9890b",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T14:35:49.780348+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[28, 15, 13, 19, 17]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: certificadora, confianca, raiz",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 130.52
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

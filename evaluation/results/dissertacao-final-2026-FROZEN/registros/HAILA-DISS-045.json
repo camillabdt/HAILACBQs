@@ -1,0 +1,1517 @@
+{
+  "captured_at_utc": "2026-10-21T19:13:29.505135+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-045",
+    "execution_order": 45,
+    "corpus_id": "seed-sistemas-operacionais-escalonamento-de-cpu",
+    "area": "Sistemas Operacionais",
+    "subarea": "Escalonamento",
+    "habilidade": "Comparar políticas de escalonamento",
+    "objeto_conhecimento": "Escalonamento de CPU",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+    "texto_base": "Políticas de escalonamento escolhem qual processo pronto recebe a CPU. FCFS, SJF, prioridade e Round Robin apresentam compromissos diferentes entre tempo de espera, resposta, justiça e sobrecarga.",
+    "objetivo_pedagogico": "Comparar políticas de escalonamento. Foco conceitual: Escalonamento de CPU."
+  },
+  "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+  "create_response": {
+    "id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-045",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T19:10:38.477096+00:00",
+    "updated_at": "2026-10-21T19:10:38.477096+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-045",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Comparar políticas de escalonamento. Foco conceitual: Escalonamento de CPU.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Comparar políticas de escalonamento",
+      "objeto_conhecimento": "Escalonamento de CPU",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+    "version": {
+      "id": "fac58c32-4e18-4d0c-b5a5-11c425124ef0",
+      "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:13:29.399091+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um conjunto de cinco processos CPU‑bound está pronto para execução, e seus tempos de burst são conhecidos: P1=4 ms, P2=2 ms, P3=6 ms, P4=3 ms e P5=5 ms. O sistema deve escolher uma política de escalonamento que minimize o tempo médio de espera desses processos, sem considerar requisitos de resposta em tempo real nem sobrecarga de troca de contexto. Qual política de escalonamento atende melhor esse objetivo?",
+        "alternativas": [
+          "First Come First Serve (FCFS)",
+          "Preemptive Shortest Job Next (PSJN)",
+          "Priority",
+          "Shortest Job First (SJF)",
+          "Round Robin (RR) with a time quantum of 2 ms"
+        ],
+        "correta": 3,
+        "explicacao": "SJF ordena os processos pelo menor tempo de burst primeiro, o que reduz o tempo de espera acumulado de todos os processos e, consequentemente, minimiza a média de espera. Como os bursts são conhecidos e não há restrição de tempo real, SJF é a política que otimiza esse critério. Outras políticas (FCFS, Round Robin ou prioridade) podem deixar processos curtos esperando atrás de processos mais longos, aumentando a média de espera.",
+        "competencia": "Analisar e comparar políticas de escalonamento de CPU quanto ao impacto nos atributos de desempenho",
+        "habilidade": "Comparar políticas de escalonamento",
+        "objeto_conhecimento": "Escalonamento de CPU",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-operacionais-escalonamento-de-cpu",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 170.969,
+  "history": {
+    "request": {
+      "id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-045",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T19:10:38.477096+00:00",
+      "updated_at": "2026-10-21T19:13:29.438029+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-045",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Comparar políticas de escalonamento. Foco conceitual: Escalonamento de CPU.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Comparar políticas de escalonamento",
+        "objeto_conhecimento": "Escalonamento de CPU",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "fac58c32-4e18-4d0c-b5a5-11c425124ef0",
+        "version_number": 1,
+        "created_at": "2026-10-21T19:13:29.399091+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "fac58c32-4e18-4d0c-b5a5-11c425124ef0",
+      "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:13:29.399091+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um conjunto de cinco processos CPU‑bound está pronto para execução, e seus tempos de burst são conhecidos: P1=4 ms, P2=2 ms, P3=6 ms, P4=3 ms e P5=5 ms. O sistema deve escolher uma política de escalonamento que minimize o tempo médio de espera desses processos, sem considerar requisitos de resposta em tempo real nem sobrecarga de troca de contexto. Qual política de escalonamento atende melhor esse objetivo?",
+        "alternativas": [
+          "First Come First Serve (FCFS)",
+          "Preemptive Shortest Job Next (PSJN)",
+          "Priority",
+          "Shortest Job First (SJF)",
+          "Round Robin (RR) with a time quantum of 2 ms"
+        ],
+        "correta": 3,
+        "explicacao": "SJF ordena os processos pelo menor tempo de burst primeiro, o que reduz o tempo de espera acumulado de todos os processos e, consequentemente, minimiza a média de espera. Como os bursts são conhecidos e não há restrição de tempo real, SJF é a política que otimiza esse critério. Outras políticas (FCFS, Round Robin ou prioridade) podem deixar processos curtos esperando atrás de processos mais longos, aumentando a média de espera.",
+        "competencia": "Analisar e comparar políticas de escalonamento de CPU quanto ao impacto nos atributos de desempenho",
+        "habilidade": "Comparar políticas de escalonamento",
+        "objeto_conhecimento": "Escalonamento de CPU",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-operacionais-escalonamento-de-cpu",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2080,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T19:10:39.421448+00:00",
+        "payload": {
+          "id": "seed-sistemas-operacionais-escalonamento-de-cpu",
+          "texto": "[Fonte 1: seed-sistemas-operacionais-escalonamento-de-cpu | Sistemas Operacionais | Escalonamento de CPU]\nPolíticas de escalonamento escolhem qual processo pronto recebe a CPU. FCFS, SJF, prioridade e Round Robin apresentam compromissos diferentes entre tempo de espera, resposta, justiça e sobrecarga.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Sistemas Operacionais",
+            "subarea": "Escalonamento",
+            "habilidade": "Comparar políticas de escalonamento",
+            "objeto_conhecimento": "Escalonamento de CPU",
+            "palavras_chave": [
+              "FCFS",
+              "SJF",
+              "Round Robin",
+              "escalonamento"
+            ],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 76,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-sistemas-operacionais-escalonamento-de-cpu"
+            ],
+            "fontes": [
+              {
+                "id": "seed-sistemas-operacionais-escalonamento-de-cpu",
+                "area": "Sistemas Operacionais",
+                "subarea": "Escalonamento",
+                "objeto_conhecimento": "Escalonamento de CPU",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 36.279688,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "cpu",
+                  "escalonamento",
+                  "escalonamento__cpu",
+                  "escalonamento__escalonamento",
+                  "politicas",
+                  "politicas__escalonamento"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 5,
+            "consulta_normalizada": [
+              "conceitual",
+              "cpu",
+              "escalonamento",
+              "foco",
+              "politicas"
+            ],
+            "ranking": [
+              {
+                "id": "seed-sistemas-operacionais-escalonamento-de-cpu",
+                "score": 36.279688,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 8.840521,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-estados",
+                "score": 8.215084,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-so-memoria-002",
+                "score": 5.299114,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 5.259016,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "74cd481d495fb385"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2081,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "STEM",
+        "created_at": "2026-10-21T19:10:41.763387+00:00",
+        "payload": {
+          "enunciado": "Um conjunto de cinco processos CPU‑bound está pronto para execução, e seus tempos de burst são conhecidos: P1=4 ms, P2=2 ms, P3=6 ms, P4=3 ms e P5=5 ms. O sistema deve escolher uma política de escalonamento que minimize o tempo médio de espera desses processos, sem considerar requisitos de resposta em tempo real nem sobrecarga de troca de contexto. Qual política de escalonamento atende melhor esse objetivo?",
+          "resposta_correta": "Shortest Job First (SJF)",
+          "explicacao": "SJF ordena os processos pelo menor tempo de burst primeiro, o que reduz o tempo de espera acumulado de todos os processos e, consequentemente, minimiza a média de espera. Como os bursts são conhecidos e não há restrição de tempo real, SJF é a política que otimiza esse critério. Outras políticas (FCFS, Round Robin ou prioridade) podem deixar processos curtos esperando atrás de processos mais longos, aumentando a média de espera.",
+          "competencia": "Analisar e comparar políticas de escalonamento de CPU quanto ao impacto nos atributos de desempenho",
+          "habilidade": "Comparar políticas de escalonamento",
+          "objeto_conhecimento": "Escalonamento de CPU",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1829,
+            "completion_tokens": 540,
+            "total_tokens": 2369
+          }
+        }
+      },
+      {
+        "id": 2082,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T19:10:41.781130+00:00",
+        "payload": {
+          "enunciado": "Um conjunto de cinco processos CPU‑bound está pronto para execução, e seus tempos de burst são conhecidos: P1=4 ms, P2=2 ms, P3=6 ms, P4=3 ms e P5=5 ms. O sistema deve escolher uma política de escalonamento que minimize o tempo médio de espera desses processos, sem considerar requisitos de resposta em tempo real nem sobrecarga de troca de contexto. Qual política de escalonamento atende melhor esse objetivo?",
+          "resposta_correta": "Shortest Job First (SJF)",
+          "explicacao": "SJF ordena os processos pelo menor tempo de burst primeiro, o que reduz o tempo de espera acumulado de todos os processos e, consequentemente, minimiza a média de espera. Como os bursts são conhecidos e não há restrição de tempo real, SJF é a política que otimiza esse critério. Outras políticas (FCFS, Round Robin ou prioridade) podem deixar processos curtos esperando atrás de processos mais longos, aumentando a média de espera.",
+          "competencia": "Analisar e comparar políticas de escalonamento de CPU quanto ao impacto nos atributos de desempenho",
+          "habilidade": "Comparar políticas de escalonamento",
+          "objeto_conhecimento": "Escalonamento de CPU",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1829,
+            "completion_tokens": 540,
+            "total_tokens": 2369
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2083,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:11:30.560945+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"process\" (similaridade=0.88 com \"processos\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"processes\" (similaridade=0.89 com \"processos\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 617,
+              "output_tokens": 69,
+              "total_tokens": 686
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2084,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:11:30.575023+00:00",
+        "payload": {
+          "texto": "First Come First Serve (FCFS)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"process\" (similaridade=0.88 com \"processos\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"processes\" (similaridade=0.89 com \"processos\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 617,
+                "output_tokens": 69,
+                "total_tokens": 686
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2085,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:11:30.584686+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2086,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:11:30.594486+00:00",
+        "payload": {
+          "texto": "Round Robin (RR) with a time quantum of 2 ms",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"process\" (similaridade=0.88 com \"processos\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"processes\" (similaridade=0.89 com \"processos\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 617,
+                "output_tokens": 69,
+                "total_tokens": 686
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2087,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:11:30.610806+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2088,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:12:09.704937+00:00",
+        "payload": [
+          {
+            "texto": "Preemptive Shortest Job Next (PSJN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Priority",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round-Robin (RR)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Highest Response Ratio (HRR)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 2,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "First Come First Serve (FCFS)",
+              "Round Robin (RR) with a time quantum of 2 ms"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 673,
+              "output_tokens": 39,
+              "total_tokens": 712
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 2089,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:12:09.715876+00:00",
+        "payload": {
+          "texto": "Preemptive Shortest Job Next (PSJN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "First Come First Serve (FCFS)",
+                "Round Robin (RR) with a time quantum of 2 ms"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 673,
+                "output_tokens": 39,
+                "total_tokens": 712
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2090,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:12:09.722700+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preemptive Shortest Job Next (PSJN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2091,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:12:09.732610+00:00",
+        "payload": {
+          "texto": "Priority",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "First Come First Serve (FCFS)",
+                "Round Robin (RR) with a time quantum of 2 ms"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 673,
+                "output_tokens": 39,
+                "total_tokens": 712
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2092,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:12:09.738239+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preemptive Shortest Job Next (PSJN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Priority",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2093,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T19:12:09.748976+00:00",
+        "payload": {
+          "texto": "Round-Robin (RR)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "First Come First Serve (FCFS)",
+                "Round Robin (RR) with a time quantum of 2 ms"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 673,
+                "output_tokens": 39,
+                "total_tokens": 712
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2094,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:12:09.754179+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preemptive Shortest Job Next (PSJN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Priority",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round-Robin (RR)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2095,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T19:12:09.764729+00:00",
+        "payload": {
+          "texto": "Highest Response Ratio (HRR)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 3,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 2,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "First Come First Serve (FCFS)",
+                "Round Robin (RR) with a time quantum of 2 ms"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 673,
+                "output_tokens": 39,
+                "total_tokens": 712
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2096,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:12:09.768521+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preemptive Shortest Job Next (PSJN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Priority",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round-Robin (RR)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Highest Response Ratio (HRR)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2097,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T19:13:29.324578+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "First Come First Serve (FCFS)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Round Robin (RR) with a time quantum of 2 ms",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Preemptive Shortest Job Next (PSJN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Priority",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 669,
+            "output_tokens": 128,
+            "total_tokens": 797
+          }
+        }
+      },
+      {
+        "id": 2098,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T19:13:29.336974+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "First Come First Serve (FCFS)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Round Robin (RR) with a time quantum of 2 ms",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Preemptive Shortest Job Next (PSJN)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Priority",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 669,
+            "output_tokens": 128,
+            "total_tokens": 797
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2099,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:13:29.345111+00:00",
+        "payload": {
+          "texto": "First Come First Serve (FCFS)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 669,
+              "output_tokens": 128,
+              "total_tokens": 797
+            }
+          }
+        }
+      },
+      {
+        "id": 2100,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:13:29.353574+00:00",
+        "payload": {
+          "texto": "Round Robin (RR) with a time quantum of 2 ms",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 669,
+              "output_tokens": 128,
+              "total_tokens": 797
+            }
+          }
+        }
+      },
+      {
+        "id": 2101,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:13:29.359157+00:00",
+        "payload": {
+          "texto": "Preemptive Shortest Job Next (PSJN)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 669,
+              "output_tokens": 128,
+              "total_tokens": 797
+            }
+          }
+        }
+      },
+      {
+        "id": 2102,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:13:29.364923+00:00",
+        "payload": {
+          "texto": "Priority",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 669,
+              "output_tokens": 128,
+              "total_tokens": 797
+            }
+          }
+        }
+      },
+      {
+        "id": 2103,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T19:13:29.384581+00:00",
+        "payload": [
+          {
+            "texto": "First Come First Serve (FCFS)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Round Robin (RR) with a time quantum of 2 ms",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Preemptive Shortest Job Next (PSJN)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Priority",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2104,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T19:13:29.416481+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2105,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T19:13:29.425415+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1808,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T19:10:38.477827+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-045",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Comparar políticas de escalonamento. Foco conceitual: Escalonamento de CPU.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Comparar políticas de escalonamento",
+          "objeto_conhecimento": "Escalonamento de CPU",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1809,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T19:10:39.426897+00:00",
+        "evidence": {
+          "id": "seed-sistemas-operacionais-escalonamento-de-cpu"
+        }
+      },
+      {
+        "id": 1810,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T19:10:41.772217+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1829,
+            "completion_tokens": 540,
+            "total_tokens": 2369
+          }
+        }
+      },
+      {
+        "id": 1811,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T19:13:29.393801+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1812,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "version_id": "fac58c32-4e18-4d0c-b5a5-11c425124ef0",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T19:13:29.409368+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1813,
+        "request_id": "334711ec-0d72-4e8d-9a3e-ca066625d488",
+        "version_id": "fac58c32-4e18-4d0c-b5a5-11c425124ef0",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T19:13:29.439841+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 6,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 170.96
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

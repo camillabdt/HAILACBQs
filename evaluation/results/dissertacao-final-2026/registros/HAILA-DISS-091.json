@@ -1,0 +1,1491 @@
+{
+  "captured_at_utc": "2026-10-21T23:08:51.821950+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-091",
+    "execution_order": 91,
+    "corpus_id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+    "area": "Inteligência Artificial",
+    "subarea": "Redes Neurais",
+    "habilidade": "Explicar otimização em redes",
+    "objeto_conhecimento": "Treinamento de redes neurais",
+    "dificuldade_alvo": 1,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+    "texto_base": "Redes neurais combinam transformações parametrizadas e funções de ativação. Treinamento usa retropropagação para calcular gradientes e um otimizador para ajustar pesos com base em uma função de perda.",
+    "objetivo_pedagogico": "Explicar otimização em redes. Foco conceitual: Treinamento de redes neurais."
+  },
+  "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+  "create_response": {
+    "id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-091",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:07:12.712659+00:00",
+    "updated_at": "2026-10-21T22:07:12.712659+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-091",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Explicar otimização em redes. Foco conceitual: Treinamento de redes neurais.",
+      "dificuldade": 1,
+      "competencia": null,
+      "habilidade": "Explicar otimização em redes",
+      "objeto_conhecimento": "Treinamento de redes neurais",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+    "version": {
+      "id": "709f5fc9-b743-4151-baff-f2e5a240962f",
+      "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:08:51.779569+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Durante o treinamento de uma rede neural feed‑forward, o algoritmo de retropropagação calcula os gradientes da função de perda em relação aos pesos e, em seguida, um otimizador utiliza esses gradientes para atualizar os pesos. Considerando esse fluxo, qual é a principal função do otimizador ao ajustar os pesos da rede?",
+        "alternativas": [
+          "Minimizar a função de perda atualizando os pesos na direção oposta ao gradiente calculado.",
+          "Realizar operações matemáticas complexas.",
+          "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+          "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+          "Determinar quantos pesos são necessários para realizar a tarefa desejada."
+        ],
+        "correta": 0,
+        "explicacao": "O otimizador recebe os gradientes produzidos pela retropropagação e modifica os pesos de modo a reduzir o valor da função de perda. Ele faz isso deslocando cada peso na direção do gradiente negativo (ou usando variações como momento, Adam etc.), buscando o ponto de mínimo da perda. Não cabe ao otimizador calcular os gradientes, escolher a arquitetura ou definir apenas a taxa de aprendizado; sua responsabilidade central é a minimização da perda por meio da atualização dos pesos.",
+        "competencia": "Analisar e aplicar técnicas de otimização no treinamento de modelos de aprendizado de máquina.",
+        "habilidade": "Explicar otimização em redes",
+        "objeto_conhecimento": "Treinamento de redes neurais",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: funcao, perda",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: funcao, perda",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 5,
+    "active_distractors": 4,
+    "reserve_distractors": 1,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 1
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 65.328,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-091",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:07:12.712659+00:00",
+      "updated_at": "2026-10-21T23:08:51.799715+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-091",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Explicar otimização em redes. Foco conceitual: Treinamento de redes neurais.",
+        "dificuldade": 1,
+        "competencia": null,
+        "habilidade": "Explicar otimização em redes",
+        "objeto_conhecimento": "Treinamento de redes neurais",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "709f5fc9-b743-4151-baff-f2e5a240962f",
+        "version_number": 1,
+        "created_at": "2026-10-21T23:08:51.779569+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "709f5fc9-b743-4151-baff-f2e5a240962f",
+      "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+      "version_number": 1,
+      "created_at": "2026-10-21T23:08:51.779569+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Durante o treinamento de uma rede neural feed‑forward, o algoritmo de retropropagação calcula os gradientes da função de perda em relação aos pesos e, em seguida, um otimizador utiliza esses gradientes para atualizar os pesos. Considerando esse fluxo, qual é a principal função do otimizador ao ajustar os pesos da rede?",
+        "alternativas": [
+          "Minimizar a função de perda atualizando os pesos na direção oposta ao gradiente calculado.",
+          "Realizar operações matemáticas complexas.",
+          "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+          "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+          "Determinar quantos pesos são necessários para realizar a tarefa desejada."
+        ],
+        "correta": 0,
+        "explicacao": "O otimizador recebe os gradientes produzidos pela retropropagação e modifica os pesos de modo a reduzir o valor da função de perda. Ele faz isso deslocando cada peso na direção do gradiente negativo (ou usando variações como momento, Adam etc.), buscando o ponto de mínimo da perda. Não cabe ao otimizador calcular os gradientes, escolher a arquitetura ou definir apenas a taxa de aprendizado; sua responsabilidade central é a minimização da perda por meio da atualização dos pesos.",
+        "competencia": "Analisar e aplicar técnicas de otimização no treinamento de modelos de aprendizado de máquina.",
+        "habilidade": "Explicar otimização em redes",
+        "objeto_conhecimento": "Treinamento de redes neurais",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 3147,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T23:07:46.860754+00:00",
+        "payload": {
+          "id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+          "texto": "[Fonte 1: seed-inteligncia-artificial-treinamento-de-redes-neurais | Inteligência Artificial | Treinamento de redes neurais]\nRedes neurais combinam transformações parametrizadas e funções de ativação. Treinamento usa retropropagação para calcular gradientes e um otimizador para ajustar pesos com base em uma função de perda.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Inteligência Artificial",
+            "subarea": "Redes Neurais",
+            "habilidade": "Explicar otimização em redes",
+            "objeto_conhecimento": "Treinamento de redes neurais",
+            "palavras_chave": [
+              "rede neural",
+              "backpropagation",
+              "gradiente",
+              "função de perda"
+            ],
+            "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 97,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Inteligência Artificial",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-inteligncia-artificial-treinamento-de-redes-neurais"
+            ],
+            "fontes": [
+              {
+                "id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+                "area": "Inteligência Artificial",
+                "subarea": "Redes Neurais",
+                "objeto_conhecimento": "Treinamento de redes neurais",
+                "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+                "score": 43.110641,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "otimizacao",
+                  "otimizacao__redes",
+                  "rede_neural",
+                  "rede_neural__otimizacao",
+                  "redes",
+                  "redes__treinamento",
+                  "treinamento",
+                  "treinamento__rede_neural"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 2,
+            "consulta_normalizada": [
+              "conceitual",
+              "foco",
+              "otimizacao",
+              "rede_neural",
+              "redes",
+              "treinamento"
+            ],
+            "ranking": [
+              {
+                "id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+                "score": 43.110641,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "rag-ia-aprendizado-011",
+                "score": 7.143106,
+                "area": "Inteligência Artificial"
+              }
+            ],
+            "query_fingerprint": "eb1f4bf055c9b006"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 3148,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "STEM",
+        "created_at": "2026-10-21T23:07:50.814942+00:00",
+        "payload": {
+          "enunciado": "Durante o treinamento de uma rede neural feed‑forward, o algoritmo de retropropagação calcula os gradientes da função de perda em relação aos pesos e, em seguida, um otimizador utiliza esses gradientes para atualizar os pesos. Considerando esse fluxo, qual é a principal função do otimizador ao ajustar os pesos da rede?",
+          "resposta_correta": "Minimizar a função de perda atualizando os pesos na direção oposta ao gradiente calculado.",
+          "explicacao": "O otimizador recebe os gradientes produzidos pela retropropagação e modifica os pesos de modo a reduzir o valor da função de perda. Ele faz isso deslocando cada peso na direção do gradiente negativo (ou usando variações como momento, Adam etc.), buscando o ponto de mínimo da perda. Não cabe ao otimizador calcular os gradientes, escolher a arquitetura ou definir apenas a taxa de aprendizado; sua responsabilidade central é a minimização da perda por meio da atualização dos pesos.",
+          "competencia": "Analisar e aplicar técnicas de otimização no treinamento de modelos de aprendizado de máquina.",
+          "habilidade": "Explicar otimização em redes",
+          "objeto_conhecimento": "Treinamento de redes neurais",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1751,
+            "completion_tokens": 649,
+            "total_tokens": 2400
+          }
+        }
+      },
+      {
+        "id": 3149,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T23:07:50.822350+00:00",
+        "payload": {
+          "enunciado": "Durante o treinamento de uma rede neural feed‑forward, o algoritmo de retropropagação calcula os gradientes da função de perda em relação aos pesos e, em seguida, um otimizador utiliza esses gradientes para atualizar os pesos. Considerando esse fluxo, qual é a principal função do otimizador ao ajustar os pesos da rede?",
+          "resposta_correta": "Minimizar a função de perda atualizando os pesos na direção oposta ao gradiente calculado.",
+          "explicacao": "O otimizador recebe os gradientes produzidos pela retropropagação e modifica os pesos de modo a reduzir o valor da função de perda. Ele faz isso deslocando cada peso na direção do gradiente negativo (ou usando variações como momento, Adam etc.), buscando o ponto de mínimo da perda. Não cabe ao otimizador calcular os gradientes, escolher a arquitetura ou definir apenas a taxa de aprendizado; sua responsabilidade central é a minimização da perda por meio da atualização dos pesos.",
+          "competencia": "Analisar e aplicar técnicas de otimização no treinamento de modelos de aprendizado de máquina.",
+          "habilidade": "Explicar otimização em redes",
+          "objeto_conhecimento": "Treinamento de redes neurais",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1751,
+            "completion_tokens": 649,
+            "total_tokens": 2400
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 3150,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T23:08:19.071609+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 592,
+              "output_tokens": 85,
+              "total_tokens": 677
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Atualizar os valores das entradas da rede de acordo com os pesos.",
+              "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+            }
+          ],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3151,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:08:19.077973+00:00",
+        "payload": {
+          "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 592,
+                "output_tokens": 85,
+                "total_tokens": 677
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Atualizar os valores das entradas da rede de acordo com os pesos.",
+                "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 3152,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:08:19.081990+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3153,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:08:19.089061+00:00",
+        "payload": {
+          "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 592,
+                "output_tokens": 85,
+                "total_tokens": 677
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Atualizar os valores das entradas da rede de acordo com os pesos.",
+                "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 3154,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:08:19.092812+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3155,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:08:19.098212+00:00",
+        "payload": {
+          "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 592,
+                "output_tokens": 85,
+                "total_tokens": 677
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Atualizar os valores das entradas da rede de acordo com os pesos.",
+                "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 3156,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:08:19.103673+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3157,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T23:08:41.504336+00:00",
+        "payload": [
+          {
+            "texto": "Realizar operações matemáticas complexas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Gerar novas redes neurais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Calcular\" (similaridade=0.93 com \"calcula\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 3,
+            "evitados": [
+              "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+              "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+              "Determinar quantos pesos são necessários para realizar a tarefa desejada."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 687,
+              "output_tokens": 57,
+              "total_tokens": 744
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Atualizar os parâmetros das funções de ativação da camada oculta.",
+              "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+            }
+          ],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 3158,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T23:08:41.509786+00:00",
+        "payload": {
+          "texto": "Realizar operações matemáticas complexas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Calcular\" (similaridade=0.93 com \"calcula\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+                "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+                "Determinar quantos pesos são necessários para realizar a tarefa desejada."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 687,
+                "output_tokens": 57,
+                "total_tokens": 744
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Atualizar os parâmetros das funções de ativação da camada oculta.",
+                "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 3159,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:08:41.515722+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Realizar operações matemáticas complexas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3160,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T23:08:41.522269+00:00",
+        "payload": {
+          "texto": "Gerar novas redes neurais.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Calcular\" (similaridade=0.93 com \"calcula\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+                "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+                "Determinar quantos pesos são necessários para realizar a tarefa desejada."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 687,
+                "output_tokens": 57,
+                "total_tokens": 744
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Atualizar os parâmetros das funções de ativação da camada oculta.",
+                "motivo": "possivel_deformacao_lexical:Atualizar~atualizando:0.80"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 3161,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T23:08:41.535434+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Realizar operações matemáticas complexas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Gerar novas redes neurais.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3162,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T23:08:51.747590+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Realizar operações matemáticas complexas.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 689,
+            "output_tokens": 9,
+            "total_tokens": 698
+          }
+        }
+      },
+      {
+        "id": 3163,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T23:08:51.751371+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Realizar operações matemáticas complexas.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 689,
+            "output_tokens": 9,
+            "total_tokens": 698
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 3164,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:08:51.755662+00:00",
+        "payload": {
+          "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 9,
+              "total_tokens": 698
+            }
+          }
+        }
+      },
+      {
+        "id": 3165,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:08:51.758090+00:00",
+        "payload": {
+          "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 9,
+              "total_tokens": 698
+            }
+          }
+        }
+      },
+      {
+        "id": 3166,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:08:51.760350+00:00",
+        "payload": {
+          "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 9,
+              "total_tokens": 698
+            }
+          }
+        }
+      },
+      {
+        "id": 3167,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T23:08:51.764208+00:00",
+        "payload": {
+          "texto": "Realizar operações matemáticas complexas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 689,
+              "output_tokens": 9,
+              "total_tokens": 698
+            }
+          }
+        }
+      },
+      {
+        "id": 3168,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T23:08:51.773519+00:00",
+        "payload": [
+          {
+            "texto": "Ajustar os valores dos pesos conforme determinados por uma lógica aleatória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustá-los para minimizar a diferença entre a saída esperada e a realizada pela rede.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Determinar quantos pesos são necessários para realizar a tarefa desejada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Realizar operações matemáticas complexas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 3169,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T23:08:51.788220+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: funcao, perda",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 3170,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T23:08:51.795502+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: funcao, perda",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 1
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 260,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: funcao, perda",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T23:08:51.792469+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1871,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:07:12.713497+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-091",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Explicar otimização em redes. Foco conceitual: Treinamento de redes neurais.",
+          "dificuldade": 1,
+          "competencia": null,
+          "habilidade": "Explicar otimização em redes",
+          "objeto_conhecimento": "Treinamento de redes neurais",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 2094,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T23:07:46.867727+00:00",
+        "evidence": {
+          "id": "seed-inteligncia-artificial-treinamento-de-redes-neurais"
+        }
+      },
+      {
+        "id": 2095,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T23:07:50.817789+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1751,
+            "completion_tokens": 649,
+            "total_tokens": 2400
+          }
+        }
+      },
+      {
+        "id": 2096,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T23:08:51.776866+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2097,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "version_id": "709f5fc9-b743-4151-baff-f2e5a240962f",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T23:08:51.784752+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2098,
+        "request_id": "f1ebefc7-bf13-4463-ba0d-300306f855ff",
+        "version_id": "709f5fc9-b743-4151-baff-f2e5a240962f",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T23:08:51.799874+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: funcao, perda",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: funcao, perda",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 3699.09
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

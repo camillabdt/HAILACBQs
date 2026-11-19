@@ -1,0 +1,1523 @@
+{
+  "captured_at_utc": "2026-10-21T22:35:05.108196+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-059",
+    "execution_order": 59,
+    "corpus_id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+    "area": "Segurança da Informação",
+    "subarea": "Criptografia",
+    "habilidade": "Comparar mecanismos criptográficos",
+    "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+    "texto_base": "Criptografia simétrica utiliza uma chave compartilhada e é eficiente para grandes volumes. Criptografia assimétrica usa pares de chaves e viabiliza mecanismos como troca de chaves, autenticação e assinatura digital.",
+    "objetivo_pedagogico": "Comparar mecanismos criptográficos. Foco conceitual: Criptografia simétrica e assimétrica."
+  },
+  "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+  "create_response": {
+    "id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-059",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:05:54.899512+00:00",
+    "updated_at": "2026-10-21T22:05:54.899512+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-059",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Comparar mecanismos criptográficos. Foco conceitual: Criptografia simétrica e assimétrica.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Comparar mecanismos criptográficos",
+      "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+    "version": {
+      "id": "1c5471f8-b107-48ef-9a21-31b3782d32b8",
+      "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:35:05.065313+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa precisa enviar um arquivo de 5 GB a um parceiro por um canal inseguro. Ela pode trocar previamente um pequeno volume de dados de forma segura, mas precisa garantir a confidencialidade do conteúdo do arquivo ao transmiti‑lo. Qual das duas categorias de criptografia (simétrica ou assimétrica) é a mais indicada para criptografar o próprio arquivo, considerando a eficiência de processamento?",
+        "alternativas": [
+          "Asimetria AES",
+          "Acesso direto ao disco",
+          "Cifras de chave pública",
+          "Simétrica privada",
+          "Criptografia simétrica"
+        ],
+        "correta": 4,
+        "explicacao": "A criptografia simétrica utiliza uma única chave compartilhada e possui algoritmos (como AES) que são muito mais rápidos e exigem menos recursos computacionais que os algoritmos assimétricos (como RSA). Por isso, para criptografar grandes volumes de dados, como um arquivo de 5 GB, a criptografia simétrica oferece maior eficiência de processamento, enquanto a criptografia assimétrica é mais adequada para a troca segura da chave que será usada na criptografia simétrica.",
+        "competencia": "Analisar e comparar técnicas de segurança da informação para selecionar a solução criptográfica mais adequada ao contexto apresentado",
+        "habilidade": "Comparar mecanismos criptográficos",
+        "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "gabarito_repetido_no_enunciado",
+        "etapa": "NUCLEO",
+        "campo": "enunciado",
+        "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: criptografia",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "gabarito_repetido_no_enunciado",
+        "etapa": "NUCLEO",
+        "campo": "enunciado",
+        "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "reparo": "NUCLEO"
+      },
+      {
+        "codigo": "iwf_repeticao_entrega_gabarito",
+        "etapa": "DETERMINISTICA",
+        "campo": "enunciado",
+        "evidencia": "termos exclusivos repetidos no gabarito: criptografia",
+        "reparo": "NUCLEO"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 89.892,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-059",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-10-21T22:05:54.899512+00:00",
+      "updated_at": "2026-10-21T22:35:05.088425+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-059",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Comparar mecanismos criptográficos. Foco conceitual: Criptografia simétrica e assimétrica.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Comparar mecanismos criptográficos",
+        "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "1c5471f8-b107-48ef-9a21-31b3782d32b8",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:35:05.065313+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "1c5471f8-b107-48ef-9a21-31b3782d32b8",
+      "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:35:05.065313+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa precisa enviar um arquivo de 5 GB a um parceiro por um canal inseguro. Ela pode trocar previamente um pequeno volume de dados de forma segura, mas precisa garantir a confidencialidade do conteúdo do arquivo ao transmiti‑lo. Qual das duas categorias de criptografia (simétrica ou assimétrica) é a mais indicada para criptografar o próprio arquivo, considerando a eficiência de processamento?",
+        "alternativas": [
+          "Asimetria AES",
+          "Acesso direto ao disco",
+          "Cifras de chave pública",
+          "Simétrica privada",
+          "Criptografia simétrica"
+        ],
+        "correta": 4,
+        "explicacao": "A criptografia simétrica utiliza uma única chave compartilhada e possui algoritmos (como AES) que são muito mais rápidos e exigem menos recursos computacionais que os algoritmos assimétricos (como RSA). Por isso, para criptografar grandes volumes de dados, como um arquivo de 5 GB, a criptografia simétrica oferece maior eficiência de processamento, enquanto a criptografia assimétrica é mais adequada para a troca segura da chave que será usada na criptografia simétrica.",
+        "competencia": "Analisar e comparar técnicas de segurança da informação para selecionar a solução criptográfica mais adequada ao contexto apresentado",
+        "habilidade": "Comparar mecanismos criptográficos",
+        "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2402,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:33:35.581296+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+          "texto": "[Fonte 1: seed-segurana-da-informao-criptografia-simtrica-e-assimtrica | Segurança da Informação | Criptografia simétrica e assimétrica]\nCriptografia simétrica utiliza uma chave compartilhada e é eficiente para grandes volumes. Criptografia assimétrica usa pares de chaves e viabiliza mecanismos como troca de chaves, autenticação e assinatura digital.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Criptografia",
+            "habilidade": "Comparar mecanismos criptográficos",
+            "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+            "palavras_chave": [
+              "AES",
+              "RSA",
+              "simétrica",
+              "assimétrica",
+              "chave pública"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 99,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "area": "Segurança da Informação",
+                "subarea": "Criptografia",
+                "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 51.816101,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "assimetrica",
+                  "criptografia",
+                  "criptografia__simetrica",
+                  "criptograficos",
+                  "criptograficos__criptografia",
+                  "mecanismos",
+                  "mecanismos__criptograficos",
+                  "simetrica",
+                  "simetrica__assimetrica"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 6,
+            "consulta_normalizada": [
+              "assimetrica",
+              "conceitual",
+              "criptografia",
+              "criptograficos",
+              "foco",
+              "mecanismos",
+              "simetrica"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "score": 51.816101,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "score": 12.094171,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-autenticao-multifator-e-credenciais",
+                "score": 5.49252,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-matemtica-para-computao-relaes-de-equivalncia-e-ordem",
+                "score": 5.302178,
+                "area": "Matemática para Computação"
+              },
+              {
+                "id": "seed-redes-de-computadores-tls-e-proteo-do-transporte",
+                "score": 4.675182,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-representao-binria-e-complemento-de-dois",
+                "score": 4.278232,
+                "area": "Arquitetura e Organização de Computadores"
+              }
+            ],
+            "query_fingerprint": "8b0c97cce72f7454"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2403,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:33:38.077043+00:00",
+        "payload": {
+          "enunciado": "Uma empresa precisa enviar um arquivo de 5 GB a um parceiro por um canal inseguro. Ela pode trocar previamente um pequeno volume de dados de forma segura, mas precisa garantir a confidencialidade do conteúdo do arquivo ao transmiti‑lo. Qual das duas categorias de criptografia (simétrica ou assimétrica) é a mais indicada para criptografar o próprio arquivo, considerando a eficiência de processamento?",
+          "resposta_correta": "Criptografia simétrica",
+          "explicacao": "A criptografia simétrica utiliza uma única chave compartilhada e possui algoritmos (como AES) que são muito mais rápidos e exigem menos recursos computacionais que os algoritmos assimétricos (como RSA). Por isso, para criptografar grandes volumes de dados, como um arquivo de 5 GB, a criptografia simétrica oferece maior eficiência de processamento, enquanto a criptografia assimétrica é mais adequada para a troca segura da chave que será usada na criptografia simétrica.",
+          "competencia": "Analisar e comparar técnicas de segurança da informação para selecionar a solução criptográfica mais adequada ao contexto apresentado",
+          "habilidade": "Comparar mecanismos criptográficos",
+          "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1963,
+            "completion_tokens": 687,
+            "total_tokens": 2650
+          }
+        }
+      },
+      {
+        "id": 2404,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "STEM_QUALITY_FLAGS",
+        "created_at": "2026-10-21T22:33:38.093579+00:00",
+        "payload": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "blocking_policy": "essential_fields_only"
+        }
+      },
+      {
+        "id": 2405,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:33:38.098257+00:00",
+        "payload": {
+          "enunciado": "Uma empresa precisa enviar um arquivo de 5 GB a um parceiro por um canal inseguro. Ela pode trocar previamente um pequeno volume de dados de forma segura, mas precisa garantir a confidencialidade do conteúdo do arquivo ao transmiti‑lo. Qual das duas categorias de criptografia (simétrica ou assimétrica) é a mais indicada para criptografar o próprio arquivo, considerando a eficiência de processamento?",
+          "resposta_correta": "Criptografia simétrica",
+          "explicacao": "A criptografia simétrica utiliza uma única chave compartilhada e possui algoritmos (como AES) que são muito mais rápidos e exigem menos recursos computacionais que os algoritmos assimétricos (como RSA). Por isso, para criptografar grandes volumes de dados, como um arquivo de 5 GB, a criptografia simétrica oferece maior eficiência de processamento, enquanto a criptografia assimétrica é mais adequada para a troca segura da chave que será usada na criptografia simétrica.",
+          "competencia": "Analisar e comparar técnicas de segurança da informação para selecionar a solução criptográfica mais adequada ao contexto apresentado",
+          "habilidade": "Comparar mecanismos criptográficos",
+          "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1963,
+            "completion_tokens": 687,
+            "total_tokens": 2650
+          },
+          "locked": true,
+          "quality_flags": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2406,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:33:53.885091+00:00",
+        "payload": [
+          {
+            "texto": "Simétrica privada",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Assimetria\" (similaridade=0.95 com \"assimetrica\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 1,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 599,
+              "output_tokens": 43,
+              "total_tokens": 642
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2407,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:33:53.890899+00:00",
+        "payload": {
+          "texto": "Simétrica privada",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Assimetria\" (similaridade=0.95 com \"assimetrica\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 1,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 599,
+                "output_tokens": 43,
+                "total_tokens": 642
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 2408,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:33:53.893217+00:00",
+        "payload": [
+          {
+            "texto": "Simétrica privada",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2409,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:34:11.970833+00:00",
+        "payload": [
+          {
+            "texto": "Acesso direto ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cifras de chave pública",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 3,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 3,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "Simétrica privada"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 638,
+              "output_tokens": 47,
+              "total_tokens": 685
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 3
+        }
+      },
+      {
+        "id": 2410,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:34:11.975298+00:00",
+        "payload": {
+          "texto": "Acesso direto ao disco",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Simétrica privada"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 638,
+                "output_tokens": 47,
+                "total_tokens": 685
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2411,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:34:11.979189+00:00",
+        "payload": [
+          {
+            "texto": "Simétrica privada",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso direto ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2412,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:34:11.982070+00:00",
+        "payload": {
+          "texto": "Cifras de chave pública",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografa\" (similaridade=0.96 com \"criptografia\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Simétrica privada"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 638,
+                "output_tokens": 47,
+                "total_tokens": 685
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 2413,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:34:11.986506+00:00",
+        "payload": [
+          {
+            "texto": "Simétrica privada",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso direto ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cifras de chave pública",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2414,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:34:29.217072+00:00",
+        "payload": [
+          {
+            "texto": "Asimetria AES",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografeira\" (similaridade=0.92 com \"criptografia\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Assimetria\" (similaridade=0.95 com \"assimetrica\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 2,
+            "evitados": [
+              "Simétrica privada",
+              "Acesso direto ao disco",
+              "Cifras de chave pública"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 654,
+              "output_tokens": 43,
+              "total_tokens": 697
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Criptografação assíncrona",
+              "motivo": "possivel_deformacao_lexical:Criptografação~criptografia:0.85"
+            }
+          ],
+          "candidatos_no_lote": 1,
+          "round": 3,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 2415,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:34:29.219656+00:00",
+        "payload": {
+          "texto": "Asimetria AES",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Criptografeira\" (similaridade=0.92 com \"criptografia\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Assimetria\" (similaridade=0.95 com \"assimetrica\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 2,
+              "evitados": [
+                "Simétrica privada",
+                "Acesso direto ao disco",
+                "Cifras de chave pública"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 654,
+                "output_tokens": 43,
+                "total_tokens": 697
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Criptografação assíncrona",
+                "motivo": "possivel_deformacao_lexical:Criptografação~criptografia:0.85"
+              }
+            ],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 2416,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:34:29.223901+00:00",
+        "payload": [
+          {
+            "texto": "Simétrica privada",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso direto ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cifras de chave pública",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Asimetria AES",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2417,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:35:05.031719+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Simétrica privada",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Acesso direto ao disco",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cifras de chave pública",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Asimetria AES",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 659,
+            "output_tokens": 128,
+            "total_tokens": 787
+          }
+        }
+      },
+      {
+        "id": 2418,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:35:05.036506+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Simétrica privada",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Acesso direto ao disco",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Cifras de chave pública",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Asimetria AES",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 659,
+            "output_tokens": 128,
+            "total_tokens": 787
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2419,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:35:05.039656+00:00",
+        "payload": {
+          "texto": "Simétrica privada",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 128,
+              "total_tokens": 787
+            }
+          }
+        }
+      },
+      {
+        "id": 2420,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:35:05.044562+00:00",
+        "payload": {
+          "texto": "Acesso direto ao disco",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 128,
+              "total_tokens": 787
+            }
+          }
+        }
+      },
+      {
+        "id": 2421,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:35:05.047728+00:00",
+        "payload": {
+          "texto": "Cifras de chave pública",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 128,
+              "total_tokens": 787
+            }
+          }
+        }
+      },
+      {
+        "id": 2422,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:35:05.050914+00:00",
+        "payload": {
+          "texto": "Asimetria AES",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 659,
+              "output_tokens": 128,
+              "total_tokens": 787
+            }
+          }
+        }
+      },
+      {
+        "id": 2423,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:35:05.056954+00:00",
+        "payload": [
+          {
+            "texto": "Simétrica privada",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Acesso direto ao disco",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Cifras de chave pública",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Asimetria AES",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2424,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:35:05.076718+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: criptografia",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2425,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:35:05.083050+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: criptografia",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 240,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "code": "gabarito_repetido_no_enunciado",
+        "stage": "NUCLEO",
+        "field": "enunciado",
+        "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:33:38.089765+00:00"
+      },
+      {
+        "id": 241,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: criptografia",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-10-21T22:35:05.080272+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1839,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:05:54.900426+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-059",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Comparar mecanismos criptográficos. Foco conceitual: Criptografia simétrica e assimétrica.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Comparar mecanismos criptográficos",
+          "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1934,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:33:35.587246+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica"
+        }
+      },
+      {
+        "id": 1935,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:33:38.084115+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1963,
+            "completion_tokens": 687,
+            "total_tokens": 2650
+          }
+        }
+      },
+      {
+        "id": 1936,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:35:05.060607+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1937,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "version_id": "1c5471f8-b107-48ef-9a21-31b3782d32b8",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:35:05.070902+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1938,
+        "request_id": "da2d3b07-0613-44d2-94fb-bca044977cb5",
+        "version_id": "1c5471f8-b107-48ef-9a21-31b3782d32b8",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T22:35:05.088600+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: criptografia",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: criptografia",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 3,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 1750.19
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

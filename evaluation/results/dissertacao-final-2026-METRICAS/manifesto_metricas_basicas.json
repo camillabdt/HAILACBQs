@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2026-10-22T00:58:12.709259+00:00",
+  "source_frozen_manifest_sha256": "74a9d4b4ba99c2f9b6de8b494b50db4acfdd69acf38219b28bbf6e9af467ecc7",
+  "source_sha256s_sha256": "253db4ec20695cdd976a0fa9e4b9437760367201117e177b2c8af4d503167814",
+  "sentence_transformers_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "nltk_metric": "sentence_bleu BLEU-4 + SmoothingFunction.method1",
+  "outputs": [
+    "evaluation/results/dissertacao-final-2026-METRICAS/tabela_mestra_parcial.csv",
+    "evaluation/results/dissertacao-final-2026-METRICAS/distratores_cosine_long.csv",
+    "evaluation/results/dissertacao-final-2026-METRICAS/red_flags_distribuicao.csv",
+    "evaluation/results/dissertacao-final-2026-METRICAS/resumo_metricas_basicas.json"
+  ],
+  "notes": [
+    "Não altera o conjunto FROZEN.",
+    "Não usa BLEU/ROUGE contra referência gold; Self-BLEU é usado somente como diversidade interna.",
+    "Similaridade cosseno é analisada como distribuição, sem limiar arbitrário de qualidade.",
+    "Pass Rate não é confundido com ausência de Red Flags: completion e clean-output são reportados separadamente."
+  ]
+}

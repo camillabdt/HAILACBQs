@@ -1,0 +1,1856 @@
+{
+  "captured_at_utc": "2026-10-21T14:10:34.940625+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-005",
+    "execution_order": 5,
+    "corpus_id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+    "area": "Segurança da Informação",
+    "subarea": "Web",
+    "habilidade": "Identificar vulnerabilidades de aplicações",
+    "objeto_conhecimento": "Injeção e validação de entrada",
+    "dificuldade_alvo": 5,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+    "texto_base": "Falhas de injeção ocorrem quando entrada não confiável altera a interpretação de comandos ou consultas. Consultas parametrizadas, validação apropriada e separação entre dados e comandos reduzem o risco.",
+    "objetivo_pedagogico": "Identificar vulnerabilidades de aplicações. Foco conceitual: Injeção e validação de entrada."
+  },
+  "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+  "create_response": {
+    "id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-005",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T14:08:34.606131+00:00",
+    "updated_at": "2026-10-21T14:08:34.606131+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-005",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Identificar vulnerabilidades de aplicações. Foco conceitual: Injeção e validação de entrada.",
+      "dificuldade": 5,
+      "competencia": null,
+      "habilidade": "Identificar vulnerabilidades de aplicações",
+      "objeto_conhecimento": "Injeção e validação de entrada",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+    "version": {
+      "id": "7d391cc1-6c0b-427f-b9a0-a0aaee97a517",
+      "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:10:34.919000+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um desenvolvedor de uma aplicação web recebe o termo de busca digitado pelo usuário e, para consultar o banco de dados, concatena diretamente esse valor em uma string SQL. Essa prática pode gerar vulnerabilidades de injeção. Qual técnica de mitigação, baseada em tratamento de entrada, é a mais eficaz para impedir que o conteúdo fornecido pelo usuário altere a estrutura da instrução SQL?",
+        "alternativas": [
+          "Utilizando variáveis globais",
+          "Uso de consultas parametrizadas (prepared statements)",
+          "Adotando técnicas de escape",
+          "Ajustando limites de caracteres",
+          "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)"
+        ],
+        "correta": 1,
+        "explicacao": "Consultas parametrizadas separam a lógica da instrução SQL dos dados fornecidos pelo usuário, permitindo que o driver do banco trate os valores como parâmetros e não como parte da sintaxe da query. Dessa forma, caracteres especiais inseridos na entrada não são interpretados como comandos SQL, eliminando a possibilidade de injeção. Essa prática, combinada com validação de tipos e limites de entrada, é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+        "competencia": "Analisar e aplicar mecanismos de segurança para mitigação de vulnerabilidades em aplicações de software",
+        "habilidade": "Identificar vulnerabilidades de aplicações",
+        "objeto_conhecimento": "Injeção e validação de entrada",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 6,
+    "active_distractors": 4,
+    "reserve_distractors": 2,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 2,
+      "repairs": 1,
+      "rejected_total": 1,
+      "active_count": 4,
+      "reserve_count": 2
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 120.321,
+  "history": {
+    "request": {
+      "id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-005",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T14:08:34.606131+00:00",
+      "updated_at": "2026-10-21T14:10:34.931323+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-005",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Identificar vulnerabilidades de aplicações. Foco conceitual: Injeção e validação de entrada.",
+        "dificuldade": 5,
+        "competencia": null,
+        "habilidade": "Identificar vulnerabilidades de aplicações",
+        "objeto_conhecimento": "Injeção e validação de entrada",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "7d391cc1-6c0b-427f-b9a0-a0aaee97a517",
+        "version_number": 1,
+        "created_at": "2026-10-21T14:10:34.919000+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "7d391cc1-6c0b-427f-b9a0-a0aaee97a517",
+      "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+      "version_number": 1,
+      "created_at": "2026-10-21T14:10:34.919000+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um desenvolvedor de uma aplicação web recebe o termo de busca digitado pelo usuário e, para consultar o banco de dados, concatena diretamente esse valor em uma string SQL. Essa prática pode gerar vulnerabilidades de injeção. Qual técnica de mitigação, baseada em tratamento de entrada, é a mais eficaz para impedir que o conteúdo fornecido pelo usuário altere a estrutura da instrução SQL?",
+        "alternativas": [
+          "Utilizando variáveis globais",
+          "Uso de consultas parametrizadas (prepared statements)",
+          "Adotando técnicas de escape",
+          "Ajustando limites de caracteres",
+          "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)"
+        ],
+        "correta": 1,
+        "explicacao": "Consultas parametrizadas separam a lógica da instrução SQL dos dados fornecidos pelo usuário, permitindo que o driver do banco trate os valores como parâmetros e não como parte da sintaxe da query. Dessa forma, caracteres especiais inseridos na entrada não são interpretados como comandos SQL, eliminando a possibilidade de injeção. Essa prática, combinada com validação de tipos e limites de entrada, é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+        "competencia": "Analisar e aplicar mecanismos de segurança para mitigação de vulnerabilidades em aplicações de software",
+        "habilidade": "Identificar vulnerabilidades de aplicações",
+        "objeto_conhecimento": "Injeção e validação de entrada",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1167,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T14:08:35.016700+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+          "texto": "[Fonte 1: seed-segurana-da-informao-injeo-e-validao-de-entrada | Segurança da Informação | Injeção e validação de entrada]\nFalhas de injeção ocorrem quando entrada não confiável altera a interpretação de comandos ou consultas. Consultas parametrizadas, validação apropriada e separação entre dados e comandos reduzem o risco.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Web",
+            "habilidade": "Identificar vulnerabilidades de aplicações",
+            "objeto_conhecimento": "Injeção e validação de entrada",
+            "palavras_chave": [
+              "SQL injection",
+              "injeção",
+              "parametrização",
+              "validação"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 103,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-segurana-da-informao-injeo-e-validao-de-entrada"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+                "area": "Segurança da Informação",
+                "subarea": "Web",
+                "objeto_conhecimento": "Injeção e validação de entrada",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 38.399282,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "entrada",
+                  "injecao",
+                  "injecao__validacao",
+                  "validacao",
+                  "validacao__entrada",
+                  "vulnerabilidades",
+                  "vulnerabilidades__injecao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 11,
+            "consulta_normalizada": [
+              "conceitual",
+              "entrada",
+              "foco",
+              "injecao",
+              "validacao",
+              "vulnerabilidades"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-injeo-e-validao-de-entrada",
+                "score": 38.399282,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "rag-seguranca-008",
+                "score": 6.189693,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-engenharia-de-software-elicitao-e-validao-de-requisitos",
+                "score": 5.711526,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-inteligncia-artificial-overfitting-validao-e-regularizao",
+                "score": 5.67826,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "rag-algoritmos-complexidade-003",
+                "score": 5.328486,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "rag-engsoftware-requisitos-009",
+                "score": 4.086913,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 4.044921,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-teoria-da-computao-mquinas-de-turing-e-decidibilidade",
+                "score": 3.963839,
+                "area": "Teoria da Computação"
+              }
+            ],
+            "query_fingerprint": "bb5c116b59ca4545"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1168,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "STEM",
+        "created_at": "2026-10-21T14:08:36.958953+00:00",
+        "payload": {
+          "enunciado": "Um desenvolvedor de uma aplicação web recebe o termo de busca digitado pelo usuário e, para consultar o banco de dados, concatena diretamente esse valor em uma string SQL. Essa prática pode gerar vulnerabilidades de injeção. Qual técnica de mitigação, baseada em tratamento de entrada, é a mais eficaz para impedir que o conteúdo fornecido pelo usuário altere a estrutura da instrução SQL?",
+          "resposta_correta": "Uso de consultas parametrizadas (prepared statements)",
+          "explicacao": "Consultas parametrizadas separam a lógica da instrução SQL dos dados fornecidos pelo usuário, permitindo que o driver do banco trate os valores como parâmetros e não como parte da sintaxe da query. Dessa forma, caracteres especiais inseridos na entrada não são interpretados como comandos SQL, eliminando a possibilidade de injeção. Essa prática, combinada com validação de tipos e limites de entrada, é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+          "competencia": "Analisar e aplicar mecanismos de segurança para mitigação de vulnerabilidades em aplicações de software",
+          "habilidade": "Identificar vulnerabilidades de aplicações",
+          "objeto_conhecimento": "Injeção e validação de entrada",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1963,
+            "completion_tokens": 671,
+            "total_tokens": 2634
+          }
+        }
+      },
+      {
+        "id": 1169,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T14:08:36.968729+00:00",
+        "payload": {
+          "enunciado": "Um desenvolvedor de uma aplicação web recebe o termo de busca digitado pelo usuário e, para consultar o banco de dados, concatena diretamente esse valor em uma string SQL. Essa prática pode gerar vulnerabilidades de injeção. Qual técnica de mitigação, baseada em tratamento de entrada, é a mais eficaz para impedir que o conteúdo fornecido pelo usuário altere a estrutura da instrução SQL?",
+          "resposta_correta": "Uso de consultas parametrizadas (prepared statements)",
+          "explicacao": "Consultas parametrizadas separam a lógica da instrução SQL dos dados fornecidos pelo usuário, permitindo que o driver do banco trate os valores como parâmetros e não como parte da sintaxe da query. Dessa forma, caracteres especiais inseridos na entrada não são interpretados como comandos SQL, eliminando a possibilidade de injeção. Essa prática, combinada com validação de tipos e limites de entrada, é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+          "competencia": "Analisar e aplicar mecanismos de segurança para mitigação de vulnerabilidades em aplicações de software",
+          "habilidade": "Identificar vulnerabilidades de aplicações",
+          "objeto_conhecimento": "Injeção e validação de entrada",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1963,
+            "completion_tokens": 671,
+            "total_tokens": 2634
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1170,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:08:54.101069+00:00",
+        "payload": [
+          {
+            "texto": "Usando funções prontas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 595,
+              "output_tokens": 41,
+              "total_tokens": 636
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1171,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:08:54.105398+00:00",
+        "payload": {
+          "texto": "Usando funções prontas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 595,
+                "output_tokens": 41,
+                "total_tokens": 636
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1172,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:08:54.107721+00:00",
+        "payload": [
+          {
+            "texto": "Usando funções prontas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1173,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:08:54.111662+00:00",
+        "payload": {
+          "texto": "Ajustando limites de caracteres",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 595,
+                "output_tokens": 41,
+                "total_tokens": 636
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1174,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:08:54.113972+00:00",
+        "payload": [
+          {
+            "texto": "Usando funções prontas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1175,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:08:54.117667+00:00",
+        "payload": {
+          "texto": "Utilizando variáveis globais",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 595,
+                "output_tokens": 41,
+                "total_tokens": 636
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1176,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:08:54.120003+00:00",
+        "payload": [
+          {
+            "texto": "Usando funções prontas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1177,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:08:54.123097+00:00",
+        "payload": {
+          "texto": "Adotando técnicas de escape",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 595,
+                "output_tokens": 41,
+                "total_tokens": 636
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1178,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:08:54.125381+00:00",
+        "payload": [
+          {
+            "texto": "Usando funções prontas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1179,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:09:17.475532+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Usando funções prontas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ajustando limites de caracteres",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Utilizando variáveis globais",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Adotando técnicas de escape",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": [
+            {
+              "indice": 0,
+              "codigo": "implausivel",
+              "motivo": "Apenas a técnica de uso de consultas parametrizadas (prepared statements) é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+              "texto": "Usando funções prontas"
+            }
+          ]
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 1,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 649,
+            "output_tokens": 63,
+            "total_tokens": 712
+          }
+        }
+      },
+      {
+        "id": 1180,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:09:17.479430+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Usando funções prontas",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ajustando limites de caracteres",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Utilizando variáveis globais",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Adotando técnicas de escape",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": [
+            {
+              "indice": 0,
+              "codigo": "implausivel",
+              "motivo": "Apenas a técnica de uso de consultas parametrizadas (prepared statements) é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+              "texto": "Usando funções prontas"
+            }
+          ]
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 1,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 649,
+            "output_tokens": 63,
+            "total_tokens": 712
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1181,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
+        "created_at": "2026-10-21T14:09:17.482149+00:00",
+        "payload": {
+          "texto": "Usando funções prontas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "repair_cycle": 1,
+          "quality_code": "implausivel",
+          "reason": "Apenas a técnica de uso de consultas parametrizadas (prepared statements) é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 1,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 649,
+              "output_tokens": 63,
+              "total_tokens": 712
+            }
+          }
+        }
+      },
+      {
+        "id": 1182,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:09:17.484870+00:00",
+        "payload": [
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "quality_gate_check": 1,
+          "repair_cycle": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "quality_rejections": 1
+        }
+      },
+      {
+        "id": 1183,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T14:09:53.666593+00:00",
+        "payload": [
+          {
+            "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Uso dos marcadores de posição (position markers)](http://www.sql-injection.us/sql-escape.html)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Definição de tipos de cadeia (string type definition)](../types/#strings)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:distratodos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 1,
+            "candidatos_gerados": 4,
+            "evitados": [
+              "Usando funções prontas",
+              "Ajustando limites de caracteres",
+              "Utilizando variáveis globais",
+              "Adotando técnicas de escape"
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 662,
+              "output_tokens": 105,
+              "total_tokens": 767
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Uso daspasagens de parâmetros (parameterized queries)",
+              "motivo": "possivel_deformacao_lexical:parameterized~parametrizadas:0.81"
+            }
+          ],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 1184,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T14:09:53.672362+00:00",
+        "payload": {
+          "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:distratodos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Usando funções prontas",
+                "Ajustando limites de caracteres",
+                "Utilizando variáveis globais",
+                "Adotando técnicas de escape"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 662,
+                "output_tokens": 105,
+                "total_tokens": 767
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Uso daspasagens de parâmetros (parameterized queries)",
+                "motivo": "possivel_deformacao_lexical:parameterized~parametrizadas:0.81"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1185,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:09:53.675143+00:00",
+        "payload": [
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1186,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T14:09:53.679029+00:00",
+        "payload": {
+          "texto": "Uso dos marcadores de posição (position markers)](http://www.sql-injection.us/sql-escape.html)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:distratodos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Usando funções prontas",
+                "Ajustando limites de caracteres",
+                "Utilizando variáveis globais",
+                "Adotando técnicas de escape"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 662,
+                "output_tokens": 105,
+                "total_tokens": 767
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Uso daspasagens de parâmetros (parameterized queries)",
+                "motivo": "possivel_deformacao_lexical:parameterized~parametrizadas:0.81"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1187,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:09:53.682007+00:00",
+        "payload": [
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Uso dos marcadores de posição (position markers)](http://www.sql-injection.us/sql-escape.html)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1188,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-10-21T14:09:53.685870+00:00",
+        "payload": {
+          "texto": "Definição de tipos de cadeia (string type definition)](../types/#strings)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:distratodos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 1,
+              "candidatos_gerados": 4,
+              "evitados": [
+                "Usando funções prontas",
+                "Ajustando limites de caracteres",
+                "Utilizando variáveis globais",
+                "Adotando técnicas de escape"
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 662,
+                "output_tokens": 105,
+                "total_tokens": 767
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Uso daspasagens de parâmetros (parameterized queries)",
+                "motivo": "possivel_deformacao_lexical:parameterized~parametrizadas:0.81"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 1189,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T14:09:53.688390+00:00",
+        "payload": [
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Uso dos marcadores de posição (position markers)](http://www.sql-injection.us/sql-escape.html)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Definição de tipos de cadeia (string type definition)](../types/#strings)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1190,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T14:10:34.888377+00:00",
+        "payload": {
+          "check": 2,
+          "repair_cycle": 1,
+          "candidates": [
+            {
+              "texto": "Ajustando limites de caracteres",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Utilizando variáveis globais",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Adotando técnicas de escape",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 672,
+            "output_tokens": 128,
+            "total_tokens": 800
+          }
+        }
+      },
+      {
+        "id": 1191,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T14:10:34.891935+00:00",
+        "payload": {
+          "check": 2,
+          "repair_cycle": 1,
+          "candidates": [
+            {
+              "texto": "Ajustando limites de caracteres",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Utilizando variáveis globais",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Adotando técnicas de escape",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 672,
+            "output_tokens": 128,
+            "total_tokens": 800
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1192,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:10:34.894674+00:00",
+        "payload": {
+          "texto": "Ajustando limites de caracteres",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 672,
+              "output_tokens": 128,
+              "total_tokens": 800
+            }
+          }
+        }
+      },
+      {
+        "id": 1193,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:10:34.897180+00:00",
+        "payload": {
+          "texto": "Utilizando variáveis globais",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 672,
+              "output_tokens": 128,
+              "total_tokens": 800
+            }
+          }
+        }
+      },
+      {
+        "id": 1194,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:10:34.900253+00:00",
+        "payload": {
+          "texto": "Adotando técnicas de escape",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 672,
+              "output_tokens": 128,
+              "total_tokens": 800
+            }
+          }
+        }
+      },
+      {
+        "id": 1195,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T14:10:34.902960+00:00",
+        "payload": {
+          "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 2,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 672,
+              "output_tokens": 128,
+              "total_tokens": 800
+            }
+          }
+        }
+      },
+      {
+        "id": 1196,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T14:10:34.908972+00:00",
+        "payload": [
+          {
+            "texto": "Ajustando limites de caracteres",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Utilizando variáveis globais",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Adotando técnicas de escape",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Regra de negação (negation rule)](https://www.wikiwand.com/en/SQL_injection#Preventing_SQL_Injection)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 1197,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T14:10:34.925356+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 1198,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T14:10:34.927910+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 2,
+            "repairs": 1,
+            "rejected_total": 1,
+            "active_count": 4,
+            "reserve_count": 2
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1568,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T14:08:34.606984+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-005",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Identificar vulnerabilidades de aplicações. Foco conceitual: Injeção e validação de entrada.",
+          "dificuldade": 5,
+          "competencia": null,
+          "habilidade": "Identificar vulnerabilidades de aplicações",
+          "objeto_conhecimento": "Injeção e validação de entrada",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1569,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T14:08:35.020229+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-injeo-e-validao-de-entrada"
+        }
+      },
+      {
+        "id": 1570,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T14:08:36.963527+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1963,
+            "completion_tokens": 671,
+            "total_tokens": 2634
+          }
+        }
+      },
+      {
+        "id": 1571,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T14:10:34.911846+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1572,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "version_id": "7d391cc1-6c0b-427f-b9a0-a0aaee97a517",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T14:10:34.922803+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 1573,
+        "request_id": "4143229c-f72b-4aca-b9f8-9e00b65ae629",
+        "version_id": "7d391cc1-6c0b-427f-b9a0-a0aaee97a517",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T14:10:34.931403+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [
+        {
+          "type": "rejeicao_qualidade",
+          "code": "implausivel",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Apenas a técnica de uso de consultas parametrizadas (prepared statements) é recomendada pelos principais guias de segurança (OWASP, Stallings).",
+          "repair_target": "DISTRATORES",
+          "candidate": "Usando funções prontas",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 1,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 5,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 1,
+        "quality_gate_checks": 2,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 120.32
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

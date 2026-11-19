@@ -1,0 +1,1253 @@
+{
+  "captured_at_utc": "2026-10-21T22:39:23.465492+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-064",
+    "execution_order": 64,
+    "corpus_id": "seed-compiladores-e-linguagens-anlise-sinttica",
+    "area": "Compiladores e Linguagens",
+    "subarea": "Compiladores",
+    "habilidade": "Analisar estrutura gramatical",
+    "objeto_conhecimento": "Análise sintática",
+    "dificuldade_alvo": 3,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+    "texto_base": "Análise sintática verifica se a sequência de tokens pode ser derivada pela gramática e constrói uma representação estrutural, como árvore sintática ou AST, para fases posteriores.",
+    "objetivo_pedagogico": "Analisar estrutura gramatical. Foco conceitual: Análise sintática."
+  },
+  "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+  "create_response": {
+    "id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-064",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:07.014724+00:00",
+    "updated_at": "2026-10-21T22:06:07.014724+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-064",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar estrutura gramatical. Foco conceitual: Análise sintática.",
+      "dificuldade": 3,
+      "competencia": null,
+      "habilidade": "Analisar estrutura gramatical",
+      "objeto_conhecimento": "Análise sintática",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+    "version": {
+      "id": "19741f05-7b0a-4f4b-afd3-0d5c3168845f",
+      "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:39:23.430554+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere a gramática livre de contexto abaixo, já livre de recursão à esquerda e com fatoração à esquerda realizada:\n\nS → a A b | a B c\nA → d\nB → d\n\nUm analisador sintático preditivo (LL) será implementado para reconhecer cadeias geradas por essa gramática. Qual a classificação da gramática em relação ao método de análise sintática que permite seu reconhecimento por esse parser preditivo sem necessidade de backtrack?",
+        "alternativas": [
+          "LL(0)",
+          "LR(k)-ambíguo k ≥ 1",
+          "LL(1)",
+          "LR(0)-ambigüido",
+          "Ambíguo"
+        ],
+        "correta": 2,
+        "explicacao": "A gramática possui, para cada não-terminal, símbolos terminais distintos nas primeiras posições das produções (FIRST sets não se sobrepõem) e não há conflitos de FOLLOW nos casos em que a produção pode gerar ε. Assim, a tabela preditiva pode ser construída com um único símbolo de lookahead, caracterizando-a como LL(1). Gramáticas LR(0) ou SLR(1) exigiriam um analisador bottom‑up, e gramáticas ambíguas ou que necessitam de fatoração adicional não seriam reconhecíveis por um parser preditivo sem backtrack, o que não ocorre aqui.",
+        "competencia": "Competência 1: Aplicar conhecimentos de ciência da computação para analisar e projetar soluções computacionais, incluindo a escolha adequada de técnicas de análise sintática.",
+        "habilidade": "Analisar estrutura gramatical",
+        "objeto_conhecimento": "Análise sintática",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-compiladores-e-linguagens-anlise-sinttica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 27.774,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-064",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T22:06:07.014724+00:00",
+      "updated_at": "2026-10-21T22:39:23.446327+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-064",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar estrutura gramatical. Foco conceitual: Análise sintática.",
+        "dificuldade": 3,
+        "competencia": null,
+        "habilidade": "Analisar estrutura gramatical",
+        "objeto_conhecimento": "Análise sintática",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "19741f05-7b0a-4f4b-afd3-0d5c3168845f",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:39:23.430554+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "19741f05-7b0a-4f4b-afd3-0d5c3168845f",
+      "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:39:23.430554+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere a gramática livre de contexto abaixo, já livre de recursão à esquerda e com fatoração à esquerda realizada:\n\nS → a A b | a B c\nA → d\nB → d\n\nUm analisador sintático preditivo (LL) será implementado para reconhecer cadeias geradas por essa gramática. Qual a classificação da gramática em relação ao método de análise sintática que permite seu reconhecimento por esse parser preditivo sem necessidade de backtrack?",
+        "alternativas": [
+          "LL(0)",
+          "LR(k)-ambíguo k ≥ 1",
+          "LL(1)",
+          "LR(0)-ambigüido",
+          "Ambíguo"
+        ],
+        "correta": 2,
+        "explicacao": "A gramática possui, para cada não-terminal, símbolos terminais distintos nas primeiras posições das produções (FIRST sets não se sobrepõem) e não há conflitos de FOLLOW nos casos em que a produção pode gerar ε. Assim, a tabela preditiva pode ser construída com um único símbolo de lookahead, caracterizando-a como LL(1). Gramáticas LR(0) ou SLR(1) exigiriam um analisador bottom‑up, e gramáticas ambíguas ou que necessitam de fatoração adicional não seriam reconhecíveis por um parser preditivo sem backtrack, o que não ocorre aqui.",
+        "competencia": "Competência 1: Aplicar conhecimentos de ciência da computação para analisar e projetar soluções computacionais, incluindo a escolha adequada de técnicas de análise sintática.",
+        "habilidade": "Analisar estrutura gramatical",
+        "objeto_conhecimento": "Análise sintática",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-compiladores-e-linguagens-anlise-sinttica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2515,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:38:56.050435+00:00",
+        "payload": {
+          "id": "seed-compiladores-e-linguagens-anlise-sinttica",
+          "texto": "[Fonte 1: seed-compiladores-e-linguagens-anlise-sinttica | Compiladores e Linguagens | Análise sintática]\nAnálise sintática verifica se a sequência de tokens pode ser derivada pela gramática e constrói uma representação estrutural, como árvore sintática ou AST, para fases posteriores.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Compiladores e Linguagens",
+            "subarea": "Compiladores",
+            "habilidade": "Analisar estrutura gramatical",
+            "objeto_conhecimento": "Análise sintática",
+            "palavras_chave": [
+              "parser",
+              "AST",
+              "gramática",
+              "análise sintática"
+            ],
+            "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 112,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-compiladores-e-linguagens-anlise-sinttica"
+            ],
+            "fontes": [
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-sinttica",
+                "area": "Compiladores e Linguagens",
+                "subarea": "Compiladores",
+                "objeto_conhecimento": "Análise sintática",
+                "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+                "score": 38.364306,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "analise",
+                  "analise__sintatica",
+                  "estrutura",
+                  "estrutura__gramatical",
+                  "gramatical",
+                  "gramatical__analise",
+                  "sintatica"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 6,
+            "consulta_normalizada": [
+              "analise",
+              "conceitual",
+              "estrutura",
+              "foco",
+              "gramatical",
+              "sintatica"
+            ],
+            "ranking": [
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-sinttica",
+                "score": 38.364306,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "rag-algoritmos-complexidade-003",
+                "score": 6.836611,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-semntica-e-tipos",
+                "score": 5.91269,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-lxica",
+                "score": 5.613061,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-complexidade-assinttica-e-big-o",
+                "score": 4.057913,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "rag-bd-modelagem-006",
+                "score": 3.837403,
+                "area": "Banco de Dados"
+              }
+            ],
+            "query_fingerprint": "81d6876e5ce098f4"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2516,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:38:58.515894+00:00",
+        "payload": {
+          "enunciado": "Considere a gramática livre de contexto abaixo, já livre de recursão à esquerda e com fatoração à esquerda realizada:\n\nS → a A b | a B c\nA → d\nB → d\n\nUm analisador sintático preditivo (LL) será implementado para reconhecer cadeias geradas por essa gramática. Qual a classificação da gramática em relação ao método de análise sintática que permite seu reconhecimento por esse parser preditivo sem necessidade de backtrack?",
+          "resposta_correta": "LL(1)",
+          "explicacao": "A gramática possui, para cada não-terminal, símbolos terminais distintos nas primeiras posições das produções (FIRST sets não se sobrepõem) e não há conflitos de FOLLOW nos casos em que a produção pode gerar ε. Assim, a tabela preditiva pode ser construída com um único símbolo de lookahead, caracterizando-a como LL(1). Gramáticas LR(0) ou SLR(1) exigiriam um analisador bottom‑up, e gramáticas ambíguas ou que necessitam de fatoração adicional não seriam reconhecíveis por um parser preditivo sem backtrack, o que não ocorre aqui.",
+          "competencia": "Competência 1: Aplicar conhecimentos de ciência da computação para analisar e projetar soluções computacionais, incluindo a escolha adequada de técnicas de análise sintática.",
+          "habilidade": "Analisar estrutura gramatical",
+          "objeto_conhecimento": "Análise sintática",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1870,
+            "completion_tokens": 770,
+            "total_tokens": 2640
+          }
+        }
+      },
+      {
+        "id": 2517,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:38:58.530542+00:00",
+        "payload": {
+          "enunciado": "Considere a gramática livre de contexto abaixo, já livre de recursão à esquerda e com fatoração à esquerda realizada:\n\nS → a A b | a B c\nA → d\nB → d\n\nUm analisador sintático preditivo (LL) será implementado para reconhecer cadeias geradas por essa gramática. Qual a classificação da gramática em relação ao método de análise sintática que permite seu reconhecimento por esse parser preditivo sem necessidade de backtrack?",
+          "resposta_correta": "LL(1)",
+          "explicacao": "A gramática possui, para cada não-terminal, símbolos terminais distintos nas primeiras posições das produções (FIRST sets não se sobrepõem) e não há conflitos de FOLLOW nos casos em que a produção pode gerar ε. Assim, a tabela preditiva pode ser construída com um único símbolo de lookahead, caracterizando-a como LL(1). Gramáticas LR(0) ou SLR(1) exigiriam um analisador bottom‑up, e gramáticas ambíguas ou que necessitam de fatoração adicional não seriam reconhecíveis por um parser preditivo sem backtrack, o que não ocorre aqui.",
+          "competencia": "Competência 1: Aplicar conhecimentos de ciência da computação para analisar e projetar soluções computacionais, incluindo a escolha adequada de técnicas de análise sintática.",
+          "habilidade": "Analisar estrutura gramatical",
+          "objeto_conhecimento": "Análise sintática",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1870,
+            "completion_tokens": 770,
+            "total_tokens": 2640
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2518,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:39:13.502286+00:00",
+        "payload": [
+          {
+            "texto": "LL(0)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(0)-ambigüido",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(k)-ambíguo k ≥ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ambíguo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 603,
+              "output_tokens": 39,
+              "total_tokens": 642
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2519,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:39:13.505539+00:00",
+        "payload": {
+          "texto": "LL(0)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 603,
+                "output_tokens": 39,
+                "total_tokens": 642
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2520,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:39:13.509240+00:00",
+        "payload": [
+          {
+            "texto": "LL(0)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2521,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:39:13.512039+00:00",
+        "payload": {
+          "texto": "LR(0)-ambigüido",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 603,
+                "output_tokens": 39,
+                "total_tokens": 642
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2522,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:39:13.516112+00:00",
+        "payload": [
+          {
+            "texto": "LL(0)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(0)-ambigüido",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2523,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:39:13.520000+00:00",
+        "payload": {
+          "texto": "LR(k)-ambíguo k ≥ 1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 603,
+                "output_tokens": 39,
+                "total_tokens": 642
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2524,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:39:13.524249+00:00",
+        "payload": [
+          {
+            "texto": "LL(0)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(0)-ambigüido",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(k)-ambíguo k ≥ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2525,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:39:13.527535+00:00",
+        "payload": {
+          "texto": "Ambíguo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 603,
+                "output_tokens": 39,
+                "total_tokens": 642
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 2526,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:39:13.530218+00:00",
+        "payload": [
+          {
+            "texto": "LL(0)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(0)-ambigüido",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(k)-ambíguo k ≥ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ambíguo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2527,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:39:23.403661+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "LL(0)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "LR(0)-ambigüido",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "LR(k)-ambíguo k ≥ 1",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ambíguo",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 684,
+            "output_tokens": 9,
+            "total_tokens": 693
+          }
+        }
+      },
+      {
+        "id": 2528,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:39:23.408464+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "LL(0)",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "LR(0)-ambigüido",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "LR(k)-ambíguo k ≥ 1",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Ambíguo",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 684,
+            "output_tokens": 9,
+            "total_tokens": 693
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2529,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:39:23.412248+00:00",
+        "payload": {
+          "texto": "LL(0)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 684,
+              "output_tokens": 9,
+              "total_tokens": 693
+            }
+          }
+        }
+      },
+      {
+        "id": 2530,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:39:23.414292+00:00",
+        "payload": {
+          "texto": "LR(0)-ambigüido",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 684,
+              "output_tokens": 9,
+              "total_tokens": 693
+            }
+          }
+        }
+      },
+      {
+        "id": 2531,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:39:23.416385+00:00",
+        "payload": {
+          "texto": "LR(k)-ambíguo k ≥ 1",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 684,
+              "output_tokens": 9,
+              "total_tokens": 693
+            }
+          }
+        }
+      },
+      {
+        "id": 2532,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:39:23.420603+00:00",
+        "payload": {
+          "texto": "Ambíguo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 684,
+              "output_tokens": 9,
+              "total_tokens": 693
+            }
+          }
+        }
+      },
+      {
+        "id": 2533,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:39:23.423909+00:00",
+        "payload": [
+          {
+            "texto": "LL(0)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(0)-ambigüido",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "LR(k)-ambíguo k ≥ 1",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Ambíguo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2534,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:39:23.438450+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2535,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:39:23.442474+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1844,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:07.015641+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-064",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar estrutura gramatical. Foco conceitual: Análise sintática.",
+          "dificuldade": 3,
+          "competencia": null,
+          "habilidade": "Analisar estrutura gramatical",
+          "objeto_conhecimento": "Análise sintática",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1959,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:38:56.055785+00:00",
+        "evidence": {
+          "id": "seed-compiladores-e-linguagens-anlise-sinttica"
+        }
+      },
+      {
+        "id": 1960,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:38:58.523933+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1870,
+            "completion_tokens": 770,
+            "total_tokens": 2640
+          }
+        }
+      },
+      {
+        "id": 1961,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:39:23.427984+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1962,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "version_id": "19741f05-7b0a-4f4b-afd3-0d5c3168845f",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:39:23.435716+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1963,
+        "request_id": "133803b7-8886-4003-b972-1cba3ce8f1a5",
+        "version_id": "19741f05-7b0a-4f4b-afd3-0d5c3168845f",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T22:39:23.446466+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 1996.43
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

@@ -1,0 +1,1271 @@
+{
+  "captured_at_utc": "2026-10-21T19:04:08.807038+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-041",
+    "execution_order": 41,
+    "corpus_id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+    "area": "Redes de Computadores",
+    "subarea": "Camada de Rede",
+    "habilidade": "Interpretar mensagens de controle IP",
+    "objeto_conhecimento": "ICMP e diagnóstico de rede",
+    "dificuldade_alvo": 1,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+    "texto_base": "ICMP transporta mensagens de controle e erro usadas por ferramentas de diagnóstico. Echo Request/Reply é empregado pelo ping, enquanto mensagens relacionadas a TTL ajudam a revelar saltos no traceroute.",
+    "objetivo_pedagogico": "Interpretar mensagens de controle IP. Foco conceitual: ICMP e diagnóstico de rede."
+  },
+  "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+  "create_response": {
+    "id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-041",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T19:03:20.091567+00:00",
+    "updated_at": "2026-10-21T19:03:20.091567+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-041",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Interpretar mensagens de controle IP. Foco conceitual: ICMP e diagnóstico de rede.",
+      "dificuldade": 1,
+      "competencia": null,
+      "habilidade": "Interpretar mensagens de controle IP",
+      "objeto_conhecimento": "ICMP e diagnóstico de rede",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+    "version": {
+      "id": "7cf437df-36bd-46ef-9684-b8da52dc7c35",
+      "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:04:08.763577+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um administrador de rede executa o comando `ping 192.0.2.10` a partir de sua estação. O comando gera um pacote ICMP que tem como objetivo solicitar ao host remoto que responda, permitindo verificar se ele está ativo. Qual é o tipo de mensagem ICMP que o comando `ping` envia inicialmente?",
+        "alternativas": [
+          "Source Quench",
+          "Redirect",
+          "Time Exceeded",
+          "Destination Unreachable",
+          "Echo Request"
+        ],
+        "correta": 4,
+        "explicacao": "O utilitário ping utiliza a mensagem ICMP do tipo 8, denominada Echo Request, para solicitar que o host de destino devolva uma mensagem do tipo 0 (Echo Reply). Essa troca permite confirmar a disponibilidade do host e medir o tempo de ida e volta. Como a pergunta pede o tipo enviado pelo ping, a resposta correta é Echo Request.",
+        "competencia": "Aplicar conhecimentos de redes de computadores para diagnosticar e monitorar a conectividade de sistemas.",
+        "habilidade": "Interpretar mensagens de controle IP",
+        "objeto_conhecimento": "ICMP e diagnóstico de rede",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [],
+    "quality_warnings": [],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 48.689,
+  "history": {
+    "request": {
+      "id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-041",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-10-21T19:03:20.091567+00:00",
+      "updated_at": "2026-10-21T19:04:08.785955+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-041",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Interpretar mensagens de controle IP. Foco conceitual: ICMP e diagnóstico de rede.",
+        "dificuldade": 1,
+        "competencia": null,
+        "habilidade": "Interpretar mensagens de controle IP",
+        "objeto_conhecimento": "ICMP e diagnóstico de rede",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "7cf437df-36bd-46ef-9684-b8da52dc7c35",
+        "version_number": 1,
+        "created_at": "2026-10-21T19:04:08.763577+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "7cf437df-36bd-46ef-9684-b8da52dc7c35",
+      "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+      "version_number": 1,
+      "created_at": "2026-10-21T19:04:08.763577+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um administrador de rede executa o comando `ping 192.0.2.10` a partir de sua estação. O comando gera um pacote ICMP que tem como objetivo solicitar ao host remoto que responda, permitindo verificar se ele está ativo. Qual é o tipo de mensagem ICMP que o comando `ping` envia inicialmente?",
+        "alternativas": [
+          "Source Quench",
+          "Redirect",
+          "Time Exceeded",
+          "Destination Unreachable",
+          "Echo Request"
+        ],
+        "correta": 4,
+        "explicacao": "O utilitário ping utiliza a mensagem ICMP do tipo 8, denominada Echo Request, para solicitar que o host de destino devolva uma mensagem do tipo 0 (Echo Reply). Essa troca permite confirmar a disponibilidade do host e medir o tempo de ida e volta. Como a pergunta pede o tipo enviado pelo ping, a resposta correta é Echo Request.",
+        "competencia": "Aplicar conhecimentos de redes de computadores para diagnosticar e monitorar a conectividade de sistemas.",
+        "habilidade": "Interpretar mensagens de controle IP",
+        "objeto_conhecimento": "ICMP e diagnóstico de rede",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 1985,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T19:03:21.163966+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+          "texto": "[Fonte 1: seed-redes-de-computadores-icmp-e-diagnstico-de-rede | Redes de Computadores | ICMP e diagnóstico de rede]\nICMP transporta mensagens de controle e erro usadas por ferramentas de diagnóstico. Echo Request/Reply é empregado pelo ping, enquanto mensagens relacionadas a TTL ajudam a revelar saltos no traceroute.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "habilidade": "Interpretar mensagens de controle IP",
+            "objeto_conhecimento": "ICMP e diagnóstico de rede",
+            "palavras_chave": [
+              "ICMP",
+              "ping",
+              "traceroute",
+              "TTL",
+              "diagnóstico"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 23,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-redes-de-computadores-icmp-e-diagnstico-de-rede"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "ICMP e diagnóstico de rede",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 65.1803,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "controle",
+                  "controle__ip",
+                  "diagnostico",
+                  "diagnostico__rede",
+                  "icmp",
+                  "icmp__diagnostico",
+                  "interpretar",
+                  "interpretar__mensagens",
+                  "ip",
+                  "ip__icmp",
+                  "mensagens",
+                  "mensagens__controle",
+                  "rede",
+                  "rede__interpretar"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 24,
+            "consulta_normalizada": [
+              "conceitual",
+              "controle",
+              "diagnostico",
+              "foco",
+              "icmp",
+              "interpretar",
+              "ip",
+              "mensagens",
+              "rede"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede",
+                "score": 65.1803,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "score": 15.450181,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+                "score": 11.484346,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-dhcp-e-configurao-automtica",
+                "score": 9.583408,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "rag-redes-transporte-007",
+                "score": 8.298956,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-roteamento-ip-e-tabela-de-rotas",
+                "score": 7.299958,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "score": 6.192398,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-subnetting-ipv4",
+                "score": 5.933764,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "a39e1eae4f2fbc64"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 1986,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "STEM",
+        "created_at": "2026-10-21T19:03:23.315506+00:00",
+        "payload": {
+          "enunciado": "Um administrador de rede executa o comando `ping 192.0.2.10` a partir de sua estação. O comando gera um pacote ICMP que tem como objetivo solicitar ao host remoto que responda, permitindo verificar se ele está ativo. Qual é o tipo de mensagem ICMP que o comando `ping` envia inicialmente?",
+          "resposta_correta": "Echo Request",
+          "explicacao": "O utilitário ping utiliza a mensagem ICMP do tipo 8, denominada Echo Request, para solicitar que o host de destino devolva uma mensagem do tipo 0 (Echo Reply). Essa troca permite confirmar a disponibilidade do host e medir o tempo de ida e volta. Como a pergunta pede o tipo enviado pelo ping, a resposta correta é Echo Request.",
+          "competencia": "Aplicar conhecimentos de redes de computadores para diagnosticar e monitorar a conectividade de sistemas.",
+          "habilidade": "Interpretar mensagens de controle IP",
+          "objeto_conhecimento": "ICMP e diagnóstico de rede",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2063,
+            "completion_tokens": 734,
+            "total_tokens": 2797
+          }
+        }
+      },
+      {
+        "id": 1987,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T19:03:23.328905+00:00",
+        "payload": {
+          "enunciado": "Um administrador de rede executa o comando `ping 192.0.2.10` a partir de sua estação. O comando gera um pacote ICMP que tem como objetivo solicitar ao host remoto que responda, permitindo verificar se ele está ativo. Qual é o tipo de mensagem ICMP que o comando `ping` envia inicialmente?",
+          "resposta_correta": "Echo Request",
+          "explicacao": "O utilitário ping utiliza a mensagem ICMP do tipo 8, denominada Echo Request, para solicitar que o host de destino devolva uma mensagem do tipo 0 (Echo Reply). Essa troca permite confirmar a disponibilidade do host e medir o tempo de ida e volta. Como a pergunta pede o tipo enviado pelo ping, a resposta correta é Echo Request.",
+          "competencia": "Aplicar conhecimentos de redes de computadores para diagnosticar e monitorar a conectividade de sistemas.",
+          "habilidade": "Interpretar mensagens de controle IP",
+          "objeto_conhecimento": "ICMP e diagnóstico de rede",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2063,
+            "completion_tokens": 734,
+            "total_tokens": 2797
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 1988,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T19:03:51.682802+00:00",
+        "payload": [
+          {
+            "texto": "Destination Unreachable",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Time Exceeded",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Source Quench",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redirect",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 4,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 571,
+              "output_tokens": 24,
+              "total_tokens": 595
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 1989,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:03:51.689118+00:00",
+        "payload": {
+          "texto": "Destination Unreachable",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 571,
+                "output_tokens": 24,
+                "total_tokens": 595
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1990,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:03:51.695184+00:00",
+        "payload": [
+          {
+            "texto": "Destination Unreachable",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1991,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:03:51.701095+00:00",
+        "payload": {
+          "texto": "Time Exceeded",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 571,
+                "output_tokens": 24,
+                "total_tokens": 595
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1992,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:03:51.705611+00:00",
+        "payload": [
+          {
+            "texto": "Destination Unreachable",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Time Exceeded",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1993,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:03:51.714055+00:00",
+        "payload": {
+          "texto": "Source Quench",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 571,
+                "output_tokens": 24,
+                "total_tokens": 595
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1994,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:03:51.719700+00:00",
+        "payload": [
+          {
+            "texto": "Destination Unreachable",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Time Exceeded",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Source Quench",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1995,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T19:03:51.727421+00:00",
+        "payload": {
+          "texto": "Redirect",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 4,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 571,
+                "output_tokens": 24,
+                "total_tokens": 595
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 1996,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T19:03:51.731969+00:00",
+        "payload": [
+          {
+            "texto": "Destination Unreachable",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Time Exceeded",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Source Quench",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redirect",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 1997,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T19:04:08.710743+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Destination Unreachable",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Time Exceeded",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Source Quench",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Redirect",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 576,
+            "output_tokens": 9,
+            "total_tokens": 585
+          }
+        }
+      },
+      {
+        "id": 1998,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T19:04:08.719216+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "Destination Unreachable",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Time Exceeded",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Source Quench",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Redirect",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 576,
+            "output_tokens": 9,
+            "total_tokens": 585
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 1999,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:04:08.724132+00:00",
+        "payload": {
+          "texto": "Destination Unreachable",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 576,
+              "output_tokens": 9,
+              "total_tokens": 585
+            }
+          }
+        }
+      },
+      {
+        "id": 2000,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:04:08.728779+00:00",
+        "payload": {
+          "texto": "Time Exceeded",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 576,
+              "output_tokens": 9,
+              "total_tokens": 585
+            }
+          }
+        }
+      },
+      {
+        "id": 2001,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:04:08.734957+00:00",
+        "payload": {
+          "texto": "Source Quench",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 576,
+              "output_tokens": 9,
+              "total_tokens": 585
+            }
+          }
+        }
+      },
+      {
+        "id": 2002,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T19:04:08.740845+00:00",
+        "payload": {
+          "texto": "Redirect",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 576,
+              "output_tokens": 9,
+              "total_tokens": 585
+            }
+          }
+        }
+      },
+      {
+        "id": 2003,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T19:04:08.753641+00:00",
+        "payload": [
+          {
+            "texto": "Destination Unreachable",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Time Exceeded",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Source Quench",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redirect",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2004,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T19:04:08.775839+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2005,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T19:04:08.781058+00:00",
+        "payload": {
+          "warnings": [],
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 1784,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T19:03:20.092310+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-041",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Interpretar mensagens de controle IP. Foco conceitual: ICMP e diagnóstico de rede.",
+          "dificuldade": 1,
+          "competencia": null,
+          "habilidade": "Interpretar mensagens de controle IP",
+          "objeto_conhecimento": "ICMP e diagnóstico de rede",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1785,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T19:03:21.170778+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-icmp-e-diagnstico-de-rede"
+        }
+      },
+      {
+        "id": 1786,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T19:03:23.323241+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2063,
+            "completion_tokens": 734,
+            "total_tokens": 2797
+          }
+        }
+      },
+      {
+        "id": 1787,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T19:04:08.759506+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1788,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "version_id": "7cf437df-36bd-46ef-9684-b8da52dc7c35",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T19:04:08.771437+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1789,
+        "request_id": "d6a4b5f7-6396-4dd6-96e4-b6f5cf5d18d2",
+        "version_id": "7cf437df-36bd-46ef-9684-b8da52dc7c35",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída sem alertas automáticos",
+        "created_at": "2026-10-21T19:04:08.786221+00:00",
+        "evidence": {
+          "warning_count": 0,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 48.69
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

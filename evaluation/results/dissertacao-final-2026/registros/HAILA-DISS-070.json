@@ -1,0 +1,1394 @@
+{
+  "captured_at_utc": "2026-10-21T22:44:42.827538+00:00",
+  "matrix": {
+    "experiment_id": "HAILA-DISS-070",
+    "execution_order": 70,
+    "corpus_id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios",
+    "area": "Engenharia de Software",
+    "subarea": "Arquitetura",
+    "habilidade": "Comparar estilos arquiteturais",
+    "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+    "dificuldade_alvo": 4,
+    "curso": "Computação",
+    "componente": "ESPECIFICO",
+    "curso_inferido": false,
+    "componente_inferido": false,
+    "corpus_ano": 2026,
+    "corpus_exame": "ACERVO_CONCEITUAL_HAILA",
+    "fonte_tipo": "sintese_conceitual_curada",
+    "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+    "referencia": "SOMMERVILLE, I. Engenharia de Software; PRESSMAN, R.; MAXIM, B. Software Engineering: A Practitioner's Approach.",
+    "texto_base": "Arquiteturas em camadas separam responsabilidades por níveis; arquiteturas orientadas a serviços ou microsserviços decompõem capacidades em serviços com interfaces explícitas. Cada escolha afeta implantação, acoplamento e operação.",
+    "objetivo_pedagogico": "Comparar estilos arquiteturais. Foco conceitual: Arquiteturas em camadas e serviços."
+  },
+  "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+  "create_response": {
+    "id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+    "solicitante_id": "dissertacao-2026-HAILA-DISS-070",
+    "state": "REQUESTED",
+    "max_attempts": 3,
+    "max_distractor_attempts": 3,
+    "attempts": 0,
+    "stem_attempts": 0,
+    "distractor_attempts": 0,
+    "created_at": "2026-10-21T22:06:21.581978+00:00",
+    "updated_at": "2026-10-21T22:06:21.581978+00:00",
+    "specification": {
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-070",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Comparar estilos arquiteturais. Foco conceitual: Arquiteturas em camadas e serviços.",
+      "dificuldade": 4,
+      "competencia": null,
+      "habilidade": "Comparar estilos arquiteturais",
+      "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+      "restricoes": []
+    }
+  },
+  "generation_http_status": 200,
+  "generation_result": {
+    "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+    "version": {
+      "id": "d79a3f29-49cd-47e7-bf28-17a650a98a5c",
+      "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:44:42.793909+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa pretende refatorar seu sistema legado, atualmente estruturado em uma arquitetura em camadas, para melhorar a escalabilidade e a independência de implantação dos componentes. O time de desenvolvimento avalia migrar para uma arquitetura orientada a serviços, onde cada funcionalidade de negócio será encapsulada em um serviço com interface bem definida. Considerando apenas o aspecto de acoplamento entre os componentes, qual afirmação descreve corretamente a diferença esperada entre as duas arquiteturas?",
+        "alternativas": [
+          "A arquitetura orientada a serviços possui acoplamento mais frouxo entre os componentes do que a arquitetura em camadas.",
+          "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+          "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+          "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+          "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços."
+        ],
+        "correta": 0,
+        "explicacao": "Na arquitetura em camadas, cada camada depende diretamente das camadas imediatamente inferiores, o que cria dependências rígidas ao longo da hierarquia. Em contraste, a arquitetura orientada a serviços (ou microsserviços) encapsula funcionalidades em serviços autônomos que se comunicam por meio de contratos explícitos (APIs), permitindo que cada serviço evolua, seja implantado e dimensionado independentemente, reduzindo assim o acoplamento entre os componentes.",
+        "competencia": "Analisar e comparar estilos arquiteturais de software",
+        "habilidade": "Comparar estilos arquiteturais",
+        "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "state": "GENERATION_COMPLETED",
+    "red_flags": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      }
+    ],
+    "quality_warnings": [
+      {
+        "codigo": "iwf_gabarito_mais_longo",
+        "etapa": "DETERMINISTICA",
+        "campo": "alternativas",
+        "evidencia": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+        "reparo": "DISTRATORES"
+      }
+    ],
+    "candidate_bank_size": 4,
+    "active_distractors": 4,
+    "reserve_distractors": 0,
+    "distractor_quality_gate": {
+      "enabled": true,
+      "verified": true,
+      "parse_ok": true,
+      "checks": 1,
+      "repairs": 0,
+      "rejected_total": 0,
+      "active_count": 4,
+      "reserve_count": 0
+    },
+    "stem_locked": true
+  },
+  "generation_error_payload": null,
+  "wall_seconds": 78.866,
+  "wall_timing_valid": true,
+  "resumed_from_state": "REQUESTED",
+  "recovered_existing_completion": false,
+  "history": {
+    "request": {
+      "id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+      "solicitante_id": "dissertacao-2026-HAILA-DISS-070",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-10-21T22:06:21.581978+00:00",
+      "updated_at": "2026-10-21T22:44:42.808463+00:00",
+      "specification": {
+        "solicitante_id": "dissertacao-2026-HAILA-DISS-070",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Comparar estilos arquiteturais. Foco conceitual: Arquiteturas em camadas e serviços.",
+        "dificuldade": 4,
+        "competencia": null,
+        "habilidade": "Comparar estilos arquiteturais",
+        "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+        "restricoes": []
+      }
+    },
+    "versions": [
+      {
+        "id": "d79a3f29-49cd-47e7-bf28-17a650a98a5c",
+        "version_number": 1,
+        "created_at": "2026-10-21T22:44:42.793909+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "d79a3f29-49cd-47e7-bf28-17a650a98a5c",
+      "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+      "version_number": 1,
+      "created_at": "2026-10-21T22:44:42.793909+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Uma empresa pretende refatorar seu sistema legado, atualmente estruturado em uma arquitetura em camadas, para melhorar a escalabilidade e a independência de implantação dos componentes. O time de desenvolvimento avalia migrar para uma arquitetura orientada a serviços, onde cada funcionalidade de negócio será encapsulada em um serviço com interface bem definida. Considerando apenas o aspecto de acoplamento entre os componentes, qual afirmação descreve corretamente a diferença esperada entre as duas arquiteturas?",
+        "alternativas": [
+          "A arquitetura orientada a serviços possui acoplamento mais frouxo entre os componentes do que a arquitetura em camadas.",
+          "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+          "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+          "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+          "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços."
+        ],
+        "correta": 0,
+        "explicacao": "Na arquitetura em camadas, cada camada depende diretamente das camadas imediatamente inferiores, o que cria dependências rígidas ao longo da hierarquia. Em contraste, a arquitetura orientada a serviços (ou microsserviços) encapsula funcionalidades em serviços autônomos que se comunicam por meio de contratos explícitos (APIs), permitindo que cada serviço evolua, seja implantado e dimensionado independentemente, reduzindo assim o acoplamento entre os componentes.",
+        "competencia": "Analisar e comparar estilos arquiteturais de software",
+        "habilidade": "Comparar estilos arquiteturais",
+        "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 2648,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "REFERENCE",
+        "created_at": "2026-10-21T22:43:24.349282+00:00",
+        "payload": {
+          "id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios",
+          "texto": "[Fonte 1: seed-engenharia-de-software-arquiteturas-em-camadas-e-servios | Engenharia de Software | Arquiteturas em camadas e serviços]\nArquiteturas em camadas separam responsabilidades por níveis; arquiteturas orientadas a serviços ou microsserviços decompõem capacidades em serviços com interfaces explícitas. Cada escolha afeta implantação, acoplamento e operação.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Engenharia de Software",
+            "subarea": "Arquitetura",
+            "habilidade": "Comparar estilos arquiteturais",
+            "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+            "palavras_chave": [
+              "arquitetura em camadas",
+              "microsserviços",
+              "serviços",
+              "arquitetura"
+            ],
+            "referencia": "SOMMERVILLE, I. Engenharia de Software; PRESSMAN, R.; MAXIM, B. Software Engineering: A Practitioner's Approach.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 68,
+            "corpus": "/home/camilla/HAILA/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios"
+            ],
+            "fontes": [
+              {
+                "id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios",
+                "area": "Engenharia de Software",
+                "subarea": "Arquitetura",
+                "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+                "referencia": "SOMMERVILLE, I. Engenharia de Software; PRESSMAN, R.; MAXIM, B. Software Engineering: A Practitioner's Approach.",
+                "score": 48.095554,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "arquiteturais",
+                  "arquiteturais__arquiteturas",
+                  "arquiteturas",
+                  "arquiteturas__camadas",
+                  "camadas",
+                  "camadas__servicos",
+                  "estilos",
+                  "estilos__arquiteturais",
+                  "servicos"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "arquiteturais",
+              "arquiteturas",
+              "camadas",
+              "conceitual",
+              "estilos",
+              "foco",
+              "servicos"
+            ],
+            "ranking": [
+              {
+                "id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios",
+                "score": 48.095554,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "rag-distribuidos-microsservicos-012",
+                "score": 8.702982,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-redes-de-computadores-arquitetura-tcp-ip-e-encapsulamento",
+                "score": 7.53372,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-sistemas-distribudos-microsservios-e-comunicao",
+                "score": 5.867149,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais",
+                "score": 4.132539,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "rag-engsoftware-requisitos-009",
+                "score": 4.086913,
+                "area": "Engenharia de Software"
+              },
+              {
+                "id": "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade",
+                "score": 3.916255,
+                "area": "Segurança da Informação"
+              }
+            ],
+            "query_fingerprint": "d153d38e364a325b"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 2649,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "STEM",
+        "created_at": "2026-10-21T22:43:26.941726+00:00",
+        "payload": {
+          "enunciado": "Uma empresa pretende refatorar seu sistema legado, atualmente estruturado em uma arquitetura em camadas, para melhorar a escalabilidade e a independência de implantação dos componentes. O time de desenvolvimento avalia migrar para uma arquitetura orientada a serviços, onde cada funcionalidade de negócio será encapsulada em um serviço com interface bem definida. Considerando apenas o aspecto de acoplamento entre os componentes, qual afirmação descreve corretamente a diferença esperada entre as duas arquiteturas?",
+          "resposta_correta": "A arquitetura orientada a serviços possui acoplamento mais frouxo entre os componentes do que a arquitetura em camadas.",
+          "explicacao": "Na arquitetura em camadas, cada camada depende diretamente das camadas imediatamente inferiores, o que cria dependências rígidas ao longo da hierarquia. Em contraste, a arquitetura orientada a serviços (ou microsserviços) encapsula funcionalidades em serviços autônomos que se comunicam por meio de contratos explícitos (APIs), permitindo que cada serviço evolua, seja implantado e dimensionado independentemente, reduzindo assim o acoplamento entre os componentes.",
+          "competencia": "Analisar e comparar estilos arquiteturais de software",
+          "habilidade": "Comparar estilos arquiteturais",
+          "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1992,
+            "completion_tokens": 782,
+            "total_tokens": 2774
+          }
+        }
+      },
+      {
+        "id": 2650,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-10-21T22:43:26.952812+00:00",
+        "payload": {
+          "enunciado": "Uma empresa pretende refatorar seu sistema legado, atualmente estruturado em uma arquitetura em camadas, para melhorar a escalabilidade e a independência de implantação dos componentes. O time de desenvolvimento avalia migrar para uma arquitetura orientada a serviços, onde cada funcionalidade de negócio será encapsulada em um serviço com interface bem definida. Considerando apenas o aspecto de acoplamento entre os componentes, qual afirmação descreve corretamente a diferença esperada entre as duas arquiteturas?",
+          "resposta_correta": "A arquitetura orientada a serviços possui acoplamento mais frouxo entre os componentes do que a arquitetura em camadas.",
+          "explicacao": "Na arquitetura em camadas, cada camada depende diretamente das camadas imediatamente inferiores, o que cria dependências rígidas ao longo da hierarquia. Em contraste, a arquitetura orientada a serviços (ou microsserviços) encapsula funcionalidades em serviços autônomos que se comunicam por meio de contratos explícitos (APIs), permitindo que cada serviço evolua, seja implantado e dimensionado independentemente, reduzindo assim o acoplamento entre os componentes.",
+          "competencia": "Analisar e comparar estilos arquiteturais de software",
+          "habilidade": "Comparar estilos arquiteturais",
+          "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1992,
+            "completion_tokens": 782,
+            "total_tokens": 2774
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 2651,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:43:56.279443+00:00",
+        "payload": [
+          {
+            "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"arquitectura\" (similaridade=0.96 com \"arquitetura\")",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Arquitetures\" (similaridade=0.87 com \"arquitetura\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 4,
+            "candidatos_gerados": 2,
+            "evitados": [],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 643,
+              "output_tokens": 100,
+              "total_tokens": 743
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "As classes do Sistema Legado serão mantidas na nova arquitetoentra.",
+              "motivo": "possivel_deformacao_lexical:arquitetoentra~arquitetura:0.80"
+            }
+          ],
+          "candidatos_no_lote": 1,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 2652,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:43:56.285172+00:00",
+        "payload": {
+          "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"arquitectura\" (similaridade=0.96 com \"arquitetura\")",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"Arquitetures\" (similaridade=0.87 com \"arquitetura\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 4,
+              "candidatos_gerados": 2,
+              "evitados": [],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 643,
+                "output_tokens": 100,
+                "total_tokens": 743
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "As classes do Sistema Legado serão mantidas na nova arquitetoentra.",
+                "motivo": "possivel_deformacao_lexical:arquitetoentra~arquitetura:0.80"
+              }
+            ],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 2653,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:43:56.287618+00:00",
+        "payload": [
+          {
+            "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2654,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-10-21T22:44:31.742419+00:00",
+        "payload": [
+          {
+            "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 3,
+          "fontes": [
+            {
+              "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+            "normalizacoes": [
+              "amostra_1:distratos->distratores",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:string->objeto",
+              "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"arquitetas\" (similaridade=0.91 com \"arquiteturas\")"
+            ],
+            "amostras": 1,
+            "modo_incremental": true,
+            "target_count": 3,
+            "candidatos_gerados": 3,
+            "evitados": [
+              "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços."
+            ],
+            "prompt_version": "qwen-distractors-1.6.0",
+            "max_new_tokens": 256,
+            "token_usage_local": {
+              "input_tokens": 704,
+              "output_tokens": 120,
+              "total_tokens": 824
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 3
+        }
+      },
+      {
+        "id": 2655,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:44:31.746614+00:00",
+        "payload": {
+          "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"arquitetas\" (similaridade=0.91 com \"arquiteturas\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 704,
+                "output_tokens": 120,
+                "total_tokens": 824
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2656,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:44:31.748879+00:00",
+        "payload": [
+          {
+            "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2657,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:44:31.752647+00:00",
+        "payload": {
+          "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"arquitetas\" (similaridade=0.91 com \"arquiteturas\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 704,
+                "output_tokens": 120,
+                "total_tokens": 824
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2658,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:44:31.756042+00:00",
+        "payload": [
+          {
+            "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2659,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-10-21T22:44:31.759273+00:00",
+        "payload": {
+          "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+              "adapter_path": "/home/camilla/HAILA/adapters/qwen-distratores-enade-poscomp",
+              "normalizacoes": [
+                "amostra_1:distratos->distratores",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:string->objeto",
+                "amostra_1:candidato_lexical_descartado:possível corrupção lexical \"arquitetas\" (similaridade=0.91 com \"arquiteturas\")"
+              ],
+              "amostras": 1,
+              "modo_incremental": true,
+              "target_count": 3,
+              "candidatos_gerados": 3,
+              "evitados": [
+                "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços."
+              ],
+              "prompt_version": "qwen-distractors-1.6.0",
+              "max_new_tokens": 256,
+              "token_usage_local": {
+                "input_tokens": 704,
+                "output_tokens": 120,
+                "total_tokens": 824
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 2660,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-10-21T22:44:31.761863+00:00",
+        "payload": [
+          {
+            "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 2661,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-10-21T22:44:42.766166+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 790,
+            "output_tokens": 9,
+            "total_tokens": 799
+          }
+        }
+      },
+      {
+        "id": 2662,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-10-21T22:44:42.769697+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+              "erro": "",
+              "por_que_e_falso": ""
+            },
+            {
+              "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+              "erro": "",
+              "por_que_e_falso": ""
+            }
+          ],
+          "rejections": []
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+          "modo": "local_batched_distractor_quality_gate",
+          "prompt_version": "distractor-quality-gate-2.0.0",
+          "criterios": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "candidatos_avaliados": 4,
+          "rejeitados": 0,
+          "parse_ok": true,
+          "token_usage_local": {
+            "input_tokens": 790,
+            "output_tokens": 9,
+            "total_tokens": 799
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 2663,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:44:42.772086+00:00",
+        "payload": {
+          "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 0,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 790,
+              "output_tokens": 9,
+              "total_tokens": 799
+            }
+          }
+        }
+      },
+      {
+        "id": 2664,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:44:42.774821+00:00",
+        "payload": {
+          "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 1,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 790,
+              "output_tokens": 9,
+              "total_tokens": 799
+            }
+          }
+        }
+      },
+      {
+        "id": 2665,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:44:42.776998+00:00",
+        "payload": {
+          "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 2,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 790,
+              "output_tokens": 9,
+              "total_tokens": 799
+            }
+          }
+        }
+      },
+      {
+        "id": 2666,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTOR_CANDIDATE_VALIDATED_QUALITY",
+        "created_at": "2026-10-21T22:44:42.779170+00:00",
+        "payload": {
+          "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "check": 1,
+          "index": 3,
+          "criteria": [
+            "terminologia_padronizada",
+            "mesmo_dominio",
+            "plausibilidade",
+            "incorrecao_contextual",
+            "unicidade_do_gabarito"
+          ],
+          "gate": {
+            "enabled": true,
+            "modelo": "Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp",
+            "modo": "local_batched_distractor_quality_gate",
+            "prompt_version": "distractor-quality-gate-2.0.0",
+            "criterios": [
+              "terminologia_padronizada",
+              "mesmo_dominio",
+              "plausibilidade",
+              "incorrecao_contextual",
+              "unicidade_do_gabarito"
+            ],
+            "candidatos_avaliados": 4,
+            "rejeitados": 0,
+            "parse_ok": true,
+            "token_usage_local": {
+              "input_tokens": 790,
+              "output_tokens": 9,
+              "total_tokens": 799
+            }
+          }
+        }
+      },
+      {
+        "id": 2667,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-10-21T22:44:42.787518+00:00",
+        "payload": [
+          {
+            "texto": "O acoplamentos das interfaces de serviço são menos estreitos na arquitetaormenta Orientada a Serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "A arQUITETURA ORIENTADA A SERVIÇOS possui maior número de dependências diretas entre os serviços.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Na ARQUITETURAS EM CAMADAS, os componentesserviçosem relação aos outroscomponentesdo sistema estão mais distantes.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Os componentes da arquitetoresseramuitoestranhosentresestremuitoapenasparaacoplar-seaosoutroscampos.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(Qwen/Qwen2.5-1.5B-Instruct+LoRA:qwen-distratores-enade-poscomp))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 2668,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-10-21T22:44:42.800606+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_gabarito_mais_longo",
+            "etapa": "DETERMINISTICA",
+            "campo": "alternativas",
+            "evidencia": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 2669,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-10-21T22:44:42.805359+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "iwf_gabarito_mais_longo",
+              "etapa": "DETERMINISTICA",
+              "campo": "alternativas",
+              "evidencia": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": true,
+            "verified": true,
+            "parse_ok": true,
+            "checks": 1,
+            "repairs": 0,
+            "rejected_total": 0,
+            "active_count": 4,
+            "reserve_count": 0
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 250,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "code": "iwf_gabarito_mais_longo",
+        "stage": "DETERMINISTICA",
+        "field": "alternativas",
+        "evidence": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-10-21T22:44:42.802978+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 1850,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-10-21T22:06:21.582833+00:00",
+        "evidence": {
+          "solicitante_id": "dissertacao-2026-HAILA-DISS-070",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Comparar estilos arquiteturais. Foco conceitual: Arquiteturas em camadas e serviços.",
+          "dificuldade": 4,
+          "competencia": null,
+          "habilidade": "Comparar estilos arquiteturais",
+          "objeto_conhecimento": "Arquiteturas em camadas e serviços",
+          "restricoes": []
+        }
+      },
+      {
+        "id": 1989,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-10-21T22:43:24.353796+00:00",
+        "evidence": {
+          "id": "seed-engenharia-de-software-arquiteturas-em-camadas-e-servios"
+        }
+      },
+      {
+        "id": 1990,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-10-21T22:43:26.946067+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1992,
+            "completion_tokens": 782,
+            "total_tokens": 2774
+          }
+        }
+      },
+      {
+        "id": 1991,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-10-21T22:44:42.791305+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 1992,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "version_id": "d79a3f29-49cd-47e7-bf28-17a650a98a5c",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-10-21T22:44:42.797471+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 1993,
+        "request_id": "9367cb01-9970-4fa5-8948-5c24bd20af06",
+        "version_id": "d79a3f29-49cd-47e7-bf28-17a650a98a5c",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-10-21T22:44:42.808607+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "iwf_gabarito_mais_longo",
+          "stage": "DETERMINISTICA",
+          "field": "alternativas",
+          "evidence": "palavras por alternativa=[18, 13, 5, 14, 14]; o gabarito não deve se destacar pela extensão",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 1,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 2301.23
+      }
+    }
+  },
+  "status": "COMPLETED"
+}
