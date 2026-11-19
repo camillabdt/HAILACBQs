@@ -25,6 +25,9 @@ def slm_base_model(backend: str | None = None) -> str:
         if backend == "qwen"
         else "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
     )
+    # HAILA_SMOLLM3_V3
+    if backend == "smollm3":
+        default = "HuggingFaceTB/SmolLM3-3B"
     return os.getenv("HAILA_SLM_BASE_MODEL", default).strip() or default
 
 
@@ -41,6 +44,8 @@ def resolve_adapter_path(raw: str | Path | None = None, backend: str | None = No
     if not texto:
         if backend == "qwen":
             return (PROJECT_ROOT / DEFAULT_QWEN_ADAPTER_RELATIVE).resolve()
+        if backend == "smollm3":
+            return (PROJECT_ROOT / "adapters/smollm3-haila-v3").resolve()
         return None
     path = Path(texto).expanduser()
     if not path.is_absolute():
@@ -74,7 +79,7 @@ def runtime_status() -> dict[str, object]:
         else:
             mode = "adapter_missing"
             configured = False
-    elif backend == "tinyllama":
+    elif backend in {"tinyllama", "smollm3"}:
         mode = "lora" if adapter_ok else "adapter_missing"
         configured = adapter_ok
     else:

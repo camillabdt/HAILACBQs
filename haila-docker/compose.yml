@@ -1,0 +1,83 @@
+services:
+  backend:
+    image: haila-backend:cpu-v1
+    build:
+      context: .
+      dockerfile: haila-docker/Dockerfile.backend
+    user: "${HAILA_UID:-1000}:${HAILA_GID:-1000}"
+    init: true
+    restart: unless-stopped
+    env_file:
+      - ./.env
+    environment:
+      HAILA_DOCKER: "1"
+      HAILA_PROJECT_ROOT: /app
+      HAILA_HOST_PROJECT_ROOT: "${HAILA_HOST_PROJECT_ROOT}"
+      HAILA_DB: /app/runtime/haila.sqlite3
+      HAILA_RAG_CORPUS: /app/backend/fontes_rag.jsonl
+      HAILA_SLM_THREADS: "4"
+      HF_HOME: /cache/huggingface
+      HOME: /tmp
+      USE_TF: "0"
+      TRANSFORMERS_NO_TF: "1"
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - type: bind
+        source: ./backend
+        target: /app/backend
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./adapters
+        target: /app/adapters
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./dados
+        target: /app/dados
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./runtime
+        target: /app/runtime
+        bind: {create_host_path: false}
+      - type: bind
+        source: "${HAILA_HF_CACHE}"
+        target: /cache/huggingface
+        bind: {create_host_path: false}
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=5).read()"]
+      interval: 10s
+      timeout: 7s
+      retries: 12
+      start_period: 60s
+    stop_grace_period: 30s
+  frontend:
+    image: haila-frontend:cpu-v1
+    build:
+      context: .
+      dockerfile: haila-docker/Dockerfile.frontend
+    user: "${HAILA_UID:-1000}:${HAILA_GID:-1000}"
+    init: true
+    restart: unless-stopped
+    environment:
+      HAILA_API_URL: http://backend:8000
+    volumes:
+      - type: bind
+        source: ./frontend
+        target: /app/frontend
+        read_only: true
+        bind: {create_host_path: false}
+    ports:
+      - "127.0.0.1:4173:4173"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4173/studio.html',timeout=5).read()"]
+      interval: 15s
+      timeout: 7s
+      retries: 8
+    mem_limit: 256m

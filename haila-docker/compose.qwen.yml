@@ -1,0 +1,8 @@
+services:
+  backend:
+    environment:
+      HAILA_SLM_BACKEND: qwen
+      HAILA_SLM_BASE_MODEL: Qwen/Qwen2.5-1.5B-Instruct
+      HAILA_SLM_ADAPTER_PATH: /app/adapters/qwen-distratores-enade-poscomp
+      HAILA_SMOLLM3_ENGINE: transformers
+    mem_limit: 12g
