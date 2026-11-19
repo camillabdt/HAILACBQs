@@ -23,7 +23,8 @@ def _estados(repo, rid):
     return [(e["from_state"], e["to_state"]) for e in repo.history(rid)["events"]]
 
 
-def test_primeira_saida_invalida_da_llm_nao_quebra_a_maquina(tmp_path):
+def test_primeira_saida_invalida_da_llm_nao_quebra_a_maquina(tmp_path, monkeypatch):
+    monkeypatch.setenv("HAILA_SUSTAINABLE_PIPELINE", "0")
     repo, orq = _orq(tmp_path)
     rid = orq.solicitar("u", {"tema": "x"}, max_attempts=2)["id"]
     out = orq.executar(rid, lambda s: ReferenciaRAG("r", "texto"), _FalhaSempre(), _FalhaSempre(), None)
