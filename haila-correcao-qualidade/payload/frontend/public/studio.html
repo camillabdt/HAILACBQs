@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HAILA · Estúdio de questões</title>
+  <meta name="description" content="Geração, revisão e rastreabilidade de questões ENADE com HAILA.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261021-front-final-v1">
+  <link rel="stylesheet" href="studio-theme.css?v=20261021-front-final-v1">
+  <link rel="stylesheet" href="states.css?v=20261021-front-final-v1">
+  <script type="module" src="app/studio.js?v=20261206-recuperacao-v1"></script>
+</head>
+<body class="studio-page" data-studio-mode="create">
+  <header class="studio-topbar">
+    <a class="studio-brand" href="index.html" aria-label="HAILA início">
+      <span class="brand-mark">h</span>
+      <span>HAILA</span>
+      <small>STUDIO</small>
+    </a>
+    <div class="studio-topbar-actions">
+      <a class="home-link" href="index.html">Início</a>
+      <button id="connection" class="connection" type="button">Verificando conexão…</button>
+    </div>
+  </header>
+
+  <main class="studio-main">
+    <div id="notice" role="status" hidden></div>
+    <section id="create-screen" class="studio-screen create-screen" aria-labelledby="create-title">
+      <div class="create-intro">
+        <span class="eyebrow">GERAÇÃO ASSISTIDA · ENADE</span>
+        <h1 id="create-title">Criar uma questão.</h1>
+        <p>Defina a intenção pedagógica. A HAILA cuida do percurso.</p>
+      </div>
+
+      <section class="create-card">
+        <form id="question-form">
+          <div class="form-grid two-columns">
+            <div>
+              <label for="course">Curso</label>
+              <input id="course" name="curso" value="Computação" required maxlength="160">
+            </div>
+            <div>
+              <label for="subject">Objeto de conhecimento</label>
+              <input id="subject" name="objeto_conhecimento" placeholder="Ex.: Banco de dados relacionais" maxlength="300">
+            </div>
+          </div>
+
+          <label for="objective">Objetivo pedagógico <span class="required">*</span></label>
+          <textarea id="objective" name="objetivo_pedagogico" rows="4" placeholder="O que o estudante deve ser capaz de analisar, compreender ou resolver?" required minlength="15" maxlength="5000"></textarea>
+
+          <div class="form-grid compact-grid">
+            <div>
+              <div class="label-row"><label for="difficulty">Dificuldade</label><output id="difficulty-value" for="difficulty">3 · Intermediária</output></div>
+              <input type="range" id="difficulty" name="dificuldade" min="1" max="5" value="3">
+              <div class="range-labels"><span>Introdutória</span><span>Avançada</span></div>
+            </div>
+            <div>
+              <label for="quantity">Quantidade</label>
+              <input id="quantity" name="quantidade" type="number" min="1" max="10" value="1" required>
+              <small class="field-note">De 1 a 10. Uma por vez.</small>
+            </div>
+          </div>
+
+          <details class="advanced-settings">
+            <summary>Configurações avançadas</summary>
+            <div class="advanced-grid">
+              <div class="advanced-block">
+                <label for="component">Componente</label>
+                <select id="component" name="componente">
+                  <option value="ESPECIFICO">Conhecimento específico</option>
+                  <option value="FORMACAO_GERAL">Formação geral</option>
+                </select>
+
+                <label for="competence">Competência</label>
+                <input id="competence" name="competencia" maxlength="1000">
+
+                <label for="skill">Habilidade</label>
+                <input id="skill" name="habilidade" maxlength="1000">
+
+                <label for="constraints">Restrições <small>Uma por linha</small></label>
+                <textarea id="constraints" name="restricoes" rows="2" maxlength="2000"></textarea>
+              </div>
+
+              <div class="advanced-block groq-settings">
+                <div class="advanced-title">Motor remoto</div>
+                <p id="groq-status" class="setting-status">Verificando configuração…</p>
+                <label for="groq-key">Chave da API Groq</label>
+                <input id="groq-key" type="password" autocomplete="off" spellcheck="false" placeholder="gsk_…">
+                <label for="groq-model">Modelo do núcleo</label>
+                <select id="groq-model">
+                  <option value="openai/gpt-oss-120b">GPT-OSS 120B · recomendado</option>
+                  <option value="qwen/qwen3.8-27b">Qwen 3.8 27B · experimental</option>
+                  <option value="openai/gpt-oss-20b">GPT-OSS 20B · mais rápido</option>
+                </select>
+                <button id="save-groq" type="button" class="secondary">Usar nesta sessão</button>
+                <small>A chave não é armazenada no navegador.</small>
+              </div>
+
+              <div class="advanced-block audit-settings">
+                <div class="advanced-title">Cobertura da revisão humana</div>
+                <label for="audit-owner">Professor responsável</label>
+                <select id="audit-owner"><option value="100">100%</option><option value="50">50%</option><option value="0">0%</option></select>
+                <label for="audit-guest">Professor convidado</label>
+                <select id="audit-guest"><option value="0">0%</option><option value="50">50%</option><option value="100">100%</option></select>
+              </div>
+            </div>
+          </details>
+
+          <button class="primary generate-button" id="generate" type="submit">Gerar questão <span>↗</span></button>
+          <div class="create-footer-actions">
+            <button type="button" id="example" class="ghost-button">Ver exemplo</button>
+            <span>Checkpoint · pool incremental · qualidade local</span>
+          </div>
+        </form>
+      </section>
+    </section>
+
+    <section id="result-screen" class="studio-screen result-screen" hidden aria-labelledby="result-heading">
+      <div class="result-shell">
+        <div class="result-toolbar">
+          <div>
+            <span class="eyebrow">HAILA · QUESTÃO</span>
+            <h2 id="result-heading">Geração e revisão</h2>
+          </div>
+          <div class="result-toolbar-actions">
+            <span class="status-tag" id="result-status">Pronto</span>
+            <button id="new-question" class="new-question-button" type="button">+ Nova questão</button>
+          </div>
+        </div>
+
+        <section class="panel result-panel">
+          <div class="tabs" role="tablist" aria-label="Visualização do resultado">
+            <button type="button" role="tab" aria-selected="true" aria-controls="question-view" id="question-tab">Questão</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="trace-view" id="trace-tab" tabindex="-1">Rastreabilidade</button>
+          </div>
+
+          <div id="batch-results" class="batch-results" aria-label="Questões do lote" hidden></div>
+
+          <div id="question-view" role="tabpanel" aria-labelledby="question-tab">
+            <div id="empty" class="empty">
+              <div class="empty-symbol">✧</div>
+              <span class="eyebrow">PREPARANDO</span>
+              <h3>A HAILA está pronta.</h3>
+              <p>A geração aparecerá aqui.</p>
+            </div>
+
+            <article id="question" class="question-card" hidden></article>
+            <div id="quality-summary" class="quality-summary" hidden></div>
+
+            <section id="review-panel" class="review-panel" hidden>
+              <div class="review-heading">
+                <div><span class="eyebrow">REVISÃO HUMANA</span><h3>Decisão sobre a questão</h3></div>
+                <div id="audit-assignments" class="audit-assignments"></div>
+              </div>
+
+              <section class="ai-review-panel" aria-labelledby="jury-title">
+                <div class="ai-review-top">
+                  <div><span class="eyebrow">APOIO OPCIONAL</span><h4 id="jury-title">Avaliação automática complementar</h4></div>
+                  <button id="run-jury" type="button" class="secondary jury-button">Avaliar com IA</button>
+                </div>
+                <div id="jury-status" class="jury-status">Não solicitada</div>
+                <div id="jury-results" class="jury-results"></div>
+              </section>
+
+              <div class="review-form">
+                <div class="review-form-grid">
+                  <div><label for="review-role">Avaliador</label><select id="review-role"><option value="PROFESSOR_RESPONSAVEL">Professor responsável</option><option value="PROFESSOR_CONVIDADO">Professor convidado</option></select></div>
+                  <div><label for="reviewer-name">Nome</label><input id="reviewer-name" maxlength="160" placeholder="Nome do avaliador"></div>
+                </div>
+                <label for="review-comments">Observação</label>
+                <textarea id="review-comments" rows="2" maxlength="5000" placeholder="Opcional"></textarea>
+                <div class="review-buttons"><button id="reject-question" type="button" class="review-reject">Não usaria</button><button id="approve-question" type="button" class="review-approve">Usaria</button></div>
+              </div>
+              <div id="reviews" class="reviews"></div>
+            </section>
+          </div>
+
+          <div id="trace-view" role="tabpanel" aria-labelledby="trace-tab" hidden>
+            <div class="trace-intro"><span class="eyebrow">RASTREABILIDADE</span><h3>Qualidade e percurso</h3><p>Resumo visual aqui; detalhes completos nos relatórios.</p></div>
+            <div id="quality-trace" class="quality-trace" aria-live="polite"></div>
+            <details class="technical-trace"><summary>Percurso técnico</summary><ol id="events"><li>Nenhuma geração iniciada.</li></ol></details>
+            <div id="flags"></div>
+          </div>
+
+          <footer class="result-footer">
+            <span id="result-footnote">A decisão final é do professor.</span>
+            <div class="export-actions" aria-label="Exportar relatório">
+              <span class="export-label">Relatório</span>
+              <button id="export-pdf" type="button" class="report-button" disabled>PDF</button>
+              <button id="export-json" type="button" class="report-button" disabled>JSON</button>
+              <button id="export-csv" type="button" class="report-button" disabled>CSV</button>
+              <button id="export-md" type="button" class="report-button" disabled>MD</button>
+              <button id="export-html" type="button" hidden disabled>HTML</button>
+              <button id="export-flags" type="button" hidden disabled>Red Flags</button>
+            </div>
+          </footer>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

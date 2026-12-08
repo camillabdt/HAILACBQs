@@ -1,0 +1,926 @@
+{
+  "case_id": "Q061",
+  "area": "Banco de Dados",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q061",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir anomalias de isolamento em um cenário de transações concorrentes.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+    "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+    "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795117164.4630835,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version": {
+          "id": "7d4d1a5a-f002-4869-ab16-e37ce9ab4c5f",
+          "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+          "version_number": 1,
+          "created_at": "2026-11-19T19:39:28.428886+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Considere duas transações T1 e T2 que operam sobre a mesma tabela Conta contendo o atributo saldo. As operações ocorrem na seguinte ordem:\n1. T1 executa SELECT saldo FROM Conta WHERE id = 10; (recebe valor 1000) e ainda não realizou COMMIT.\n2. T2 executa UPDATE Conta SET saldo = saldo - 200 WHERE id = 10; (não faz COMMIT ainda).\n3. T1 executa novamente SELECT saldo FROM Conta WHERE id = 10; e obtém o valor 800.\nNenhuma das transações foi confirmada até o momento. Qual anomalia de isolamento está ocorrendo nesta sequência?",
+            "alternativas": [
+              "Leitura suja",
+              "Escrita suja",
+              "Atualização perdida",
+              "Leitura não repetível",
+              "Leitura fantasma"
+            ],
+            "correta": 0,
+            "explicacao": "T1 leu um valor que foi modificado por T2 antes de T2 efetuar COMMIT. Como o dado ainda não estava confirmado, a leitura de T1 pode ser revertida caso T2 faça rollback, caracterizando a anomalia de leitura suja. As demais anomalias (leitura não repetível, leitura fantasma e atualização perdida) requerem situações diferentes, como commits intermediários ou alterações de linhas que satisfazem uma condição de consulta.",
+            "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+            "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+            "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 1,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 1
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "rag-bd-transacoes-005",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 3.9887
+    }
+  ],
+  "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+  "history": {
+    "request": {
+      "id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+      "solicitante_id": "comparacao-v2-smollm3-Q061",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-11-19T19:39:24.453453+00:00",
+      "updated_at": "2026-11-19T19:39:28.447191+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q061",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir anomalias de isolamento em um cenário de transações concorrentes.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+        "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+        "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "7d4d1a5a-f002-4869-ab16-e37ce9ab4c5f",
+        "version_number": 1,
+        "created_at": "2026-11-19T19:39:28.428886+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "7d4d1a5a-f002-4869-ab16-e37ce9ab4c5f",
+      "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+      "version_number": 1,
+      "created_at": "2026-11-19T19:39:28.428886+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere duas transações T1 e T2 que operam sobre a mesma tabela Conta contendo o atributo saldo. As operações ocorrem na seguinte ordem:\n1. T1 executa SELECT saldo FROM Conta WHERE id = 10; (recebe valor 1000) e ainda não realizou COMMIT.\n2. T2 executa UPDATE Conta SET saldo = saldo - 200 WHERE id = 10; (não faz COMMIT ainda).\n3. T1 executa novamente SELECT saldo FROM Conta WHERE id = 10; e obtém o valor 800.\nNenhuma das transações foi confirmada até o momento. Qual anomalia de isolamento está ocorrendo nesta sequência?",
+        "alternativas": [
+          "Leitura suja",
+          "Escrita suja",
+          "Atualização perdida",
+          "Leitura não repetível",
+          "Leitura fantasma"
+        ],
+        "correta": 0,
+        "explicacao": "T1 leu um valor que foi modificado por T2 antes de T2 efetuar COMMIT. Como o dado ainda não estava confirmado, a leitura de T1 pode ser revertida caso T2 faça rollback, caracterizando a anomalia de leitura suja. As demais anomalias (leitura não repetível, leitura fantasma e atualização perdida) requerem situações diferentes, como commits intermediários ou alterações de linhas que satisfazem uma condição de consulta.",
+        "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+        "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+        "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-bd-transacoes-005",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4588,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T19:39:25.698895+00:00",
+        "payload": {
+          "id": "rag-bd-transacoes-005",
+          "texto": "[Fonte 1: rag-bd-transacoes-005 | Banco de Dados | Propriedades ACID e controle de concorrência]\nTransações de banco de dados devem preservar atomicidade, consistência, isolamento e durabilidade. O controle de concorrência busca evitar anomalias como leitura suja, atualização perdida e leitura não repetível. Bloqueios, ordenação por marcas de tempo e controle multiversão são estratégias usuais. Atomicidade significa que a transação produz todos os seus efeitos ou nenhum. Durabilidade protege os efeitos de transações já confirmadas por COMMIT. Uma falha antes da confirmação não demonstra violação de durabilidade; desfazer efeitos parciais preserva atomicidade.\n\n[Fonte 2: seed-banco-de-dados-anomalias-de-isolamento | Banco de Dados | Anomalias de isolamento]\nLeitura suja ocorre quando dados não confirmados são lidos; leitura não repetível ocorre quando a mesma linha confirmada muda entre leituras; leitura fantasma envolve mudança no conjunto de linhas que satisfaz uma condição.\n\n[Fonte 3: seed-banco-de-dados-propriedades-acid | Banco de Dados | Propriedades ACID]\nAtomicidade trata a transação como unidade indivisível; consistência preserva regras válidas; isolamento controla interferência entre transações concorrentes; durabilidade preserva efeitos confirmados mesmo após falhas.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Banco de Dados",
+            "subarea": null,
+            "habilidade": "Analisar transações concorrentes",
+            "objeto_conhecimento": "Propriedades ACID e controle de concorrência",
+            "palavras_chave": [],
+            "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados. Complemento conceitual: PostgreSQL, documentação 18, seção 3.4 Transactions, https://www.postgresql.org/docs/18/tutorial-transactions.html (consulta em 2026-09-22).",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 5,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Banco de Dados",
+            "top_k": 3,
+            "fontes_ids": [
+              "rag-bd-transacoes-005",
+              "seed-banco-de-dados-anomalias-de-isolamento",
+              "seed-banco-de-dados-propriedades-acid"
+            ],
+            "fontes": [
+              {
+                "id": "rag-bd-transacoes-005",
+                "area": "Banco de Dados",
+                "subarea": null,
+                "objeto_conhecimento": "Propriedades ACID e controle de concorrência",
+                "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados. Complemento conceitual: PostgreSQL, documentação 18, seção 3.4 Transactions, https://www.postgresql.org/docs/18/tutorial-transactions.html (consulta em 2026-09-22).",
+                "score": 31.389704,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "anomalias",
+                  "concorrencia",
+                  "concorrentes",
+                  "controle",
+                  "controle__concorrencia",
+                  "isolamento",
+                  "transacao",
+                  "transacao__concorrentes"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "anomalia",
+                    "documento": "anomalias",
+                    "score": 0.941
+                  }
+                ]
+              },
+              {
+                "id": "seed-banco-de-dados-anomalias-de-isolamento",
+                "area": "Banco de Dados",
+                "subarea": "Concorrência",
+                "objeto_conhecimento": "Anomalias de isolamento",
+                "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados; SILBERSCHATZ, A.; KORTH, H.; SUDARSHAN, S. Database System Concepts.",
+                "score": 23.066744,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "anomalias",
+                  "anomalias__isolamento",
+                  "concorrencia",
+                  "concorrentes",
+                  "isolamento"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "anomalia",
+                    "documento": "anomalias",
+                    "score": 0.941
+                  }
+                ]
+              },
+              {
+                "id": "seed-banco-de-dados-propriedades-acid",
+                "area": "Banco de Dados",
+                "subarea": "Transações",
+                "objeto_conhecimento": "Propriedades ACID",
+                "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados; SILBERSCHATZ, A.; KORTH, H.; SUDARSHAN, S. Database System Concepts.",
+                "score": 21.302697,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "concorrentes",
+                  "isolamento",
+                  "transacao",
+                  "transacao__concorrentes"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "anomalia",
+              "anomalias",
+              "bancos",
+              "concorrencia",
+              "concorrentes",
+              "controle",
+              "isolamento",
+              "mecanismos",
+              "transacao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-bd-transacoes-005",
+                "score": 31.389704,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-anomalias-de-isolamento",
+                "score": 23.066744,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-propriedades-acid",
+                "score": 21.302697,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-bloqueios-e-serializao",
+                "score": 14.740729,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-modelos-nosql-e-consistncia",
+                "score": 6.926036,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "seed-banco-de-dados-normalizao-e-dependncias-funcionais",
+                "score": 6.071604,
+                "area": "Banco de Dados"
+              },
+              {
+                "id": "rag-bd-modelagem-006",
+                "score": 5.98324,
+                "area": "Banco de Dados"
+              }
+            ],
+            "query_fingerprint": "dec3d50e751d907e"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4589,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:39:28.306524+00:00",
+        "payload": {
+          "enunciado": "Considere duas transações T1 e T2 que operam sobre a mesma tabela Conta contendo o atributo saldo. As operações ocorrem na seguinte ordem:\n1. T1 executa SELECT saldo FROM Conta WHERE id = 10; (recebe valor 1000) e ainda não realizou COMMIT.\n2. T2 executa UPDATE Conta SET saldo = saldo - 200 WHERE id = 10; (não faz COMMIT ainda).\n3. T1 executa novamente SELECT saldo FROM Conta WHERE id = 10; e obtém o valor 800.\nNenhuma das transações foi confirmada até o momento. Qual anomalia de isolamento está ocorrendo nesta sequência?",
+          "resposta_correta": "Leitura suja",
+          "explicacao": "T1 leu um valor que foi modificado por T2 antes de T2 efetuar COMMIT. Como o dado ainda não estava confirmado, a leitura de T1 pode ser revertida caso T2 faça rollback, caracterizando a anomalia de leitura suja. As demais anomalias (leitura não repetível, leitura fantasma e atualização perdida) requerem situações diferentes, como commits intermediários ou alterações de linhas que satisfazem uma condição de consulta.",
+          "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+          "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+          "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2586,
+            "completion_tokens": 966,
+            "total_tokens": 3552
+          }
+        }
+      },
+      {
+        "id": 4590,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:39:28.320806+00:00",
+        "payload": {
+          "enunciado": "Considere duas transações T1 e T2 que operam sobre a mesma tabela Conta contendo o atributo saldo. As operações ocorrem na seguinte ordem:\n1. T1 executa SELECT saldo FROM Conta WHERE id = 10; (recebe valor 1000) e ainda não realizou COMMIT.\n2. T2 executa UPDATE Conta SET saldo = saldo - 200 WHERE id = 10; (não faz COMMIT ainda).\n3. T1 executa novamente SELECT saldo FROM Conta WHERE id = 10; e obtém o valor 800.\nNenhuma das transações foi confirmada até o momento. Qual anomalia de isolamento está ocorrendo nesta sequência?",
+          "resposta_correta": "Leitura suja",
+          "explicacao": "T1 leu um valor que foi modificado por T2 antes de T2 efetuar COMMIT. Como o dado ainda não estava confirmado, a leitura de T1 pode ser revertida caso T2 faça rollback, caracterizando a anomalia de leitura suja. As demais anomalias (leitura não repetível, leitura fantasma e atualização perdida) requerem situações diferentes, como commits intermediários ou alterações de linhas que satisfazem uma condição de consulta.",
+          "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+          "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+          "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2586,
+            "completion_tokens": 966,
+            "total_tokens": 3552
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4591,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:39:28.354929+00:00",
+        "payload": [
+          {
+            "texto": "Leitura não repetível",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Leitura fantasma",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Atualização perdida",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Escrita suja",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "slm-memory-curated-v1",
+              "adicionados": 4
+            }
+          ],
+          "slm": null,
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4592,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:39:28.360588+00:00",
+        "payload": {
+          "texto": "Leitura não repetível",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4593,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:39:28.366018+00:00",
+        "payload": [
+          {
+            "texto": "Leitura não repetível",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4594,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:39:28.371714+00:00",
+        "payload": {
+          "texto": "Leitura fantasma",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4595,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:39:28.376897+00:00",
+        "payload": [
+          {
+            "texto": "Leitura não repetível",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Leitura fantasma",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4596,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:39:28.386372+00:00",
+        "payload": {
+          "texto": "Atualização perdida",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4597,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:39:28.394332+00:00",
+        "payload": [
+          {
+            "texto": "Leitura não repetível",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Leitura fantasma",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Atualização perdida",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4598,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:39:28.401251+00:00",
+        "payload": {
+          "texto": "Escrita suja",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4599,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:39:28.408089+00:00",
+        "payload": [
+          {
+            "texto": "Leitura não repetível",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Leitura fantasma",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Atualização perdida",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Escrita suja",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4600,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T19:39:28.417086+00:00",
+        "payload": [
+          {
+            "texto": "Leitura não repetível",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Leitura fantasma",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Atualização perdida",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          },
+          {
+            "texto": "Escrita suja",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Leitura suja, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4601,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T19:39:28.438700+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4602,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T19:39:28.441556+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2560,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T19:39:24.454375+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q061",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir anomalias de isolamento em um cenário de transações concorrentes.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+          "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+          "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2561,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T19:39:25.706820+00:00",
+        "evidence": {
+          "id": "rag-bd-transacoes-005"
+        }
+      },
+      {
+        "id": 2562,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:39:28.313285+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2586,
+            "completion_tokens": 966,
+            "total_tokens": 3552
+          }
+        }
+      },
+      {
+        "id": 2563,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T19:39:28.424100+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2564,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version_id": "7d4d1a5a-f002-4869-ab16-e37ce9ab4c5f",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T19:39:28.433546+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2565,
+        "request_id": "590a507b-9c82-45bf-ab2f-32448b067c70",
+        "version_id": "7d4d1a5a-f002-4869-ab16-e37ce9ab4c5f",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T19:39:28.447369+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 3.99
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

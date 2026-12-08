@@ -1,0 +1,1750 @@
+{
+  "case_id": "Q009",
+  "area": "Arquitetura de Computadores",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q009",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+    "dificuldade": 3,
+    "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+    "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+    "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795106847.4865823,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version": {
+          "id": "7bd3ccb7-9872-42b4-8f17-38457afe587d",
+          "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+          "version_number": 1,
+          "created_at": "2026-11-19T16:48:29.277463+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um programa contém o seguinte trecho de código: \n\nfor (int i = 0; i < 1000; i++) {\n    contador += valor_constante;\n}\n\nDurante a execução, a mesma variável `valor_constante` é lida repetidamente dentro do laço. Qual tipo de localidade de acesso a memória está sendo explorado principalmente por esse padrão?",
+            "alternativas": [
+              "Localidade temporal",
+              "Localidade de acesso temporal.",
+              "Localidade de acesso aleatório.",
+              "Localidade de memória.",
+              "Localidade de acesso."
+            ],
+            "correta": 0,
+            "explicacao": "A variável `valor_constante` é acessada muitas vezes em um curto intervalo de tempo, de modo que o mesmo dado permanece útil para múltiplas instruções consecutivas. Esse padrão caracteriza a localidade temporal, que permite que a cache mantenha o dado recentemente usado, reduzindo acessos à memória principal. A localidade espacial envolveria endereços vizinhos, o que não é o caso aqui; associatividade, tamanho de bloco ou política de substituição são atributos da cache, não tipos de localidade.",
+            "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+            "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+            "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 1,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 1
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 6
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 6,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 61.8191
+    }
+  ],
+  "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+  "history": {
+    "request": {
+      "id": "aee71412-133d-4fce-922c-3385016a2c92",
+      "solicitante_id": "comparacao-v2-smollm3-Q009",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-11-19T16:47:27.476571+00:00",
+      "updated_at": "2026-11-19T16:48:29.299842+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q009",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+        "dificuldade": 3,
+        "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+        "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+        "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "7bd3ccb7-9872-42b4-8f17-38457afe587d",
+        "version_number": 1,
+        "created_at": "2026-11-19T16:48:29.277463+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "7bd3ccb7-9872-42b4-8f17-38457afe587d",
+      "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+      "version_number": 1,
+      "created_at": "2026-11-19T16:48:29.277463+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um programa contém o seguinte trecho de código: \n\nfor (int i = 0; i < 1000; i++) {\n    contador += valor_constante;\n}\n\nDurante a execução, a mesma variável `valor_constante` é lida repetidamente dentro do laço. Qual tipo de localidade de acesso a memória está sendo explorado principalmente por esse padrão?",
+        "alternativas": [
+          "Localidade temporal",
+          "Localidade de acesso temporal.",
+          "Localidade de acesso aleatório.",
+          "Localidade de memória.",
+          "Localidade de acesso."
+        ],
+        "correta": 0,
+        "explicacao": "A variável `valor_constante` é acessada muitas vezes em um curto intervalo de tempo, de modo que o mesmo dado permanece útil para múltiplas instruções consecutivas. Esse padrão caracteriza a localidade temporal, que permite que a cache mantenha o dado recentemente usado, reduzindo acessos à memória principal. A localidade espacial envolveria endereços vizinhos, o que não é o caso aqui; associatividade, tamanho de bloco ou política de substituição são atributos da cache, não tipos de localidade.",
+        "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+        "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+        "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 3735,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T16:47:28.949246+00:00",
+        "payload": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+          "texto": "[Fonte 1: seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade | Arquitetura e Organização de Computadores | Hierarquia de memória e localidade]\nHierarquias combinam níveis pequenos e rápidos com níveis maiores e mais lentos. Localidade temporal e espacial permite que caches mantenham dados e instruções com alta probabilidade de reutilização.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Arquitetura e Organização de Computadores",
+            "subarea": "Memória",
+            "habilidade": "Explicar desempenho da hierarquia",
+            "objeto_conhecimento": "Hierarquia de memória e localidade",
+            "palavras_chave": [
+              "cache",
+              "localidade",
+              "memória",
+              "hierarquia"
+            ],
+            "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 85,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Arquitetura e Organização de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+            ],
+            "fontes": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+                "area": "Arquitetura e Organização de Computadores",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Hierarquia de memória e localidade",
+                "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+                "score": 56.539159,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "cache",
+                  "cache__localidade",
+                  "desempenho",
+                  "espacial",
+                  "hierarquia",
+                  "hierarquia__memoria",
+                  "localidade",
+                  "localidade__temporal",
+                  "memoria",
+                  "temporal",
+                  "temporal__espacial"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 4,
+            "consulta_normalizada": [
+              "acesso",
+              "cache",
+              "comportamento",
+              "computacionais",
+              "desempenho",
+              "efeito",
+              "espacial",
+              "hierarquia",
+              "localidade",
+              "memoria",
+              "relacionar",
+              "temporal"
+            ],
+            "ranking": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+                "score": 56.539159,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-mapeamento-e-polticas-de-cache",
+                "score": 9.779229,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-ciclo-de-instruo-e-datapath",
+                "score": 5.582968,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+                "score": 4.605981,
+                "area": "Arquitetura e Organização de Computadores"
+              }
+            ],
+            "query_fingerprint": "b9bcbcd719b1a482"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 3736,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "STEM",
+        "created_at": "2026-11-19T16:47:31.152342+00:00",
+        "payload": {
+          "enunciado": "Um programa contém o seguinte trecho de código: \n\nfor (int i = 0; i < 1000; i++) {\n    contador += valor_constante;\n}\n\nDurante a execução, a mesma variável `valor_constante` é lida repetidamente dentro do laço. Qual tipo de localidade de acesso a memória está sendo explorado principalmente por esse padrão?",
+          "resposta_correta": "Localidade temporal",
+          "explicacao": "A variável `valor_constante` é acessada muitas vezes em um curto intervalo de tempo, de modo que o mesmo dado permanece útil para múltiplas instruções consecutivas. Esse padrão caracteriza a localidade temporal, que permite que a cache mantenha o dado recentemente usado, reduzindo acessos à memória principal. A localidade espacial envolveria endereços vizinhos, o que não é o caso aqui; associatividade, tamanho de bloco ou política de substituição são atributos da cache, não tipos de localidade.",
+          "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+          "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+          "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 740,
+            "total_tokens": 2737
+          }
+        }
+      },
+      {
+        "id": 3737,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T16:47:31.164735+00:00",
+        "payload": {
+          "enunciado": "Um programa contém o seguinte trecho de código: \n\nfor (int i = 0; i < 1000; i++) {\n    contador += valor_constante;\n}\n\nDurante a execução, a mesma variável `valor_constante` é lida repetidamente dentro do laço. Qual tipo de localidade de acesso a memória está sendo explorado principalmente por esse padrão?",
+          "resposta_correta": "Localidade temporal",
+          "explicacao": "A variável `valor_constante` é acessada muitas vezes em um curto intervalo de tempo, de modo que o mesmo dado permanece útil para múltiplas instruções consecutivas. Esse padrão caracteriza a localidade temporal, que permite que a cache mantenha o dado recentemente usado, reduzindo acessos à memória principal. A localidade espacial envolveria endereços vizinhos, o que não é o caso aqui; associatividade, tamanho de bloco ou política de substituição são atributos da cache, não tipos de localidade.",
+          "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+          "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+          "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 740,
+            "total_tokens": 2737
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 3738,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T16:47:49.699701+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de tempo.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso temporal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 367,
+                "output_tokens": 34,
+                "atingiu_limite": false,
+                "segundos": 18.414,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 367,
+                  "prompt_ms": 14687.754,
+                  "prompt_per_token_ms": 40.0211280653951,
+                  "prompt_per_second": 24.98680193037002,
+                  "predicted_n": 34,
+                  "predicted_ms": 3606.634,
+                  "predicted_per_token_ms": 109.2919393939394,
+                  "predicted_per_second": 9.14980560822085
+                },
+                "resposta_bruta": "{\"distratores\": [\"Localidade de memória.\", \"Localidade de tempo.\", \"Localidade de acesso.\", \"Localidade de acesso temporal.\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 367,
+              "output_tokens": 34,
+              "total_tokens": 401
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3739,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:47:49.705168+00:00",
+        "payload": {
+          "texto": "Localidade de memória.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 34,
+                  "atingiu_limite": false,
+                  "segundos": 18.414,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14687.754,
+                    "prompt_per_token_ms": 40.0211280653951,
+                    "prompt_per_second": 24.98680193037002,
+                    "predicted_n": 34,
+                    "predicted_ms": 3606.634,
+                    "predicted_per_token_ms": 109.2919393939394,
+                    "predicted_per_second": 9.14980560822085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de memória.\", \"Localidade de tempo.\", \"Localidade de acesso.\", \"Localidade de acesso temporal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 34,
+                "total_tokens": 401
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3740,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:47:49.710408+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3741,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T16:47:49.719993+00:00",
+        "payload": {
+          "texto": "Localidade de tempo.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Localidade de tempo.\" similaridade=0.842",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Localidade de tempo."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 34,
+                  "atingiu_limite": false,
+                  "segundos": 18.414,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14687.754,
+                    "prompt_per_token_ms": 40.0211280653951,
+                    "prompt_per_second": 24.98680193037002,
+                    "predicted_n": 34,
+                    "predicted_ms": 3606.634,
+                    "predicted_per_token_ms": 109.2919393939394,
+                    "predicted_per_second": 9.14980560822085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de memória.\", \"Localidade de tempo.\", \"Localidade de acesso.\", \"Localidade de acesso temporal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 34,
+                "total_tokens": 401
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3742,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:47:49.725113+00:00",
+        "payload": {
+          "texto": "Localidade de acesso.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 34,
+                  "atingiu_limite": false,
+                  "segundos": 18.414,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14687.754,
+                    "prompt_per_token_ms": 40.0211280653951,
+                    "prompt_per_second": 24.98680193037002,
+                    "predicted_n": 34,
+                    "predicted_ms": 3606.634,
+                    "predicted_per_token_ms": 109.2919393939394,
+                    "predicted_per_second": 9.14980560822085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de memória.\", \"Localidade de tempo.\", \"Localidade de acesso.\", \"Localidade de acesso temporal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 34,
+                "total_tokens": 401
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3743,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:47:49.730737+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3744,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:47:49.735701+00:00",
+        "payload": {
+          "texto": "Localidade de acesso temporal.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 34,
+                  "atingiu_limite": false,
+                  "segundos": 18.414,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14687.754,
+                    "prompt_per_token_ms": 40.0211280653951,
+                    "prompt_per_second": 24.98680193037002,
+                    "predicted_n": 34,
+                    "predicted_ms": 3606.634,
+                    "predicted_per_token_ms": 109.2919393939394,
+                    "predicted_per_second": 9.14980560822085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de memória.\", \"Localidade de tempo.\", \"Localidade de acesso.\", \"Localidade de acesso temporal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 34,
+                "total_tokens": 401
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3745,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:47:49.741411+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso temporal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3746,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T16:48:08.524356+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 1
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 1,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 367,
+              "output_tokens": 34,
+              "atingiu_limite": false,
+              "segundos": 18.697,
+              "amostra": 2,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 367,
+                "prompt_ms": 15082.336,
+                "prompt_per_token_ms": 41.09628337874659,
+                "prompt_per_second": 24.333100654964856,
+                "predicted_n": 34,
+                "predicted_ms": 3551.235,
+                "predicted_per_token_ms": 107.61318181818183,
+                "predicted_per_second": 9.292541890356453
+              },
+              "resposta_bruta": "{\"distratores\": [\"Localidade de memória.\", \"Localidade de tempo.\", \"Localidade de memória.\", \"Localidade de tempo.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "Localidade de memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Localidade de tempo.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Localidade de memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Localidade de tempo.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 367,
+            "output_tokens": 34,
+            "total_tokens": 401
+          },
+          "round": 2,
+          "pool_size": 3
+        }
+      },
+      {
+        "id": 3747,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T16:48:29.221895+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de acesso aleatório.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso sequencial.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso contígua.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso sequencial e contígua.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 1,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 367,
+                "output_tokens": 45,
+                "atingiu_limite": false,
+                "segundos": 20.593,
+                "amostra": 3,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 367,
+                  "prompt_ms": 14942.735,
+                  "prompt_per_token_ms": 40.71589918256131,
+                  "prompt_per_second": 24.560430202369243,
+                  "predicted_n": 45,
+                  "predicted_ms": 5583.743,
+                  "predicted_per_token_ms": 126.90325000000001,
+                  "predicted_per_second": 7.880018833245011
+                },
+                "resposta_bruta": "{\"distratores\": [\"Localidade de acesso aleatório.\", \"Localidade de acesso sequencial.\", \"Localidade de acesso contígua.\", \"Localidade de acesso sequencial e contígua.\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 367,
+              "output_tokens": 45,
+              "total_tokens": 412
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 3,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 3748,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:48:29.228211+00:00",
+        "payload": {
+          "texto": "Localidade de acesso aleatório.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 45,
+                  "atingiu_limite": false,
+                  "segundos": 20.593,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14942.735,
+                    "prompt_per_token_ms": 40.71589918256131,
+                    "prompt_per_second": 24.560430202369243,
+                    "predicted_n": 45,
+                    "predicted_ms": 5583.743,
+                    "predicted_per_token_ms": 126.90325000000001,
+                    "predicted_per_second": 7.880018833245011
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de acesso aleatório.\", \"Localidade de acesso sequencial.\", \"Localidade de acesso contígua.\", \"Localidade de acesso sequencial e contígua.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 45,
+                "total_tokens": 412
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3749,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:48:29.234438+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso temporal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso aleatório.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3750,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T16:48:29.240316+00:00",
+        "payload": {
+          "texto": "Localidade de acesso sequencial.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 45,
+                  "atingiu_limite": false,
+                  "segundos": 20.593,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14942.735,
+                    "prompt_per_token_ms": 40.71589918256131,
+                    "prompt_per_second": 24.560430202369243,
+                    "predicted_n": 45,
+                    "predicted_ms": 5583.743,
+                    "predicted_per_token_ms": 126.90325000000001,
+                    "predicted_per_second": 7.880018833245011
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de acesso aleatório.\", \"Localidade de acesso sequencial.\", \"Localidade de acesso contígua.\", \"Localidade de acesso sequencial e contígua.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 45,
+                "total_tokens": 412
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3751,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:48:29.246753+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso temporal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso aleatório.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso sequencial.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3752,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T16:48:29.252570+00:00",
+        "payload": {
+          "texto": "Localidade de acesso contígua.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 45,
+                  "atingiu_limite": false,
+                  "segundos": 20.593,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14942.735,
+                    "prompt_per_token_ms": 40.71589918256131,
+                    "prompt_per_second": 24.560430202369243,
+                    "predicted_n": 45,
+                    "predicted_ms": 5583.743,
+                    "predicted_per_token_ms": 126.90325000000001,
+                    "predicted_per_second": 7.880018833245011
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Localidade de acesso aleatório.\", \"Localidade de acesso sequencial.\", \"Localidade de acesso contígua.\", \"Localidade de acesso sequencial e contígua.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 45,
+                "total_tokens": 412
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3753,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:48:29.258177+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso temporal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso aleatório.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso sequencial.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso contígua.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3754,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTOR_CANDIDATE_UNUSED_CAPACITY",
+        "created_at": "2026-11-19T16:48:29.261951+00:00",
+        "payload": {
+          "texto": "Localidade de acesso sequencial e contígua.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 3,
+          "reason": "candidate_bank_capacity_reached",
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3755,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T16:48:29.268209+00:00",
+        "payload": [
+          {
+            "texto": "Localidade de memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso temporal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Localidade de acesso aleatório.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 3756,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T16:48:29.288201+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 3757,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T16:48:29.295006+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 279,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Localidade de tempo.\" similaridade=0.842",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T16:47:49.715169+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2256,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T16:47:27.477416+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q009",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+          "dificuldade": 3,
+          "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+          "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+          "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2257,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T16:47:28.955536+00:00",
+        "evidence": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+        }
+      },
+      {
+        "id": 2258,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T16:47:31.159234+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 740,
+            "total_tokens": 2737
+          }
+        }
+      },
+      {
+        "id": 2259,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T16:48:29.274135+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2260,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version_id": "7bd3ccb7-9872-42b4-8f17-38457afe587d",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T16:48:29.284414+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 2261,
+        "request_id": "aee71412-133d-4fce-922c-3385016a2c92",
+        "version_id": "7bd3ccb7-9872-42b4-8f17-38457afe587d",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T16:48:29.300088+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Localidade de tempo.\" similaridade=0.842",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Localidade de tempo.\" similaridade=0.842",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Localidade de tempo.",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 1,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 8,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 1,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 61.82
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

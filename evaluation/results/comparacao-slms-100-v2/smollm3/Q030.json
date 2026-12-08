@@ -1,0 +1,1209 @@
+{
+  "case_id": "Q030",
+  "area": "Segurança da Informação",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q030",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir objetivos e usos de hash, criptografia simétrica e criptografia assimétrica.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos básicos de segurança da informação.",
+    "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+    "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795109873.9202476,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version": {
+          "id": "f7c2777b-3792-4808-b3b6-dd1d6b084dc7",
+          "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+          "version_number": 1,
+          "created_at": "2026-11-19T17:38:20.203335+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um serviço de distribuição de software deseja disponibilizar um instalador de 500 MB para milhares de usuários. O fornecedor quer que qualquer usuário possa confirmar que o arquivo baixado não foi alterado, sem que seja necessário compartilhar chaves secretas nem expor o conteúdo do instalador. Qual mecanismo criptográfico deve ser adotado para atender a esse requisito?",
+            "alternativas": [
+              "Função hash criptográfica com chave pública e privada.",
+              "Função hash criptográfica com chave privada.",
+              "Função hash criptográfica",
+              "Função hash criptográfica com chave pública.",
+              "Função hash criptográfica com chave pública e assinatura digital."
+            ],
+            "correta": 2,
+            "explicacao": "A função hash produz um resumo de tamanho fixo que pode ser calculado pelo fornecedor e distribuído publicamente; qualquer usuário recalcula o hash do arquivo baixado e compara com o valor publicado, verificando integridade sem necessidade de confidencialidade nem de chaves compartilhadas. Criptografia simétrica exigiria troca de chave e fornece confidencialidade, não é necessária aqui. Criptografia assimétrica ou assinatura digital garantem autenticidade e integridade, mas requerem pares de chaves e infraestrutura de PKI, o que vai além do objetivo simples de verificação pública. MAC também requer chave secreta compartilhada, inviável para usuários externos.",
+            "competencia": "Analisar mecanismos básicos de segurança da informação.",
+            "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+            "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 3
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 26.3124
+    }
+  ],
+  "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+  "history": {
+    "request": {
+      "id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+      "solicitante_id": "comparacao-v2-smollm3-Q030",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-11-19T17:37:53.910018+00:00",
+      "updated_at": "2026-11-19T17:38:20.228545+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q030",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir objetivos e usos de hash, criptografia simétrica e criptografia assimétrica.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos básicos de segurança da informação.",
+        "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+        "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "f7c2777b-3792-4808-b3b6-dd1d6b084dc7",
+        "version_number": 1,
+        "created_at": "2026-11-19T17:38:20.203335+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "f7c2777b-3792-4808-b3b6-dd1d6b084dc7",
+      "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+      "version_number": 1,
+      "created_at": "2026-11-19T17:38:20.203335+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um serviço de distribuição de software deseja disponibilizar um instalador de 500 MB para milhares de usuários. O fornecedor quer que qualquer usuário possa confirmar que o arquivo baixado não foi alterado, sem que seja necessário compartilhar chaves secretas nem expor o conteúdo do instalador. Qual mecanismo criptográfico deve ser adotado para atender a esse requisito?",
+        "alternativas": [
+          "Função hash criptográfica com chave pública e privada.",
+          "Função hash criptográfica com chave privada.",
+          "Função hash criptográfica",
+          "Função hash criptográfica com chave pública.",
+          "Função hash criptográfica com chave pública e assinatura digital."
+        ],
+        "correta": 2,
+        "explicacao": "A função hash produz um resumo de tamanho fixo que pode ser calculado pelo fornecedor e distribuído publicamente; qualquer usuário recalcula o hash do arquivo baixado e compara com o valor publicado, verificando integridade sem necessidade de confidencialidade nem de chaves compartilhadas. Criptografia simétrica exigiria troca de chave e fornece confidencialidade, não é necessária aqui. Criptografia assimétrica ou assinatura digital garantem autenticidade e integridade, mas requerem pares de chaves e infraestrutura de PKI, o que vai além do objetivo simples de verificação pública. MAC também requer chave secreta compartilhada, inviável para usuários externos.",
+        "competencia": "Analisar mecanismos básicos de segurança da informação.",
+        "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+        "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4083,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T17:37:55.264644+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+          "texto": "[Fonte 1: seed-segurana-da-informao-criptografia-simtrica-e-assimtrica | Segurança da Informação | Criptografia simétrica e assimétrica]\nCriptografia simétrica utiliza uma chave compartilhada e é eficiente para grandes volumes. Criptografia assimétrica usa pares de chaves e viabiliza mecanismos como troca de chaves, autenticação e assinatura digital.\n\n[Fonte 2: seed-segurana-da-informao-hash-mac-e-assinatura-digital | Segurança da Informação | Hash, MAC e assinatura digital]\nHash criptográfico produz um resumo de tamanho fixo; MAC combina segredo e mensagem para autenticar integridade e origem entre partes que compartilham chave; assinatura digital usa criptografia assimétrica para autenticidade e integridade verificável.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Criptografia",
+            "habilidade": "Comparar mecanismos criptográficos",
+            "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+            "palavras_chave": [
+              "AES",
+              "RSA",
+              "simétrica",
+              "assimétrica",
+              "chave pública"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 99,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 2,
+            "fontes_ids": [
+              "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+              "seed-segurana-da-informao-hash-mac-e-assinatura-digital"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "area": "Segurança da Informação",
+                "subarea": "Criptografia",
+                "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 50.125187,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "assimetrica",
+                  "criptografia",
+                  "criptografia__assimetrica",
+                  "criptografia__simetrica",
+                  "informacao",
+                  "mecanismos",
+                  "seguranca",
+                  "seguranca__informacao",
+                  "simetrica",
+                  "simetrica__assimetrica"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "criptografico",
+                    "documento": "criptograficos",
+                    "score": 0.963
+                  },
+                  {
+                    "consulta": "mecanismo",
+                    "documento": "mecanismos",
+                    "score": 0.947
+                  }
+                ]
+              },
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "area": "Segurança da Informação",
+                "subarea": "Criptografia",
+                "objeto_conhecimento": "Hash, MAC e assinatura digital",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 32.450868,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "assimetrica",
+                  "criptografia",
+                  "criptografia__assimetrica",
+                  "criptografico",
+                  "hash",
+                  "informacao",
+                  "seguranca",
+                  "seguranca__informacao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 10,
+            "consulta_normalizada": [
+              "adequado",
+              "apresentado",
+              "assimetrica",
+              "basicos",
+              "criptografia",
+              "criptografico",
+              "hash",
+              "informacao",
+              "mecanismo",
+              "mecanismos",
+              "objetivos",
+              "seguranca",
+              "selecionar",
+              "simetrica"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "score": 50.125187,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "score": 32.450868,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade",
+                "score": 15.353378,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+                "score": 14.014145,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-autenticao-multifator-e-credenciais",
+                "score": 13.421447,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "rag-seguranca-008",
+                "score": 12.394036,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-firewall-e-segmentao",
+                "score": 10.365702,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-controle-de-acesso",
+                "score": 9.551504,
+                "area": "Segurança da Informação"
+              }
+            ],
+            "query_fingerprint": "c90182a9f5647f30"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4084,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "STEM",
+        "created_at": "2026-11-19T17:37:57.449402+00:00",
+        "payload": {
+          "enunciado": "Um serviço de distribuição de software deseja disponibilizar um instalador de 500 MB para milhares de usuários. O fornecedor quer que qualquer usuário possa confirmar que o arquivo baixado não foi alterado, sem que seja necessário compartilhar chaves secretas nem expor o conteúdo do instalador. Qual mecanismo criptográfico deve ser adotado para atender a esse requisito?",
+          "resposta_correta": "Função hash criptográfica",
+          "explicacao": "A função hash produz um resumo de tamanho fixo que pode ser calculado pelo fornecedor e distribuído publicamente; qualquer usuário recalcula o hash do arquivo baixado e compara com o valor publicado, verificando integridade sem necessidade de confidencialidade nem de chaves compartilhadas. Criptografia simétrica exigiria troca de chave e fornece confidencialidade, não é necessária aqui. Criptografia assimétrica ou assinatura digital garantem autenticidade e integridade, mas requerem pares de chaves e infraestrutura de PKI, o que vai além do objetivo simples de verificação pública. MAC também requer chave secreta compartilhada, inviável para usuários externos.",
+          "competencia": "Analisar mecanismos básicos de segurança da informação.",
+          "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+          "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 712,
+            "total_tokens": 3136
+          }
+        }
+      },
+      {
+        "id": 4085,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T17:37:57.461571+00:00",
+        "payload": {
+          "enunciado": "Um serviço de distribuição de software deseja disponibilizar um instalador de 500 MB para milhares de usuários. O fornecedor quer que qualquer usuário possa confirmar que o arquivo baixado não foi alterado, sem que seja necessário compartilhar chaves secretas nem expor o conteúdo do instalador. Qual mecanismo criptográfico deve ser adotado para atender a esse requisito?",
+          "resposta_correta": "Função hash criptográfica",
+          "explicacao": "A função hash produz um resumo de tamanho fixo que pode ser calculado pelo fornecedor e distribuído publicamente; qualquer usuário recalcula o hash do arquivo baixado e compara com o valor publicado, verificando integridade sem necessidade de confidencialidade nem de chaves compartilhadas. Criptografia simétrica exigiria troca de chave e fornece confidencialidade, não é necessária aqui. Criptografia assimétrica ou assinatura digital garantem autenticidade e integridade, mas requerem pares de chaves e infraestrutura de PKI, o que vai além do objetivo simples de verificação pública. MAC também requer chave secreta compartilhada, inviável para usuários externos.",
+          "competencia": "Analisar mecanismos básicos de segurança da informação.",
+          "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+          "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 712,
+            "total_tokens": 3136
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4086,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T17:38:20.122894+00:00",
+        "payload": [
+          {
+            "texto": "Função hash criptográfica com chave pública.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e assinatura digital.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 379,
+                "output_tokens": 65,
+                "atingiu_limite": false,
+                "segundos": 22.54,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 379,
+                  "prompt_ms": 15040.597,
+                  "prompt_per_token_ms": 39.684952506596304,
+                  "prompt_per_second": 25.19846785337045,
+                  "predicted_n": 65,
+                  "predicted_ms": 7427.771,
+                  "predicted_per_token_ms": 116.058921875,
+                  "predicted_per_second": 8.616313023112856
+                },
+                "resposta_bruta": "{\"distratores\": [\"Função hash criptográfica com chave pública.\", \"Função hash criptográfica com chave privada.\", \"Função hash criptográfica com chave pública e privada.\", \"Função hash criptográfica com chave pública e assinatura digital.\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 379,
+              "output_tokens": 65,
+              "total_tokens": 444
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4087,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:38:20.132875+00:00",
+        "payload": {
+          "texto": "Função hash criptográfica com chave pública.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 379,
+                  "output_tokens": 65,
+                  "atingiu_limite": false,
+                  "segundos": 22.54,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 379,
+                    "prompt_ms": 15040.597,
+                    "prompt_per_token_ms": 39.684952506596304,
+                    "prompt_per_second": 25.19846785337045,
+                    "predicted_n": 65,
+                    "predicted_ms": 7427.771,
+                    "predicted_per_token_ms": 116.058921875,
+                    "predicted_per_second": 8.616313023112856
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Função hash criptográfica com chave pública.\", \"Função hash criptográfica com chave privada.\", \"Função hash criptográfica com chave pública e privada.\", \"Função hash criptográfica com chave pública e assinatura digital.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 379,
+                "output_tokens": 65,
+                "total_tokens": 444
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4088,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:38:20.139715+00:00",
+        "payload": [
+          {
+            "texto": "Função hash criptográfica com chave pública.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4089,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:38:20.147233+00:00",
+        "payload": {
+          "texto": "Função hash criptográfica com chave privada.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 379,
+                  "output_tokens": 65,
+                  "atingiu_limite": false,
+                  "segundos": 22.54,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 379,
+                    "prompt_ms": 15040.597,
+                    "prompt_per_token_ms": 39.684952506596304,
+                    "prompt_per_second": 25.19846785337045,
+                    "predicted_n": 65,
+                    "predicted_ms": 7427.771,
+                    "predicted_per_token_ms": 116.058921875,
+                    "predicted_per_second": 8.616313023112856
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Função hash criptográfica com chave pública.\", \"Função hash criptográfica com chave privada.\", \"Função hash criptográfica com chave pública e privada.\", \"Função hash criptográfica com chave pública e assinatura digital.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 379,
+                "output_tokens": 65,
+                "total_tokens": 444
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4090,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:38:20.154228+00:00",
+        "payload": [
+          {
+            "texto": "Função hash criptográfica com chave pública.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4091,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:38:20.161482+00:00",
+        "payload": {
+          "texto": "Função hash criptográfica com chave pública e privada.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 379,
+                  "output_tokens": 65,
+                  "atingiu_limite": false,
+                  "segundos": 22.54,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 379,
+                    "prompt_ms": 15040.597,
+                    "prompt_per_token_ms": 39.684952506596304,
+                    "prompt_per_second": 25.19846785337045,
+                    "predicted_n": 65,
+                    "predicted_ms": 7427.771,
+                    "predicted_per_token_ms": 116.058921875,
+                    "predicted_per_second": 8.616313023112856
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Função hash criptográfica com chave pública.\", \"Função hash criptográfica com chave privada.\", \"Função hash criptográfica com chave pública e privada.\", \"Função hash criptográfica com chave pública e assinatura digital.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 379,
+                "output_tokens": 65,
+                "total_tokens": 444
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4092,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:38:20.168610+00:00",
+        "payload": [
+          {
+            "texto": "Função hash criptográfica com chave pública.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4093,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:38:20.175942+00:00",
+        "payload": {
+          "texto": "Função hash criptográfica com chave pública e assinatura digital.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 379,
+                  "output_tokens": 65,
+                  "atingiu_limite": false,
+                  "segundos": 22.54,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 379,
+                    "prompt_ms": 15040.597,
+                    "prompt_per_token_ms": 39.684952506596304,
+                    "prompt_per_second": 25.19846785337045,
+                    "predicted_n": 65,
+                    "predicted_ms": 7427.771,
+                    "predicted_per_token_ms": 116.058921875,
+                    "predicted_per_second": 8.616313023112856
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Função hash criptográfica com chave pública.\", \"Função hash criptográfica com chave privada.\", \"Função hash criptográfica com chave pública e privada.\", \"Função hash criptográfica com chave pública e assinatura digital.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 379,
+                "output_tokens": 65,
+                "total_tokens": 444
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4094,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:38:20.181605+00:00",
+        "payload": [
+          {
+            "texto": "Função hash criptográfica com chave pública.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e assinatura digital.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4095,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T17:38:20.192964+00:00",
+        "payload": [
+          {
+            "texto": "Função hash criptográfica com chave pública.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e privada.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Função hash criptográfica com chave pública e assinatura digital.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4096,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T17:38:20.216808+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4097,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T17:38:20.221522+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2376,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T17:37:53.910832+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q030",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir objetivos e usos de hash, criptografia simétrica e criptografia assimétrica.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos básicos de segurança da informação.",
+          "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+          "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2377,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T17:37:55.272372+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica"
+        }
+      },
+      {
+        "id": 2378,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T17:37:57.455503+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 712,
+            "total_tokens": 3136
+          }
+        }
+      },
+      {
+        "id": 2379,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T17:38:20.198102+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2380,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version_id": "f7c2777b-3792-4808-b3b6-dd1d6b084dc7",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T17:38:20.210290+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2381,
+        "request_id": "37e500c8-8433-44c3-8e57-4eb1e6d46178",
+        "version_id": "f7c2777b-3792-4808-b3b6-dd1d6b084dc7",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T17:38:20.228825+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 26.32
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

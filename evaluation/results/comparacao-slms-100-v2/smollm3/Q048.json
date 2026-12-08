@@ -1,0 +1,1169 @@
+{
+  "case_id": "Q048",
+  "area": "Teoria da Computação",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q048",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+    "dificuldade": 3,
+    "competencia": "Analisar fundamentos formais da computação.",
+    "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+    "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795115573.569585,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version": {
+          "id": "79051f1d-5b82-47e7-abd6-83c6c51d648a",
+          "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+          "version_number": 1,
+          "created_at": "2026-11-19T19:13:19.059227+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Considere a linguagem L = { aⁿ bⁿ | n ≥ 0 } sobre o alfabeto {a,b}. Qual modelo de autômato é capaz de reconhecer exatamente L?",
+            "alternativas": [
+              "Autômato de pilha (PDA)",
+              "Autômato de Determinação com Pilha",
+              "Autômato de Moore",
+              "Autômato de Determinação",
+              "Autômato de NFA"
+            ],
+            "correta": 0,
+            "explicacao": "A linguagem aⁿbⁿ exige que o número de símbolos a seja igual ao número de símbolos b. Essa dependência de contagem não pode ser expressa por autômatos finitos (determinísticos ou não‑determinísticos) nem por expressões regulares, que reconhecem apenas linguagens regulares. Um autômato de pilha, que possui uma memória de pilha, pode empilhar um símbolo para cada a lido e desempilhar para cada b, aceitando a cadeia somente quando a pilha estiver vazia ao final, caracterizando exatamente a linguagem aⁿbⁿ. Máquinas de Turing também reconhecem a linguagem, mas são mais poderosas que o necessário; o enunciado pede o modelo que reconhece a linguagem sem exceder a classe de linguagens livres de contexto.",
+            "competencia": "Analisar fundamentos formais da computação.",
+            "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+            "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 1,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 1
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 25.5176
+    }
+  ],
+  "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+  "history": {
+    "request": {
+      "id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+      "solicitante_id": "comparacao-v2-smollm3-Q048",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-11-19T19:12:53.557831+00:00",
+      "updated_at": "2026-11-19T19:13:19.081673+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q048",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+        "dificuldade": 3,
+        "competencia": "Analisar fundamentos formais da computação.",
+        "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+        "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "79051f1d-5b82-47e7-abd6-83c6c51d648a",
+        "version_number": 1,
+        "created_at": "2026-11-19T19:13:19.059227+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "79051f1d-5b82-47e7-abd6-83c6c51d648a",
+      "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+      "version_number": 1,
+      "created_at": "2026-11-19T19:13:19.059227+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere a linguagem L = { aⁿ bⁿ | n ≥ 0 } sobre o alfabeto {a,b}. Qual modelo de autômato é capaz de reconhecer exatamente L?",
+        "alternativas": [
+          "Autômato de pilha (PDA)",
+          "Autômato de Determinação com Pilha",
+          "Autômato de Moore",
+          "Autômato de Determinação",
+          "Autômato de NFA"
+        ],
+        "correta": 0,
+        "explicacao": "A linguagem aⁿbⁿ exige que o número de símbolos a seja igual ao número de símbolos b. Essa dependência de contagem não pode ser expressa por autômatos finitos (determinísticos ou não‑determinísticos) nem por expressões regulares, que reconhecem apenas linguagens regulares. Um autômato de pilha, que possui uma memória de pilha, pode empilhar um símbolo para cada a lido e desempilhar para cada b, aceitando a cadeia somente quando a pilha estiver vazia ao final, caracterizando exatamente a linguagem aⁿbⁿ. Máquinas de Turing também reconhecem a linguagem, mas são mais poderosas que o necessário; o enunciado pede o modelo que reconhece a linguagem sem exceder a classe de linguagens livres de contexto.",
+        "competencia": "Analisar fundamentos formais da computação.",
+        "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+        "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4384,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T19:12:54.906295+00:00",
+        "payload": {
+          "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+          "texto": "[Fonte 1: seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares | Teoria da Computação | Autômatos finitos e expressões regulares]\nAutômatos finitos determinísticos e não determinísticos reconhecem exatamente as linguagens regulares; expressões regulares possuem poder expressivo equivalente para essa classe.\n\n[Fonte 2: seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha | Teoria da Computação | Gramáticas livres de contexto e pilha]\nGramáticas livres de contexto descrevem uma classe mais expressiva que linguagens regulares. Autômatos de pilha reconhecem linguagens livres de contexto e usam uma pilha como memória auxiliar.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Teoria da Computação",
+            "subarea": "Linguagens Regulares",
+            "habilidade": "Relacionar modelos para linguagens regulares",
+            "objeto_conhecimento": "Autômatos finitos e expressões regulares",
+            "palavras_chave": [
+              "DFA",
+              "NFA",
+              "expressão regular",
+              "linguagem regular"
+            ],
+            "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 107,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 2,
+            "fontes_ids": [
+              "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+              "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha"
+            ],
+            "fontes": [
+              {
+                "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+                "area": "Teoria da Computação",
+                "subarea": "Linguagens Regulares",
+                "objeto_conhecimento": "Autômatos finitos e expressões regulares",
+                "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+                "score": 37.989262,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "automatos",
+                  "automatos__finitos",
+                  "finitos",
+                  "linguagens",
+                  "modelos",
+                  "reconhecem",
+                  "relacionar",
+                  "relacionar__modelos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "classes",
+                    "documento": "classe",
+                    "score": 0.923
+                  }
+                ]
+              },
+              {
+                "id": "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha",
+                "area": "Teoria da Computação",
+                "subarea": "Linguagens Livres de Contexto",
+                "objeto_conhecimento": "Gramáticas livres de contexto e pilha",
+                "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+                "score": 17.241933,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "automatos",
+                  "linguagens",
+                  "reconhecem",
+                  "relacionar"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "classes",
+                    "documento": "classe",
+                    "score": 0.923
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 2,
+            "consulta_normalizada": [
+              "automatos",
+              "classes",
+              "finitos",
+              "formais",
+              "fundamentos",
+              "linguagens",
+              "modelos",
+              "reconhecem",
+              "reconhecimento",
+              "relacionar"
+            ],
+            "ranking": [
+              {
+                "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+                "score": 37.989262,
+                "area": "Teoria da Computação"
+              },
+              {
+                "id": "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha",
+                "score": 17.241933,
+                "area": "Teoria da Computação"
+              }
+            ],
+            "query_fingerprint": "b44ee5516ad05f7c"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4385,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:12:58.048391+00:00",
+        "payload": {
+          "enunciado": "Considere a linguagem L = { aⁿ bⁿ | n ≥ 0 } sobre o alfabeto {a,b}. Qual modelo de autômato é capaz de reconhecer exatamente L?",
+          "resposta_correta": "Autômato de pilha (PDA)",
+          "explicacao": "A linguagem aⁿbⁿ exige que o número de símbolos a seja igual ao número de símbolos b. Essa dependência de contagem não pode ser expressa por autômatos finitos (determinísticos ou não‑determinísticos) nem por expressões regulares, que reconhecem apenas linguagens regulares. Um autômato de pilha, que possui uma memória de pilha, pode empilhar um símbolo para cada a lido e desempilhar para cada b, aceitando a cadeia somente quando a pilha estiver vazia ao final, caracterizando exatamente a linguagem aⁿbⁿ. Máquinas de Turing também reconhecem a linguagem, mas são mais poderosas que o necessário; o enunciado pede o modelo que reconhece a linguagem sem exceder a classe de linguagens livres de contexto.",
+          "competencia": "Analisar fundamentos formais da computação.",
+          "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+          "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1054,
+            "total_tokens": 3189
+          }
+        }
+      },
+      {
+        "id": 4386,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:12:58.064281+00:00",
+        "payload": {
+          "enunciado": "Considere a linguagem L = { aⁿ bⁿ | n ≥ 0 } sobre o alfabeto {a,b}. Qual modelo de autômato é capaz de reconhecer exatamente L?",
+          "resposta_correta": "Autômato de pilha (PDA)",
+          "explicacao": "A linguagem aⁿbⁿ exige que o número de símbolos a seja igual ao número de símbolos b. Essa dependência de contagem não pode ser expressa por autômatos finitos (determinísticos ou não‑determinísticos) nem por expressões regulares, que reconhecem apenas linguagens regulares. Um autômato de pilha, que possui uma memória de pilha, pode empilhar um símbolo para cada a lido e desempilhar para cada b, aceitando a cadeia somente quando a pilha estiver vazia ao final, caracterizando exatamente a linguagem aⁿbⁿ. Máquinas de Turing também reconhecem a linguagem, mas são mais poderosas que o necessário; o enunciado pede o modelo que reconhece a linguagem sem exceder a classe de linguagens livres de contexto.",
+          "competencia": "Analisar fundamentos formais da computação.",
+          "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+          "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1054,
+            "total_tokens": 3189
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4387,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:13:18.989370+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Moore",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de NFA",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação com Pilha",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 337,
+                "output_tokens": 41,
+                "atingiu_limite": false,
+                "segundos": 20.758,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 337,
+                  "prompt_ms": 15845.72,
+                  "prompt_per_token_ms": 47.01994065281899,
+                  "prompt_per_second": 21.267572568491683,
+                  "predicted_n": 41,
+                  "predicted_ms": 4833.239,
+                  "predicted_per_token_ms": 120.830975,
+                  "predicted_per_second": 8.276023594115665
+                },
+                "resposta_bruta": "{\"distratores\": [\"Autômato de Moore\", \"Autômato de NFA\", \"Autômato de Determinação\", \"Autômato de Determinação com Pilha\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 337,
+              "output_tokens": 41,
+              "total_tokens": 378
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4388,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:13:18.996637+00:00",
+        "payload": {
+          "texto": "Autômato de Moore",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 337,
+                  "output_tokens": 41,
+                  "atingiu_limite": false,
+                  "segundos": 20.758,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 337,
+                    "prompt_ms": 15845.72,
+                    "prompt_per_token_ms": 47.01994065281899,
+                    "prompt_per_second": 21.267572568491683,
+                    "predicted_n": 41,
+                    "predicted_ms": 4833.239,
+                    "predicted_per_token_ms": 120.830975,
+                    "predicted_per_second": 8.276023594115665
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato de Moore\", \"Autômato de NFA\", \"Autômato de Determinação\", \"Autômato de Determinação com Pilha\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 337,
+                "output_tokens": 41,
+                "total_tokens": 378
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4389,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:13:19.003161+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Moore",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4390,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:13:19.008125+00:00",
+        "payload": {
+          "texto": "Autômato de NFA",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 337,
+                  "output_tokens": 41,
+                  "atingiu_limite": false,
+                  "segundos": 20.758,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 337,
+                    "prompt_ms": 15845.72,
+                    "prompt_per_token_ms": 47.01994065281899,
+                    "prompt_per_second": 21.267572568491683,
+                    "predicted_n": 41,
+                    "predicted_ms": 4833.239,
+                    "predicted_per_token_ms": 120.830975,
+                    "predicted_per_second": 8.276023594115665
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato de Moore\", \"Autômato de NFA\", \"Autômato de Determinação\", \"Autômato de Determinação com Pilha\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 337,
+                "output_tokens": 41,
+                "total_tokens": 378
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4391,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:13:19.013347+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Moore",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de NFA",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4392,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:13:19.022683+00:00",
+        "payload": {
+          "texto": "Autômato de Determinação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 337,
+                  "output_tokens": 41,
+                  "atingiu_limite": false,
+                  "segundos": 20.758,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 337,
+                    "prompt_ms": 15845.72,
+                    "prompt_per_token_ms": 47.01994065281899,
+                    "prompt_per_second": 21.267572568491683,
+                    "predicted_n": 41,
+                    "predicted_ms": 4833.239,
+                    "predicted_per_token_ms": 120.830975,
+                    "predicted_per_second": 8.276023594115665
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato de Moore\", \"Autômato de NFA\", \"Autômato de Determinação\", \"Autômato de Determinação com Pilha\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 337,
+                "output_tokens": 41,
+                "total_tokens": 378
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4393,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:13:19.028757+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Moore",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de NFA",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4394,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:13:19.035560+00:00",
+        "payload": {
+          "texto": "Autômato de Determinação com Pilha",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 337,
+                  "output_tokens": 41,
+                  "atingiu_limite": false,
+                  "segundos": 20.758,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 337,
+                    "prompt_ms": 15845.72,
+                    "prompt_per_token_ms": 47.01994065281899,
+                    "prompt_per_second": 21.267572568491683,
+                    "predicted_n": 41,
+                    "predicted_ms": 4833.239,
+                    "predicted_per_token_ms": 120.830975,
+                    "predicted_per_second": 8.276023594115665
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato de Moore\", \"Autômato de NFA\", \"Autômato de Determinação\", \"Autômato de Determinação com Pilha\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 337,
+                "output_tokens": 41,
+                "total_tokens": 378
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4395,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:13:19.041133+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Moore",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de NFA",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação com Pilha",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4396,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T19:13:19.049014+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Moore",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de NFA",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Determinação com Pilha",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4397,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T19:13:19.071810+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4398,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T19:13:19.077020+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2484,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T19:12:53.558716+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q048",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+          "dificuldade": 3,
+          "competencia": "Analisar fundamentos formais da computação.",
+          "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+          "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2485,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T19:12:54.913870+00:00",
+        "evidence": {
+          "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares"
+        }
+      },
+      {
+        "id": 2486,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:12:58.055982+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1054,
+            "total_tokens": 3189
+          }
+        }
+      },
+      {
+        "id": 2487,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T19:13:19.054561+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2488,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version_id": "79051f1d-5b82-47e7-abd6-83c6c51d648a",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T19:13:19.066618+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2489,
+        "request_id": "e8983a8b-f7a4-42a6-a61c-1508c8e6961f",
+        "version_id": "79051f1d-5b82-47e7-abd6-83c6c51d648a",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T19:13:19.081869+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 25.52
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

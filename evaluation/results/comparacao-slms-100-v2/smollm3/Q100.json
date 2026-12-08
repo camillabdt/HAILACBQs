@@ -1,0 +1,725 @@
+{
+  "case_id": "Q100",
+  "area": "Sistemas Operacionais",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q100",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+    "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+    "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795127294.4082627,
+      "em_andamento": false,
+      "erro": {
+        "tipo": "HttpFailure",
+        "mensagem": "HTTP 409 em /requests/df19119e-fa8c-4977-a129-e83dc6d7e549/generate: {\"detail\":\"SLM local ficou sem progresso; pool preservado=0/4 após 4 rodadas\"}",
+        "status": 409
+      },
+      "segundos": 232.5519
+    }
+  ],
+  "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+  "history": {
+    "request": {
+      "id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+      "solicitante_id": "comparacao-v2-smollm3-Q100",
+      "state": "GENERATION_FAILED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 5,
+      "stem_attempts": 1,
+      "distractor_attempts": 4,
+      "created_at": "2026-11-19T22:28:14.401571+00:00",
+      "updated_at": "2026-11-19T23:09:58.848022+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q100",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+        "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+        "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [],
+    "latest_version": null,
+    "artifacts": [
+      {
+        "id": 5265,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T22:28:15.675900+00:00",
+        "payload": {
+          "id": "rag-so-memoria-002",
+          "texto": "[Fonte 1: rag-so-memoria-002 | Sistemas Operacionais | Memória virtual e paginação]\nA memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.\n\n[Fonte 2: seed-sistemas-operacionais-paginao-e-memria-virtual | Sistemas Operacionais | Paginação e memória virtual]\nPaginação divide endereços virtuais em páginas e memória física em quadros. Tabelas de páginas realizam o mapeamento e uma TLB armazena traduções recentes para reduzir custo de acesso.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "habilidade": "Analisar gerenciamento de memória",
+            "objeto_conhecimento": "Memória virtual e paginação",
+            "palavras_chave": [],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 2,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-so-memoria-002",
+              "seed-sistemas-operacionais-paginao-e-memria-virtual"
+            ],
+            "fontes": [
+              {
+                "id": "rag-so-memoria-002",
+                "area": "Sistemas Operacionais",
+                "subarea": null,
+                "objeto_conhecimento": "Memória virtual e paginação",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+                "score": 52.511773,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "gerenciamento",
+                  "gerenciamento__memoria",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "area": "Sistemas Operacionais",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Paginação e memória virtual",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 47.926735,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "tabela",
+                    "documento": "tabelas",
+                    "score": 0.923
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 11,
+            "consulta_normalizada": [
+              "apresentado",
+              "enderecos",
+              "estruturas",
+              "gerenciamento",
+              "mecanismos",
+              "memoria",
+              "memoria_virtual",
+              "operacionais",
+              "paginacao",
+              "paginas",
+              "relacionar",
+              "tabela",
+              "tlb",
+              "traducao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-so-memoria-002",
+                "score": 52.511773,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 47.926735,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 14.223582,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 11.180981,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-so-concorrencia-001",
+                "score": 7.62039,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 7.382557,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "score": 7.035532,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-estados",
+                "score": 5.739617,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "f4f1d4e4a3b652ad"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 5266,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "STEM",
+        "created_at": "2026-11-19T22:28:18.006038+00:00",
+        "payload": {
+          "enunciado": "Um processo em execução tenta ler o endereço virtual 0x3A7F. O sistema operacional utiliza paginação de 4 KB, uma tabela de páginas por processo e um TLB de 64 entradas. Considere que a entrada correspondente ao número da página virtual ainda não está no TLB. Qual afirmação descreve corretamente o papel da TLB na sequência de operações necessária para atender à leitura solicitada?",
+          "resposta_correta": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+          "explicacao": "Ao falhar a busca no TLB, o hardware deve consultar a tabela de páginas na memória, obter o número do quadro físico e, então, atualizar o TLB com esse mapeamento para futuras referências. Quando a entrada está presente no TLB, a tradução ocorre em poucos ciclos, evitando o acesso custoso à memória principal. Assim, a função principal da TLB é reduzir o número de acessos à tabela de páginas, melhorando o desempenho da tradução de endereços.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 596,
+            "total_tokens": 2886
+          }
+        }
+      },
+      {
+        "id": 5267,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T22:28:18.016747+00:00",
+        "payload": {
+          "enunciado": "Um processo em execução tenta ler o endereço virtual 0x3A7F. O sistema operacional utiliza paginação de 4 KB, uma tabela de páginas por processo e um TLB de 64 entradas. Considere que a entrada correspondente ao número da página virtual ainda não está no TLB. Qual afirmação descreve corretamente o papel da TLB na sequência de operações necessária para atender à leitura solicitada?",
+          "resposta_correta": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+          "explicacao": "Ao falhar a busca no TLB, o hardware deve consultar a tabela de páginas na memória, obter o número do quadro físico e, então, atualizar o TLB com esse mapeamento para futuras referências. Quando a entrada está presente no TLB, a tradução ocorre em poucos ciclos, evitando o acesso custoso à memória principal. Assim, a função principal da TLB é reduzir o número de acessos à tabela de páginas, melhorando o desempenho da tradução de endereços.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 596,
+            "total_tokens": 2886
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 5268,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T22:29:10.592800+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 4
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 4,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 437,
+              "output_tokens": 236,
+              "atingiu_limite": false,
+              "segundos": 52.468,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 437,
+                "prompt_ms": 19844.008,
+                "prompt_per_token_ms": 45.40962929061785,
+                "prompt_per_second": 22.021760926522504,
+                "predicted_n": 236,
+                "predicted_ms": 32557.733,
+                "predicted_per_token_ms": 138.54354468085106,
+                "predicted_per_second": 7.2179472692401525
+              },
+              "resposta_bruta": "{\"distratores\": [\"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 437,
+            "output_tokens": 236,
+            "total_tokens": 673
+          },
+          "round": 1,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 5269,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T22:30:13.915137+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 4
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 4,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 437,
+              "output_tokens": 236,
+              "atingiu_limite": false,
+              "segundos": 63.203,
+              "amostra": 2,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 437,
+                "prompt_ms": 25276.615,
+                "prompt_per_token_ms": 57.84122425629291,
+                "prompt_per_second": 17.288707368451036,
+                "predicted_n": 236,
+                "predicted_ms": 37841.45,
+                "predicted_per_token_ms": 161.02744680851063,
+                "predicted_per_second": 6.210121440906732
+              },
+              "resposta_bruta": "{\"distratores\": [\"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 437,
+            "output_tokens": 236,
+            "total_tokens": 673
+          },
+          "round": 2,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 5270,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T23:09:06.758984+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 4
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 4,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 437,
+              "output_tokens": 236,
+              "atingiu_limite": false,
+              "segundos": 60.822,
+              "amostra": 3,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 437,
+                "prompt_ms": 24152.814,
+                "prompt_per_token_ms": 55.26959725400457,
+                "prompt_per_second": 18.093129852281397,
+                "predicted_n": 236,
+                "predicted_ms": 36579.909,
+                "predicted_per_token_ms": 155.65918723404255,
+                "predicted_per_second": 6.424291542114006
+              },
+              "resposta_bruta": "{\"distratores\": [\"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 437,
+            "output_tokens": 236,
+            "total_tokens": 673
+          },
+          "round": 3,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 5271,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T23:09:58.842092+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 4
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 4,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 437,
+              "output_tokens": 236,
+              "atingiu_limite": false,
+              "segundos": 51.939,
+              "amostra": 4,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 437,
+                "prompt_ms": 21098.956,
+                "prompt_per_token_ms": 48.28136384439359,
+                "prompt_per_second": 20.711925272511113,
+                "predicted_n": 236,
+                "predicted_ms": 30776.584,
+                "predicted_per_token_ms": 130.96418723404256,
+                "predicted_per_second": 7.63567522633441
+              },
+              "resposta_bruta": "{\"distratores\": [\"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\", \"A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "A TLB armazena mapeamentos recentes de endereços virtuais para quadros físicos, permitindo que, quando a entrada está presente, o hardware converta o endereço virtual em físico sem acessar a tabela de páginas na memória.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 437,
+            "output_tokens": 236,
+            "total_tokens": 673
+          },
+          "round": 4,
+          "pool_size": 0
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2802,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T22:28:14.402420+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q100",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2803,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T22:28:15.682431+00:00",
+        "evidence": {
+          "id": "rag-so-memoria-002"
+        }
+      },
+      {
+        "id": 2804,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T22:28:18.011057+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 596,
+            "total_tokens": 2886
+          }
+        }
+      },
+      {
+        "id": 2805,
+        "request_id": "df19119e-fa8c-4977-a129-e83dc6d7e549",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "GENERATION_FAILED",
+        "component": "HAILA",
+        "reason": "execução interrompida por exceção",
+        "created_at": "2026-11-19T23:09:58.848315+00:00",
+        "evidence": {
+          "excecao": "RuntimeError",
+          "mensagem": "SLM local ficou sem progresso; pool preservado=0/4 após 4 rodadas",
+          "checkpoints_preservados": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 4,
+        "distractor_batches": 0,
+        "candidates_generated": 0,
+        "candidates_accepted_active": 0,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": null,
+        "reserve_distractors": null,
+        "candidate_bank_size": null,
+        "duration_seconds": 2504.45
+      }
+    }
+  },
+  "estado": "GENERATION_FAILED",
+  "finalizado": true
+}

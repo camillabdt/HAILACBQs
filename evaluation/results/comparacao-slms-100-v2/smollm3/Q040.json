@@ -1,0 +1,1677 @@
+{
+  "case_id": "Q040",
+  "area": "Sistemas Operacionais",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q040",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+    "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+    "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795110616.616075,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version": {
+          "id": "dbdc1f46-59d4-48bd-bae6-e2f2a716dc55",
+          "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+          "version_number": 1,
+          "created_at": "2026-11-19T17:51:40.761996+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um sistema operacional de 32 bits utiliza paginação de 4 KB, uma tabela de páginas de nível único e uma TLB com 64 linhas. Em um benchmark intensivo de memória, observa‑se um alto número de miss na TLB e, consequentemente, latências elevadas nas operações de acesso à memória. O projetista pode alterar apenas um dos seguintes componentes: (i) dobrar o tamanho da página para 8 KB; (ii) ampliar a TLB para 128 linhas; (iii) substituir a tabela de páginas por uma estrutura de dois níveis; (iv) acrescentar mais memória física ao sistema. Qual dessas alterações reduz diretamente a latência de tradução de endereços virtuais?",
+            "alternativas": [
+              "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+              "Aumentar a quantidade de memória física.",
+              "Ampliar a TLB para 128 linhas",
+              "Aumentar o número de linhas na tabela de páginas.",
+              "Dobrar o tamanho da página para 8 KB."
+            ],
+            "correta": 2,
+            "explicacao": "A latência de tradução de endereços virtuais é principalmente influenciada pela taxa de acertos da TLB, pois um acerto evita a necessidade de percorrer a tabela de páginas na memória. Aumentar o número de entradas da TLB eleva a probabilidade de acerto, diminuindo o número de acessos à tabela de páginas e, portanto, a latência de tradução. As demais opções podem afetar o número de faltas de página ou a granularidade de alocação, mas não reduzem diretamente o custo da tradução de endereços.",
+            "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+            "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+            "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 1
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "rag-so-memoria-002",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 5
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: ampliar",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: ampliar",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "candidate_bank_size": 5,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 84.1892
+    }
+  ],
+  "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+  "history": {
+    "request": {
+      "id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+      "solicitante_id": "comparacao-v2-smollm3-Q040",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-11-19T17:50:16.604552+00:00",
+      "updated_at": "2026-11-19T17:51:40.798199+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q040",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+        "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+        "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "dbdc1f46-59d4-48bd-bae6-e2f2a716dc55",
+        "version_number": 1,
+        "created_at": "2026-11-19T17:51:40.761996+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "dbdc1f46-59d4-48bd-bae6-e2f2a716dc55",
+      "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+      "version_number": 1,
+      "created_at": "2026-11-19T17:51:40.761996+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema operacional de 32 bits utiliza paginação de 4 KB, uma tabela de páginas de nível único e uma TLB com 64 linhas. Em um benchmark intensivo de memória, observa‑se um alto número de miss na TLB e, consequentemente, latências elevadas nas operações de acesso à memória. O projetista pode alterar apenas um dos seguintes componentes: (i) dobrar o tamanho da página para 8 KB; (ii) ampliar a TLB para 128 linhas; (iii) substituir a tabela de páginas por uma estrutura de dois níveis; (iv) acrescentar mais memória física ao sistema. Qual dessas alterações reduz diretamente a latência de tradução de endereços virtuais?",
+        "alternativas": [
+          "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+          "Aumentar a quantidade de memória física.",
+          "Ampliar a TLB para 128 linhas",
+          "Aumentar o número de linhas na tabela de páginas.",
+          "Dobrar o tamanho da página para 8 KB."
+        ],
+        "correta": 2,
+        "explicacao": "A latência de tradução de endereços virtuais é principalmente influenciada pela taxa de acertos da TLB, pois um acerto evita a necessidade de percorrer a tabela de páginas na memória. Aumentar o número de entradas da TLB eleva a probabilidade de acerto, diminuindo o número de acessos à tabela de páginas e, portanto, a latência de tradução. As demais opções podem afetar o número de faltas de página ou a granularidade de alocação, mas não reduzem diretamente o custo da tradução de endereços.",
+        "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+        "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+        "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-so-memoria-002",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4246,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T17:50:17.947883+00:00",
+        "payload": {
+          "id": "rag-so-memoria-002",
+          "texto": "[Fonte 1: rag-so-memoria-002 | Sistemas Operacionais | Memória virtual e paginação]\nA memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.\n\n[Fonte 2: seed-sistemas-operacionais-paginao-e-memria-virtual | Sistemas Operacionais | Paginação e memória virtual]\nPaginação divide endereços virtuais em páginas e memória física em quadros. Tabelas de páginas realizam o mapeamento e uma TLB armazena traduções recentes para reduzir custo de acesso.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "habilidade": "Analisar gerenciamento de memória",
+            "objeto_conhecimento": "Memória virtual e paginação",
+            "palavras_chave": [],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 2,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-so-memoria-002",
+              "seed-sistemas-operacionais-paginao-e-memria-virtual"
+            ],
+            "fontes": [
+              {
+                "id": "rag-so-memoria-002",
+                "area": "Sistemas Operacionais",
+                "subarea": null,
+                "objeto_conhecimento": "Memória virtual e paginação",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+                "score": 52.511773,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "gerenciamento",
+                  "gerenciamento__memoria",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "area": "Sistemas Operacionais",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Paginação e memória virtual",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 47.926735,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "tabela",
+                    "documento": "tabelas",
+                    "score": 0.923
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 11,
+            "consulta_normalizada": [
+              "apresentado",
+              "enderecos",
+              "estruturas",
+              "gerenciamento",
+              "mecanismos",
+              "memoria",
+              "memoria_virtual",
+              "operacionais",
+              "paginacao",
+              "paginas",
+              "relacionar",
+              "tabela",
+              "tlb",
+              "traducao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-so-memoria-002",
+                "score": 52.511773,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 47.926735,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 14.223582,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 11.180981,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-so-concorrencia-001",
+                "score": 7.62039,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 7.382557,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "score": 7.035532,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-estados",
+                "score": 5.739617,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "f4f1d4e4a3b652ad"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4247,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "STEM",
+        "created_at": "2026-11-19T17:50:20.571991+00:00",
+        "payload": {
+          "enunciado": "Um sistema operacional de 32 bits utiliza paginação de 4 KB, uma tabela de páginas de nível único e uma TLB com 64 linhas. Em um benchmark intensivo de memória, observa‑se um alto número de miss na TLB e, consequentemente, latências elevadas nas operações de acesso à memória. O projetista pode alterar apenas um dos seguintes componentes: (i) dobrar o tamanho da página para 8 KB; (ii) ampliar a TLB para 128 linhas; (iii) substituir a tabela de páginas por uma estrutura de dois níveis; (iv) acrescentar mais memória física ao sistema. Qual dessas alterações reduz diretamente a latência de tradução de endereços virtuais?",
+          "resposta_correta": "Ampliar a TLB para 128 linhas",
+          "explicacao": "A latência de tradução de endereços virtuais é principalmente influenciada pela taxa de acertos da TLB, pois um acerto evita a necessidade de percorrer a tabela de páginas na memória. Aumentar o número de entradas da TLB eleva a probabilidade de acerto, diminuindo o número de acessos à tabela de páginas e, portanto, a latência de tradução. As demais opções podem afetar o número de faltas de página ou a granularidade de alocação, mas não reduzem diretamente o custo da tradução de endereços.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 919,
+            "total_tokens": 3209
+          }
+        }
+      },
+      {
+        "id": 4248,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "STEM_QUALITY_FLAGS",
+        "created_at": "2026-11-19T17:50:20.595062+00:00",
+        "payload": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "blocking_policy": "essential_fields_only"
+        }
+      },
+      {
+        "id": 4249,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T17:50:20.599444+00:00",
+        "payload": {
+          "enunciado": "Um sistema operacional de 32 bits utiliza paginação de 4 KB, uma tabela de páginas de nível único e uma TLB com 64 linhas. Em um benchmark intensivo de memória, observa‑se um alto número de miss na TLB e, consequentemente, latências elevadas nas operações de acesso à memória. O projetista pode alterar apenas um dos seguintes componentes: (i) dobrar o tamanho da página para 8 KB; (ii) ampliar a TLB para 128 linhas; (iii) substituir a tabela de páginas por uma estrutura de dois níveis; (iv) acrescentar mais memória física ao sistema. Qual dessas alterações reduz diretamente a latência de tradução de endereços virtuais?",
+          "resposta_correta": "Ampliar a TLB para 128 linhas",
+          "explicacao": "A latência de tradução de endereços virtuais é principalmente influenciada pela taxa de acertos da TLB, pois um acerto evita a necessidade de percorrer a tabela de páginas na memória. Aumentar o número de entradas da TLB eleva a probabilidade de acerto, diminuindo o número de acessos à tabela de páginas e, portanto, a latência de tradução. As demais opções podem afetar o número de faltas de página ou a granularidade de alocação, mas não reduzem diretamente o custo da tradução de endereços.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 919,
+            "total_tokens": 3209
+          },
+          "locked": true,
+          "quality_flags": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4250,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T17:50:47.353390+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Dobrar o tamanho da página para 8 KB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 466,
+                "output_tokens": 70,
+                "atingiu_limite": false,
+                "segundos": 26.637,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 466,
+                  "prompt_ms": 18499.622,
+                  "prompt_per_token_ms": 39.698759656652356,
+                  "prompt_per_second": 25.18970387611163,
+                  "predicted_n": 70,
+                  "predicted_ms": 8066.768,
+                  "predicted_per_token_ms": 116.90968115942029,
+                  "predicted_per_second": 8.553611557937455
+                },
+                "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física.\", \"Substituir a tabela de páginas por uma estrutura de dois níveis.\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 466,
+              "output_tokens": 70,
+              "total_tokens": 536
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4251,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:50:47.361660+00:00",
+        "payload": {
+          "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 466,
+                  "output_tokens": 70,
+                  "atingiu_limite": false,
+                  "segundos": 26.637,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 466,
+                    "prompt_ms": 18499.622,
+                    "prompt_per_token_ms": 39.698759656652356,
+                    "prompt_per_second": 25.18970387611163,
+                    "predicted_n": 70,
+                    "predicted_ms": 8066.768,
+                    "predicted_per_token_ms": 116.90968115942029,
+                    "predicted_per_second": 8.553611557937455
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física.\", \"Substituir a tabela de páginas por uma estrutura de dois níveis.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 466,
+                "output_tokens": 70,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4252,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:50:47.365487+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4253,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:50:47.373801+00:00",
+        "payload": {
+          "texto": "Dobrar o tamanho da página para 8 KB.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 466,
+                  "output_tokens": 70,
+                  "atingiu_limite": false,
+                  "segundos": 26.637,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 466,
+                    "prompt_ms": 18499.622,
+                    "prompt_per_token_ms": 39.698759656652356,
+                    "prompt_per_second": 25.18970387611163,
+                    "predicted_n": 70,
+                    "predicted_ms": 8066.768,
+                    "predicted_per_token_ms": 116.90968115942029,
+                    "predicted_per_second": 8.553611557937455
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física.\", \"Substituir a tabela de páginas por uma estrutura de dois níveis.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 466,
+                "output_tokens": 70,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4254,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:50:47.378339+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Dobrar o tamanho da página para 8 KB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4255,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:50:47.389037+00:00",
+        "payload": {
+          "texto": "Aumentar a quantidade de memória física.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 466,
+                  "output_tokens": 70,
+                  "atingiu_limite": false,
+                  "segundos": 26.637,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 466,
+                    "prompt_ms": 18499.622,
+                    "prompt_per_token_ms": 39.698759656652356,
+                    "prompt_per_second": 25.18970387611163,
+                    "predicted_n": 70,
+                    "predicted_ms": 8066.768,
+                    "predicted_per_token_ms": 116.90968115942029,
+                    "predicted_per_second": 8.553611557937455
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física.\", \"Substituir a tabela de páginas por uma estrutura de dois níveis.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 466,
+                "output_tokens": 70,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4256,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:50:47.394218+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Dobrar o tamanho da página para 8 KB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4257,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T17:51:13.806958+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 1
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 1,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 466,
+              "output_tokens": 70,
+              "atingiu_limite": false,
+              "segundos": 26.321,
+              "amostra": 2,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 466,
+                "prompt_ms": 18066.966,
+                "prompt_per_token_ms": 38.77031330472103,
+                "prompt_per_second": 25.792930589452595,
+                "predicted_n": 70,
+                "predicted_ms": 8187.831,
+                "predicted_per_token_ms": 118.66421739130435,
+                "predicted_per_second": 8.427140227979791
+              },
+              "resposta_bruta": "{\"distratores\": [\"Dobrar o tamanho da página para 8 KB.\", \"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Aumentar a quantidade de memória física.\", \"Substituir a tabela de páginas por uma estrutura de dois níveis.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "Dobrar o tamanho da página para 8 KB.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Aumentar a quantidade de memória física.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 466,
+            "output_tokens": 70,
+            "total_tokens": 536
+          },
+          "round": 2,
+          "pool_size": 3
+        }
+      },
+      {
+        "id": 4258,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T17:51:40.705550+00:00",
+        "payload": [
+          {
+            "texto": "Aumentar o número de linhas na tabela de páginas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física do sistema.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 2,
+            "target_count": 1,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 466,
+                "output_tokens": 69,
+                "atingiu_limite": false,
+                "segundos": 26.789,
+                "amostra": 3,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 466,
+                  "prompt_ms": 18715.532,
+                  "prompt_per_token_ms": 40.16208583690987,
+                  "prompt_per_second": 24.899105192414517,
+                  "predicted_n": 69,
+                  "predicted_ms": 8006.499,
+                  "predicted_per_token_ms": 117.74263235294117,
+                  "predicted_per_second": 8.493100417548295
+                },
+                "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Aumentar o número de linhas na tabela de páginas.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física do sistema.\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Dobrar o tamanho da página para 8 KB.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 466,
+              "output_tokens": 69,
+              "total_tokens": 535
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 3,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 4259,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:51:40.714789+00:00",
+        "payload": {
+          "texto": "Aumentar o número de linhas na tabela de páginas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 466,
+                  "output_tokens": 69,
+                  "atingiu_limite": false,
+                  "segundos": 26.789,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 466,
+                    "prompt_ms": 18715.532,
+                    "prompt_per_token_ms": 40.16208583690987,
+                    "prompt_per_second": 24.899105192414517,
+                    "predicted_n": 69,
+                    "predicted_ms": 8006.499,
+                    "predicted_per_token_ms": 117.74263235294117,
+                    "predicted_per_second": 8.493100417548295
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Aumentar o número de linhas na tabela de páginas.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física do sistema.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Dobrar o tamanho da página para 8 KB.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 466,
+                "output_tokens": 69,
+                "total_tokens": 535
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 4260,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:51:40.719637+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Dobrar o tamanho da página para 8 KB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar o número de linhas na tabela de páginas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4261,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T17:51:40.730411+00:00",
+        "payload": {
+          "texto": "Aumentar a quantidade de memória física do sistema.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 466,
+                  "output_tokens": 69,
+                  "atingiu_limite": false,
+                  "segundos": 26.789,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 466,
+                    "prompt_ms": 18715.532,
+                    "prompt_per_token_ms": 40.16208583690987,
+                    "prompt_per_second": 24.899105192414517,
+                    "predicted_n": 69,
+                    "predicted_ms": 8006.499,
+                    "predicted_per_token_ms": 117.74263235294117,
+                    "predicted_per_second": 8.493100417548295
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Substituir a tabela de páginas por uma estrutura de dois níveis.\", \"Aumentar o número de linhas na tabela de páginas.\", \"Dobrar o tamanho da página para 8 KB.\", \"Aumentar a quantidade de memória física do sistema.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Dobrar o tamanho da página para 8 KB.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 466,
+                "output_tokens": 69,
+                "total_tokens": 535
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 4262,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:51:40.736336+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Dobrar o tamanho da página para 8 KB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar o número de linhas na tabela de páginas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física do sistema.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4263,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T17:51:40.750576+00:00",
+        "payload": [
+          {
+            "texto": "Substituir a tabela de páginas por uma estrutura de dois níveis.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Dobrar o tamanho da página para 8 KB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar a quantidade de memória física.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumentar o número de linhas na tabela de páginas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4264,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T17:51:40.775726+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: ampliar",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4265,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T17:51:40.788787+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: ampliar",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 3,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 307,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "code": "gabarito_repetido_no_enunciado",
+        "stage": "NUCLEO",
+        "field": "enunciado",
+        "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-11-19T17:50:20.588233+00:00"
+      },
+      {
+        "id": 308,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: ampliar",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-11-19T17:51:40.782321+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2436,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T17:50:16.605417+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q040",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2437,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T17:50:17.956471+00:00",
+        "evidence": {
+          "id": "rag-so-memoria-002"
+        }
+      },
+      {
+        "id": 2438,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T17:50:20.580198+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 919,
+            "total_tokens": 3209
+          }
+        }
+      },
+      {
+        "id": 2439,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T17:51:40.757883+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2440,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version_id": "dbdc1f46-59d4-48bd-bae6-e2f2a716dc55",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T17:51:40.770071+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2441,
+        "request_id": "6b631f3b-a7ca-4e40-a107-5ff5dbf2d1a3",
+        "version_id": "dbdc1f46-59d4-48bd-bae6-e2f2a716dc55",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T17:51:40.798447+00:00",
+        "evidence": {
+          "warning_count": 3,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: ampliar",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 3,
+      "historical_red_flags": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: ampliar",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 84.19
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

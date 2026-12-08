@@ -1,0 +1,1658 @@
+{
+  "case_id": "Q052",
+  "area": "Sistemas Operacionais",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q052",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+    "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+    "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795115792.1742623,
+      "em_andamento": false,
+      "erro": {
+        "tipo": "HttpFailure",
+        "mensagem": "HTTP 504 em /requests/a8ed5ac4-00b9-4da6-8f68-10cd038b08d8/generate: {\"detail\":\"A Groq não respondeu dentro do limite de tempo. Tente novamente mais tarde.\"}",
+        "status": 504
+      },
+      "segundos": 1.3222
+    },
+    {
+      "inicio_unix": 1795116047.9483895,
+      "em_andamento": false,
+      "motivo_retomada": "nova tentativa após HTTP 504 da Groq",
+      "segundos": 92.9122
+    }
+  ],
+  "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+  "history": {
+    "request": {
+      "id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+      "solicitante_id": "comparacao-v2-smollm3-Q052",
+      "state": "GENERATION_FAILED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 5,
+      "stem_attempts": 1,
+      "distractor_attempts": 4,
+      "created_at": "2026-11-19T19:16:32.122611+00:00",
+      "updated_at": "2026-11-19T19:29:05.391462+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q052",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+        "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+        "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [],
+    "latest_version": null,
+    "artifacts": [
+      {
+        "id": 4445,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T19:16:33.461411+00:00",
+        "payload": {
+          "id": "rag-so-memoria-002",
+          "texto": "[Fonte 1: rag-so-memoria-002 | Sistemas Operacionais | Memória virtual e paginação]\nA memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.\n\n[Fonte 2: seed-sistemas-operacionais-paginao-e-memria-virtual | Sistemas Operacionais | Paginação e memória virtual]\nPaginação divide endereços virtuais em páginas e memória física em quadros. Tabelas de páginas realizam o mapeamento e uma TLB armazena traduções recentes para reduzir custo de acesso.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "habilidade": "Analisar gerenciamento de memória",
+            "objeto_conhecimento": "Memória virtual e paginação",
+            "palavras_chave": [],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 2,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-so-memoria-002",
+              "seed-sistemas-operacionais-paginao-e-memria-virtual"
+            ],
+            "fontes": [
+              {
+                "id": "rag-so-memoria-002",
+                "area": "Sistemas Operacionais",
+                "subarea": null,
+                "objeto_conhecimento": "Memória virtual e paginação",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+                "score": 52.511773,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "gerenciamento",
+                  "gerenciamento__memoria",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "area": "Sistemas Operacionais",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Paginação e memória virtual",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 47.926735,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "tabela",
+                    "documento": "tabelas",
+                    "score": 0.923
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 11,
+            "consulta_normalizada": [
+              "apresentado",
+              "enderecos",
+              "estruturas",
+              "gerenciamento",
+              "mecanismos",
+              "memoria",
+              "memoria_virtual",
+              "operacionais",
+              "paginacao",
+              "paginas",
+              "relacionar",
+              "tabela",
+              "tlb",
+              "traducao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-so-memoria-002",
+                "score": 52.511773,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 47.926735,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 14.223582,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 11.180981,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-so-concorrencia-001",
+                "score": 7.62039,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 7.382557,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "score": 7.035532,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-estados",
+                "score": 5.739617,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "f4f1d4e4a3b652ad"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4446,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "provider_error",
+        "created_at": "2026-11-19T19:16:33.486176+00:00",
+        "payload": {
+          "code": "groq_timeout",
+          "status": 504,
+          "message": "A Groq não respondeu dentro do limite de tempo. Tente novamente mais tarde.",
+          "provider_details": {
+            "error_type": "APIConnectionError",
+            "provider_message": "Connection error.",
+            "provider_body": "None",
+            "headers": {}
+          }
+        },
+        "provenance": {
+          "provider": "groq"
+        }
+      },
+      {
+        "id": 4447,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "PROVIDER_RETRYABLE",
+        "created_at": "2026-11-19T19:16:33.493077+00:00",
+        "payload": {
+          "code": "groq_timeout",
+          "status": 504,
+          "message": "A Groq não respondeu dentro do limite de tempo. Tente novamente mais tarde.",
+          "resume_supported": true
+        },
+        "provenance": {
+          "provider": "groq",
+          "terminal": false
+        }
+      },
+      {
+        "id": 4448,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:20:51.146320+00:00",
+        "payload": {
+          "enunciado": "Um processador de 32 bits utiliza paginação com tamanho de página de 4 KB. O sistema possui uma TLB totalmente associativa com 64 entradas. Ao acessar um endereço virtual, o hardware primeiro consulta a TLB; em caso de acerto a tradução ocorre imediatamente, e em caso de falha o hardware realiza a caminhada na tabela de páginas. Qual é a principal finalidade desse componente no gerenciamento de memória virtual?",
+          "resposta_correta": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+          "explicacao": "A TLB (Translation Lookaside Buffer) funciona como um cache de traduções de endereços. Ao manter as mapeamentos mais recentes, ela elimina a necessidade de percorrer a hierarquia da tabela de páginas a cada acesso, diminuindo significativamente o tempo de acesso à memória. Essa característica a classifica como um mecanismo de otimização de desempenho, não como parte da política de substituição ou da própria estrutura da tabela de páginas.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 771,
+            "total_tokens": 3061
+          }
+        }
+      },
+      {
+        "id": 4449,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:20:51.158846+00:00",
+        "payload": {
+          "enunciado": "Um processador de 32 bits utiliza paginação com tamanho de página de 4 KB. O sistema possui uma TLB totalmente associativa com 64 entradas. Ao acessar um endereço virtual, o hardware primeiro consulta a TLB; em caso de acerto a tradução ocorre imediatamente, e em caso de falha o hardware realiza a caminhada na tabela de páginas. Qual é a principal finalidade desse componente no gerenciamento de memória virtual?",
+          "resposta_correta": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+          "explicacao": "A TLB (Translation Lookaside Buffer) funciona como um cache de traduções de endereços. Ao manter as mapeamentos mais recentes, ela elimina a necessidade de percorrer a hierarquia da tabela de páginas a cada acesso, diminuindo significativamente o tempo de acesso à memória. Essa característica a classifica como um mecanismo de otimização de desempenho, não como parte da política de substituição ou da própria estrutura da tabela de páginas.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 771,
+            "total_tokens": 3061
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4450,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:21:24.528885+00:00",
+        "payload": [
+          {
+            "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 416,
+                "output_tokens": 152,
+                "atingiu_limite": false,
+                "segundos": 33.244,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 416,
+                  "prompt_ms": 16403.608,
+                  "prompt_per_token_ms": 39.43175,
+                  "prompt_per_second": 25.36027439816899,
+                  "predicted_n": 152,
+                  "predicted_ms": 16769.757,
+                  "predicted_per_token_ms": 111.05799337748346,
+                  "predicted_per_second": 9.00430459427647
+                },
+                "resposta_bruta": "{\"distratores\": [\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 416,
+              "output_tokens": 152,
+              "total_tokens": 568
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4451,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:21:24.542351+00:00",
+        "payload": {
+          "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\" similaridade=0.947",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 152,
+                  "atingiu_limite": false,
+                  "segundos": 33.244,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 16403.608,
+                    "prompt_per_token_ms": 39.43175,
+                    "prompt_per_second": 25.36027439816899,
+                    "predicted_n": 152,
+                    "predicted_ms": 16769.757,
+                    "predicted_per_token_ms": 111.05799337748346,
+                    "predicted_per_second": 9.00430459427647
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 152,
+                "total_tokens": 568
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4452,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:21:24.556833+00:00",
+        "payload": {
+          "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\" similaridade=0.957",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 152,
+                  "atingiu_limite": false,
+                  "segundos": 33.244,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 16403.608,
+                    "prompt_per_token_ms": 39.43175,
+                    "prompt_per_second": 25.36027439816899,
+                    "predicted_n": 152,
+                    "predicted_ms": 16769.757,
+                    "predicted_per_token_ms": 111.05799337748346,
+                    "predicted_per_second": 9.00430459427647
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 152,
+                "total_tokens": 568
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4453,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:21:24.571358+00:00",
+        "payload": {
+          "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\" similaridade=0.921",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 152,
+                  "atingiu_limite": false,
+                  "segundos": 33.244,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 16403.608,
+                    "prompt_per_token_ms": 39.43175,
+                    "prompt_per_second": 25.36027439816899,
+                    "predicted_n": 152,
+                    "predicted_ms": 16769.757,
+                    "predicted_per_token_ms": 111.05799337748346,
+                    "predicted_per_second": 9.00430459427647
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 152,
+                "total_tokens": 568
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4454,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:21:58.044659+00:00",
+        "payload": [
+          {
+            "texto": "Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 416,
+                "output_tokens": 144,
+                "atingiu_limite": false,
+                "segundos": 33.375,
+                "amostra": 2,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 416,
+                  "prompt_ms": 16789.587,
+                  "prompt_per_token_ms": 40.35958413461538,
+                  "prompt_per_second": 24.777262239982434,
+                  "predicted_n": 144,
+                  "predicted_ms": 16521.479,
+                  "predicted_per_token_ms": 115.53481818181818,
+                  "predicted_per_second": 8.655399434881103
+                },
+                "resposta_bruta": "{\"distratores\": [\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 416,
+              "output_tokens": 144,
+              "total_tokens": 560
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4455,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:21:58.056586+00:00",
+        "payload": {
+          "texto": "Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\" similaridade=0.959",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 144,
+                  "atingiu_limite": false,
+                  "segundos": 33.375,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 16789.587,
+                    "prompt_per_token_ms": 40.35958413461538,
+                    "prompt_per_second": 24.777262239982434,
+                    "predicted_n": 144,
+                    "predicted_ms": 16521.479,
+                    "predicted_per_token_ms": 115.53481818181818,
+                    "predicted_per_second": 8.655399434881103
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 144,
+                "total_tokens": 560
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4456,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:21:58.071133+00:00",
+        "payload": {
+          "texto": "Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.910",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 144,
+                  "atingiu_limite": false,
+                  "segundos": 33.375,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 16789.587,
+                    "prompt_per_token_ms": 40.35958413461538,
+                    "prompt_per_second": 24.777262239982434,
+                    "predicted_n": 144,
+                    "predicted_ms": 16521.479,
+                    "predicted_per_token_ms": 115.53481818181818,
+                    "predicted_per_second": 8.655399434881103
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 144,
+                "total_tokens": 560
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4457,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:21:58.086300+00:00",
+        "payload": {
+          "texto": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.952",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 144,
+                  "atingiu_limite": false,
+                  "segundos": 33.375,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 16789.587,
+                    "prompt_per_token_ms": 40.35958413461538,
+                    "prompt_per_second": 24.777262239982434,
+                    "predicted_n": 144,
+                    "predicted_ms": 16521.479,
+                    "predicted_per_token_ms": 115.53481818181818,
+                    "predicted_per_second": 8.655399434881103
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 144,
+                "total_tokens": 560
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4458,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:22:41.517526+00:00",
+        "payload": [
+          {
+            "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 2,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 416,
+                "output_tokens": 152,
+                "atingiu_limite": false,
+                "segundos": 43.337,
+                "amostra": 3,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 416,
+                  "prompt_ms": 19734.726,
+                  "prompt_per_token_ms": 47.43924519230769,
+                  "prompt_per_second": 21.079593403019633,
+                  "predicted_n": 152,
+                  "predicted_ms": 23537.955,
+                  "predicted_per_token_ms": 155.88049668874174,
+                  "predicted_per_second": 6.415170731696954
+                },
+                "resposta_bruta": "{\"distratores\": [\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas físicas).\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 416,
+              "output_tokens": 152,
+              "total_tokens": 568
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas físicas).",
+              "motivo": "possivel_deformacao_lexical:físicas~fisicos:0.86"
+            }
+          ],
+          "candidatos_no_lote": 1,
+          "round": 3,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4459,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:22:41.533780+00:00",
+        "payload": {
+          "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).\" similaridade=0.911",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais)."
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 416,
+                  "output_tokens": 152,
+                  "atingiu_limite": false,
+                  "segundos": 43.337,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 416,
+                    "prompt_ms": 19734.726,
+                    "prompt_per_token_ms": 47.43924519230769,
+                    "prompt_per_second": 21.079593403019633,
+                    "predicted_n": 152,
+                    "predicted_ms": 23537.955,
+                    "predicted_per_token_ms": 155.88049668874174,
+                    "predicted_per_second": 6.415170731696954
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).\", \"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas físicas).\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 416,
+                "output_tokens": 152,
+                "total_tokens": 568
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas físicas).",
+                "motivo": "possivel_deformacao_lexical:físicas~fisicos:0.86"
+              }
+            ],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 4460,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T19:29:05.375373+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 4,
+          "pool_size": 0
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 315,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\" similaridade=0.947",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:21:24.537040+00:00"
+      },
+      {
+        "id": 316,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\" similaridade=0.957",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:21:24.551395+00:00"
+      },
+      {
+        "id": 317,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\" similaridade=0.921",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:21:24.564873+00:00"
+      },
+      {
+        "id": 318,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\" similaridade=0.959",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:21:58.051589+00:00"
+      },
+      {
+        "id": 319,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.910",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:21:58.065738+00:00"
+      },
+      {
+        "id": 320,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.952",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:21:58.080371+00:00"
+      },
+      {
+        "id": 321,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).\" similaridade=0.911",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:22:41.527305+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2508,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T19:16:32.123414+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q052",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2509,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T19:16:33.470556+00:00",
+        "evidence": {
+          "id": "rag-so-memoria-002"
+        }
+      },
+      {
+        "id": 2510,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:20:51.151963+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 771,
+            "total_tokens": 3061
+          }
+        }
+      },
+      {
+        "id": 2511,
+        "request_id": "a8ed5ac4-00b9-4da6-8f68-10cd038b08d8",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "GENERATION_FAILED",
+        "component": "HAILA",
+        "reason": "execução interrompida por exceção",
+        "created_at": "2026-11-19T19:29:05.391805+00:00",
+        "evidence": {
+          "excecao": "RuntimeError",
+          "mensagem": "SLM local ficou sem progresso; pool preservado=0/4 após 4 rodadas",
+          "checkpoints_preservados": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\" similaridade=0.947",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\" similaridade=0.957",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\" similaridade=0.921",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\" similaridade=0.959",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.910",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.952",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).\" similaridade=0.911",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 7,
+      "treated_occurrences": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).\" similaridade=0.947",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas).",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).\" similaridade=0.957",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços).",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).\" similaridade=0.921",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de endereços virtuais).",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).\" similaridade=0.959",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções de endereços virtuais para físicos, reduzindo a latência da tradução (cache de traduções).",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.910",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).\" similaridade=0.952",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções recentes de endereços virtuais para físicos, aumentando a latência da tradução (cache de traduções).",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).\" similaridade=0.911",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Armazenar traduções recentes de endereços virtuais para físicos, reduzindo a latência da tradução (cache de páginas virtuais).",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 7,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 4,
+        "distractor_batches": 3,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 0,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 7,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": null,
+        "reserve_distractors": null,
+        "candidate_bank_size": null,
+        "duration_seconds": 753.27
+      }
+    }
+  },
+  "estado": "GENERATION_FAILED",
+  "finalizado": true,
+  "recuperado_sem_regenerar": true
+}

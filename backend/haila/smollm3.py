@@ -1,7 +1,13 @@
 """Backend experimental SmolLM3 v3. Sem alteração do backend Qwen."""
 from __future__ import annotations
-import json, os, threading, time
+import hashlib, json, os, threading, time
 from pathlib import Path
+
+class SmolCandidateBatchError(ValueError):
+    """Preserva a resposta bruta mesmo quando o lote não fornece candidatos."""
+    def __init__(self, provenance):
+        super().__init__('SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.')
+        self.provenance = provenance
 
 class SmolLM3DistractorGenerator:
     def __init__(self, base_model, adapter_path):
@@ -10,6 +16,7 @@ class SmolLM3DistractorGenerator:
         self.model=f'{base_model}+LoRA:{self.adapter_path.name}'
         self._model=None; self._tokenizer=None
         self._lock=threading.RLock()
+        self._sample_counts={}
         self.config=json.loads((self.adapter_path/'haila_inferencia.json').read_text(encoding='utf-8'))
         if self.base_model!=self.config['modelo']:
             raise RuntimeError('Modelo base não corresponde ao adapter SmolLM3 v3.')
@@ -70,16 +77,24 @@ class SmolLM3DistractorGenerator:
         model.config.use_cache=True
         self._tokenizer=tok;self._model=model.eval();self.device=device
 
-    def mensagens(self,nucleo):
-        usuario=self.config['prefixo_usuario']+str(nucleo.enunciado)+'\n\n### Resposta correta:\n'+str(nucleo.resposta_correta)+'\n\n### Saida:\n'
+    def mensagens(self,nucleo,evitar=None):
+        usuario=self.config['prefixo_usuario']+str(nucleo.enunciado)+'\n\n### Resposta correta:\n'+str(nucleo.resposta_correta)
+        evitar=[str(x).strip()[:300] for x in (evitar or []) if str(x).strip()][-6:]
+        if evitar:
+            usuario += ('\n\n### Orientação de nova tentativa:\n'
+                        'As alternativas a seguir foram usadas ou rejeitadas; não as repita nem as parafraseie. '
+                        'Proponha erros conceituais diferentes, incorretos e plausíveis. '
+                        'Mantenha o formato JSON solicitado com quatro distratores.\n'
+                        + json.dumps(evitar, ensure_ascii=False))
+        usuario += '\n\n### Saida:\n'
         return [{'role':'system','content':'/system_override /no_think\n'+self.config['system']},
                 {'role':'user','content':usuario}]
 
-    def _amostra(self,nucleo,numero):
+    def _amostra(self,nucleo,numero,evitar=None):
         if self.device=='cpu-llamacpp':
-            return self._cpu.complete(self.mensagens(nucleo),max(64,min(2048,int(os.getenv('HAILA_SMOLLM3_MAX_NEW_TOKENS','768')))),numero,True)
+            return self._cpu.complete(self.mensagens(nucleo,evitar),max(64,min(2048,int(os.getenv('HAILA_SMOLLM3_MAX_NEW_TOKENS','768')))),numero,True)
         import torch
-        ids=self._tokenizer.apply_chat_template(self.mensagens(nucleo),tokenize=True,
+        ids=self._tokenizer.apply_chat_template(self.mensagens(nucleo,evitar),tokenize=True,
             add_generation_prompt=True,enable_thinking=False,return_tensors='pt').to(self.device)
         limite=int(os.getenv('HAILA_SLM_MAX_INPUT_TOKENS','2048'))
         if ids.shape[1]>limite:raise ValueError('Entrada SmolLM3 excede o limite; nenhum enunciado será truncado.')
@@ -108,8 +123,11 @@ class SmolLM3DistractorGenerator:
             gabarito=chave_semantica_curta(nucleo.resposta_correta)
             candidatos=[];rastros=[];normalizacoes=[]
             alvo=max(1,int(target_count or 4));amostras=max(1,min(5,int(max_samples if max_samples is not None else os.getenv('HAILA_SMOLLM3_MAX_AMOSTRAS','3'))))
+            chave=hashlib.sha256(json.dumps([str(nucleo.enunciado),str(nucleo.resposta_correta)],ensure_ascii=False).encode()).hexdigest()
             for n in range(1,amostras+1):
-                raw,trace=self._amostra(nucleo,n);trace['resposta_bruta']=raw;trace['rejeicoes']=[]
+                numero=max(self._sample_counts.get(chave,0)+1,2 if vistos else 1)
+                self._sample_counts[chave]=numero
+                raw,trace=self._amostra(nucleo,numero,list(avoid_texts or [])+rejeitados);trace['resposta_bruta']=raw;trace['rejeicoes']=[]
                 rastros.append(trace)
                 try:obj=json.loads(raw)
                 except ValueError:
@@ -124,14 +142,15 @@ class SmolLM3DistractorGenerator:
                         trace['rejeicoes'].append({'texto':d.texto,'motivo':'vazio_copia_ou_repeticao'});continue
                     vistos.add(k);candidatos.append(d)
                 if len(candidatos)>=alvo:break
-            if not candidatos:raise ValueError('SmolLM3 não produziu candidatos novos após as verificações; tente outra questão. Nenhuma aprovação semântica foi presumida.')
             inp=sum(x['input_tokens'] for x in rastros);out=sum(x['output_tokens'] for x in rastros)
-            return candidatos,{'modelo':self.model,'adapter_path':str(self.adapter_path),
-                'base_revision':self.config['revisao'],'prompt_version':'smollm3-v3-exato',
+            provenance={'modelo':self.model,'adapter_path':str(self.adapter_path),
+                'base_revision':self.config['revisao'],'prompt_version':'smollm3-v3-feedback-v1','sampling_policy':'ordinal_por_nucleo-v2',
                 'normalizacoes':normalizacoes,'amostras':len(rastros),'candidatos_gerados':len(candidatos),
                 'target_count':alvo,'modo_incremental':True,'rastros_smollm3':rastros,
                 'semantica':'nao_certificada_pelo_carregador','device':self.device,'quantizacao':self.quantizacao,
                 'token_usage_local':{'input_tokens':inp,'output_tokens':out,'total_tokens':inp+out}}
+            if not candidatos:raise SmolCandidateBatchError(provenance)
+            return candidatos,provenance
 
     def validate_candidates_quality(self,nucleo,candidates):
         """Auditor experimental com o modelo base, sem LoRA de geração."""

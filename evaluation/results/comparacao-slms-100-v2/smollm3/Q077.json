@@ -1,0 +1,1855 @@
+{
+  "case_id": "Q077",
+  "area": "Algoritmos e Estruturas de Dados",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q077",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Selecionar a estratégia de busca em grafos adequada às propriedades do problema apresentado.",
+    "dificuldade": 3,
+    "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+    "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+    "objeto_conhecimento": "Grafos, BFS e DFS.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795119071.8289793,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version": {
+          "id": "875a4caf-f1ab-43ad-8c40-2214d6e87645",
+          "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+          "version_number": 1,
+          "created_at": "2026-11-19T20:13:46.156693+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um sistema de entrega de pacotes utiliza um grafo não ponderado onde cada vértice representa um centro de distribuição e cada aresta representa uma rota direta entre centros. O gestor precisa determinar, para qualquer par de centros, a rota que passa pelo menor número possível de centros intermediários, garantindo rapidez na entrega. Qual estratégia de busca em grafos deve ser adotada para atender a essa necessidade?",
+            "alternativas": [
+              "Busca em largura e busca em profundidade em paralelo",
+              "Busca em largura",
+              "Algoritmo de Dijkstra",
+              "Busca em largura e busca em profundidade",
+              "Busca em profundidade"
+            ],
+            "correta": 1,
+            "explicacao": "A busca em largura (BFS) explora o grafo nível a nível, garantindo que o primeiro caminho encontrado entre dois vértices em um grafo não ponderado seja o de menor número de arestas, ou seja, o caminho mais curto em termos de hops. Assim, para obter a rota com menos centros intermediários, a BFS é a estratégia apropriada. A busca em profundidade (DFS) não oferece essa garantia, pois pode percorrer caminhos mais longos antes de encontrar a solução.",
+            "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+            "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+            "objeto_conhecimento": "Grafos, BFS e DFS.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 0
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 6
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 6,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 154.3618
+    }
+  ],
+  "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+  "history": {
+    "request": {
+      "id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+      "solicitante_id": "comparacao-v2-smollm3-Q077",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 6,
+      "stem_attempts": 1,
+      "distractor_attempts": 5,
+      "created_at": "2026-11-19T20:11:11.797961+00:00",
+      "updated_at": "2026-11-19T20:13:46.183974+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q077",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Selecionar a estratégia de busca em grafos adequada às propriedades do problema apresentado.",
+        "dificuldade": 3,
+        "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+        "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+        "objeto_conhecimento": "Grafos, BFS e DFS.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "875a4caf-f1ab-43ad-8c40-2214d6e87645",
+        "version_number": 1,
+        "created_at": "2026-11-19T20:13:46.156693+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "875a4caf-f1ab-43ad-8c40-2214d6e87645",
+      "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+      "version_number": 1,
+      "created_at": "2026-11-19T20:13:46.156693+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um sistema de entrega de pacotes utiliza um grafo não ponderado onde cada vértice representa um centro de distribuição e cada aresta representa uma rota direta entre centros. O gestor precisa determinar, para qualquer par de centros, a rota que passa pelo menor número possível de centros intermediários, garantindo rapidez na entrega. Qual estratégia de busca em grafos deve ser adotada para atender a essa necessidade?",
+        "alternativas": [
+          "Busca em largura e busca em profundidade em paralelo",
+          "Busca em largura",
+          "Algoritmo de Dijkstra",
+          "Busca em largura e busca em profundidade",
+          "Busca em profundidade"
+        ],
+        "correta": 1,
+        "explicacao": "A busca em largura (BFS) explora o grafo nível a nível, garantindo que o primeiro caminho encontrado entre dois vértices em um grafo não ponderado seja o de menor número de arestas, ou seja, o caminho mais curto em termos de hops. Assim, para obter a rota com menos centros intermediários, a BFS é a estratégia apropriada. A busca em profundidade (DFS) não oferece essa garantia, pois pode percorrer caminhos mais longos antes de encontrar a solução.",
+        "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+        "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+        "objeto_conhecimento": "Grafos, BFS e DFS.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 6
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4846,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T20:11:13.269169+00:00",
+        "payload": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+          "texto": "[Fonte 1: seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade | Algoritmos e Estruturas de Dados | Busca em largura e profundidade]\nBFS explora vértices por níveis e encontra caminhos com menor número de arestas em grafos não ponderados. DFS aprofunda uma ramificação antes de retroceder e é útil em tarefas como classificação topológica e detecção estrutural.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Algoritmos e Estruturas de Dados",
+            "subarea": "Grafos",
+            "habilidade": "Comparar BFS e DFS",
+            "objeto_conhecimento": "Busca em largura e profundidade",
+            "palavras_chave": [
+              "BFS",
+              "DFS",
+              "grafo",
+              "busca em largura",
+              "busca em profundidade"
+            ],
+            "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 45,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Algoritmos e Estruturas de Dados",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade"
+            ],
+            "fontes": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+                "area": "Algoritmos e Estruturas de Dados",
+                "subarea": "Grafos",
+                "objeto_conhecimento": "Busca em largura e profundidade",
+                "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+                "score": 38.71665,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "algoritmos",
+                  "busca_largura",
+                  "busca_largura__busca_profundidade",
+                  "busca_profundidade",
+                  "estruturas",
+                  "estruturas__grafos",
+                  "grafos",
+                  "grafos__busca_largura"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 20,
+            "consulta_normalizada": [
+              "adequada",
+              "algoritmos",
+              "aplicados",
+              "apresentado",
+              "busca",
+              "busca_largura",
+              "busca_profundidade",
+              "estrategia",
+              "estruturas",
+              "grafos",
+              "propriedades",
+              "selecionar"
+            ],
+            "ranking": [
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+                "score": 38.71665,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-inteligncia-artificial-busca-em-largura-profundidade-e-custo-uniforme",
+                "score": 19.722084,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+                "score": 14.796848,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-rvore-geradora-mnima",
+                "score": 13.667281,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "rag-estruturas-dados-004",
+                "score": 12.797556,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-dijkstra-e-menores-caminhos",
+                "score": 12.690422,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-bellman-ford-e-pesos-negativos",
+                "score": 12.458237,
+                "area": "Algoritmos e Estruturas de Dados"
+              },
+              {
+                "id": "seed-algoritmos-e-estruturas-de-dados-floyd-warshall",
+                "score": 12.236973,
+                "area": "Algoritmos e Estruturas de Dados"
+              }
+            ],
+            "query_fingerprint": "eb0a3d08786d101d"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4847,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "STEM",
+        "created_at": "2026-11-19T20:11:15.581583+00:00",
+        "payload": {
+          "enunciado": "Um sistema de entrega de pacotes utiliza um grafo não ponderado onde cada vértice representa um centro de distribuição e cada aresta representa uma rota direta entre centros. O gestor precisa determinar, para qualquer par de centros, a rota que passa pelo menor número possível de centros intermediários, garantindo rapidez na entrega. Qual estratégia de busca em grafos deve ser adotada para atender a essa necessidade?",
+          "resposta_correta": "Busca em largura",
+          "explicacao": "A busca em largura (BFS) explora o grafo nível a nível, garantindo que o primeiro caminho encontrado entre dois vértices em um grafo não ponderado seja o de menor número de arestas, ou seja, o caminho mais curto em termos de hops. Assim, para obter a rota com menos centros intermediários, a BFS é a estratégia apropriada. A busca em profundidade (DFS) não oferece essa garantia, pois pode percorrer caminhos mais longos antes de encontrar a solução.",
+          "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+          "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+          "objeto_conhecimento": "Grafos, BFS e DFS.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2220,
+            "completion_tokens": 683,
+            "total_tokens": 2903
+          }
+        }
+      },
+      {
+        "id": 4848,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T20:11:15.593117+00:00",
+        "payload": {
+          "enunciado": "Um sistema de entrega de pacotes utiliza um grafo não ponderado onde cada vértice representa um centro de distribuição e cada aresta representa uma rota direta entre centros. O gestor precisa determinar, para qualquer par de centros, a rota que passa pelo menor número possível de centros intermediários, garantindo rapidez na entrega. Qual estratégia de busca em grafos deve ser adotada para atender a essa necessidade?",
+          "resposta_correta": "Busca em largura",
+          "explicacao": "A busca em largura (BFS) explora o grafo nível a nível, garantindo que o primeiro caminho encontrado entre dois vértices em um grafo não ponderado seja o de menor número de arestas, ou seja, o caminho mais curto em termos de hops. Assim, para obter a rota com menos centros intermediários, a BFS é a estratégia apropriada. A busca em profundidade (DFS) não oferece essa garantia, pois pode percorrer caminhos mais longos antes de encontrar a solução.",
+          "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+          "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+          "objeto_conhecimento": "Grafos, BFS e DFS.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2220,
+            "completion_tokens": 683,
+            "total_tokens": 2903
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4849,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T20:11:37.980027+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 1,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 383,
+                "output_tokens": 35,
+                "atingiu_limite": false,
+                "segundos": 22.267,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 383,
+                  "prompt_ms": 17457.08,
+                  "prompt_per_token_ms": 45.57984334203656,
+                  "prompt_per_second": 21.939522531832353,
+                  "predicted_n": 35,
+                  "predicted_ms": 4736.655,
+                  "predicted_per_token_ms": 139.31338235294118,
+                  "predicted_per_second": 7.178061311199571
+                },
+                "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em largura\", \"Busca em largura\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Busca em largura",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Busca em largura",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Busca em largura",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 383,
+              "output_tokens": 35,
+              "total_tokens": 418
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4850,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:11:37.986273+00:00",
+        "payload": {
+          "texto": "Busca em profundidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 1,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 383,
+                  "output_tokens": 35,
+                  "atingiu_limite": false,
+                  "segundos": 22.267,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 383,
+                    "prompt_ms": 17457.08,
+                    "prompt_per_token_ms": 45.57984334203656,
+                    "prompt_per_second": 21.939522531832353,
+                    "predicted_n": 35,
+                    "predicted_ms": 4736.655,
+                    "predicted_per_token_ms": 139.31338235294118,
+                    "predicted_per_second": 7.178061311199571
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em largura\", \"Busca em largura\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Busca em largura",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Busca em largura",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Busca em largura",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 383,
+                "output_tokens": 35,
+                "total_tokens": 418
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 4851,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:11:37.990430+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4852,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T20:12:03.167231+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 3
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 3,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 383,
+              "output_tokens": 35,
+              "atingiu_limite": false,
+              "segundos": 25.068,
+              "amostra": 2,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 383,
+                "prompt_ms": 17956.695,
+                "prompt_per_token_ms": 46.884321148825066,
+                "prompt_per_second": 21.3290920183252,
+                "predicted_n": 35,
+                "predicted_ms": 7038.298,
+                "predicted_per_token_ms": 207.00876470588236,
+                "predicted_per_second": 4.830713334388513
+              },
+              "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em largura\", \"Busca em largura\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "Busca em profundidade",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Busca em largura",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Busca em largura",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Busca em largura",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 383,
+            "output_tokens": 35,
+            "total_tokens": 418
+          },
+          "round": 2,
+          "pool_size": 1
+        }
+      },
+      {
+        "id": 4853,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T20:12:35.342790+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 3
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 3,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 383,
+              "output_tokens": 35,
+              "atingiu_limite": false,
+              "segundos": 32.002,
+              "amostra": 3,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 383,
+                "prompt_ms": 25999.315,
+                "prompt_per_token_ms": 67.88332898172324,
+                "prompt_per_second": 14.731157340106847,
+                "predicted_n": 35,
+                "predicted_ms": 5859.333,
+                "predicted_per_token_ms": 172.33332352941176,
+                "predicted_per_second": 5.802708260479478
+              },
+              "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em profundidade\", \"Busca em largura\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "Busca em profundidade",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Busca em largura",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Busca em profundidade",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Busca em largura",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 383,
+            "output_tokens": 35,
+            "total_tokens": 418
+          },
+          "round": 3,
+          "pool_size": 1
+        }
+      },
+      {
+        "id": 4854,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T20:13:12.792307+00:00",
+        "payload": [
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade em paralelo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 3,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 2,
+            "target_count": 3,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 383,
+                "output_tokens": 49,
+                "atingiu_limite": false,
+                "segundos": 37.222,
+                "amostra": 4,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 383,
+                  "prompt_ms": 25672.765,
+                  "prompt_per_token_ms": 67.0307180156658,
+                  "prompt_per_second": 14.918533317311166,
+                  "predicted_n": 49,
+                  "predicted_ms": 11418.136,
+                  "predicted_per_token_ms": 237.87783333333334,
+                  "predicted_per_second": 4.203838524957138
+                },
+                "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em largura e busca em profundidade\", \"Busca em largura e busca em profundidade em paralelo\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Busca em profundidade",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Busca em largura",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 383,
+              "output_tokens": 49,
+              "total_tokens": 432
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 4,
+          "missing_before": 3
+        }
+      },
+      {
+        "id": 4855,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:13:12.802097+00:00",
+        "payload": {
+          "texto": "Busca em largura e busca em profundidade",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 4,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 3,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 383,
+                  "output_tokens": 49,
+                  "atingiu_limite": false,
+                  "segundos": 37.222,
+                  "amostra": 4,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 383,
+                    "prompt_ms": 25672.765,
+                    "prompt_per_token_ms": 67.0307180156658,
+                    "prompt_per_second": 14.918533317311166,
+                    "predicted_n": 49,
+                    "predicted_ms": 11418.136,
+                    "predicted_per_token_ms": 237.87783333333334,
+                    "predicted_per_second": 4.203838524957138
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em largura e busca em profundidade\", \"Busca em largura e busca em profundidade em paralelo\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Busca em profundidade",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Busca em largura",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 383,
+                "output_tokens": 49,
+                "total_tokens": 432
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 4856,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:13:12.809292+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 4,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4857,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:13:12.817837+00:00",
+        "payload": {
+          "texto": "Busca em largura e busca em profundidade em paralelo",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 4,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 3,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 383,
+                  "output_tokens": 49,
+                  "atingiu_limite": false,
+                  "segundos": 37.222,
+                  "amostra": 4,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 383,
+                    "prompt_ms": 25672.765,
+                    "prompt_per_token_ms": 67.0307180156658,
+                    "prompt_per_second": 14.918533317311166,
+                    "predicted_n": 49,
+                    "predicted_ms": 11418.136,
+                    "predicted_per_token_ms": 237.87783333333334,
+                    "predicted_per_second": 4.203838524957138
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Busca em largura\", \"Busca em largura e busca em profundidade\", \"Busca em largura e busca em profundidade em paralelo\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Busca em profundidade",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Busca em largura",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 383,
+                "output_tokens": 49,
+                "total_tokens": 432
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 4858,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:13:12.823732+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade em paralelo",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 4,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4859,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T20:13:46.092106+00:00",
+        "payload": [
+          {
+            "texto": "Algoritmo de Dijkstra",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Kruskal",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Prim",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 1,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 383,
+                "output_tokens": 38,
+                "atingiu_limite": false,
+                "segundos": 33.151,
+                "amostra": 5,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 383,
+                  "prompt_ms": 25288.738,
+                  "prompt_per_token_ms": 66.02803655352481,
+                  "prompt_per_second": 15.145081577419955,
+                  "predicted_n": 38,
+                  "predicted_ms": 7770.141,
+                  "predicted_per_token_ms": 210.0038108108108,
+                  "predicted_per_second": 4.761818350529289
+                },
+                "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Algoritmo de Dijkstra\", \"Algoritmo de Kruskal\", \"Algoritmo de Prim\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Busca em profundidade",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 383,
+              "output_tokens": 38,
+              "total_tokens": 421
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 5,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 4860,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:13:46.101753+00:00",
+        "payload": {
+          "texto": "Algoritmo de Dijkstra",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 5,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 383,
+                  "output_tokens": 38,
+                  "atingiu_limite": false,
+                  "segundos": 33.151,
+                  "amostra": 5,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 383,
+                    "prompt_ms": 25288.738,
+                    "prompt_per_token_ms": 66.02803655352481,
+                    "prompt_per_second": 15.145081577419955,
+                    "predicted_n": 38,
+                    "predicted_ms": 7770.141,
+                    "predicted_per_token_ms": 210.0038108108108,
+                    "predicted_per_second": 4.761818350529289
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Algoritmo de Dijkstra\", \"Algoritmo de Kruskal\", \"Algoritmo de Prim\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Busca em profundidade",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 383,
+                "output_tokens": 38,
+                "total_tokens": 421
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4861,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:13:46.108082+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade em paralelo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Dijkstra",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 5,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4862,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T20:13:46.115998+00:00",
+        "payload": {
+          "texto": "Algoritmo de Kruskal",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 5,
+          "index": 1,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 383,
+                  "output_tokens": 38,
+                  "atingiu_limite": false,
+                  "segundos": 33.151,
+                  "amostra": 5,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 383,
+                    "prompt_ms": 25288.738,
+                    "prompt_per_token_ms": 66.02803655352481,
+                    "prompt_per_second": 15.145081577419955,
+                    "predicted_n": 38,
+                    "predicted_ms": 7770.141,
+                    "predicted_per_token_ms": 210.0038108108108,
+                    "predicted_per_second": 4.761818350529289
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Algoritmo de Dijkstra\", \"Algoritmo de Kruskal\", \"Algoritmo de Prim\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Busca em profundidade",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 383,
+                "output_tokens": 38,
+                "total_tokens": 421
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4863,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:13:46.122674+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade em paralelo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Dijkstra",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Kruskal",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 5,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4864,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T20:13:46.128900+00:00",
+        "payload": {
+          "texto": "Algoritmo de Prim",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 5,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 383,
+                  "output_tokens": 38,
+                  "atingiu_limite": false,
+                  "segundos": 33.151,
+                  "amostra": 5,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 383,
+                    "prompt_ms": 25288.738,
+                    "prompt_per_token_ms": 66.02803655352481,
+                    "prompt_per_second": 15.145081577419955,
+                    "predicted_n": 38,
+                    "predicted_ms": 7770.141,
+                    "predicted_per_token_ms": 210.0038108108108,
+                    "predicted_per_second": 4.761818350529289
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Busca em profundidade\", \"Algoritmo de Dijkstra\", \"Algoritmo de Kruskal\", \"Algoritmo de Prim\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Busca em profundidade",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 383,
+                "output_tokens": 38,
+                "total_tokens": 421
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4865,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:13:46.133781+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade em paralelo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Dijkstra",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Kruskal",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Prim",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 5,
+          "accepted_total": 6,
+          "active_count": 4,
+          "reserve_count": 2,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4866,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T20:13:46.145825+00:00",
+        "payload": [
+          {
+            "texto": "Busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Busca em largura e busca em profundidade em paralelo",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Algoritmo de Dijkstra",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 6,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 2
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4867,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T20:13:46.172027+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4868,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T20:13:46.177567+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 6,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 2
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2654,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T20:11:11.798860+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q077",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Selecionar a estratégia de busca em grafos adequada às propriedades do problema apresentado.",
+          "dificuldade": 3,
+          "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+          "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+          "objeto_conhecimento": "Grafos, BFS e DFS.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2655,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T20:11:13.275278+00:00",
+        "evidence": {
+          "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade"
+        }
+      },
+      {
+        "id": 2656,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T20:11:15.586874+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2220,
+            "completion_tokens": 683,
+            "total_tokens": 2903
+          }
+        }
+      },
+      {
+        "id": 2657,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T20:13:46.151097+00:00",
+        "evidence": {
+          "candidate_bank_size": 6,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2658,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version_id": "875a4caf-f1ab-43ad-8c40-2214d6e87645",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T20:13:46.163243+00:00",
+        "evidence": {
+          "candidate_bank_size": 6
+        }
+      },
+      {
+        "id": 2659,
+        "request_id": "7cae7315-381d-4456-ba75-a24d7f3ff611",
+        "version_id": "875a4caf-f1ab-43ad-8c40-2214d6e87645",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T20:13:46.184219+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 6,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 5,
+        "distractor_batches": 3,
+        "candidates_generated": 6,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 2,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 2,
+        "candidate_bank_size": 6,
+        "duration_seconds": 154.39
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

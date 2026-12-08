@@ -1,0 +1,1548 @@
+{
+  "case_id": "Q076",
+  "area": "Sistemas Operacionais",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q076",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+    "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+    "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795118910.3694017,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version": {
+          "id": "d465a9ee-5380-42e7-aa1d-23245279d4c1",
+          "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+          "version_number": 1,
+          "created_at": "2026-11-19T20:10:26.441554+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um processador de 32 bits utiliza paginação de 4 KiB, armazenando a tabela de páginas na memória principal. O sistema dispõe de uma TLB totalmente associativa com 128 entradas, e em um benchmark 98 % das referências de memória resultam em acerto na TLB. Qual é o principal efeito dessa alta taxa de acerto da TLB sobre o tempo médio de acesso à memória?",
+            "alternativas": [
+              "Aumento do número de acessos à memória.",
+              "Redução significativa do tempo médio de acesso à memória",
+              "Aumento do número de acessos à TLB.",
+              "Redução significativa do tempo de busca na memória principal.",
+              "Redução significativa do tempo de busca na TLB."
+            ],
+            "correta": 1,
+            "explicacao": "Com 98 % de acertos, a maioria das traduções de endereços virtuais é resolvida na TLB, evitando o acesso à tabela de páginas que exigiria duas leituras de memória (uma para a TLB e outra para a tabela). Assim, o número de acessos à memória física para tradução diminui drasticamente, reduzindo o tempo médio de acesso. Os erros conceituais plausíveis incluem confundir a TLB com cache de dados, atribuir a redução ao tamanho da página, associar o efeito a diminuição de faltas de página ou acreditar que a TLB elimina totalmente o overhead de paginação.",
+            "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais",
+            "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado",
+            "objeto_conhecimento": "Memória virtual, paginação e TLB",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 0
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "rag-so-memoria-002",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 5
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: medio",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: medio",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "candidate_bank_size": 5,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 116.1
+    }
+  ],
+  "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+  "history": {
+    "request": {
+      "id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+      "solicitante_id": "comparacao-v2-smollm3-Q076",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 5,
+      "stem_attempts": 1,
+      "distractor_attempts": 4,
+      "created_at": "2026-11-19T20:08:30.360956+00:00",
+      "updated_at": "2026-11-19T20:10:26.463523+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q076",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+        "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+        "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "d465a9ee-5380-42e7-aa1d-23245279d4c1",
+        "version_number": 1,
+        "created_at": "2026-11-19T20:10:26.441554+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "d465a9ee-5380-42e7-aa1d-23245279d4c1",
+      "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+      "version_number": 1,
+      "created_at": "2026-11-19T20:10:26.441554+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um processador de 32 bits utiliza paginação de 4 KiB, armazenando a tabela de páginas na memória principal. O sistema dispõe de uma TLB totalmente associativa com 128 entradas, e em um benchmark 98 % das referências de memória resultam em acerto na TLB. Qual é o principal efeito dessa alta taxa de acerto da TLB sobre o tempo médio de acesso à memória?",
+        "alternativas": [
+          "Aumento do número de acessos à memória.",
+          "Redução significativa do tempo médio de acesso à memória",
+          "Aumento do número de acessos à TLB.",
+          "Redução significativa do tempo de busca na memória principal.",
+          "Redução significativa do tempo de busca na TLB."
+        ],
+        "correta": 1,
+        "explicacao": "Com 98 % de acertos, a maioria das traduções de endereços virtuais é resolvida na TLB, evitando o acesso à tabela de páginas que exigiria duas leituras de memória (uma para a TLB e outra para a tabela). Assim, o número de acessos à memória física para tradução diminui drasticamente, reduzindo o tempo médio de acesso. Os erros conceituais plausíveis incluem confundir a TLB com cache de dados, atribuir a redução ao tamanho da página, associar o efeito a diminuição de faltas de página ou acreditar que a TLB elimina totalmente o overhead de paginação.",
+        "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais",
+        "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado",
+        "objeto_conhecimento": "Memória virtual, paginação e TLB",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "rag-so-memoria-002",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4826,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T20:08:31.615475+00:00",
+        "payload": {
+          "id": "rag-so-memoria-002",
+          "texto": "[Fonte 1: rag-so-memoria-002 | Sistemas Operacionais | Memória virtual e paginação]\nA memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.\n\n[Fonte 2: seed-sistemas-operacionais-paginao-e-memria-virtual | Sistemas Operacionais | Paginação e memória virtual]\nPaginação divide endereços virtuais em páginas e memória física em quadros. Tabelas de páginas realizam o mapeamento e uma TLB armazena traduções recentes para reduzir custo de acesso.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2024,
+          "metadados": {
+            "curso": null,
+            "componente": null,
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "habilidade": "Analisar gerenciamento de memória",
+            "objeto_conhecimento": "Memória virtual e paginação",
+            "palavras_chave": [],
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+            "fonte_tipo": null,
+            "origem": null,
+            "linha": 2,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Operacionais",
+            "top_k": 2,
+            "fontes_ids": [
+              "rag-so-memoria-002",
+              "seed-sistemas-operacionais-paginao-e-memria-virtual"
+            ],
+            "fontes": [
+              {
+                "id": "rag-so-memoria-002",
+                "area": "Sistemas Operacionais",
+                "subarea": null,
+                "objeto_conhecimento": "Memória virtual e paginação",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+                "score": 52.511773,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "gerenciamento",
+                  "gerenciamento__memoria",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "area": "Sistemas Operacionais",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Paginação e memória virtual",
+                "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+                "score": 47.926735,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "enderecos",
+                  "memoria",
+                  "memoria_virtual",
+                  "memoria_virtual__paginacao",
+                  "operacionais",
+                  "paginacao",
+                  "paginas",
+                  "tlb",
+                  "traducao",
+                  "traducao__enderecos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "tabela",
+                    "documento": "tabelas",
+                    "score": 0.923
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 11,
+            "consulta_normalizada": [
+              "apresentado",
+              "enderecos",
+              "estruturas",
+              "gerenciamento",
+              "mecanismos",
+              "memoria",
+              "memoria_virtual",
+              "operacionais",
+              "paginacao",
+              "paginas",
+              "relacionar",
+              "tabela",
+              "tlb",
+              "traducao"
+            ],
+            "ranking": [
+              {
+                "id": "rag-so-memoria-002",
+                "score": 52.511773,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+                "score": 47.926735,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-interrupes-e-dma",
+                "score": 14.223582,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-substituio-de-pginas",
+                "score": 11.180981,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "rag-so-concorrencia-001",
+                "score": 7.62039,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-threads",
+                "score": 7.382557,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+                "score": 7.035532,
+                "area": "Sistemas Operacionais"
+              },
+              {
+                "id": "seed-sistemas-operacionais-processos-e-estados",
+                "score": 5.739617,
+                "area": "Sistemas Operacionais"
+              }
+            ],
+            "query_fingerprint": "f4f1d4e4a3b652ad"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4827,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "STEM",
+        "created_at": "2026-11-19T20:08:34.856381+00:00",
+        "payload": {
+          "enunciado": "Um processador de 32 bits utiliza paginação de 4 KiB, armazenando a tabela de páginas na memória principal. O sistema dispõe de uma TLB totalmente associativa com 128 entradas, e em um benchmark 98 % das referências de memória resultam em acerto na TLB. Qual é o principal efeito dessa alta taxa de acerto da TLB sobre o tempo médio de acesso à memória?",
+          "resposta_correta": "Redução significativa do tempo médio de acesso à memória",
+          "explicacao": "Com 98 % de acertos, a maioria das traduções de endereços virtuais é resolvida na TLB, evitando o acesso à tabela de páginas que exigiria duas leituras de memória (uma para a TLB e outra para a tabela). Assim, o número de acessos à memória física para tradução diminui drasticamente, reduzindo o tempo médio de acesso. Os erros conceituais plausíveis incluem confundir a TLB com cache de dados, atribuir a redução ao tamanho da página, associar o efeito a diminuição de faltas de página ou acreditar que a TLB elimina totalmente o overhead de paginação.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 1069,
+            "total_tokens": 3359
+          }
+        }
+      },
+      {
+        "id": 4828,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T20:08:34.867143+00:00",
+        "payload": {
+          "enunciado": "Um processador de 32 bits utiliza paginação de 4 KiB, armazenando a tabela de páginas na memória principal. O sistema dispõe de uma TLB totalmente associativa com 128 entradas, e em um benchmark 98 % das referências de memória resultam em acerto na TLB. Qual é o principal efeito dessa alta taxa de acerto da TLB sobre o tempo médio de acesso à memória?",
+          "resposta_correta": "Redução significativa do tempo médio de acesso à memória",
+          "explicacao": "Com 98 % de acertos, a maioria das traduções de endereços virtuais é resolvida na TLB, evitando o acesso à tabela de páginas que exigiria duas leituras de memória (uma para a TLB e outra para a tabela). Assim, o número de acessos à memória física para tradução diminui drasticamente, reduzindo o tempo médio de acesso. Os erros conceituais plausíveis incluem confundir a TLB com cache de dados, atribuir a redução ao tamanho da página, associar o efeito a diminuição de faltas de página ou acreditar que a TLB elimina totalmente o overhead de paginação.",
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 1069,
+            "total_tokens": 3359
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4829,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T20:09:01.772020+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 1,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 4830,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T20:09:27.809813+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redução significativa do tempo de busca na memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 391,
+                "output_tokens": 65,
+                "atingiu_limite": false,
+                "segundos": 25.93,
+                "amostra": 2,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 391,
+                  "prompt_ms": 16879.765,
+                  "prompt_per_token_ms": 43.170754475703326,
+                  "prompt_per_second": 23.1638295912295,
+                  "predicted_n": 65,
+                  "predicted_ms": 8980.543,
+                  "predicted_per_token_ms": 140.320984375,
+                  "predicted_per_second": 7.126517850869374
+                },
+                "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento significativo do tempo de busca na TLB.\", \"Redução significativa do tempo de busca na TLB.\", \"Redução significativa do tempo de busca na memória principal.\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 391,
+              "output_tokens": 65,
+              "total_tokens": 456
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Aumento significativo do tempo médio de acesso à memória.",
+              "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+            },
+            {
+              "texto": "Aumento significativo do tempo de busca na TLB.",
+              "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+            }
+          ],
+          "candidatos_no_lote": 2,
+          "round": 2,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4831,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:09:27.816773+00:00",
+        "payload": {
+          "texto": "Redução significativa do tempo de busca na TLB.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 391,
+                  "output_tokens": 65,
+                  "atingiu_limite": false,
+                  "segundos": 25.93,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 391,
+                    "prompt_ms": 16879.765,
+                    "prompt_per_token_ms": 43.170754475703326,
+                    "prompt_per_second": 23.1638295912295,
+                    "predicted_n": 65,
+                    "predicted_ms": 8980.543,
+                    "predicted_per_token_ms": 140.320984375,
+                    "predicted_per_second": 7.126517850869374
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento significativo do tempo de busca na TLB.\", \"Redução significativa do tempo de busca na TLB.\", \"Redução significativa do tempo de busca na memória principal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 391,
+                "output_tokens": 65,
+                "total_tokens": 456
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Aumento significativo do tempo médio de acesso à memória.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              },
+              {
+                "texto": "Aumento significativo do tempo de busca na TLB.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 4832,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:09:27.821360+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4833,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:09:27.828395+00:00",
+        "payload": {
+          "texto": "Redução significativa do tempo de busca na memória principal.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 391,
+                  "output_tokens": 65,
+                  "atingiu_limite": false,
+                  "segundos": 25.93,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 391,
+                    "prompt_ms": 16879.765,
+                    "prompt_per_token_ms": 43.170754475703326,
+                    "prompt_per_second": 23.1638295912295,
+                    "predicted_n": 65,
+                    "predicted_ms": 8980.543,
+                    "predicted_per_token_ms": 140.320984375,
+                    "predicted_per_second": 7.126517850869374
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento significativo do tempo de busca na TLB.\", \"Redução significativa do tempo de busca na TLB.\", \"Redução significativa do tempo de busca na memória principal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 391,
+                "output_tokens": 65,
+                "total_tokens": 456
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Aumento significativo do tempo médio de acesso à memória.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              },
+              {
+                "texto": "Aumento significativo do tempo de busca na TLB.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              }
+            ],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 4834,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:09:27.832774+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redução significativa do tempo de busca na memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4835,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T20:09:57.723090+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 2
+        },
+        "provenance": {
+          "round": 3,
+          "pool_size": 2
+        }
+      },
+      {
+        "id": 4836,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T20:10:26.385782+00:00",
+        "payload": [
+          {
+            "texto": "Aumento do número de acessos à TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 2,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 391,
+                "output_tokens": 64,
+                "atingiu_limite": false,
+                "segundos": 28.551,
+                "amostra": 4,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 391,
+                  "prompt_ms": 18504.633,
+                  "prompt_per_token_ms": 47.32642710997443,
+                  "prompt_per_second": 21.12984353702124,
+                  "predicted_n": 64,
+                  "predicted_ms": 9958.689,
+                  "predicted_per_token_ms": 158.07442857142857,
+                  "predicted_per_second": 6.326133891720085
+                },
+                "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento do número de acessos à TLB.\", \"Aumento do número de acessos à memória.\", \"Aumento do número de acessos à memória principal.\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 391,
+              "output_tokens": 64,
+              "total_tokens": 455
+            }
+          },
+          "pos_filtro_rejeitados": [
+            {
+              "texto": "Aumento significativo do tempo médio de acesso à memória.",
+              "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+            }
+          ],
+          "candidatos_no_lote": 3,
+          "round": 4,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 4837,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:10:26.393271+00:00",
+        "payload": {
+          "texto": "Aumento do número de acessos à TLB.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 4,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 391,
+                  "output_tokens": 64,
+                  "atingiu_limite": false,
+                  "segundos": 28.551,
+                  "amostra": 4,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 391,
+                    "prompt_ms": 18504.633,
+                    "prompt_per_token_ms": 47.32642710997443,
+                    "prompt_per_second": 21.12984353702124,
+                    "predicted_n": 64,
+                    "predicted_ms": 9958.689,
+                    "predicted_per_token_ms": 158.07442857142857,
+                    "predicted_per_second": 6.326133891720085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento do número de acessos à TLB.\", \"Aumento do número de acessos à memória.\", \"Aumento do número de acessos à memória principal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 391,
+                "output_tokens": 64,
+                "total_tokens": 455
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Aumento significativo do tempo médio de acesso à memória.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4838,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:10:26.397853+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redução significativa do tempo de busca na memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 4,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4839,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T20:10:26.404549+00:00",
+        "payload": {
+          "texto": "Aumento do número de acessos à memória.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 4,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 391,
+                  "output_tokens": 64,
+                  "atingiu_limite": false,
+                  "segundos": 28.551,
+                  "amostra": 4,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 391,
+                    "prompt_ms": 18504.633,
+                    "prompt_per_token_ms": 47.32642710997443,
+                    "prompt_per_second": 21.12984353702124,
+                    "predicted_n": 64,
+                    "predicted_ms": 9958.689,
+                    "predicted_per_token_ms": 158.07442857142857,
+                    "predicted_per_second": 6.326133891720085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento do número de acessos à TLB.\", \"Aumento do número de acessos à memória.\", \"Aumento do número de acessos à memória principal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 391,
+                "output_tokens": 64,
+                "total_tokens": 455
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Aumento significativo do tempo médio de acesso à memória.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4840,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:10:26.409202+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redução significativa do tempo de busca na memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 4,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4841,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T20:10:26.416618+00:00",
+        "payload": {
+          "texto": "Aumento do número de acessos à memória principal.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 4,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 391,
+                  "output_tokens": 64,
+                  "atingiu_limite": false,
+                  "segundos": 28.551,
+                  "amostra": 4,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 391,
+                    "prompt_ms": 18504.633,
+                    "prompt_per_token_ms": 47.32642710997443,
+                    "prompt_per_second": 21.12984353702124,
+                    "predicted_n": 64,
+                    "predicted_ms": 9958.689,
+                    "predicted_per_token_ms": 158.07442857142857,
+                    "predicted_per_second": 6.326133891720085
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Aumento significativo do tempo médio de acesso à memória.\", \"Aumento do número de acessos à TLB.\", \"Aumento do número de acessos à memória.\", \"Aumento do número de acessos à memória principal.\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 391,
+                "output_tokens": 64,
+                "total_tokens": 455
+              }
+            },
+            "pos_filtro_rejeitados": [
+              {
+                "texto": "Aumento significativo do tempo médio de acesso à memória.",
+                "motivo": "possivel_deformacao_lexical:significativo~significativa:0.92"
+              }
+            ],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4842,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T20:10:26.421373+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redução significativa do tempo de busca na memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 4,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4843,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T20:10:26.433366+00:00",
+        "payload": [
+          {
+            "texto": "Redução significativa do tempo de busca na TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Redução significativa do tempo de busca na memória principal.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à TLB.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Aumento do número de acessos à memória.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4844,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T20:10:26.451238+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: medio",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4845,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T20:10:26.458115+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: medio",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 332,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: medio",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-11-19T20:10:26.454965+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2648,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T20:08:30.361869+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q076",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+          "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+          "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2649,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T20:08:31.622086+00:00",
+        "evidence": {
+          "id": "rag-so-memoria-002"
+        }
+      },
+      {
+        "id": 2650,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T20:08:34.861440+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2290,
+            "completion_tokens": 1069,
+            "total_tokens": 3359
+          }
+        }
+      },
+      {
+        "id": 2651,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T20:10:26.438391+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2652,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version_id": "d465a9ee-5380-42e7-aa1d-23245279d4c1",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T20:10:26.446976+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2653,
+        "request_id": "8965f4b3-7909-4b4c-8fb0-aeca770c9763",
+        "version_id": "d465a9ee-5380-42e7-aa1d-23245279d4c1",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T20:10:26.463830+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: medio",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: medio",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 4,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 116.1
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

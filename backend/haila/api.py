@@ -187,13 +187,25 @@ def criar_solicitacao(payload:Solicitacao):
 @app.post("/requests/{request_id}/generate")
 def gerar(request_id:str):
     try:
-        return executar(lambda:haila.executar(
+        evaluator = jev_evaluator_from_env()
+        runner = haila
+        if os.getenv("HAILA_JEV_REPAIR_ENABLED", "0") == "1":
+            if evaluator is None:
+                raise RuntimeError("Reparo JEV ativo, mas HAILA_JEV_ENABLED está desativado.")
+            from .jev_repair_experiment import ExperimentOrchestrator
+            threshold = float(os.getenv("HAILA_JEV_REPAIR_THRESHOLD", "0.8"))
+            max_repairs = int(os.getenv("HAILA_JEV_REPAIR_MAX", "2"))
+            if not 0 < threshold <= 1 or not 0 <= max_repairs <= 5:
+                raise RuntimeError("Configuração de reparo JEV inválida.")
+            runner = ExperimentOrchestrator(repo, judge=evaluator,
+                                            threshold=threshold, max_repairs=max_repairs)
+        return executar(lambda:runner.executar(
             request_id,
             rag_from_env(),
             stem_generator_from_env(),
             slm_generator_from_env(),
             deterministic_analyzer_from_env(),
-            jev_evaluator_from_env(),
+            evaluator,
         ))
     except HTTPException:
         raise

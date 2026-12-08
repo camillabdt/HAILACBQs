@@ -1,0 +1,1749 @@
+{
+  "case_id": "Q044",
+  "area": "Sistemas Distribuídos",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q044",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+    "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+    "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795114693.0840065,
+      "em_andamento": false,
+      "erro": {
+        "tipo": "HttpFailure",
+        "mensagem": "HTTP 504 em /requests/0a0e7f53-fe5c-4901-b9af-525aab1d40d5/generate: {\"detail\":\"A Groq não respondeu dentro do limite de tempo. Tente novamente mais tarde.\"}",
+        "status": 504
+      },
+      "segundos": 1.3387
+    },
+    {
+      "inicio_unix": 1795115125.7161863,
+      "em_andamento": false,
+      "motivo_retomada": "nova tentativa após HTTP 504 da Groq",
+      "resposta": {
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version": {
+          "id": "9664d37d-a191-4550-818d-a21b68b172c4",
+          "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+          "version_number": 1,
+          "created_at": "2026-11-19T19:06:23.161174+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Em um sistema de comércio eletrônico baseado em microsserviços, a finalização de um pedido envolve três serviços independentes: (i) reserva de estoque, (ii) processamento de pagamento e (iii) geração de etiqueta de envio. Cada serviço possui seu próprio banco de dados e deve permanecer disponível mesmo que o processo coordenador falhe temporariamente. O requisito principal é garantir a atomicidade da operação (ou seja, que todas as etapas sejam concluídas ou que o sistema retorne ao estado anterior) sem que os participantes fiquem bloqueados indefinidamente aguardando a decisão do coordenador. Qual mecanismo de coordenação de transação distribuída melhor atende a esse requisito?",
+            "alternativas": [
+              "SAGA com transações distribuídas e transações compensatórias",
+              "SAGA com transações compensatórias",
+              "SAGA com transações atômicas e com transações de confirmação",
+              "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+              "SAGA com transações distribuídas"
+            ],
+            "correta": 1,
+            "explicacao": "O modelo SAGA divide a transação global em etapas locais que podem ser confirmadas independentemente e, em caso de falha, executa transações compensatórias para desfazer as etapas concluídas. Assim, evita o bloqueio permanente típico do Two-Phase Commit, permitindo que os serviços continuem operacionais enquanto o coordenador está indisponível, atendendo ao requisito de atomicidade sem bloqueio prolongado.",
+            "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+            "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+            "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 2
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 5
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 5,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 57.4747
+    }
+  ],
+  "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+  "history": {
+    "request": {
+      "id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+      "solicitante_id": "comparacao-v2-smollm3-Q044",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-11-19T18:58:13.074380+00:00",
+      "updated_at": "2026-11-19T19:06:23.185853+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q044",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+        "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+        "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "9664d37d-a191-4550-818d-a21b68b172c4",
+        "version_number": 1,
+        "created_at": "2026-11-19T19:06:23.161174+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "9664d37d-a191-4550-818d-a21b68b172c4",
+      "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+      "version_number": 1,
+      "created_at": "2026-11-19T19:06:23.161174+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em um sistema de comércio eletrônico baseado em microsserviços, a finalização de um pedido envolve três serviços independentes: (i) reserva de estoque, (ii) processamento de pagamento e (iii) geração de etiqueta de envio. Cada serviço possui seu próprio banco de dados e deve permanecer disponível mesmo que o processo coordenador falhe temporariamente. O requisito principal é garantir a atomicidade da operação (ou seja, que todas as etapas sejam concluídas ou que o sistema retorne ao estado anterior) sem que os participantes fiquem bloqueados indefinidamente aguardando a decisão do coordenador. Qual mecanismo de coordenação de transação distribuída melhor atende a esse requisito?",
+        "alternativas": [
+          "SAGA com transações distribuídas e transações compensatórias",
+          "SAGA com transações compensatórias",
+          "SAGA com transações atômicas e com transações de confirmação",
+          "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+          "SAGA com transações distribuídas"
+        ],
+        "correta": 1,
+        "explicacao": "O modelo SAGA divide a transação global em etapas locais que podem ser confirmadas independentemente e, em caso de falha, executa transações compensatórias para desfazer as etapas concluídas. Assim, evita o bloqueio permanente típico do Two-Phase Commit, permitindo que os serviços continuem operacionais enquanto o coordenador está indisponível, atendendo ao requisito de atomicidade sem bloqueio prolongado.",
+        "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+        "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+        "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4316,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T18:58:14.393087+00:00",
+        "payload": {
+          "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+          "texto": "[Fonte 1: seed-sistemas-distribudos-modelos-de-sistemas-distribudos | Sistemas Distribuídos | Modelos de sistemas distribuídos]\nSistemas distribuídos são compostos por processos em máquinas conectadas que coordenam ações por mensagens. A ausência de memória compartilhada global e incertezas de tempo e falhas tornam coordenação mais complexa.\n\n[Fonte 2: seed-sistemas-distribudos-commit-distribudo | Sistemas Distribuídos | Commit distribuído]\nTwo-Phase Commit coordena participantes para decidir commit ou abort de uma transação distribuída. O protocolo preserva atomicidade, mas pode bloquear sob determinadas falhas do coordenador.\n\n[Fonte 3: rag-distribuidos-microsservicos-012 | Sistemas Distribuídos | Microsserviços e sistemas distribuídos]\nSistemas distribuídos coordenam componentes executados em computadores conectados por rede. Microsserviços dividem uma aplicação em serviços implantáveis de maneira independente, favorecendo evolução e escalabilidade seletiva. Essa decomposição também introduz desafios de comunicação, observabilidade, consistência e tolerância a falhas.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Sistemas Distribuídos",
+            "subarea": "Fundamentos",
+            "habilidade": "Analisar ausência de memória e relógio globais",
+            "objeto_conhecimento": "Modelos de sistemas distribuídos",
+            "palavras_chave": [
+              "sistemas distribuídos",
+              "mensagens",
+              "falha",
+              "coordenação"
+            ],
+            "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 116,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Distribuídos",
+            "top_k": 3,
+            "fontes_ids": [
+              "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+              "seed-sistemas-distribudos-commit-distribudo",
+              "rag-distribuidos-microsservicos-012"
+            ],
+            "fontes": [
+              {
+                "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+                "area": "Sistemas Distribuídos",
+                "subarea": "Fundamentos",
+                "objeto_conhecimento": "Modelos de sistemas distribuídos",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+                "score": 17.469988,
+                "focus_coverage": 0.0,
+                "termos_recuperados": [
+                  "coordenacao",
+                  "coordenacao__distribuidos",
+                  "distribuidos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "distribuidas",
+                    "documento": "distribuidos",
+                    "score": 0.917
+                  }
+                ]
+              },
+              {
+                "id": "seed-sistemas-distribudos-commit-distribudo",
+                "area": "Sistemas Distribuídos",
+                "subarea": "Transações",
+                "objeto_conhecimento": "Commit distribuído",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+                "score": 16.98023,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "2pc",
+                  "distribuidos",
+                  "transacao"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "distribuidas",
+                    "documento": "distribuida",
+                    "score": 0.957
+                  }
+                ]
+              },
+              {
+                "id": "rag-distribuidos-microsservicos-012",
+                "area": "Sistemas Distribuídos",
+                "subarea": null,
+                "objeto_conhecimento": "Microsserviços e sistemas distribuídos",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Sistemas Distribuídos.",
+                "score": 14.998889,
+                "focus_coverage": 0.25,
+                "termos_recuperados": [
+                  "consistencia",
+                  "distribuidas",
+                  "distribuidos"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "2pc",
+              "alternativas",
+              "apresentado",
+              "consistencia",
+              "coordenacao",
+              "distribuidas",
+              "distribuidos",
+              "mecanismos",
+              "relacionar",
+              "saga",
+              "transacao"
+            ],
+            "ranking": [
+              {
+                "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+                "score": 17.469988,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-commit-distribudo",
+                "score": 16.98023,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "rag-distribuidos-microsservicos-012",
+                "score": 14.998889,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+                "score": 10.319745,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-microsservios-e-comunicao",
+                "score": 8.701077,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-relgios-lgicos-de-lamport",
+                "score": 6.5906,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-consenso-sob-falhas",
+                "score": 5.619947,
+                "area": "Sistemas Distribuídos"
+              }
+            ],
+            "query_fingerprint": "f2b4975a6738ad12"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4317,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "provider_error",
+        "created_at": "2026-11-19T18:58:14.415685+00:00",
+        "payload": {
+          "code": "groq_timeout",
+          "status": 504,
+          "message": "A Groq não respondeu dentro do limite de tempo. Tente novamente mais tarde.",
+          "provider_details": {
+            "error_type": "APIConnectionError",
+            "provider_message": "Connection error.",
+            "provider_body": "None",
+            "headers": {}
+          }
+        },
+        "provenance": {
+          "provider": "groq"
+        }
+      },
+      {
+        "id": 4318,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "PROVIDER_RETRYABLE",
+        "created_at": "2026-11-19T18:58:14.418952+00:00",
+        "payload": {
+          "code": "groq_timeout",
+          "status": 504,
+          "message": "A Groq não respondeu dentro do limite de tempo. Tente novamente mais tarde.",
+          "resume_supported": true
+        },
+        "provenance": {
+          "provider": "groq",
+          "terminal": false
+        }
+      },
+      {
+        "id": 4319,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:05:29.593410+00:00",
+        "payload": {
+          "enunciado": "Em um sistema de comércio eletrônico baseado em microsserviços, a finalização de um pedido envolve três serviços independentes: (i) reserva de estoque, (ii) processamento de pagamento e (iii) geração de etiqueta de envio. Cada serviço possui seu próprio banco de dados e deve permanecer disponível mesmo que o processo coordenador falhe temporariamente. O requisito principal é garantir a atomicidade da operação (ou seja, que todas as etapas sejam concluídas ou que o sistema retorne ao estado anterior) sem que os participantes fiquem bloqueados indefinidamente aguardando a decisão do coordenador. Qual mecanismo de coordenação de transação distribuída melhor atende a esse requisito?",
+          "resposta_correta": "SAGA com transações compensatórias",
+          "explicacao": "O modelo SAGA divide a transação global em etapas locais que podem ser confirmadas independentemente e, em caso de falha, executa transações compensatórias para desfazer as etapas concluídas. Assim, evita o bloqueio permanente típico do Two-Phase Commit, permitindo que os serviços continuem operacionais enquanto o coordenador está indisponível, atendendo ao requisito de atomicidade sem bloqueio prolongado.",
+          "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+          "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+          "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2468,
+            "completion_tokens": 714,
+            "total_tokens": 3182
+          }
+        }
+      },
+      {
+        "id": 4320,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:05:29.607418+00:00",
+        "payload": {
+          "enunciado": "Em um sistema de comércio eletrônico baseado em microsserviços, a finalização de um pedido envolve três serviços independentes: (i) reserva de estoque, (ii) processamento de pagamento e (iii) geração de etiqueta de envio. Cada serviço possui seu próprio banco de dados e deve permanecer disponível mesmo que o processo coordenador falhe temporariamente. O requisito principal é garantir a atomicidade da operação (ou seja, que todas as etapas sejam concluídas ou que o sistema retorne ao estado anterior) sem que os participantes fiquem bloqueados indefinidamente aguardando a decisão do coordenador. Qual mecanismo de coordenação de transação distribuída melhor atende a esse requisito?",
+          "resposta_correta": "SAGA com transações compensatórias",
+          "explicacao": "O modelo SAGA divide a transação global em etapas locais que podem ser confirmadas independentemente e, em caso de falha, executa transações compensatórias para desfazer as etapas concluídas. Assim, evita o bloqueio permanente típico do Two-Phase Commit, permitindo que os serviços continuem operacionais enquanto o coordenador está indisponível, atendendo ao requisito de atomicidade sem bloqueio prolongado.",
+          "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+          "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+          "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2468,
+            "completion_tokens": 714,
+            "total_tokens": 3182
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4321,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:05:57.495409+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e compensatórias",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 461,
+                "output_tokens": 75,
+                "atingiu_limite": false,
+                "segundos": 27.768,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 461,
+                  "prompt_ms": 19360.165,
+                  "prompt_per_token_ms": 41.99601952277658,
+                  "prompt_per_second": 23.811780529763045,
+                  "predicted_n": 75,
+                  "predicted_ms": 8335.602,
+                  "predicted_per_token_ms": 112.64327027027028,
+                  "predicted_per_second": 8.877583166758681
+                },
+                "resposta_bruta": "{\"distratores\": [\"SAGA com transações atômicas\", \"SAGA com transações atômicas e compensatórias\", \"SAGA com transações atômicas e compensatórias e com transações de confirmação\", \"SAGA com transações atômicas e com transações de confirmação\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 461,
+              "output_tokens": 75,
+              "total_tokens": 536
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4322,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:05:57.508436+00:00",
+        "payload": {
+          "texto": "SAGA com transações atômicas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"SAGA com transações atômicas\" similaridade=0.839",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "SAGA com transações atômicas"
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 75,
+                  "atingiu_limite": false,
+                  "segundos": 27.768,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 19360.165,
+                    "prompt_per_token_ms": 41.99601952277658,
+                    "prompt_per_second": 23.811780529763045,
+                    "predicted_n": 75,
+                    "predicted_ms": 8335.602,
+                    "predicted_per_token_ms": 112.64327027027028,
+                    "predicted_per_second": 8.877583166758681
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações atômicas\", \"SAGA com transações atômicas e compensatórias\", \"SAGA com transações atômicas e compensatórias e com transações de confirmação\", \"SAGA com transações atômicas e com transações de confirmação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 75,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4323,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T19:05:57.523017+00:00",
+        "payload": {
+          "texto": "SAGA com transações atômicas e compensatórias",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"SAGA com transações atômicas e compensatórias\" similaridade=0.861",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "SAGA com transações atômicas e compensatórias"
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 75,
+                  "atingiu_limite": false,
+                  "segundos": 27.768,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 19360.165,
+                    "prompt_per_token_ms": 41.99601952277658,
+                    "prompt_per_second": 23.811780529763045,
+                    "predicted_n": 75,
+                    "predicted_ms": 8335.602,
+                    "predicted_per_token_ms": 112.64327027027028,
+                    "predicted_per_second": 8.877583166758681
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações atômicas\", \"SAGA com transações atômicas e compensatórias\", \"SAGA com transações atômicas e compensatórias e com transações de confirmação\", \"SAGA com transações atômicas e com transações de confirmação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 75,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4324,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:05:57.533571+00:00",
+        "payload": {
+          "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 75,
+                  "atingiu_limite": false,
+                  "segundos": 27.768,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 19360.165,
+                    "prompt_per_token_ms": 41.99601952277658,
+                    "prompt_per_second": 23.811780529763045,
+                    "predicted_n": 75,
+                    "predicted_ms": 8335.602,
+                    "predicted_per_token_ms": 112.64327027027028,
+                    "predicted_per_second": 8.877583166758681
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações atômicas\", \"SAGA com transações atômicas e compensatórias\", \"SAGA com transações atômicas e compensatórias e com transações de confirmação\", \"SAGA com transações atômicas e com transações de confirmação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 75,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4325,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:05:57.539111+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4326,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:05:57.548893+00:00",
+        "payload": {
+          "texto": "SAGA com transações atômicas e com transações de confirmação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 75,
+                  "atingiu_limite": false,
+                  "segundos": 27.768,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 19360.165,
+                    "prompt_per_token_ms": 41.99601952277658,
+                    "prompt_per_second": 23.811780529763045,
+                    "predicted_n": 75,
+                    "predicted_ms": 8335.602,
+                    "predicted_per_token_ms": 112.64327027027028,
+                    "predicted_per_second": 8.877583166758681
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações atômicas\", \"SAGA com transações atômicas e compensatórias\", \"SAGA com transações atômicas e compensatórias e com transações de confirmação\", \"SAGA com transações atômicas e com transações de confirmação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 75,
+                "total_tokens": 536
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4327,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:05:57.555065+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4328,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:06:23.081298+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações distribuídas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas e transações compensatórias",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações compensatórias e transações atômicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 2,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 461,
+                "output_tokens": 63,
+                "atingiu_limite": false,
+                "segundos": 25.437,
+                "amostra": 2,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 461,
+                  "prompt_ms": 17864.706,
+                  "prompt_per_token_ms": 38.752073752711496,
+                  "prompt_per_second": 25.805070623608362,
+                  "predicted_n": 63,
+                  "predicted_ms": 7498.215,
+                  "predicted_per_token_ms": 120.93895161290322,
+                  "predicted_per_second": 8.268634601701871
+                },
+                "resposta_bruta": "{\"distratores\": [\"SAGA com transações distribuídas\", \"SAGA com transações atômicas\", \"SAGA com transações distribuídas e transações compensatórias\", \"SAGA com transações compensatórias e transações atômicas\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "SAGA com transações atômicas",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 461,
+              "output_tokens": 63,
+              "total_tokens": 524
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 4329,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:06:23.091162+00:00",
+        "payload": {
+          "texto": "SAGA com transações distribuídas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.437,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 17864.706,
+                    "prompt_per_token_ms": 38.752073752711496,
+                    "prompt_per_second": 25.805070623608362,
+                    "predicted_n": 63,
+                    "predicted_ms": 7498.215,
+                    "predicted_per_token_ms": 120.93895161290322,
+                    "predicted_per_second": 8.268634601701871
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações distribuídas\", \"SAGA com transações atômicas\", \"SAGA com transações distribuídas e transações compensatórias\", \"SAGA com transações compensatórias e transações atômicas\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "SAGA com transações atômicas",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 63,
+                "total_tokens": 524
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4330,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:06:23.096143+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4331,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:06:23.105842+00:00",
+        "payload": {
+          "texto": "SAGA com transações distribuídas e transações compensatórias",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.437,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 17864.706,
+                    "prompt_per_token_ms": 38.752073752711496,
+                    "prompt_per_second": 25.805070623608362,
+                    "predicted_n": 63,
+                    "predicted_ms": 7498.215,
+                    "predicted_per_token_ms": 120.93895161290322,
+                    "predicted_per_second": 8.268634601701871
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações distribuídas\", \"SAGA com transações atômicas\", \"SAGA com transações distribuídas e transações compensatórias\", \"SAGA com transações compensatórias e transações atômicas\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "SAGA com transações atômicas",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 63,
+                "total_tokens": 524
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4332,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:06:23.113211+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas e transações compensatórias",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4333,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T19:06:23.124538+00:00",
+        "payload": {
+          "texto": "SAGA com transações compensatórias e transações atômicas",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 461,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.437,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 461,
+                    "prompt_ms": 17864.706,
+                    "prompt_per_token_ms": 38.752073752711496,
+                    "prompt_per_second": 25.805070623608362,
+                    "predicted_n": 63,
+                    "predicted_ms": 7498.215,
+                    "predicted_per_token_ms": 120.93895161290322,
+                    "predicted_per_second": 8.268634601701871
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"SAGA com transações distribuídas\", \"SAGA com transações atômicas\", \"SAGA com transações distribuídas e transações compensatórias\", \"SAGA com transações compensatórias e transações atômicas\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "SAGA com transações atômicas",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 461,
+                "output_tokens": 63,
+                "total_tokens": 524
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 4334,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:06:23.130171+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas e transações compensatórias",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações compensatórias e transações atômicas",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4335,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T19:06:23.145930+00:00",
+        "payload": [
+          {
+            "texto": "SAGA com transações atômicas e compensatórias e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações atômicas e com transações de confirmação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "SAGA com transações distribuídas e transações compensatórias",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4336,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T19:06:23.177857+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4337,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T19:06:23.181367+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 312,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"SAGA com transações atômicas\" similaridade=0.839",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:05:57.504347+00:00"
+      },
+      {
+        "id": 313,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"SAGA com transações atômicas e compensatórias\" similaridade=0.861",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T19:05:57.518350+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2460,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T18:58:13.075249+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q044",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+          "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+          "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2461,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T18:58:14.401869+00:00",
+        "evidence": {
+          "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos"
+        }
+      },
+      {
+        "id": 2462,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:05:29.598071+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2468,
+            "completion_tokens": 714,
+            "total_tokens": 3182
+          }
+        }
+      },
+      {
+        "id": 2463,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T19:06:23.152193+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2464,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version_id": "9664d37d-a191-4550-818d-a21b68b172c4",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T19:06:23.170471+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2465,
+        "request_id": "0a0e7f53-fe5c-4901-b9af-525aab1d40d5",
+        "version_id": "9664d37d-a191-4550-818d-a21b68b172c4",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T19:06:23.186081+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"SAGA com transações atômicas\" similaridade=0.839",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"SAGA com transações atômicas e compensatórias\" similaridade=0.861",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 2,
+      "treated_occurrences": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"SAGA com transações atômicas\" similaridade=0.839",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "SAGA com transações atômicas",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"SAGA com transações atômicas e compensatórias\" similaridade=0.861",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "SAGA com transações atômicas e compensatórias",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 2,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 2,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 490.11
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

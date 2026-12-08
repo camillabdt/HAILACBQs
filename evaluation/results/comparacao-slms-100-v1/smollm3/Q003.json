@@ -1,0 +1,1721 @@
+{
+  "case_id": "Q003",
+  "modelo": "smollm3",
+  "specification": {
+    "solicitante_id": "exp100-Q003",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Calcular e selecionar o prefixo IPv4 adequado para uma necessidade de hosts ou subdivisão de rede.",
+    "dificuldade": 3,
+    "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+    "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+    "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas.",
+      "Avaliar somente subnetting; não combinar com roteamento, NAT, DHCP ou VLAN.",
+      "O gabarito deve ser apenas um prefixo CIDR (/xx) ou uma máscara decimal IPv4 válida."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "tentativas": [
+    {
+      "inicio_unix": 1795104611.9346247,
+      "erro": {
+        "tipo": "HttpFailure",
+        "mensagem": "HTTP 409 em /requests/98e2be97-ecb8-40fd-ab4f-db2bb96047f6/generate: {\"detail\":\"SLM local ficou sem progresso; pool preservado=2/4 após 5 rodadas\"}"
+      },
+      "segundos": 166.3237
+    }
+  ],
+  "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+  "history": {
+    "request": {
+      "id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+      "solicitante_id": "exp100-Q003",
+      "state": "GENERATION_FAILED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 7,
+      "stem_attempts": 1,
+      "distractor_attempts": 6,
+      "created_at": "2026-11-19T16:10:11.926560+00:00",
+      "updated_at": "2026-11-19T16:12:58.249889+00:00",
+      "specification": {
+        "solicitante_id": "exp100-Q003",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Calcular e selecionar o prefixo IPv4 adequado para uma necessidade de hosts ou subdivisão de rede.",
+        "dificuldade": 3,
+        "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+        "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+        "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas.",
+          "Avaliar somente subnetting; não combinar com roteamento, NAT, DHCP ou VLAN.",
+          "O gabarito deve ser apenas um prefixo CIDR (/xx) ou uma máscara decimal IPv4 válida."
+        ]
+      }
+    },
+    "versions": [],
+    "latest_version": null,
+    "artifacts": [
+      {
+        "id": 3579,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T16:10:13.547207+00:00",
+        "payload": {
+          "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+          "texto": "[Fonte 1: seed-redes-de-computadores-mscara-de-sub-rede-e-cidr | Redes de Computadores | Máscara de sub-rede e CIDR]\nA máscara de sub-rede separa bits de rede e host. Em CIDR, /24 equivale a 24 bits de prefixo; aumentar o prefixo cria sub-redes menores e reduz a quantidade de endereços disponível em cada uma.\n\n[Fonte 2: seed-redes-de-computadores-endereamento-ipv4 | Redes de Computadores | Endereçamento IPv4]\nUm endereço IPv4 possui 32 bits. O prefixo identifica a rede e os bits restantes identificam endereços dentro da sub-rede; a notação CIDR /n informa quantos bits pertencem ao prefixo.\n\n[Fonte 3: seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes | Redes de Computadores | VLSM e alocação de sub-redes]\nVLSM permite empregar prefixos diferentes dentro de um mesmo bloco para adequar o tamanho das sub-redes às necessidades de cada segmento. A alocação costuma começar pelas maiores necessidades de endereços para evitar fragmentação do espaço.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "habilidade": "Calcular limites de uma sub-rede IPv4",
+            "objeto_conhecimento": "Máscara de sub-rede e CIDR",
+            "palavras_chave": [
+              "sub-rede",
+              "subrede",
+              "subnetting",
+              "CIDR",
+              "máscara",
+              "prefixo IPv4"
+            ],
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 17,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Redes de Computadores",
+            "top_k": 3,
+            "fontes_ids": [
+              "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+              "seed-redes-de-computadores-endereamento-ipv4",
+              "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes"
+            ],
+            "fontes": [
+              {
+                "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Máscara de sub-rede e CIDR",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 32.465847,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "calcular",
+                  "cidr",
+                  "cidr__subrede",
+                  "computadores",
+                  "ipv4",
+                  "rede",
+                  "redes",
+                  "redes__computadores",
+                  "subrede"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "Endereçamento IPv4",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 31.284106,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "cidr",
+                  "computadores",
+                  "enderecamento",
+                  "enderecamento__ipv4",
+                  "ipv4",
+                  "rede",
+                  "redes",
+                  "redes__computadores",
+                  "subrede"
+                ],
+                "fuzzy": []
+              },
+              {
+                "id": "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes",
+                "area": "Redes de Computadores",
+                "subarea": "Camada de Rede",
+                "objeto_conhecimento": "VLSM e alocação de sub-redes",
+                "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+                "score": 27.226264,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "aplicar",
+                  "cidr",
+                  "cidr__subrede",
+                  "computadores",
+                  "enderecamento",
+                  "rede",
+                  "redes",
+                  "redes__computadores",
+                  "subrede"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "necessidade",
+                    "documento": "necessidades",
+                    "score": 0.957
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 25,
+            "consulta_normalizada": [
+              "adequado",
+              "aplicar",
+              "calcular",
+              "cidr",
+              "computadores",
+              "enderecamento",
+              "hosts",
+              "ipv4",
+              "necessidade",
+              "principios",
+              "rede",
+              "redes",
+              "selecionar",
+              "subdivisao",
+              "subrede"
+            ],
+            "ranking": [
+              {
+                "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+                "score": 32.465847,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereamento-ipv4",
+                "score": 31.284106,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes",
+                "score": 27.226264,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+                "score": 24.981987,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-subnetting-ipv4",
+                "score": 24.059854,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-nat-e-traduo-de-endereos",
+                "score": 19.735063,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-arp-e-resoluo-ipv4-mac",
+                "score": 17.743375,
+                "area": "Redes de Computadores"
+              },
+              {
+                "id": "seed-redes-de-computadores-ipv6-e-estrutura-de-endereamento",
+                "score": 17.174566,
+                "area": "Redes de Computadores"
+              }
+            ],
+            "query_fingerprint": "9e521091ad0b3140"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 3580,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "STEM",
+        "created_at": "2026-11-19T16:10:15.837500+00:00",
+        "payload": {
+          "enunciado": "Uma empresa possui o bloco de endereços IPv4 10.12.0.0/24 e precisa dividir esse bloco em sub-redes de tamanho igual, de forma que cada sub-rede suporte, no máximo, 50 hosts utilizáveis. Qual é o prefixo CIDR que deve ser atribuído a cada sub-rede?",
+          "resposta_correta": "/26",
+          "explicacao": "Para suportar até 50 hosts utilizáveis, a sub-rede deve ter pelo menos 52 endereços (50 hosts + endereço de rede + broadcast). O menor número de endereços que satisfaz isso é 64, pois 2^6 = 64. Assim, são necessários 6 bits para hosts, deixando 32 - 6 = 26 bits para o prefixo. Portanto, o prefixo CIDR adequado é /26, que gera sub-redes com 64 endereços (62 utilizáveis).",
+          "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+          "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+          "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2810,
+            "completion_tokens": 731,
+            "total_tokens": 3541
+          }
+        }
+      },
+      {
+        "id": 3581,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T16:10:15.847802+00:00",
+        "payload": {
+          "enunciado": "Uma empresa possui o bloco de endereços IPv4 10.12.0.0/24 e precisa dividir esse bloco em sub-redes de tamanho igual, de forma que cada sub-rede suporte, no máximo, 50 hosts utilizáveis. Qual é o prefixo CIDR que deve ser atribuído a cada sub-rede?",
+          "resposta_correta": "/26",
+          "explicacao": "Para suportar até 50 hosts utilizáveis, a sub-rede deve ter pelo menos 52 endereços (50 hosts + endereço de rede + broadcast). O menor número de endereços que satisfaz isso é 64, pois 2^6 = 64. Assim, são necessários 6 bits para hosts, deixando 32 - 6 = 26 bits para o prefixo. Portanto, o prefixo CIDR adequado é /26, que gera sub-redes com 64 endereços (62 utilizáveis).",
+          "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+          "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+          "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2810,
+            "completion_tokens": 731,
+            "total_tokens": 3541
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 3582,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T16:10:15.869067+00:00",
+        "payload": [
+          {
+            "texto": "/25",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/27",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/24",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/28",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /28 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "deterministic-ipv4-cidr-v1",
+              "adicionados": 4
+            }
+          ],
+          "slm": null,
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3583,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:10:15.874431+00:00",
+        "payload": {
+          "texto": "/25",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3584,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:10:15.877678+00:00",
+        "payload": [
+          {
+            "texto": "/25",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3585,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:10:15.881335+00:00",
+        "payload": {
+          "texto": "/27",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3586,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:10:15.884735+00:00",
+        "payload": [
+          {
+            "texto": "/25",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/27",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3587,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:10:15.888588+00:00",
+        "payload": {
+          "texto": "/24",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3588,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:10:15.891596+00:00",
+        "payload": [
+          {
+            "texto": "/25",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/27",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/24",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3589,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:10:15.896162+00:00",
+        "payload": {
+          "texto": "/28",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /28 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "deterministic-ipv4-cidr-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 3590,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:10:15.899358+00:00",
+        "payload": [
+          {
+            "texto": "/25",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/27",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/24",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+          },
+          {
+            "texto": "/28",
+            "erro": "prefixo_ipv4_incorreto",
+            "por_que_e_falso": "o prefixo /28 oferece capacidade diferente da requerida"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3591,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_QUALITY_GATE",
+        "created_at": "2026-11-19T16:11:04.313044+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "/25",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/27",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/24",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/28",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /28 oferece capacidade diferente da requerida"
+            }
+          ],
+          "rejections": [
+            {
+              "indice": 0,
+              "codigo": "segunda_resposta",
+              "motivo": "O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.",
+              "texto": "/25"
+            },
+            {
+              "indice": 1,
+              "codigo": "equivalente_gabarito",
+              "motivo": "O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.",
+              "texto": "/27"
+            },
+            {
+              "indice": 2,
+              "codigo": "fora_do_dominio",
+              "motivo": "O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.",
+              "texto": "/24"
+            },
+            {
+              "indice": 3,
+              "codigo": "implausivel",
+              "motivo": "O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.",
+              "texto": "/28"
+            }
+          ]
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+          "modo": "smollm3-cpu-auditor-experimental",
+          "parse_ok": true,
+          "candidatos_avaliados": 4,
+          "rejeitados": 4,
+          "semantica": "auditor_nao_calibrado",
+          "prompt_version": "smollm3-quality-v1",
+          "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+          "rastro_cpu": {
+            "input_tokens": 414,
+            "output_tokens": 211,
+            "atingiu_limite": false,
+            "segundos": 48.332,
+            "amostra": 1,
+            "do_sample": false,
+            "engine": "llama.cpp-cpu",
+            "max_new_tokens": 512,
+            "max_input_tokens": 2048,
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+            "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+            "lora_scale": 0.0,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 414,
+              "prompt_ms": 17605.37,
+              "prompt_per_token_ms": 42.52504830917874,
+              "prompt_per_second": 23.51555235703652,
+              "predicted_n": 211,
+              "predicted_ms": 30631.651,
+              "predicted_per_token_ms": 145.86500476190477,
+              "predicted_per_second": 6.85565397699262
+            }
+          },
+          "token_usage_local": {
+            "input_tokens": 414,
+            "output_tokens": 211,
+            "total_tokens": 625
+          }
+        }
+      },
+      {
+        "id": 3592,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_SEMANTIC_GATE",
+        "created_at": "2026-11-19T16:11:04.318194+00:00",
+        "payload": {
+          "check": 1,
+          "repair_cycle": 0,
+          "candidates": [
+            {
+              "texto": "/25",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/27",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/24",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+            },
+            {
+              "texto": "/28",
+              "erro": "prefixo_ipv4_incorreto",
+              "por_que_e_falso": "o prefixo /28 oferece capacidade diferente da requerida"
+            }
+          ],
+          "rejections": [
+            {
+              "indice": 0,
+              "codigo": "segunda_resposta",
+              "motivo": "O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.",
+              "texto": "/25"
+            },
+            {
+              "indice": 1,
+              "codigo": "equivalente_gabarito",
+              "motivo": "O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.",
+              "texto": "/27"
+            },
+            {
+              "indice": 2,
+              "codigo": "fora_do_dominio",
+              "motivo": "O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.",
+              "texto": "/24"
+            },
+            {
+              "indice": 3,
+              "codigo": "implausivel",
+              "motivo": "O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.",
+              "texto": "/28"
+            }
+          ]
+        },
+        "provenance": {
+          "enabled": true,
+          "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+          "modo": "smollm3-cpu-auditor-experimental",
+          "parse_ok": true,
+          "candidatos_avaliados": 4,
+          "rejeitados": 4,
+          "semantica": "auditor_nao_calibrado",
+          "prompt_version": "smollm3-quality-v1",
+          "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+          "rastro_cpu": {
+            "input_tokens": 414,
+            "output_tokens": 211,
+            "atingiu_limite": false,
+            "segundos": 48.332,
+            "amostra": 1,
+            "do_sample": false,
+            "engine": "llama.cpp-cpu",
+            "max_new_tokens": 512,
+            "max_input_tokens": 2048,
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+            "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+            "lora_scale": 0.0,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 414,
+              "prompt_ms": 17605.37,
+              "prompt_per_token_ms": 42.52504830917874,
+              "prompt_per_second": 23.51555235703652,
+              "predicted_n": 211,
+              "predicted_ms": 30631.651,
+              "predicted_per_token_ms": 145.86500476190477,
+              "predicted_per_second": 6.85565397699262
+            }
+          },
+          "token_usage_local": {
+            "input_tokens": 414,
+            "output_tokens": 211,
+            "total_tokens": 625
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 3593,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
+        "created_at": "2026-11-19T16:11:04.322944+00:00",
+        "payload": {
+          "texto": "/25",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "repair_cycle": 1,
+          "quality_code": "segunda_resposta",
+          "reason": "O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.",
+          "gate": {
+            "enabled": true,
+            "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+            "modo": "smollm3-cpu-auditor-experimental",
+            "parse_ok": true,
+            "candidatos_avaliados": 4,
+            "rejeitados": 4,
+            "semantica": "auditor_nao_calibrado",
+            "prompt_version": "smollm3-quality-v1",
+            "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+            "rastro_cpu": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "atingiu_limite": false,
+              "segundos": 48.332,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 512,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 0.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 414,
+                "prompt_ms": 17605.37,
+                "prompt_per_token_ms": 42.52504830917874,
+                "prompt_per_second": 23.51555235703652,
+                "predicted_n": 211,
+                "predicted_ms": 30631.651,
+                "predicted_per_token_ms": 145.86500476190477,
+                "predicted_per_second": 6.85565397699262
+              }
+            },
+            "token_usage_local": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "total_tokens": 625
+            }
+          }
+        }
+      },
+      {
+        "id": 3594,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_SEMANTIC",
+        "created_at": "2026-11-19T16:11:04.327844+00:00",
+        "payload": {
+          "texto": "/25",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /25 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "semantic_code": "segunda_resposta",
+          "reason": "O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.",
+          "gate": {
+            "enabled": true,
+            "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+            "modo": "smollm3-cpu-auditor-experimental",
+            "parse_ok": true,
+            "candidatos_avaliados": 4,
+            "rejeitados": 4,
+            "semantica": "auditor_nao_calibrado",
+            "prompt_version": "smollm3-quality-v1",
+            "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+            "rastro_cpu": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "atingiu_limite": false,
+              "segundos": 48.332,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 512,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 0.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 414,
+                "prompt_ms": 17605.37,
+                "prompt_per_token_ms": 42.52504830917874,
+                "prompt_per_second": 23.51555235703652,
+                "predicted_n": 211,
+                "predicted_ms": 30631.651,
+                "predicted_per_token_ms": 145.86500476190477,
+                "predicted_per_second": 6.85565397699262
+              }
+            },
+            "token_usage_local": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "total_tokens": 625
+            }
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 3595,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
+        "created_at": "2026-11-19T16:11:04.332202+00:00",
+        "payload": {
+          "texto": "/27",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "repair_cycle": 1,
+          "quality_code": "equivalente_gabarito",
+          "reason": "O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.",
+          "gate": {
+            "enabled": true,
+            "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+            "modo": "smollm3-cpu-auditor-experimental",
+            "parse_ok": true,
+            "candidatos_avaliados": 4,
+            "rejeitados": 4,
+            "semantica": "auditor_nao_calibrado",
+            "prompt_version": "smollm3-quality-v1",
+            "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+            "rastro_cpu": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "atingiu_limite": false,
+              "segundos": 48.332,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 512,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 0.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 414,
+                "prompt_ms": 17605.37,
+                "prompt_per_token_ms": 42.52504830917874,
+                "prompt_per_second": 23.51555235703652,
+                "predicted_n": 211,
+                "predicted_ms": 30631.651,
+                "predicted_per_token_ms": 145.86500476190477,
+                "predicted_per_second": 6.85565397699262
+              }
+            },
+            "token_usage_local": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "total_tokens": 625
+            }
+          }
+        }
+      },
+      {
+        "id": 3596,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_SEMANTIC",
+        "created_at": "2026-11-19T16:11:04.336375+00:00",
+        "payload": {
+          "texto": "/27",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /27 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "semantic_code": "equivalente_gabarito",
+          "reason": "O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.",
+          "gate": {
+            "enabled": true,
+            "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+            "modo": "smollm3-cpu-auditor-experimental",
+            "parse_ok": true,
+            "candidatos_avaliados": 4,
+            "rejeitados": 4,
+            "semantica": "auditor_nao_calibrado",
+            "prompt_version": "smollm3-quality-v1",
+            "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+            "rastro_cpu": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "atingiu_limite": false,
+              "segundos": 48.332,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 512,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 0.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 414,
+                "prompt_ms": 17605.37,
+                "prompt_per_token_ms": 42.52504830917874,
+                "prompt_per_second": 23.51555235703652,
+                "predicted_n": 211,
+                "predicted_ms": 30631.651,
+                "predicted_per_token_ms": 145.86500476190477,
+                "predicted_per_second": 6.85565397699262
+              }
+            },
+            "token_usage_local": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "total_tokens": 625
+            }
+          },
+          "compatibility_alias": true
+        }
+      },
+      {
+        "id": 3597,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
+        "created_at": "2026-11-19T16:11:04.340331+00:00",
+        "payload": {
+          "texto": "/24",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /24 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "repair_cycle": 1,
+          "quality_code": "fora_do_dominio",
+          "reason": "O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.",
+          "gate": {
+            "enabled": true,
+            "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+            "modo": "smollm3-cpu-auditor-experimental",
+            "parse_ok": true,
+            "candidatos_avaliados": 4,
+            "rejeitados": 4,
+            "semantica": "auditor_nao_calibrado",
+            "prompt_version": "smollm3-quality-v1",
+            "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+            "rastro_cpu": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "atingiu_limite": false,
+              "segundos": 48.332,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 512,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 0.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 414,
+                "prompt_ms": 17605.37,
+                "prompt_per_token_ms": 42.52504830917874,
+                "prompt_per_second": 23.51555235703652,
+                "predicted_n": 211,
+                "predicted_ms": 30631.651,
+                "predicted_per_token_ms": 145.86500476190477,
+                "predicted_per_second": 6.85565397699262
+              }
+            },
+            "token_usage_local": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "total_tokens": 625
+            }
+          }
+        }
+      },
+      {
+        "id": 3598,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
+        "created_at": "2026-11-19T16:11:04.344276+00:00",
+        "payload": {
+          "texto": "/28",
+          "erro": "prefixo_ipv4_incorreto",
+          "por_que_e_falso": "o prefixo /28 oferece capacidade diferente da requerida"
+        },
+        "provenance": {
+          "check": 1,
+          "repair_cycle": 1,
+          "quality_code": "implausivel",
+          "reason": "O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.",
+          "gate": {
+            "enabled": true,
+            "modelo": "HuggingFaceTB/SmolLM3-3B:base-Q4_K_M",
+            "modo": "smollm3-cpu-auditor-experimental",
+            "parse_ok": true,
+            "candidatos_avaliados": 4,
+            "rejeitados": 4,
+            "semantica": "auditor_nao_calibrado",
+            "prompt_version": "smollm3-quality-v1",
+            "resposta_bruta": "{\"rejeicoes\": [{\"indice\": 0, \"codigo\": \"segunda_resposta\", \"motivo\": \"O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.\"}, {\"indice\": 1, \"codigo\": \"equivalente_gabarito\", \"motivo\": \"O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.\"}, {\"indice\": 2, \"codigo\": \"fora_do_dominio\", \"motivo\": \"O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.\"}, {\"indice\": 3, \"codigo\": \"implausivel\", \"motivo\": \"O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.\"}]}",
+            "rastro_cpu": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "atingiu_limite": false,
+              "segundos": 48.332,
+              "amostra": 1,
+              "do_sample": false,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 512,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 0.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 414,
+                "prompt_ms": 17605.37,
+                "prompt_per_token_ms": 42.52504830917874,
+                "prompt_per_second": 23.51555235703652,
+                "predicted_n": 211,
+                "predicted_ms": 30631.651,
+                "predicted_per_token_ms": 145.86500476190477,
+                "predicted_per_second": 6.85565397699262
+              }
+            },
+            "token_usage_local": {
+              "input_tokens": 414,
+              "output_tokens": 211,
+              "total_tokens": 625
+            }
+          }
+        }
+      },
+      {
+        "id": 3599,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:11:04.348155+00:00",
+        "payload": [],
+        "provenance": {
+          "quality_gate_check": 1,
+          "repair_cycle": 1,
+          "accepted_total": 0,
+          "active_count": 0,
+          "reserve_count": 0,
+          "required": 4,
+          "quality_rejections": 4
+        }
+      },
+      {
+        "id": 3600,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T16:11:31.820985+00:00",
+        "payload": [
+          {
+            "texto": "/29",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "/30",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 2
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 2,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 358,
+                "output_tokens": 20,
+                "atingiu_limite": false,
+                "segundos": 27.356,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 358,
+                  "prompt_ms": 24041.522,
+                  "prompt_per_token_ms": 67.15508938547487,
+                  "prompt_per_second": 14.89090416155849,
+                  "predicted_n": 20,
+                  "predicted_ms": 3193.759,
+                  "predicted_per_token_ms": 168.09257894736842,
+                  "predicted_per_second": 5.949102609182471
+                },
+                "resposta_bruta": "{\"distratores\": [\"/27\", \"/28\", \"/29\", \"/30\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "/27",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "/28",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 358,
+              "output_tokens": 20,
+              "total_tokens": 378
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 2,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3601,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:11:31.826518+00:00",
+        "payload": {
+          "texto": "/29",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 358,
+                  "output_tokens": 20,
+                  "atingiu_limite": false,
+                  "segundos": 27.356,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 358,
+                    "prompt_ms": 24041.522,
+                    "prompt_per_token_ms": 67.15508938547487,
+                    "prompt_per_second": 14.89090416155849,
+                    "predicted_n": 20,
+                    "predicted_ms": 3193.759,
+                    "predicted_per_token_ms": 168.09257894736842,
+                    "predicted_per_second": 5.949102609182471
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"/27\", \"/28\", \"/29\", \"/30\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "/27",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "/28",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 358,
+                "output_tokens": 20,
+                "total_tokens": 378
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 3602,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:11:31.830536+00:00",
+        "payload": [
+          {
+            "texto": "/29",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3603,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:11:31.835241+00:00",
+        "payload": {
+          "texto": "/30",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 2
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 2,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 358,
+                  "output_tokens": 20,
+                  "atingiu_limite": false,
+                  "segundos": 27.356,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 358,
+                    "prompt_ms": 24041.522,
+                    "prompt_per_token_ms": 67.15508938547487,
+                    "prompt_per_second": 14.89090416155849,
+                    "predicted_n": 20,
+                    "predicted_ms": 3193.759,
+                    "predicted_per_token_ms": 168.09257894736842,
+                    "predicted_per_second": 5.949102609182471
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"/27\", \"/28\", \"/29\", \"/30\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "/27",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "/28",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 358,
+                "output_tokens": 20,
+                "total_tokens": 378
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 2
+          }
+        }
+      },
+      {
+        "id": 3604,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:11:31.840188+00:00",
+        "payload": [
+          {
+            "texto": "/29",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "/30",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3605,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T16:12:00.363208+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos após as verificações; tente outra questão. Nenhuma aprovação semântica foi presumida.",
+          "missing": 2
+        },
+        "provenance": {
+          "round": 2,
+          "pool_size": 2
+        }
+      },
+      {
+        "id": 3606,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T16:12:21.670256+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos após as verificações; tente outra questão. Nenhuma aprovação semântica foi presumida.",
+          "missing": 2
+        },
+        "provenance": {
+          "round": 3,
+          "pool_size": 2
+        }
+      },
+      {
+        "id": 3607,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T16:12:40.214420+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos após as verificações; tente outra questão. Nenhuma aprovação semântica foi presumida.",
+          "missing": 2
+        },
+        "provenance": {
+          "round": 4,
+          "pool_size": 2
+        }
+      },
+      {
+        "id": 3608,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T16:12:58.244248+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos após as verificações; tente outra questão. Nenhuma aprovação semântica foi presumida.",
+          "missing": 2
+        },
+        "provenance": {
+          "round": 5,
+          "pool_size": 2
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2206,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T16:10:11.927510+00:00",
+        "evidence": {
+          "solicitante_id": "exp100-Q003",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Calcular e selecionar o prefixo IPv4 adequado para uma necessidade de hosts ou subdivisão de rede.",
+          "dificuldade": 3,
+          "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+          "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+          "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas.",
+            "Avaliar somente subnetting; não combinar com roteamento, NAT, DHCP ou VLAN.",
+            "O gabarito deve ser apenas um prefixo CIDR (/xx) ou uma máscara decimal IPv4 válida."
+          ]
+        }
+      },
+      {
+        "id": 2207,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T16:10:13.553280+00:00",
+        "evidence": {
+          "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr"
+        }
+      },
+      {
+        "id": 2208,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T16:10:15.841655+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2810,
+            "completion_tokens": 731,
+            "total_tokens": 3541
+          }
+        }
+      },
+      {
+        "id": 2209,
+        "request_id": "98e2be97-ecb8-40fd-ab4f-db2bb96047f6",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "GENERATION_FAILED",
+        "component": "HAILA",
+        "reason": "execução interrompida por exceção",
+        "created_at": "2026-11-19T16:12:58.250221+00:00",
+        "evidence": {
+          "excecao": "RuntimeError",
+          "mensagem": "SLM local ficou sem progresso; pool preservado=2/4 após 5 rodadas",
+          "checkpoints_preservados": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [
+        {
+          "type": "rejeicao_qualidade",
+          "code": "segunda_resposta",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "O prefixo /25 resulta em sub-redes com 32 endereços, o que não é suficiente para suportar 50 hosts utilizáveis.",
+          "repair_target": "DISTRATORES",
+          "candidate": "/25",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "type": "rejeicao_qualidade",
+          "code": "equivalente_gabarito",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "O prefixo /27 resulta em sub-redes com 16 endereços, o que também não é suficiente.",
+          "repair_target": "DISTRATORES",
+          "candidate": "/27",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "type": "rejeicao_qualidade",
+          "code": "fora_do_dominio",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "O prefixo /24 resulta em sub-redes com 256 endereços, o que é muito maior do que o necessário.",
+          "repair_target": "DISTRATORES",
+          "candidate": "/24",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "type": "rejeicao_qualidade",
+          "code": "implausivel",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "O prefixo /28 resulta em sub-redes com 128 endereços, o que ainda é maior do que o necessário.",
+          "repair_target": "DISTRATORES",
+          "candidate": "/28",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 4,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 6,
+        "distractor_batches": 2,
+        "candidates_generated": 6,
+        "candidates_accepted_active": 6,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 4,
+        "quality_gate_checks": 1,
+        "active_distractors": null,
+        "reserve_distractors": null,
+        "candidate_bank_size": null,
+        "duration_seconds": 166.32
+      }
+    }
+  },
+  "estado": "GENERATION_FAILED",
+  "finalizado": true
+}

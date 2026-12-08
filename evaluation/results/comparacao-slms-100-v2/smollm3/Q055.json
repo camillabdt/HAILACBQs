@@ -1,0 +1,930 @@
+{
+  "case_id": "Q055",
+  "area": "Inteligência Artificial",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q055",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir aprendizado supervisionado, não supervisionado e por reforço a partir de um cenário.",
+    "dificuldade": 3,
+    "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+    "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+    "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795116731.48008,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version": {
+          "id": "e0272d5c-92b9-4c8c-b2a8-fc028a51d761",
+          "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+          "version_number": 1,
+          "created_at": "2026-11-19T19:32:16.137125+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um agente de software deve aprender a jogar um novo videogame. Durante o treinamento, ele apenas recebe a pontuação total obtida ao final de cada partida; não há exemplos de jogadas corretas nem rótulos associados a estados intermediários. Qual o paradigma de aprendizado de máquina mais adequado para treinar esse agente?",
+            "alternativas": [
+              "Aprendizado supervisionado",
+              "Aprendizado não supervisionado",
+              "Aprendizado autossupervisionado",
+              "Aprendizado por reforço",
+              "Aprendizado semissupervisionado"
+            ],
+            "correta": 3,
+            "explicacao": "O agente recebe somente um sinal de recompensa escalar (a pontuação) ao término de cada episódio, sem pares de entrada‑saída rotulados nem necessidade de descobrir estruturas ocultas nos dados. Esse cenário caracteriza aprendizado por reforço, onde o modelo aprende a maximizar recompensas acumuladas por meio de tentativa‑e‑erro. Em aprendizado supervisionado seriam necessários exemplos rotulados de ações corretas; em aprendizado não supervisionado o objetivo seria descobrir padrões sem qualquer recompensa. Portanto, o paradigma adequado é o aprendizado por reforço.",
+            "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+            "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+            "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 2
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 4.6921
+    }
+  ],
+  "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+  "history": {
+    "request": {
+      "id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+      "solicitante_id": "comparacao-v2-smollm3-Q055",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-11-19T19:32:11.467372+00:00",
+      "updated_at": "2026-11-19T19:32:16.169425+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q055",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir aprendizado supervisionado, não supervisionado e por reforço a partir de um cenário.",
+        "dificuldade": 3,
+        "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+        "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+        "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "e0272d5c-92b9-4c8c-b2a8-fc028a51d761",
+        "version_number": 1,
+        "created_at": "2026-11-19T19:32:16.137125+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "e0272d5c-92b9-4c8c-b2a8-fc028a51d761",
+      "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+      "version_number": 1,
+      "created_at": "2026-11-19T19:32:16.137125+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um agente de software deve aprender a jogar um novo videogame. Durante o treinamento, ele apenas recebe a pontuação total obtida ao final de cada partida; não há exemplos de jogadas corretas nem rótulos associados a estados intermediários. Qual o paradigma de aprendizado de máquina mais adequado para treinar esse agente?",
+        "alternativas": [
+          "Aprendizado supervisionado",
+          "Aprendizado não supervisionado",
+          "Aprendizado autossupervisionado",
+          "Aprendizado por reforço",
+          "Aprendizado semissupervisionado"
+        ],
+        "correta": 3,
+        "explicacao": "O agente recebe somente um sinal de recompensa escalar (a pontuação) ao término de cada episódio, sem pares de entrada‑saída rotulados nem necessidade de descobrir estruturas ocultas nos dados. Esse cenário caracteriza aprendizado por reforço, onde o modelo aprende a maximizar recompensas acumuladas por meio de tentativa‑e‑erro. Em aprendizado supervisionado seriam necessários exemplos rotulados de ações corretas; em aprendizado não supervisionado o objetivo seria descobrir padrões sem qualquer recompensa. Portanto, o paradigma adequado é o aprendizado por reforço.",
+        "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+        "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+        "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 2
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4493,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T19:32:13.047003+00:00",
+        "payload": {
+          "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+          "texto": "[Fonte 1: seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado | Inteligência Artificial | Aprendizado supervisionado e não supervisionado]\nAprendizado supervisionado usa exemplos com alvo para aprender uma função preditiva. Aprendizado não supervisionado procura estrutura em dados sem rótulos, como agrupamentos ou representações.\n\n[Fonte 2: rag-ia-aprendizado-011 | Inteligência Artificial | Aprendizado supervisionado e não supervisionado]\nNo aprendizado supervisionado, exemplos rotulados orientam a construção de modelos para classificação ou regressão. No aprendizado não supervisionado, o objetivo é identificar estruturas ou agrupamentos sem rótulos de saída. A avaliação deve usar dados independentes do treinamento para estimar generalização e reduzir conclusões afetadas por sobreajuste.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Inteligência Artificial",
+            "subarea": "Aprendizado",
+            "habilidade": "Distinguir paradigmas de aprendizado",
+            "objeto_conhecimento": "Aprendizado supervisionado e não supervisionado",
+            "palavras_chave": [
+              "supervisionado",
+              "não supervisionado",
+              "rótulo",
+              "classificação",
+              "clustering"
+            ],
+            "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 92,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Inteligência Artificial",
+            "top_k": 2,
+            "fontes_ids": [
+              "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+              "rag-ia-aprendizado-011"
+            ],
+            "fontes": [
+              {
+                "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+                "area": "Inteligência Artificial",
+                "subarea": "Aprendizado",
+                "objeto_conhecimento": "Aprendizado supervisionado e não supervisionado",
+                "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+                "score": 43.613432,
+                "focus_coverage": 0.6,
+                "termos_recuperados": [
+                  "aprendizado",
+                  "aprendizado_supervisionado",
+                  "aprendizado_supervisionado__nao",
+                  "artificial",
+                  "inteligencia",
+                  "inteligencia__artificial",
+                  "nao",
+                  "nao__supervisionado",
+                  "supervisionado"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "paradigma",
+                    "documento": "paradigmas",
+                    "score": 0.947
+                  }
+                ]
+              },
+              {
+                "id": "rag-ia-aprendizado-011",
+                "area": "Inteligência Artificial",
+                "subarea": null,
+                "objeto_conhecimento": "Aprendizado supervisionado e não supervisionado",
+                "referencia": "RUSSELL, S.; NORVIG, P. Inteligência Artificial: Uma Abordagem Moderna.",
+                "score": 37.753283,
+                "focus_coverage": 0.8,
+                "termos_recuperados": [
+                  "aprendizado",
+                  "aprendizado_supervisionado",
+                  "aprendizado_supervisionado__nao",
+                  "artificial",
+                  "inteligencia",
+                  "inteligencia__artificial",
+                  "nao",
+                  "nao__supervisionado",
+                  "por",
+                  "supervisionado"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "paradigma",
+                    "documento": "paradigmas",
+                    "score": 0.947
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 16,
+            "consulta_normalizada": [
+              "adequado",
+              "aprendizado",
+              "aprendizado_supervisionado",
+              "artificial",
+              "classificar",
+              "fundamentais",
+              "inteligencia",
+              "nao",
+              "paradigma",
+              "por",
+              "reforco",
+              "supervisionado",
+              "tecnicas"
+            ],
+            "ranking": [
+              {
+                "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+                "score": 43.613432,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "rag-ia-aprendizado-011",
+                "score": 37.753283,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-inteligncia-artificial-a-e-heursticas",
+                "score": 15.665646,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-inteligncia-artificial-busca-em-largura-profundidade-e-custo-uniforme",
+                "score": 13.639024,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-inteligncia-artificial-k-means",
+                "score": 12.810828,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-inteligncia-artificial-minimax-e-poda-alfa-beta",
+                "score": 12.365605,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-inteligncia-artificial-rvores-de-deciso",
+                "score": 12.310535,
+                "area": "Inteligência Artificial"
+              },
+              {
+                "id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+                "score": 10.674682,
+                "area": "Inteligência Artificial"
+              }
+            ],
+            "query_fingerprint": "ad5c77e277e86feb"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4494,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:32:15.964977+00:00",
+        "payload": {
+          "enunciado": "Um agente de software deve aprender a jogar um novo videogame. Durante o treinamento, ele apenas recebe a pontuação total obtida ao final de cada partida; não há exemplos de jogadas corretas nem rótulos associados a estados intermediários. Qual o paradigma de aprendizado de máquina mais adequado para treinar esse agente?",
+          "resposta_correta": "Aprendizado por reforço",
+          "explicacao": "O agente recebe somente um sinal de recompensa escalar (a pontuação) ao término de cada episódio, sem pares de entrada‑saída rotulados nem necessidade de descobrir estruturas ocultas nos dados. Esse cenário caracteriza aprendizado por reforço, onde o modelo aprende a maximizar recompensas acumuladas por meio de tentativa‑e‑erro. Em aprendizado supervisionado seriam necessários exemplos rotulados de ações corretas; em aprendizado não supervisionado o objetivo seria descobrir padrões sem qualquer recompensa. Portanto, o paradigma adequado é o aprendizado por reforço.",
+          "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+          "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+          "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 740,
+            "total_tokens": 3164
+          }
+        }
+      },
+      {
+        "id": 4495,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:32:15.984887+00:00",
+        "payload": {
+          "enunciado": "Um agente de software deve aprender a jogar um novo videogame. Durante o treinamento, ele apenas recebe a pontuação total obtida ao final de cada partida; não há exemplos de jogadas corretas nem rótulos associados a estados intermediários. Qual o paradigma de aprendizado de máquina mais adequado para treinar esse agente?",
+          "resposta_correta": "Aprendizado por reforço",
+          "explicacao": "O agente recebe somente um sinal de recompensa escalar (a pontuação) ao término de cada episódio, sem pares de entrada‑saída rotulados nem necessidade de descobrir estruturas ocultas nos dados. Esse cenário caracteriza aprendizado por reforço, onde o modelo aprende a maximizar recompensas acumuladas por meio de tentativa‑e‑erro. Em aprendizado supervisionado seriam necessários exemplos rotulados de ações corretas; em aprendizado não supervisionado o objetivo seria descobrir padrões sem qualquer recompensa. Portanto, o paradigma adequado é o aprendizado por reforço.",
+          "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+          "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+          "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 740,
+            "total_tokens": 3164
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4496,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:32:16.025022+00:00",
+        "payload": [
+          {
+            "texto": "Aprendizado não supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado semissupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado autossupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "slm-memory-curated-v1",
+              "adicionados": 4
+            }
+          ],
+          "slm": null,
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4497,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:32:16.034432+00:00",
+        "payload": {
+          "texto": "Aprendizado não supervisionado",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4498,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:32:16.041719+00:00",
+        "payload": [
+          {
+            "texto": "Aprendizado não supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4499,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:32:16.051715+00:00",
+        "payload": {
+          "texto": "Aprendizado supervisionado",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4500,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:32:16.059873+00:00",
+        "payload": [
+          {
+            "texto": "Aprendizado não supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4501,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:32:16.069717+00:00",
+        "payload": {
+          "texto": "Aprendizado semissupervisionado",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4502,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:32:16.084119+00:00",
+        "payload": [
+          {
+            "texto": "Aprendizado não supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado semissupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4503,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:32:16.093484+00:00",
+        "payload": {
+          "texto": "Aprendizado autossupervisionado",
+          "erro": "conceito_vizinho",
+          "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "slm-memory-curated-v1",
+                "adicionados": 4
+              }
+            ],
+            "slm": null,
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4504,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:32:16.101320+00:00",
+        "payload": [
+          {
+            "texto": "Aprendizado não supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado semissupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado autossupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4505,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T19:32:16.116744+00:00",
+        "payload": [
+          {
+            "texto": "Aprendizado não supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado supervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado semissupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          },
+          {
+            "texto": "Aprendizado autossupervisionado",
+            "erro": "conceito_vizinho",
+            "por_que_e_falso": "conceito da mesma família de Aprendizado por reforço, mas não responde ao cenário"
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4506,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T19:32:16.155390+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4507,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T19:32:16.160277+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2524,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T19:32:11.468210+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q055",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir aprendizado supervisionado, não supervisionado e por reforço a partir de um cenário.",
+          "dificuldade": 3,
+          "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+          "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+          "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2525,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T19:32:13.056520+00:00",
+        "evidence": {
+          "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado"
+        }
+      },
+      {
+        "id": 2526,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:32:15.973494+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 740,
+            "total_tokens": 3164
+          }
+        }
+      },
+      {
+        "id": 2527,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T19:32:16.126604+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2528,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version_id": "e0272d5c-92b9-4c8c-b2a8-fc028a51d761",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T19:32:16.147560+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2529,
+        "request_id": "87352746-ff97-4df9-a288-f8fc9fa1f3d5",
+        "version_id": "e0272d5c-92b9-4c8c-b2a8-fc028a51d761",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T19:32:16.169791+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 4.7
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

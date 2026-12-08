@@ -98,8 +98,8 @@ function renderPlaceholder({ eyebrow, title, message, symbol = "!", actionLabel 
 function renderFailureState(record) {
   const rateLimited = record?.errorStatus === 429;
   renderPlaceholder({
-    eyebrow: rateLimited ? "LIMITE TEMPORÁRIO DA GROQ" : "GERAÇÃO NÃO CONCLUÍDA",
-    title: rateLimited ? "A geração precisa aguardar." : "Não foi possível gerar esta questão.",
+    eyebrow: record?.pending ? "AGUARDANDO CONFIRMAÇÃO" : rateLimited ? "LIMITE TEMPORÁRIO DA GROQ" : "GERAÇÃO NÃO CONCLUÍDA",
+    title: record?.pending ? "A geração pode continuar no motor." : rateLimited ? "A geração precisa aguardar." : "Não foi possível gerar esta questão.",
     message: record?.error || "Consulte a rastreabilidade para entender o que aconteceu.",
     symbol: rateLimited ? "◷" : "!",
     actionLabel: "Ver rastreabilidade →",
@@ -219,6 +219,21 @@ async function restoreLastRequest() {
       setTab("question");
       return;
     }
+    const running = ["REQUESTED", "REFERENCE_RETRIEVED", "STEM_GENERATED", "DISTRACTORS_GENERATED", "ITEM_ASSEMBLED"].includes(history.request?.state);
+    if (running) {
+      state.mode = "generating";
+      state.busy = true;
+      setStudioMode("generating");
+      byId("result-status").textContent = "Acompanhando geração anterior";
+      const record = await recoverGeneration(requestId, 0, 1);
+      state.busy = false;
+      state.batchResults = [record];
+      state.activeBatchIndex = 0;
+      state.mode = isCompleted(record) ? "complete" : "review";
+      setStudioMode(state.mode);
+      selectBatchResult(0);
+      return;
+    }
     const providerError = [...(history.artifacts ?? [])]
       .reverse()
       .find((artifact) => artifact.kind === "provider_error");
@@ -243,8 +258,8 @@ async function restoreLastRequest() {
       ? "Limite da Groq atingido"
       : "Última geração não concluída";
   } catch {
-    localStorage.removeItem(STORAGE_KEY);
     setStudioMode("create");
+    setNotice("Não foi possível consultar a última solicitação. O identificador foi preservado; tente recarregar mais tarde.", "warning");
   }
 }
 
@@ -1131,6 +1146,35 @@ function renderBatchResults() {
   renderSessionDashboard();
 }
 
+// Uma perda da resposta HTTP não prova que a geração parou no servidor.
+// Consulta apenas o histórico; nunca repete POST /generate.
+async function recoverGeneration(requestId, index, total, maxWaitMs = 15 * 60 * 1000) {
+  const deadline = Date.now() + maxWaitMs;
+  while (Date.now() < deadline) {
+    try {
+      const history = await api.history(requestId);
+      renderHistory(history);
+      const status = history.request?.state;
+      if (status === "GENERATION_COMPLETED" && history.latest_version?.question) {
+        return { index, requestId, history, result: {
+          request_id: requestId, state: status, version: history.latest_version,
+        }};
+      }
+      if (["GENERATION_FAILED", "ATTEMPTS_EXHAUSTED"].includes(status)) {
+        const detail = [...(history.events ?? [])].reverse().find(e => e.evidence?.mensagem)?.evidence?.mensagem;
+        return { index, requestId, history, error: detail || "Geração encerrada no backend. Consulte a rastreabilidade." };
+      }
+      setGenerateProgress(index, total, history);
+    } catch {
+      // O backend pode estar temporariamente ocupado ou indisponível.
+    }
+    setNotice("Conexão interrompida. Acompanhando a mesma solicitação; nenhuma nova geração foi iniciada.", "warning");
+    await new Promise(resolve => setTimeout(resolve, 5000));
+  }
+  return { index, requestId, history: null, pending: true,
+    error: "Ainda não foi possível confirmar o resultado. A solicitação foi preservada; recarregue a página mais tarde." };
+}
+
 async function generateOne(payload, index, total) {
   let poll;
   let requestId;
@@ -1170,6 +1214,10 @@ async function generateOne(payload, index, total) {
     }
     return { index, requestId, result, history };
   } catch (error) {
+    clearInterval(poll);
+    if (requestId && (error.status ?? 0) === 0) {
+      return await recoverGeneration(requestId, index, total);
+    }
     if (requestId) {
       try {
         history = await api.history(requestId);
@@ -1232,7 +1280,7 @@ async function generate(event) {
         state.history = record.history;
         renderQuestion(record.result.version.question);
       }
-      if (record.errorStatus === 429) break;
+      if (record.errorStatus === 429 || record.pending) break;
     }
 
     const completed = state.batchResults.filter(isCompleted).length;
@@ -1261,6 +1309,10 @@ async function generate(event) {
           : `${completed} de ${quantity} questões foram concluídas. Use os botões acima para revisar cada resultado.`,
         "warning",
       );
+    } else if (state.batchResults.some(record => record.pending)) {
+      state.mode = "review";
+      byId("result-status").textContent = "Aguardando confirmação";
+      setNotice("O resultado ainda não pôde ser confirmado. A solicitação foi preservada.", "warning");
     } else {
       state.mode = "review";
       byId("result-status").textContent = rateLimited

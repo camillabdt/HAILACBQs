@@ -1,0 +1,1659 @@
+[
+  {
+    "case_id": "P01",
+    "source_id": "426753bc-eb29-4302-8853-cc0f600fd29b",
+    "stem": {
+      "enunciado": "Considere duas transações T1 e T2 que operam sobre a mesma tupla da tabela Pedidos (pedido_id, status). Inicialmente, o registro com pedido_id = 100 tem status = 'pendente'. T1 inicia, lê o status, e em seguida executa UPDATE definindo status = 'processando', mas ainda não efetua COMMIT. Enquanto T1 está aberta, T2 inicia, lê o mesmo registro (observando o valor 'pendente'), executa UPDATE definindo status = 'cancelado' e efetua COMMIT. Após isso, T1 efetua COMMIT. Qual anomalia de isolamento ocorre nessa situação?",
+      "resposta_correta": "Perda de atualização",
+      "explicacao": "T2 lê o valor original e confirma sua atualização para 'cancelado'. Quando T1, que ainda não havia confirmado, efetua o COMMIT, seu UPDATE sobrescreve o valor gravado por T2, fazendo com que a alteração de T2 seja perdida. Essa situação caracteriza a anomalia de perda de atualização, pois duas transações modificam a mesma tupla e a última a confirmar substitui a mudança da outra sem nenhum mecanismo de controle que detecte o conflito. As demais anomalias (leitura suja, leitura não repetível e leitura fantasma) envolvem leitura de dados não confirmados ou variação de conjuntos de linhas, o que não ocorre aqui.",
+      "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+      "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+      "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "rag-bd-transacoes-005",
+      "texto": "[Fonte 1: rag-bd-transacoes-005 | Banco de Dados | Propriedades ACID e controle de concorrência]\nTransações de banco de dados devem preservar atomicidade, consistência, isolamento e durabilidade. O controle de concorrência busca evitar anomalias como leitura suja, atualização perdida e leitura não repetível. Bloqueios, ordenação por marcas de tempo e controle multiversão são estratégias usuais. Atomicidade significa que a transação produz todos os seus efeitos ou nenhum. Durabilidade protege os efeitos de transações já confirmadas por COMMIT. Uma falha antes da confirmação não demonstra violação de durabilidade; desfazer efeitos parciais preserva atomicidade.\n\n[Fonte 2: seed-banco-de-dados-anomalias-de-isolamento | Banco de Dados | Anomalias de isolamento]\nLeitura suja ocorre quando dados não confirmados são lidos; leitura não repetível ocorre quando a mesma linha confirmada muda entre leituras; leitura fantasma envolve mudança no conjunto de linhas que satisfaz uma condição.\n\n[Fonte 3: seed-banco-de-dados-propriedades-acid | Banco de Dados | Propriedades ACID]\nAtomicidade trata a transação como unidade indivisível; consistência preserva regras válidas; isolamento controla interferência entre transações concorrentes; durabilidade preserva efeitos confirmados mesmo após falhas.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2024,
+      "metadados": {
+        "curso": null,
+        "componente": null,
+        "area": "Banco de Dados",
+        "subarea": null,
+        "habilidade": "Analisar transações concorrentes",
+        "objeto_conhecimento": "Propriedades ACID e controle de concorrência",
+        "palavras_chave": [],
+        "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados. Complemento conceitual: PostgreSQL, documentação 18, seção 3.4 Transactions, https://www.postgresql.org/docs/18/tutorial-transactions.html (consulta em 2026-09-22).",
+        "fonte_tipo": null,
+        "origem": null,
+        "linha": 5,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Banco de Dados",
+        "top_k": 3,
+        "fontes_ids": [
+          "rag-bd-transacoes-005",
+          "seed-banco-de-dados-anomalias-de-isolamento",
+          "seed-banco-de-dados-propriedades-acid"
+        ],
+        "fontes": [
+          {
+            "id": "rag-bd-transacoes-005",
+            "area": "Banco de Dados",
+            "subarea": null,
+            "objeto_conhecimento": "Propriedades ACID e controle de concorrência",
+            "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados. Complemento conceitual: PostgreSQL, documentação 18, seção 3.4 Transactions, https://www.postgresql.org/docs/18/tutorial-transactions.html (consulta em 2026-09-22).",
+            "score": 31.389704,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "anomalias",
+              "concorrencia",
+              "concorrentes",
+              "controle",
+              "controle__concorrencia",
+              "isolamento",
+              "transacao",
+              "transacao__concorrentes"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "anomalia",
+                "documento": "anomalias",
+                "score": 0.941
+              }
+            ]
+          },
+          {
+            "id": "seed-banco-de-dados-anomalias-de-isolamento",
+            "area": "Banco de Dados",
+            "subarea": "Concorrência",
+            "objeto_conhecimento": "Anomalias de isolamento",
+            "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados; SILBERSCHATZ, A.; KORTH, H.; SUDARSHAN, S. Database System Concepts.",
+            "score": 23.066744,
+            "focus_coverage": 0.5,
+            "termos_recuperados": [
+              "anomalias",
+              "anomalias__isolamento",
+              "concorrencia",
+              "concorrentes",
+              "isolamento"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "anomalia",
+                "documento": "anomalias",
+                "score": 0.941
+              }
+            ]
+          },
+          {
+            "id": "seed-banco-de-dados-propriedades-acid",
+            "area": "Banco de Dados",
+            "subarea": "Transações",
+            "objeto_conhecimento": "Propriedades ACID",
+            "referencia": "ELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados; SILBERSCHATZ, A.; KORTH, H.; SUDARSHAN, S. Database System Concepts.",
+            "score": 21.302697,
+            "focus_coverage": 0.5,
+            "termos_recuperados": [
+              "concorrentes",
+              "isolamento",
+              "transacao",
+              "transacao__concorrentes"
+            ],
+            "fuzzy": []
+          }
+        ],
+        "candidatas_relevantes": 7,
+        "consulta_normalizada": [
+          "anomalia",
+          "anomalias",
+          "bancos",
+          "concorrencia",
+          "concorrentes",
+          "controle",
+          "isolamento",
+          "mecanismos",
+          "transacao"
+        ],
+        "ranking": [
+          {
+            "id": "rag-bd-transacoes-005",
+            "score": 31.389704,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "seed-banco-de-dados-anomalias-de-isolamento",
+            "score": 23.066744,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "seed-banco-de-dados-propriedades-acid",
+            "score": 21.302697,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "seed-banco-de-dados-bloqueios-e-serializao",
+            "score": 14.740729,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "seed-banco-de-dados-modelos-nosql-e-consistncia",
+            "score": 6.926036,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "seed-banco-de-dados-normalizao-e-dependncias-funcionais",
+            "score": 6.071604,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "rag-bd-modelagem-006",
+            "score": 5.98324,
+            "area": "Banco de Dados"
+          }
+        ],
+        "query_fingerprint": "dec3d50e751d907e"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q001",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Distinguir anomalias de isolamento em um cenário de transações concorrentes.",
+      "dificuldade": 3,
+      "competencia": "Analisar mecanismos de controle de concorrência em bancos de dados.",
+      "habilidade": "Identificar a anomalia de isolamento a partir de uma situação-problema.",
+      "objeto_conhecimento": "Transações, isolamento e controle de concorrência.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P02",
+    "source_id": "3dabd332-f200-4241-ac38-88db9c30853d",
+    "stem": {
+      "enunciado": "Um sistema de gerenciamento de documentos eletrônicos apresenta a seguinte especificação: \"O sistema deve garantir que os dados dos usuários sejam criptografados antes de serem armazenados, utilizando algoritmo AES de 256 bits.\" De acordo com as definições de requisitos funcionais e não funcionais, como essa especificação deve ser classificada?",
+      "resposta_correta": "Requisito não funcional",
+      "explicacao": "A especificação descreve uma restrição de qualidade relacionada à segurança (confidencialidade) do sistema, não um serviço ou comportamento observável. Requisitos que expressam atributos de qualidade, como segurança, desempenho ou disponibilidade, são classificados como requisitos não funcionais. Portanto, a afirmação trata de um requisito não funcional de segurança.",
+      "competencia": "Analisar especificações de requisitos de software.",
+      "habilidade": "Classificar requisitos a partir de uma situação-problema.",
+      "objeto_conhecimento": "Requisitos funcionais e não funcionais.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais",
+      "texto": "[Fonte 1: seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais | Engenharia de Software | Requisitos funcionais e não funcionais]\nRequisitos funcionais descrevem serviços e comportamentos observáveis do sistema. Requisitos não funcionais expressam atributos de qualidade, restrições ou condições sobre a solução, como desempenho, segurança e disponibilidade.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Engenharia de Software",
+        "subarea": "Requisitos",
+        "habilidade": "Classificar requisitos",
+        "objeto_conhecimento": "Requisitos funcionais e não funcionais",
+        "palavras_chave": [
+          "requisito funcional",
+          "requisito não funcional",
+          "qualidade",
+          "restrição"
+        ],
+        "referencia": "SOMMERVILLE, I. Engenharia de Software; PRESSMAN, R.; MAXIM, B. Software Engineering: A Practitioner's Approach.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 62,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Engenharia de Software",
+        "top_k": 1,
+        "fontes_ids": [
+          "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais"
+        ],
+        "fontes": [
+          {
+            "id": "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais",
+            "area": "Engenharia de Software",
+            "subarea": "Requisitos",
+            "objeto_conhecimento": "Requisitos funcionais e não funcionais",
+            "referencia": "SOMMERVILLE, I. Engenharia de Software; PRESSMAN, R.; MAXIM, B. Software Engineering: A Practitioner's Approach.",
+            "score": 48.648168,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "classificar",
+              "classificar__requisitos",
+              "funcionais",
+              "nao",
+              "nao__funcionais",
+              "requisito_funcional",
+              "requisito_funcional__nao",
+              "requisitos",
+              "requisitos__classificar",
+              "requisitos__requisito_funcional"
+            ],
+            "fuzzy": []
+          }
+        ],
+        "candidatas_relevantes": 35,
+        "consulta_normalizada": [
+          "classificar",
+          "corretamente",
+          "especificacoes",
+          "funcionais",
+          "nao",
+          "requisito_funcional",
+          "requisitos"
+        ],
+        "ranking": [
+          {
+            "id": "seed-engenharia-de-software-requisitos-funcionais-e-no-funcionais",
+            "score": 48.648168,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "rag-engsoftware-requisitos-009",
+            "score": 18.965984,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "seed-engenharia-de-software-elicitao-e-validao-de-requisitos",
+            "score": 11.674834,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "seed-engenharia-de-software-rastreabilidade-e-mudana",
+            "score": 7.513654,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "seed-engenharia-de-software-caixa-preta-e-caixa-branca",
+            "score": 6.584057,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "seed-teoria-da-computao-mquinas-de-turing-e-decidibilidade",
+            "score": 6.35627,
+            "area": "Teoria da Computação"
+          },
+          {
+            "id": "seed-banco-de-dados-normalizao-e-dependncias-funcionais",
+            "score": 5.919311,
+            "area": "Banco de Dados"
+          },
+          {
+            "id": "seed-engenharia-de-software-manuteno-e-evoluo-de-software",
+            "score": 5.697444,
+            "area": "Engenharia de Software"
+          }
+        ],
+        "query_fingerprint": "bf9b08f79948992f"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q002",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Classificar corretamente requisitos funcionais e não funcionais em um cenário de software.",
+      "dificuldade": 3,
+      "competencia": "Analisar especificações de requisitos de software.",
+      "habilidade": "Classificar requisitos a partir de uma situação-problema.",
+      "objeto_conhecimento": "Requisitos funcionais e não funcionais.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P03",
+    "source_id": "e91f9953-28f0-43ea-b9c2-310d77d99a98",
+    "stem": {
+      "enunciado": "Uma empresa possui a rede de classe C 192.168.10.0/24 e pretende subdividi‑la em sub‑redes de tamanho idêntico para atender a cinco departamentos. Cada departamento necessita de, no mínimo, 30 endereços IP utilizáveis. Qual o prefixo CIDR que deve ser atribuído a cada sub‑rede para atender a essa exigência?",
+      "resposta_correta": "/27",
+      "explicacao": "Para suportar 30 hosts utilizáveis é preciso um número de bits de host que satisfaça 2^h‑2 ≥ 30. O menor h que cumpre isso é h=5, pois 2^5‑2=30. Assim, a quantidade de bits de rede será 32‑5=27, resultando no prefixo /27 (máscara 255.255.255.224). Esse prefixo gera 8 sub‑redes de 30 hosts cada, atendendo ao requisito de pelo menos cinco sub‑redes com o tamanho solicitado.",
+      "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+      "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+      "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+      "texto": "[Fonte 1: seed-redes-de-computadores-mscara-de-sub-rede-e-cidr | Redes de Computadores | Máscara de sub-rede e CIDR]\nA máscara de sub-rede separa bits de rede e host. Em CIDR, /24 equivale a 24 bits de prefixo; aumentar o prefixo cria sub-redes menores e reduz a quantidade de endereços disponível em cada uma.\n\n[Fonte 2: seed-redes-de-computadores-endereamento-ipv4 | Redes de Computadores | Endereçamento IPv4]\nUm endereço IPv4 possui 32 bits. O prefixo identifica a rede e os bits restantes identificam endereços dentro da sub-rede; a notação CIDR /n informa quantos bits pertencem ao prefixo.\n\n[Fonte 3: seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes | Redes de Computadores | VLSM e alocação de sub-redes]\nVLSM permite empregar prefixos diferentes dentro de um mesmo bloco para adequar o tamanho das sub-redes às necessidades de cada segmento. A alocação costuma começar pelas maiores necessidades de endereços para evitar fragmentação do espaço.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Redes de Computadores",
+        "subarea": "Camada de Rede",
+        "habilidade": "Calcular limites de uma sub-rede IPv4",
+        "objeto_conhecimento": "Máscara de sub-rede e CIDR",
+        "palavras_chave": [
+          "sub-rede",
+          "subrede",
+          "subnetting",
+          "CIDR",
+          "máscara",
+          "prefixo IPv4"
+        ],
+        "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 17,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Redes de Computadores",
+        "top_k": 3,
+        "fontes_ids": [
+          "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+          "seed-redes-de-computadores-endereamento-ipv4",
+          "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes"
+        ],
+        "fontes": [
+          {
+            "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "objeto_conhecimento": "Máscara de sub-rede e CIDR",
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "score": 32.465847,
+            "focus_coverage": 0.75,
+            "termos_recuperados": [
+              "calcular",
+              "cidr",
+              "cidr__subrede",
+              "computadores",
+              "ipv4",
+              "rede",
+              "redes",
+              "redes__computadores",
+              "subrede"
+            ],
+            "fuzzy": []
+          },
+          {
+            "id": "seed-redes-de-computadores-endereamento-ipv4",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "objeto_conhecimento": "Endereçamento IPv4",
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "score": 31.284106,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "cidr",
+              "computadores",
+              "enderecamento",
+              "enderecamento__ipv4",
+              "ipv4",
+              "rede",
+              "redes",
+              "redes__computadores",
+              "subrede"
+            ],
+            "fuzzy": []
+          },
+          {
+            "id": "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes",
+            "area": "Redes de Computadores",
+            "subarea": "Camada de Rede",
+            "objeto_conhecimento": "VLSM e alocação de sub-redes",
+            "referencia": "KUROSE, J. F.; ROSS, K. W. Redes de Computadores e a Internet; TANENBAUM, A. S.; WETHERALL, D. Redes de Computadores.",
+            "score": 27.226264,
+            "focus_coverage": 0.75,
+            "termos_recuperados": [
+              "aplicar",
+              "cidr",
+              "cidr__subrede",
+              "computadores",
+              "enderecamento",
+              "rede",
+              "redes",
+              "redes__computadores",
+              "subrede"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "necessidade",
+                "documento": "necessidades",
+                "score": 0.957
+              }
+            ]
+          }
+        ],
+        "candidatas_relevantes": 25,
+        "consulta_normalizada": [
+          "adequado",
+          "aplicar",
+          "calcular",
+          "cidr",
+          "computadores",
+          "enderecamento",
+          "hosts",
+          "ipv4",
+          "necessidade",
+          "principios",
+          "rede",
+          "redes",
+          "selecionar",
+          "subdivisao",
+          "subrede"
+        ],
+        "ranking": [
+          {
+            "id": "seed-redes-de-computadores-mscara-de-sub-rede-e-cidr",
+            "score": 32.465847,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-endereamento-ipv4",
+            "score": 31.284106,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-vlsm-e-alocao-de-sub-redes",
+            "score": 27.226264,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-endereo-de-rede-broadcast-e-hosts-ipv4",
+            "score": 24.981987,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-subnetting-ipv4",
+            "score": 24.059854,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-nat-e-traduo-de-endereos",
+            "score": 19.735063,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-arp-e-resoluo-ipv4-mac",
+            "score": 17.743375,
+            "area": "Redes de Computadores"
+          },
+          {
+            "id": "seed-redes-de-computadores-ipv6-e-estrutura-de-endereamento",
+            "score": 17.174566,
+            "area": "Redes de Computadores"
+          }
+        ],
+        "query_fingerprint": "9e521091ad0b3140"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q003",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Calcular e selecionar o prefixo IPv4 adequado para uma necessidade de hosts ou subdivisão de rede.",
+      "dificuldade": 3,
+      "competencia": "Analisar princípios de endereçamento em redes de computadores.",
+      "habilidade": "Aplicar CIDR e subnetting em uma situação-problema.",
+      "objeto_conhecimento": "Endereçamento IPv4, CIDR e subnetting.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas.",
+        "Avaliar somente subnetting; não combinar com roteamento, NAT, DHCP ou VLAN.",
+        "O gabarito deve ser apenas um prefixo CIDR (/xx) ou uma máscara decimal IPv4 válida."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P04",
+    "source_id": "c324dbe3-1bcb-4a5d-ba93-a2a271b7cb35",
+    "stem": {
+      "enunciado": "Um processo gera o endereço virtual 0x3A7F. O sistema operacional utiliza paginação com tamanho de página de 4 KiB e uma tabela de páginas de nível único. A TLB tem taxa de acerto de 95 % e, em caso de falta, o acesso à tabela de páginas requer duas leituras de memória. Qual afirmação descreve corretamente o efeito da presença da TLB no tempo médio de acesso à memória neste cenário?",
+      "resposta_correta": "A TLB reduz o tempo médio de acesso à memória ao evitar buscas na tabela de páginas na maioria das referências.",
+      "explicacao": "Com tamanho de página de 4 KiB, o deslocamento ocupa 12 bits e o número da página 4 bits (16 páginas). Cada referência de endereço requer, normalmente, duas leituras de memória (uma para a tabela de páginas e outra para o dado). Quando a TLB acerta (95 % das vezes), a tradução é obtida sem acessar a tabela, resultando em apenas uma leitura de memória. O tempo médio = 0,95 × t_mem + 0,05 × (2 × t_mem) = 1,05 × t_mem, ou seja, cerca de 5 % a menos que o acesso sem TLB, demonstrando a redução do tempo médio de acesso.",
+      "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+      "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+      "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "rag-so-memoria-002",
+      "texto": "[Fonte 1: rag-so-memoria-002 | Sistemas Operacionais | Memória virtual e paginação]\nA memória virtual permite que processos utilizem espaços de endereçamento maiores ou mais flexíveis que a memória física disponível. Paginação, tradução de endereços, TLB e políticas de substituição de páginas influenciam desempenho, isolamento e ocorrência de faltas de página.\n\n[Fonte 2: seed-sistemas-operacionais-paginao-e-memria-virtual | Sistemas Operacionais | Paginação e memória virtual]\nPaginação divide endereços virtuais em páginas e memória física em quadros. Tabelas de páginas realizam o mapeamento e uma TLB armazena traduções recentes para reduzir custo de acesso.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2024,
+      "metadados": {
+        "curso": null,
+        "componente": null,
+        "area": "Sistemas Operacionais",
+        "subarea": null,
+        "habilidade": "Analisar gerenciamento de memória",
+        "objeto_conhecimento": "Memória virtual e paginação",
+        "palavras_chave": [],
+        "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+        "fonte_tipo": null,
+        "origem": null,
+        "linha": 2,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Sistemas Operacionais",
+        "top_k": 2,
+        "fontes_ids": [
+          "rag-so-memoria-002",
+          "seed-sistemas-operacionais-paginao-e-memria-virtual"
+        ],
+        "fontes": [
+          {
+            "id": "rag-so-memoria-002",
+            "area": "Sistemas Operacionais",
+            "subarea": null,
+            "objeto_conhecimento": "Memória virtual e paginação",
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Fundamentos de Sistemas Operacionais.",
+            "score": 52.511773,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "enderecos",
+              "gerenciamento",
+              "gerenciamento__memoria",
+              "memoria",
+              "memoria_virtual",
+              "memoria_virtual__paginacao",
+              "operacionais",
+              "paginacao",
+              "paginas",
+              "tlb",
+              "traducao",
+              "traducao__enderecos"
+            ],
+            "fuzzy": []
+          },
+          {
+            "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+            "area": "Sistemas Operacionais",
+            "subarea": "Memória",
+            "objeto_conhecimento": "Paginação e memória virtual",
+            "referencia": "SILBERSCHATZ, A.; GALVIN, P.; GAGNE, G. Operating System Concepts; TANENBAUM, A. Modern Operating Systems.",
+            "score": 47.926735,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "enderecos",
+              "memoria",
+              "memoria_virtual",
+              "memoria_virtual__paginacao",
+              "operacionais",
+              "paginacao",
+              "paginas",
+              "tlb",
+              "traducao",
+              "traducao__enderecos"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "tabela",
+                "documento": "tabelas",
+                "score": 0.923
+              }
+            ]
+          }
+        ],
+        "candidatas_relevantes": 11,
+        "consulta_normalizada": [
+          "apresentado",
+          "enderecos",
+          "estruturas",
+          "gerenciamento",
+          "mecanismos",
+          "memoria",
+          "memoria_virtual",
+          "operacionais",
+          "paginacao",
+          "paginas",
+          "relacionar",
+          "tabela",
+          "tlb",
+          "traducao"
+        ],
+        "ranking": [
+          {
+            "id": "rag-so-memoria-002",
+            "score": 52.511773,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "seed-sistemas-operacionais-paginao-e-memria-virtual",
+            "score": 47.926735,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "seed-sistemas-operacionais-interrupes-e-dma",
+            "score": 14.223582,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "seed-sistemas-operacionais-substituio-de-pginas",
+            "score": 11.180981,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "rag-so-concorrencia-001",
+            "score": 7.62039,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "seed-sistemas-operacionais-processos-e-threads",
+            "score": 7.382557,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "seed-sistemas-operacionais-sistemas-de-arquivos-e-alocao",
+            "score": 7.035532,
+            "area": "Sistemas Operacionais"
+          },
+          {
+            "id": "seed-sistemas-operacionais-processos-e-estados",
+            "score": 5.739617,
+            "area": "Sistemas Operacionais"
+          }
+        ],
+        "query_fingerprint": "f4f1d4e4a3b652ad"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q004",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Distinguir estruturas e mecanismos de tradução de endereços em memória virtual.",
+      "dificuldade": 3,
+      "competencia": "Analisar mecanismos de gerenciamento de memória em sistemas operacionais.",
+      "habilidade": "Relacionar paginação, tabela de páginas e TLB ao cenário apresentado.",
+      "objeto_conhecimento": "Memória virtual, paginação e TLB.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P05",
+    "source_id": "ed134392-7346-474f-8046-9bcc4358e261",
+    "stem": {
+      "enunciado": "Um robô está inserido em um labirinto representado por um grafo não ponderado, onde cada corredor corresponde a uma aresta e cada intersecção a um vértice. O objetivo do robô é percorrer do ponto de partida ao ponto de saída encontrando o caminho que utiliza o menor número possível de corredores. Qual estratégia de busca deve ser empregada para garantir que o caminho encontrado seja o de menor número de arestas?",
+      "resposta_correta": "Busca em largura (BFS)",
+      "explicacao": "Em grafos não ponderados, a busca em largura explora os vértices por níveis, visitando primeiro todos os nós a distância 1, depois a distância 2 e assim sucessivamente. Dessa forma, o primeiro caminho encontrado entre origem e destino tem o menor número de arestas, caracterizando o caminho mais curto em termos de hops. A busca em profundidade pode percorrer caminhos mais longos antes de encontrar a solução, e algoritmos como Dijkstra ou busca em custo uniforme são desnecessários porque não há pesos nas arestas.",
+      "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+      "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+      "objeto_conhecimento": "Grafos, BFS e DFS.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+      "texto": "[Fonte 1: seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade | Algoritmos e Estruturas de Dados | Busca em largura e profundidade]\nBFS explora vértices por níveis e encontra caminhos com menor número de arestas em grafos não ponderados. DFS aprofunda uma ramificação antes de retroceder e é útil em tarefas como classificação topológica e detecção estrutural.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Algoritmos e Estruturas de Dados",
+        "subarea": "Grafos",
+        "habilidade": "Comparar BFS e DFS",
+        "objeto_conhecimento": "Busca em largura e profundidade",
+        "palavras_chave": [
+          "BFS",
+          "DFS",
+          "grafo",
+          "busca em largura",
+          "busca em profundidade"
+        ],
+        "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 45,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Algoritmos e Estruturas de Dados",
+        "top_k": 1,
+        "fontes_ids": [
+          "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade"
+        ],
+        "fontes": [
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+            "area": "Algoritmos e Estruturas de Dados",
+            "subarea": "Grafos",
+            "objeto_conhecimento": "Busca em largura e profundidade",
+            "referencia": "CORMEN, T. H. et al. Introduction to Algorithms.",
+            "score": 38.71665,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "algoritmos",
+              "busca_largura",
+              "busca_largura__busca_profundidade",
+              "busca_profundidade",
+              "estruturas",
+              "estruturas__grafos",
+              "grafos",
+              "grafos__busca_largura"
+            ],
+            "fuzzy": []
+          }
+        ],
+        "candidatas_relevantes": 20,
+        "consulta_normalizada": [
+          "adequada",
+          "algoritmos",
+          "aplicados",
+          "apresentado",
+          "busca",
+          "busca_largura",
+          "busca_profundidade",
+          "estrategia",
+          "estruturas",
+          "grafos",
+          "propriedades",
+          "selecionar"
+        ],
+        "ranking": [
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-busca-em-largura-e-profundidade",
+            "score": 38.71665,
+            "area": "Algoritmos e Estruturas de Dados"
+          },
+          {
+            "id": "seed-inteligncia-artificial-busca-em-largura-profundidade-e-custo-uniforme",
+            "score": 19.722084,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-algoritmos-gulosos",
+            "score": 14.796848,
+            "area": "Algoritmos e Estruturas de Dados"
+          },
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-rvore-geradora-mnima",
+            "score": 13.667281,
+            "area": "Algoritmos e Estruturas de Dados"
+          },
+          {
+            "id": "rag-estruturas-dados-004",
+            "score": 12.797556,
+            "area": "Algoritmos e Estruturas de Dados"
+          },
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-dijkstra-e-menores-caminhos",
+            "score": 12.690422,
+            "area": "Algoritmos e Estruturas de Dados"
+          },
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-bellman-ford-e-pesos-negativos",
+            "score": 12.458237,
+            "area": "Algoritmos e Estruturas de Dados"
+          },
+          {
+            "id": "seed-algoritmos-e-estruturas-de-dados-floyd-warshall",
+            "score": 12.236973,
+            "area": "Algoritmos e Estruturas de Dados"
+          }
+        ],
+        "query_fingerprint": "eb0a3d08786d101d"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q005",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Selecionar a estratégia de busca em grafos adequada às propriedades do problema apresentado.",
+      "dificuldade": 3,
+      "competencia": "Analisar algoritmos aplicados a estruturas de grafos.",
+      "habilidade": "Distinguir busca em largura e busca em profundidade em uma situação-problema.",
+      "objeto_conhecimento": "Grafos, BFS e DFS.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P06",
+    "source_id": "6e6b9710-7e03-4db5-ac34-52fe0853337c",
+    "stem": {
+      "enunciado": "Um agente autônomo foi colocado em um labirinto desconhecido. Ele não possui exemplos pré‑rotulados de caminhos corretos, mas recebe um sinal de recompensa positivo sempre que chega à saída e um sinal negativo ao colidir com uma parede. O agente deve aprender a escolher suas ações ao longo do tempo para maximizar a soma de recompensas. Qual paradigma de aprendizado de máquina melhor caracteriza essa situação?",
+      "resposta_correta": "Aprendizado por reforço",
+      "explicacao": "No cenário descrito, o agente aprende por meio de interações com o ambiente, recebendo recompensas que guiam a escolha de ações futuras. Não há rótulos explícitos para cada estado (excluindo aprendizado supervisionado) nem busca apenas descobrir estruturas ocultas nos dados (excluindo aprendizado não supervisionado). Essa dinâmica de trial‑and‑error com feedback de recompensa é a definição central do aprendizado por reforço.",
+      "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+      "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+      "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+      "texto": "[Fonte 1: seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado | Inteligência Artificial | Aprendizado supervisionado e não supervisionado]\nAprendizado supervisionado usa exemplos com alvo para aprender uma função preditiva. Aprendizado não supervisionado procura estrutura em dados sem rótulos, como agrupamentos ou representações.\n\n[Fonte 2: rag-ia-aprendizado-011 | Inteligência Artificial | Aprendizado supervisionado e não supervisionado]\nNo aprendizado supervisionado, exemplos rotulados orientam a construção de modelos para classificação ou regressão. No aprendizado não supervisionado, o objetivo é identificar estruturas ou agrupamentos sem rótulos de saída. A avaliação deve usar dados independentes do treinamento para estimar generalização e reduzir conclusões afetadas por sobreajuste.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Inteligência Artificial",
+        "subarea": "Aprendizado",
+        "habilidade": "Distinguir paradigmas de aprendizado",
+        "objeto_conhecimento": "Aprendizado supervisionado e não supervisionado",
+        "palavras_chave": [
+          "supervisionado",
+          "não supervisionado",
+          "rótulo",
+          "classificação",
+          "clustering"
+        ],
+        "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 92,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Inteligência Artificial",
+        "top_k": 2,
+        "fontes_ids": [
+          "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+          "rag-ia-aprendizado-011"
+        ],
+        "fontes": [
+          {
+            "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+            "area": "Inteligência Artificial",
+            "subarea": "Aprendizado",
+            "objeto_conhecimento": "Aprendizado supervisionado e não supervisionado",
+            "referencia": "RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach.",
+            "score": 43.613432,
+            "focus_coverage": 0.6,
+            "termos_recuperados": [
+              "aprendizado",
+              "aprendizado_supervisionado",
+              "aprendizado_supervisionado__nao",
+              "artificial",
+              "inteligencia",
+              "inteligencia__artificial",
+              "nao",
+              "nao__supervisionado",
+              "supervisionado"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "paradigma",
+                "documento": "paradigmas",
+                "score": 0.947
+              }
+            ]
+          },
+          {
+            "id": "rag-ia-aprendizado-011",
+            "area": "Inteligência Artificial",
+            "subarea": null,
+            "objeto_conhecimento": "Aprendizado supervisionado e não supervisionado",
+            "referencia": "RUSSELL, S.; NORVIG, P. Inteligência Artificial: Uma Abordagem Moderna.",
+            "score": 37.753283,
+            "focus_coverage": 0.8,
+            "termos_recuperados": [
+              "aprendizado",
+              "aprendizado_supervisionado",
+              "aprendizado_supervisionado__nao",
+              "artificial",
+              "inteligencia",
+              "inteligencia__artificial",
+              "nao",
+              "nao__supervisionado",
+              "por",
+              "supervisionado"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "paradigma",
+                "documento": "paradigmas",
+                "score": 0.947
+              }
+            ]
+          }
+        ],
+        "candidatas_relevantes": 16,
+        "consulta_normalizada": [
+          "adequado",
+          "aprendizado",
+          "aprendizado_supervisionado",
+          "artificial",
+          "classificar",
+          "fundamentais",
+          "inteligencia",
+          "nao",
+          "paradigma",
+          "por",
+          "reforco",
+          "supervisionado",
+          "tecnicas"
+        ],
+        "ranking": [
+          {
+            "id": "seed-inteligncia-artificial-aprendizado-supervisionado-e-no-supervisionado",
+            "score": 43.613432,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "rag-ia-aprendizado-011",
+            "score": 37.753283,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-inteligncia-artificial-a-e-heursticas",
+            "score": 15.665646,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-inteligncia-artificial-busca-em-largura-profundidade-e-custo-uniforme",
+            "score": 13.639024,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-inteligncia-artificial-k-means",
+            "score": 12.810828,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-inteligncia-artificial-minimax-e-poda-alfa-beta",
+            "score": 12.365605,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-inteligncia-artificial-rvores-de-deciso",
+            "score": 12.310535,
+            "area": "Inteligência Artificial"
+          },
+          {
+            "id": "seed-inteligncia-artificial-treinamento-de-redes-neurais",
+            "score": 10.674682,
+            "area": "Inteligência Artificial"
+          }
+        ],
+        "query_fingerprint": "ad5c77e277e86feb"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q007",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Distinguir aprendizado supervisionado, não supervisionado e por reforço a partir de um cenário.",
+      "dificuldade": 3,
+      "competencia": "Analisar técnicas fundamentais de inteligência artificial.",
+      "habilidade": "Classificar o paradigma de aprendizado adequado ao cenário.",
+      "objeto_conhecimento": "Aprendizado supervisionado, não supervisionado e por reforço.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P07",
+    "source_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+    "stem": {
+      "enunciado": "Em um sistema distribuído de comércio eletrônico, uma operação de compra envolve atualizar o estoque em três serviços diferentes. O arquiteto precisa escolher entre utilizar o protocolo Two-Phase Commit (2PC) ou adotar o padrão de coordenação SAGA para garantir a correta finalização da transação diante de possíveis falhas de processos ou de rede. Qual afirmação descreve corretamente a diferença principal entre 2PC e SAGA quanto à garantia de atomicidade quando ocorre falha em um dos participantes?",
+      "resposta_correta": "2PC garante atomicidade mesmo com falhas, enquanto SAGA não garante atomicidade e recorre a transações compensatórias.",
+      "explicacao": "O Two-Phase Commit coordena todos os participantes para que, após a fase de preparação, ou todos confirmem (commit) ou todos abortem, preservando a atomicidade mesmo em caso de falhas de processo ou de rede. O padrão SAGA, por sua vez, divide a operação em sub‑transações independentes e, em caso de falha, executa ações compensatórias, não assegurando atomicidade estrita, mas oferecendo eventual consistência.",
+      "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+      "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+      "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+      "texto": "[Fonte 1: seed-sistemas-distribudos-modelos-de-sistemas-distribudos | Sistemas Distribuídos | Modelos de sistemas distribuídos]\nSistemas distribuídos são compostos por processos em máquinas conectadas que coordenam ações por mensagens. A ausência de memória compartilhada global e incertezas de tempo e falhas tornam coordenação mais complexa.\n\n[Fonte 2: seed-sistemas-distribudos-commit-distribudo | Sistemas Distribuídos | Commit distribuído]\nTwo-Phase Commit coordena participantes para decidir commit ou abort de uma transação distribuída. O protocolo preserva atomicidade, mas pode bloquear sob determinadas falhas do coordenador.\n\n[Fonte 3: rag-distribuidos-microsservicos-012 | Sistemas Distribuídos | Microsserviços e sistemas distribuídos]\nSistemas distribuídos coordenam componentes executados em computadores conectados por rede. Microsserviços dividem uma aplicação em serviços implantáveis de maneira independente, favorecendo evolução e escalabilidade seletiva. Essa decomposição também introduz desafios de comunicação, observabilidade, consistência e tolerância a falhas.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Sistemas Distribuídos",
+        "subarea": "Fundamentos",
+        "habilidade": "Analisar ausência de memória e relógio globais",
+        "objeto_conhecimento": "Modelos de sistemas distribuídos",
+        "palavras_chave": [
+          "sistemas distribuídos",
+          "mensagens",
+          "falha",
+          "coordenação"
+        ],
+        "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 116,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Sistemas Distribuídos",
+        "top_k": 3,
+        "fontes_ids": [
+          "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+          "seed-sistemas-distribudos-commit-distribudo",
+          "rag-distribuidos-microsservicos-012"
+        ],
+        "fontes": [
+          {
+            "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+            "area": "Sistemas Distribuídos",
+            "subarea": "Fundamentos",
+            "objeto_conhecimento": "Modelos de sistemas distribuídos",
+            "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+            "score": 17.469988,
+            "focus_coverage": 0.0,
+            "termos_recuperados": [
+              "coordenacao",
+              "coordenacao__distribuidos",
+              "distribuidos"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "distribuidas",
+                "documento": "distribuidos",
+                "score": 0.917
+              }
+            ]
+          },
+          {
+            "id": "seed-sistemas-distribudos-commit-distribudo",
+            "area": "Sistemas Distribuídos",
+            "subarea": "Transações",
+            "objeto_conhecimento": "Commit distribuído",
+            "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+            "score": 16.98023,
+            "focus_coverage": 0.5,
+            "termos_recuperados": [
+              "2pc",
+              "distribuidos",
+              "transacao"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "distribuidas",
+                "documento": "distribuida",
+                "score": 0.957
+              }
+            ]
+          },
+          {
+            "id": "rag-distribuidos-microsservicos-012",
+            "area": "Sistemas Distribuídos",
+            "subarea": null,
+            "objeto_conhecimento": "Microsserviços e sistemas distribuídos",
+            "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Sistemas Distribuídos.",
+            "score": 14.998889,
+            "focus_coverage": 0.25,
+            "termos_recuperados": [
+              "consistencia",
+              "distribuidas",
+              "distribuidos"
+            ],
+            "fuzzy": []
+          }
+        ],
+        "candidatas_relevantes": 7,
+        "consulta_normalizada": [
+          "2pc",
+          "alternativas",
+          "apresentado",
+          "consistencia",
+          "coordenacao",
+          "distribuidas",
+          "distribuidos",
+          "mecanismos",
+          "relacionar",
+          "saga",
+          "transacao"
+        ],
+        "ranking": [
+          {
+            "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+            "score": 17.469988,
+            "area": "Sistemas Distribuídos"
+          },
+          {
+            "id": "seed-sistemas-distribudos-commit-distribudo",
+            "score": 16.98023,
+            "area": "Sistemas Distribuídos"
+          },
+          {
+            "id": "rag-distribuidos-microsservicos-012",
+            "score": 14.998889,
+            "area": "Sistemas Distribuídos"
+          },
+          {
+            "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+            "score": 10.319745,
+            "area": "Sistemas Distribuídos"
+          },
+          {
+            "id": "seed-sistemas-distribudos-microsservios-e-comunicao",
+            "score": 8.701077,
+            "area": "Sistemas Distribuídos"
+          },
+          {
+            "id": "seed-sistemas-distribudos-relgios-lgicos-de-lamport",
+            "score": 6.5906,
+            "area": "Sistemas Distribuídos"
+          },
+          {
+            "id": "seed-sistemas-distribudos-consenso-sob-falhas",
+            "score": 5.619947,
+            "area": "Sistemas Distribuídos"
+          }
+        ],
+        "query_fingerprint": "f2b4975a6738ad12"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q008",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+      "dificuldade": 3,
+      "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+      "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+      "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P08",
+    "source_id": "aee71412-133d-4fce-922c-3385016a2c92",
+    "stem": {
+      "enunciado": "Um programa contém o seguinte trecho de código: \n\nfor (int i = 0; i < 1000; i++) {\n    contador += valor_constante;\n}\n\nDurante a execução, a mesma variável `valor_constante` é lida repetidamente dentro do laço. Qual tipo de localidade de acesso a memória está sendo explorado principalmente por esse padrão?",
+      "resposta_correta": "Localidade temporal",
+      "explicacao": "A variável `valor_constante` é acessada muitas vezes em um curto intervalo de tempo, de modo que o mesmo dado permanece útil para múltiplas instruções consecutivas. Esse padrão caracteriza a localidade temporal, que permite que a cache mantenha o dado recentemente usado, reduzindo acessos à memória principal. A localidade espacial envolveria endereços vizinhos, o que não é o caso aqui; associatividade, tamanho de bloco ou política de substituição são atributos da cache, não tipos de localidade.",
+      "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+      "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+      "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+      "texto": "[Fonte 1: seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade | Arquitetura e Organização de Computadores | Hierarquia de memória e localidade]\nHierarquias combinam níveis pequenos e rápidos com níveis maiores e mais lentos. Localidade temporal e espacial permite que caches mantenham dados e instruções com alta probabilidade de reutilização.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Arquitetura e Organização de Computadores",
+        "subarea": "Memória",
+        "habilidade": "Explicar desempenho da hierarquia",
+        "objeto_conhecimento": "Hierarquia de memória e localidade",
+        "palavras_chave": [
+          "cache",
+          "localidade",
+          "memória",
+          "hierarquia"
+        ],
+        "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 85,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Arquitetura e Organização de Computadores",
+        "top_k": 1,
+        "fontes_ids": [
+          "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+        ],
+        "fontes": [
+          {
+            "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+            "area": "Arquitetura e Organização de Computadores",
+            "subarea": "Memória",
+            "objeto_conhecimento": "Hierarquia de memória e localidade",
+            "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+            "score": 56.539159,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "cache",
+              "cache__localidade",
+              "desempenho",
+              "espacial",
+              "hierarquia",
+              "hierarquia__memoria",
+              "localidade",
+              "localidade__temporal",
+              "memoria",
+              "temporal",
+              "temporal__espacial"
+            ],
+            "fuzzy": []
+          }
+        ],
+        "candidatas_relevantes": 4,
+        "consulta_normalizada": [
+          "acesso",
+          "cache",
+          "comportamento",
+          "computacionais",
+          "desempenho",
+          "efeito",
+          "espacial",
+          "hierarquia",
+          "localidade",
+          "memoria",
+          "relacionar",
+          "temporal"
+        ],
+        "ranking": [
+          {
+            "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+            "score": 56.539159,
+            "area": "Arquitetura e Organização de Computadores"
+          },
+          {
+            "id": "seed-arquitetura-e-organizao-de-computadores-mapeamento-e-polticas-de-cache",
+            "score": 9.779229,
+            "area": "Arquitetura e Organização de Computadores"
+          },
+          {
+            "id": "seed-arquitetura-e-organizao-de-computadores-ciclo-de-instruo-e-datapath",
+            "score": 5.582968,
+            "area": "Arquitetura e Organização de Computadores"
+          },
+          {
+            "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+            "score": 4.605981,
+            "area": "Arquitetura e Organização de Computadores"
+          }
+        ],
+        "query_fingerprint": "b9bcbcd719b1a482"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q009",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+      "dificuldade": 3,
+      "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+      "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+      "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P09",
+    "source_id": "669e3c50-57fb-4b02-9b94-70d9002a40d2",
+    "stem": {
+      "enunciado": "Um portal de inscrições online apresenta um formulário com diversos campos. O campo que permite selecionar o país do participante está oculto dentro de um menu colapsado rotulado apenas como \"Informações adicionais\", exigindo que o usuário se lembre de expandir esse menu para encontrar a opção de país. Como consequência, muitos usuários abandonam o formulário antes de completá‑lo. Considerando os princípios de usabilidade de Nielsen, qual princípio deveria ser aplicado para melhorar essa situação?",
+      "resposta_correta": "Princípio de reconhecimento em vez de memorização",
+      "explicacao": "O problema decorre de exigir que o usuário se lembre de onde está a opção de país, o que viola o princípio \"Reconhecimento em vez de memorização\". Ao tornar a seleção visível e diretamente acessível, reduz‑se a carga cognitiva e aumenta‑se a taxa de conclusão do formulário. Os demais princípios (Visibilidade do status do sistema, Consistência e padrões, Flexibilidade e eficiência de uso) não tratam especificamente da necessidade de apresentar opções de forma reconhecível.",
+      "competencia": "Analisar qualidade de interação em interfaces computacionais.",
+      "habilidade": "Relacionar problemas de interface a princípios de usabilidade.",
+      "objeto_conhecimento": "Usabilidade e avaliação de interfaces.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-interao-humano-computador-avaliao-heurstica",
+      "texto": "[Fonte 1: seed-interao-humano-computador-avaliao-heurstica | Interação Humano-Computador | Avaliação heurística]\nAvaliação heurística inspeciona uma interface segundo princípios de usabilidade para identificar problemas sem exigir um experimento completo com usuários. Problemas podem ser priorizados por gravidade.\n\n[Fonte 2: seed-interao-humano-computador-eficcia-eficincia-e-satisfao | Interação Humano-Computador | Eficácia, eficiência e satisfação]\nUsabilidade considera se usuários alcançam objetivos com eficácia, eficiência e satisfação em um contexto de uso. Avaliação deve considerar usuários, tarefas, ambiente e métricas adequadas.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Interação Humano-Computador",
+        "subarea": "Avaliação",
+        "habilidade": "Aplicar inspeção de interfaces",
+        "objeto_conhecimento": "Avaliação heurística",
+        "palavras_chave": [
+          "avaliação heurística",
+          "Nielsen",
+          "interface",
+          "usabilidade"
+        ],
+        "referencia": "NIELSEN, J. Usability Engineering; ISO 9241-210.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 123,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": "Interação Humano-Computador",
+        "top_k": 2,
+        "fontes_ids": [
+          "seed-interao-humano-computador-avaliao-heurstica",
+          "seed-interao-humano-computador-eficcia-eficincia-e-satisfao"
+        ],
+        "fontes": [
+          {
+            "id": "seed-interao-humano-computador-avaliao-heurstica",
+            "area": "Interação Humano-Computador",
+            "subarea": "Avaliação",
+            "objeto_conhecimento": "Avaliação heurística",
+            "referencia": "NIELSEN, J. Usability Engineering; ISO 9241-210.",
+            "score": 43.786686,
+            "focus_coverage": 1.0,
+            "termos_recuperados": [
+              "avaliacao",
+              "interacao",
+              "interface",
+              "interfaces",
+              "principios",
+              "principios__usabilidade",
+              "problemas",
+              "usabilidade",
+              "usabilidade__avaliacao"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "principio",
+                "documento": "principios",
+                "score": 0.947
+              }
+            ]
+          },
+          {
+            "id": "seed-interao-humano-computador-eficcia-eficincia-e-satisfao",
+            "area": "Interação Humano-Computador",
+            "subarea": "Usabilidade",
+            "objeto_conhecimento": "Eficácia, eficiência e satisfação",
+            "referencia": "NIELSEN, J. Usability Engineering; ISO 9241-210.",
+            "score": 21.287418,
+            "focus_coverage": 0.667,
+            "termos_recuperados": [
+              "avaliacao",
+              "interacao",
+              "usabilidade",
+              "usabilidade__usabilidade"
+            ],
+            "fuzzy": []
+          }
+        ],
+        "candidatas_relevantes": 12,
+        "consulta_normalizada": [
+          "adequado",
+          "avaliacao",
+          "computacionais",
+          "diante",
+          "interacao",
+          "interface",
+          "interfaces",
+          "principio",
+          "principios",
+          "problemas",
+          "qualidade",
+          "relacionar",
+          "selecionar",
+          "usabilidade"
+        ],
+        "ranking": [
+          {
+            "id": "seed-interao-humano-computador-avaliao-heurstica",
+            "score": 43.786686,
+            "area": "Interação Humano-Computador"
+          },
+          {
+            "id": "seed-interao-humano-computador-eficcia-eficincia-e-satisfao",
+            "score": 21.287418,
+            "area": "Interação Humano-Computador"
+          },
+          {
+            "id": "seed-interao-humano-computador-design-centrado-no-usurio",
+            "score": 12.276957,
+            "area": "Interação Humano-Computador"
+          },
+          {
+            "id": "seed-engenharia-de-software-atributos-de-qualidade-de-software",
+            "score": 12.066246,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "seed-programao-encapsulamento-herana-e-polimorfismo",
+            "score": 7.952999,
+            "area": "Programação"
+          },
+          {
+            "id": "rag-engsoftware-testes-010",
+            "score": 7.820449,
+            "area": "Engenharia de Software"
+          },
+          {
+            "id": "seed-interao-humano-computador-acessibilidade-digital",
+            "score": 6.93544,
+            "area": "Interação Humano-Computador"
+          },
+          {
+            "id": "rag-engsoftware-requisitos-009",
+            "score": 4.483438,
+            "area": "Engenharia de Software"
+          }
+        ],
+        "query_fingerprint": "2f09d08f6f9a248c"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q011",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Selecionar um princípio de usabilidade adequado diante de um problema de interação.",
+      "dificuldade": 3,
+      "competencia": "Analisar qualidade de interação em interfaces computacionais.",
+      "habilidade": "Relacionar problemas de interface a princípios de usabilidade.",
+      "objeto_conhecimento": "Usabilidade e avaliação de interfaces.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  },
+  {
+    "case_id": "P10",
+    "source_id": "90955628-cbe2-4e96-9b34-66dd6de3771b",
+    "stem": {
+      "enunciado": "Um projetista de compiladores precisa implementar uma rotina que reconheça cadeias compostas apenas pelos símbolos 'a' e 'b' nas quais o número de símbolos 'a' seja exatamente igual ao número de símbolos 'b', e todos os 'a' aparecem antes de quaisquer 'b'. Formalmente, a linguagem é L = { a^n b^n | n ≥ 0 }. De acordo com a hierarquia de Chomsky, a qual classe de linguagens formais L pertence?",
+      "resposta_correta": "Linguagem livre de contexto",
+      "explicacao": "A linguagem L exige que a contagem de 'a's seja exatamente igual à contagem de 'b's, o que não pode ser verificado por um autômato finito, pois este não possui memória ilimitada. O Lema do Bombeamento para linguagens regulares demonstra que L não é regular. Contudo, um autômato de pilha (PDA) pode empilhar cada 'a' lido e desempilhar ao encontrar cada 'b', reconhecendo assim a linguagem. Portanto, L pertence à classe das linguagens livres de contexto, que são reconhecidas por PDAs.",
+      "competencia": "Analisar fundamentos formais da computação.",
+      "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+      "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+      "tem_imagem": false,
+      "recurso_visual": null
+    },
+    "reference": {
+      "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+      "texto": "[Fonte 1: seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares | Teoria da Computação | Autômatos finitos e expressões regulares]\nAutômatos finitos determinísticos e não determinísticos reconhecem exatamente as linguagens regulares; expressões regulares possuem poder expressivo equivalente para essa classe.\n\n[Fonte 2: seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha | Teoria da Computação | Gramáticas livres de contexto e pilha]\nGramáticas livres de contexto descrevem uma classe mais expressiva que linguagens regulares. Autômatos de pilha reconhecem linguagens livres de contexto e usam uma pilha como memória auxiliar.",
+      "exame": "ACERVO_CONCEITUAL_HAILA",
+      "ano": 2026,
+      "metadados": {
+        "curso": "Computação",
+        "componente": "ESPECIFICO",
+        "area": "Teoria da Computação",
+        "subarea": "Linguagens Regulares",
+        "habilidade": "Relacionar modelos para linguagens regulares",
+        "objeto_conhecimento": "Autômatos finitos e expressões regulares",
+        "palavras_chave": [
+          "DFA",
+          "NFA",
+          "expressão regular",
+          "linguagem regular"
+        ],
+        "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+        "fonte_tipo": "sintese_conceitual_curada",
+        "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+        "linha": 107,
+        "corpus": "/app/backend/fontes_rag.jsonl",
+        "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+        "area_inferida": null,
+        "top_k": 2,
+        "fontes_ids": [
+          "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+          "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha"
+        ],
+        "fontes": [
+          {
+            "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+            "area": "Teoria da Computação",
+            "subarea": "Linguagens Regulares",
+            "objeto_conhecimento": "Autômatos finitos e expressões regulares",
+            "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+            "score": 37.989262,
+            "focus_coverage": 0.75,
+            "termos_recuperados": [
+              "automatos",
+              "automatos__finitos",
+              "finitos",
+              "linguagens",
+              "modelos",
+              "reconhecem",
+              "relacionar",
+              "relacionar__modelos"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "classes",
+                "documento": "classe",
+                "score": 0.923
+              }
+            ]
+          },
+          {
+            "id": "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha",
+            "area": "Teoria da Computação",
+            "subarea": "Linguagens Livres de Contexto",
+            "objeto_conhecimento": "Gramáticas livres de contexto e pilha",
+            "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+            "score": 17.241933,
+            "focus_coverage": 0.5,
+            "termos_recuperados": [
+              "automatos",
+              "linguagens",
+              "reconhecem",
+              "relacionar"
+            ],
+            "fuzzy": [
+              {
+                "consulta": "classes",
+                "documento": "classe",
+                "score": 0.923
+              }
+            ]
+          }
+        ],
+        "candidatas_relevantes": 2,
+        "consulta_normalizada": [
+          "automatos",
+          "classes",
+          "finitos",
+          "formais",
+          "fundamentos",
+          "linguagens",
+          "modelos",
+          "reconhecem",
+          "reconhecimento",
+          "relacionar"
+        ],
+        "ranking": [
+          {
+            "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+            "score": 37.989262,
+            "area": "Teoria da Computação"
+          },
+          {
+            "id": "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha",
+            "score": 17.241933,
+            "area": "Teoria da Computação"
+          }
+        ],
+        "query_fingerprint": "b44ee5516ad05f7c"
+      }
+    },
+    "specification": {
+      "solicitante_id": "comparacao-v2-smollm3-Q012",
+      "curso": "Computação",
+      "exame": "ENADE",
+      "componente": "ESPECIFICO",
+      "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+      "dificuldade": 3,
+      "competencia": "Analisar fundamentos formais da computação.",
+      "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+      "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+      "restricoes": [
+        "Gerar uma questão contextualizada e autocontida.",
+        "Avaliar uma única decisão principal.",
+        "Manter somente uma alternativa defensável como correta.",
+        "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+        "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+      ],
+      "max_tentativas": 3,
+      "max_tentativas_distratores": 3
+    },
+    "llm": "openai/gpt-oss-120b"
+  }
+]

@@ -1,0 +1,1228 @@
+{
+  "case_id": "Q057",
+  "area": "Arquitetura de Computadores",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q057",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+    "dificuldade": 3,
+    "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+    "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+    "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795116855.7705028,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version": {
+          "id": "2366150b-b65b-40ea-84b5-e9d94fe6a763",
+          "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+          "version_number": 1,
+          "created_at": "2026-11-19T19:34:40.166096+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um programa percorre sequencialmente um vetor de 1024 inteiros de 32 bits armazenado na memória principal. O sistema possui um cache de mapeamento direto com linhas de 64 bytes e está vazio antes da execução. Quantas faltas de cache (misses) ocorrerão durante a primeira passagem completa pelo vetor?",
+            "alternativas": [
+              "512",
+              "1024",
+              "256",
+              "64",
+              "128"
+            ],
+            "correta": 3,
+            "explicacao": "Cada inteiro ocupa 4 bytes, logo o vetor tem 1024 × 4 = 4096 bytes. Cada linha de cache contém 64 bytes, portanto cada linha armazena 64/4 = 16 inteiros. O vetor será dividido em 4096/64 = 64 linhas de memória distintas. Como o cache parte vazio, a primeira leitura de cada linha gera uma falta; as leituras subsequentes dentro da mesma linha são acertos. Assim, a primeira passagem completa gera exatamente 64 faltas de cache.",
+            "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+            "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+            "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 0
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          },
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 24.4237
+    }
+  ],
+  "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+  "history": {
+    "request": {
+      "id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+      "solicitante_id": "comparacao-v2-smollm3-Q057",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 2,
+      "stem_attempts": 1,
+      "distractor_attempts": 1,
+      "created_at": "2026-11-19T19:34:15.757724+00:00",
+      "updated_at": "2026-11-19T19:34:40.188936+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q057",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+        "dificuldade": 3,
+        "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+        "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+        "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "2366150b-b65b-40ea-84b5-e9d94fe6a763",
+        "version_number": 1,
+        "created_at": "2026-11-19T19:34:40.166096+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "2366150b-b65b-40ea-84b5-e9d94fe6a763",
+      "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+      "version_number": 1,
+      "created_at": "2026-11-19T19:34:40.166096+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um programa percorre sequencialmente um vetor de 1024 inteiros de 32 bits armazenado na memória principal. O sistema possui um cache de mapeamento direto com linhas de 64 bytes e está vazio antes da execução. Quantas faltas de cache (misses) ocorrerão durante a primeira passagem completa pelo vetor?",
+        "alternativas": [
+          "512",
+          "1024",
+          "256",
+          "64",
+          "128"
+        ],
+        "correta": 3,
+        "explicacao": "Cada inteiro ocupa 4 bytes, logo o vetor tem 1024 × 4 = 4096 bytes. Cada linha de cache contém 64 bytes, portanto cada linha armazena 64/4 = 16 inteiros. O vetor será dividido em 4096/64 = 64 linhas de memória distintas. Como o cache parte vazio, a primeira leitura de cada linha gera uma falta; as leituras subsequentes dentro da mesma linha são acertos. Assim, a primeira passagem completa gera exatamente 64 faltas de cache.",
+        "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+        "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+        "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4523,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T19:34:17.572698+00:00",
+        "payload": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+          "texto": "[Fonte 1: seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade | Arquitetura e Organização de Computadores | Hierarquia de memória e localidade]\nHierarquias combinam níveis pequenos e rápidos com níveis maiores e mais lentos. Localidade temporal e espacial permite que caches mantenham dados e instruções com alta probabilidade de reutilização.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Arquitetura e Organização de Computadores",
+            "subarea": "Memória",
+            "habilidade": "Explicar desempenho da hierarquia",
+            "objeto_conhecimento": "Hierarquia de memória e localidade",
+            "palavras_chave": [
+              "cache",
+              "localidade",
+              "memória",
+              "hierarquia"
+            ],
+            "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 85,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Arquitetura e Organização de Computadores",
+            "top_k": 1,
+            "fontes_ids": [
+              "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+            ],
+            "fontes": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+                "area": "Arquitetura e Organização de Computadores",
+                "subarea": "Memória",
+                "objeto_conhecimento": "Hierarquia de memória e localidade",
+                "referencia": "PATTERSON, D.; HENNESSY, J. Computer Organization and Design.",
+                "score": 56.539159,
+                "focus_coverage": 1.0,
+                "termos_recuperados": [
+                  "cache",
+                  "cache__localidade",
+                  "desempenho",
+                  "espacial",
+                  "hierarquia",
+                  "hierarquia__memoria",
+                  "localidade",
+                  "localidade__temporal",
+                  "memoria",
+                  "temporal",
+                  "temporal__espacial"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 4,
+            "consulta_normalizada": [
+              "acesso",
+              "cache",
+              "comportamento",
+              "computacionais",
+              "desempenho",
+              "efeito",
+              "espacial",
+              "hierarquia",
+              "localidade",
+              "memoria",
+              "relacionar",
+              "temporal"
+            ],
+            "ranking": [
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade",
+                "score": 56.539159,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-mapeamento-e-polticas-de-cache",
+                "score": 9.779229,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-ciclo-de-instruo-e-datapath",
+                "score": 5.582968,
+                "area": "Arquitetura e Organização de Computadores"
+              },
+              {
+                "id": "seed-arquitetura-e-organizao-de-computadores-multicore-e-paralelismo",
+                "score": 4.605981,
+                "area": "Arquitetura e Organização de Computadores"
+              }
+            ],
+            "query_fingerprint": "b9bcbcd719b1a482"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4524,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:34:20.233521+00:00",
+        "payload": {
+          "enunciado": "Um programa percorre sequencialmente um vetor de 1024 inteiros de 32 bits armazenado na memória principal. O sistema possui um cache de mapeamento direto com linhas de 64 bytes e está vazio antes da execução. Quantas faltas de cache (misses) ocorrerão durante a primeira passagem completa pelo vetor?",
+          "resposta_correta": "64",
+          "explicacao": "Cada inteiro ocupa 4 bytes, logo o vetor tem 1024 × 4 = 4096 bytes. Cada linha de cache contém 64 bytes, portanto cada linha armazena 64/4 = 16 inteiros. O vetor será dividido em 4096/64 = 64 linhas de memória distintas. Como o cache parte vazio, a primeira leitura de cada linha gera uma falta; as leituras subsequentes dentro da mesma linha são acertos. Assim, a primeira passagem completa gera exatamente 64 faltas de cache.",
+          "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+          "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+          "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 973,
+            "total_tokens": 2970
+          }
+        }
+      },
+      {
+        "id": 4525,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "STEM_QUALITY_FLAGS",
+        "created_at": "2026-11-19T19:34:20.257655+00:00",
+        "payload": [
+          {
+            "codigo": "gabarito_repetido_no_enunciado",
+            "etapa": "NUCLEO",
+            "campo": "enunciado",
+            "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "blocking_policy": "essential_fields_only"
+        }
+      },
+      {
+        "id": 4526,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:34:20.264724+00:00",
+        "payload": {
+          "enunciado": "Um programa percorre sequencialmente um vetor de 1024 inteiros de 32 bits armazenado na memória principal. O sistema possui um cache de mapeamento direto com linhas de 64 bytes e está vazio antes da execução. Quantas faltas de cache (misses) ocorrerão durante a primeira passagem completa pelo vetor?",
+          "resposta_correta": "64",
+          "explicacao": "Cada inteiro ocupa 4 bytes, logo o vetor tem 1024 × 4 = 4096 bytes. Cada linha de cache contém 64 bytes, portanto cada linha armazena 64/4 = 16 inteiros. O vetor será dividido em 4096/64 = 64 linhas de memória distintas. Como o cache parte vazio, a primeira leitura de cada linha gera uma falta; as leituras subsequentes dentro da mesma linha são acertos. Assim, a primeira passagem completa gera exatamente 64 faltas de cache.",
+          "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+          "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+          "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 973,
+            "total_tokens": 2970
+          },
+          "locked": true,
+          "quality_flags": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4527,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T19:34:40.102538+00:00",
+        "payload": [
+          {
+            "texto": "128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "256",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "512",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1024",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 362,
+                "output_tokens": 20,
+                "atingiu_limite": false,
+                "segundos": 19.691,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 362,
+                  "prompt_ms": 17444.776,
+                  "prompt_per_token_ms": 48.189988950276245,
+                  "prompt_per_second": 20.75119795175358,
+                  "predicted_n": 20,
+                  "predicted_ms": 2120.267,
+                  "predicted_per_token_ms": 111.59299999999999,
+                  "predicted_per_second": 8.961135555097544
+                },
+                "resposta_bruta": "{\"distratores\": [\"128\", \"256\", \"512\", \"1024\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 362,
+              "output_tokens": 20,
+              "total_tokens": 382
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4528,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:34:40.109023+00:00",
+        "payload": {
+          "texto": "128",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 362,
+                  "output_tokens": 20,
+                  "atingiu_limite": false,
+                  "segundos": 19.691,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 362,
+                    "prompt_ms": 17444.776,
+                    "prompt_per_token_ms": 48.189988950276245,
+                    "prompt_per_second": 20.75119795175358,
+                    "predicted_n": 20,
+                    "predicted_ms": 2120.267,
+                    "predicted_per_token_ms": 111.59299999999999,
+                    "predicted_per_second": 8.961135555097544
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"128\", \"256\", \"512\", \"1024\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 362,
+                "output_tokens": 20,
+                "total_tokens": 382
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4529,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:34:40.113647+00:00",
+        "payload": [
+          {
+            "texto": "128",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4530,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:34:40.118436+00:00",
+        "payload": {
+          "texto": "256",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 362,
+                  "output_tokens": 20,
+                  "atingiu_limite": false,
+                  "segundos": 19.691,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 362,
+                    "prompt_ms": 17444.776,
+                    "prompt_per_token_ms": 48.189988950276245,
+                    "prompt_per_second": 20.75119795175358,
+                    "predicted_n": 20,
+                    "predicted_ms": 2120.267,
+                    "predicted_per_token_ms": 111.59299999999999,
+                    "predicted_per_second": 8.961135555097544
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"128\", \"256\", \"512\", \"1024\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 362,
+                "output_tokens": 20,
+                "total_tokens": 382
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4531,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:34:40.124287+00:00",
+        "payload": [
+          {
+            "texto": "128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "256",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4532,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:34:40.129267+00:00",
+        "payload": {
+          "texto": "512",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 362,
+                  "output_tokens": 20,
+                  "atingiu_limite": false,
+                  "segundos": 19.691,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 362,
+                    "prompt_ms": 17444.776,
+                    "prompt_per_token_ms": 48.189988950276245,
+                    "prompt_per_second": 20.75119795175358,
+                    "predicted_n": 20,
+                    "predicted_ms": 2120.267,
+                    "predicted_per_token_ms": 111.59299999999999,
+                    "predicted_per_second": 8.961135555097544
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"128\", \"256\", \"512\", \"1024\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 362,
+                "output_tokens": 20,
+                "total_tokens": 382
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4533,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:34:40.135452+00:00",
+        "payload": [
+          {
+            "texto": "128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "256",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "512",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4534,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T19:34:40.140760+00:00",
+        "payload": {
+          "texto": "1024",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 362,
+                  "output_tokens": 20,
+                  "atingiu_limite": false,
+                  "segundos": 19.691,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 362,
+                    "prompt_ms": 17444.776,
+                    "prompt_per_token_ms": 48.189988950276245,
+                    "prompt_per_second": 20.75119795175358,
+                    "predicted_n": 20,
+                    "predicted_ms": 2120.267,
+                    "predicted_per_token_ms": 111.59299999999999,
+                    "predicted_per_second": 8.961135555097544
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"128\", \"256\", \"512\", \"1024\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 362,
+                "output_tokens": 20,
+                "total_tokens": 382
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4535,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T19:34:40.147513+00:00",
+        "payload": [
+          {
+            "texto": "128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "256",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "512",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1024",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4536,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T19:34:40.154076+00:00",
+        "payload": [
+          {
+            "texto": "128",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "256",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "512",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "1024",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4537,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T19:34:40.177557+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4538,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T19:34:40.181598+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "gabarito_repetido_no_enunciado",
+              "etapa": "NUCLEO",
+              "campo": "enunciado",
+              "evidencia": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+              "reparo": "NUCLEO"
+            },
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 324,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "code": "gabarito_repetido_no_enunciado",
+        "stage": "NUCLEO",
+        "field": "enunciado",
+        "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-11-19T19:34:20.252147+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2536,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T19:34:15.759364+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q057",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Analisar o efeito da localidade de acesso sobre o comportamento da memória cache.",
+          "dificuldade": 3,
+          "competencia": "Analisar a hierarquia de memória de sistemas computacionais.",
+          "habilidade": "Relacionar localidade temporal e espacial ao desempenho de cache.",
+          "objeto_conhecimento": "Hierarquia de memória, cache e localidade.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2537,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T19:34:17.579368+00:00",
+        "evidence": {
+          "id": "seed-arquitetura-e-organizao-de-computadores-hierarquia-de-memria-e-localidade"
+        }
+      },
+      {
+        "id": 2538,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:34:20.243197+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 1997,
+            "completion_tokens": 973,
+            "total_tokens": 2970
+          }
+        }
+      },
+      {
+        "id": 2539,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T19:34:40.161564+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2540,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version_id": "2366150b-b65b-40ea-84b5-e9d94fe6a763",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T19:34:40.172754+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2541,
+        "request_id": "6b1a2cf8-37ca-4625-91f5-3ffa052e2437",
+        "version_id": "2366150b-b65b-40ea-84b5-e9d94fe6a763",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T19:34:40.189227+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        },
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "gabarito_repetido_no_enunciado",
+          "stage": "NUCLEO",
+          "field": "enunciado",
+          "evidence": "o enunciado contém literalmente a resposta correta e pode revelar o gabarito",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 1,
+        "distractor_batches": 1,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 24.43
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

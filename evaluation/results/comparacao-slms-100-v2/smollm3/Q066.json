@@ -1,0 +1,444 @@
+{
+  "case_id": "Q066",
+  "area": "Segurança da Informação",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q066",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir objetivos e usos de hash, criptografia simétrica e criptografia assimétrica.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos básicos de segurança da informação.",
+    "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+    "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795117548.613153,
+      "em_andamento": false,
+      "erro": {
+        "tipo": "HttpFailure",
+        "mensagem": "HTTP 409 em /requests/813a9b88-a6e4-4e59-9444-1ec58e750d13/generate: {\"detail\":\"SLM local ficou sem progresso; pool preservado=0/4 após 4 rodadas\"}",
+        "status": 409
+      },
+      "segundos": 120.412
+    }
+  ],
+  "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+  "history": {
+    "request": {
+      "id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+      "solicitante_id": "comparacao-v2-smollm3-Q066",
+      "state": "GENERATION_FAILED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 5,
+      "stem_attempts": 1,
+      "distractor_attempts": 4,
+      "created_at": "2026-11-19T19:45:48.602017+00:00",
+      "updated_at": "2026-11-19T19:47:49.019422+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q066",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir objetivos e usos de hash, criptografia simétrica e criptografia assimétrica.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos básicos de segurança da informação.",
+        "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+        "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [],
+    "latest_version": null,
+    "artifacts": [
+      {
+        "id": 4670,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T19:45:50.128555+00:00",
+        "payload": {
+          "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+          "texto": "[Fonte 1: seed-segurana-da-informao-criptografia-simtrica-e-assimtrica | Segurança da Informação | Criptografia simétrica e assimétrica]\nCriptografia simétrica utiliza uma chave compartilhada e é eficiente para grandes volumes. Criptografia assimétrica usa pares de chaves e viabiliza mecanismos como troca de chaves, autenticação e assinatura digital.\n\n[Fonte 2: seed-segurana-da-informao-hash-mac-e-assinatura-digital | Segurança da Informação | Hash, MAC e assinatura digital]\nHash criptográfico produz um resumo de tamanho fixo; MAC combina segredo e mensagem para autenticar integridade e origem entre partes que compartilham chave; assinatura digital usa criptografia assimétrica para autenticidade e integridade verificável.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Segurança da Informação",
+            "subarea": "Criptografia",
+            "habilidade": "Comparar mecanismos criptográficos",
+            "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+            "palavras_chave": [
+              "AES",
+              "RSA",
+              "simétrica",
+              "assimétrica",
+              "chave pública"
+            ],
+            "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 99,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Segurança da Informação",
+            "top_k": 2,
+            "fontes_ids": [
+              "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+              "seed-segurana-da-informao-hash-mac-e-assinatura-digital"
+            ],
+            "fontes": [
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "area": "Segurança da Informação",
+                "subarea": "Criptografia",
+                "objeto_conhecimento": "Criptografia simétrica e assimétrica",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 50.125187,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "assimetrica",
+                  "criptografia",
+                  "criptografia__assimetrica",
+                  "criptografia__simetrica",
+                  "informacao",
+                  "mecanismos",
+                  "seguranca",
+                  "seguranca__informacao",
+                  "simetrica",
+                  "simetrica__assimetrica"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "criptografico",
+                    "documento": "criptograficos",
+                    "score": 0.963
+                  },
+                  {
+                    "consulta": "mecanismo",
+                    "documento": "mecanismos",
+                    "score": 0.947
+                  }
+                ]
+              },
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "area": "Segurança da Informação",
+                "subarea": "Criptografia",
+                "objeto_conhecimento": "Hash, MAC e assinatura digital",
+                "referencia": "STALLINGS, W. Cryptography and Network Security; OWASP Foundation, OWASP Top 10.",
+                "score": 32.450868,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "assimetrica",
+                  "criptografia",
+                  "criptografia__assimetrica",
+                  "criptografico",
+                  "hash",
+                  "informacao",
+                  "seguranca",
+                  "seguranca__informacao"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 10,
+            "consulta_normalizada": [
+              "adequado",
+              "apresentado",
+              "assimetrica",
+              "basicos",
+              "criptografia",
+              "criptografico",
+              "hash",
+              "informacao",
+              "mecanismo",
+              "mecanismos",
+              "objetivos",
+              "seguranca",
+              "selecionar",
+              "simetrica"
+            ],
+            "ranking": [
+              {
+                "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica",
+                "score": 50.125187,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-hash-mac-e-assinatura-digital",
+                "score": 32.450868,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-confidencialidade-integridade-e-disponibilidade",
+                "score": 15.353378,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-certificados-e-infraestrutura-de-chaves-pblicas",
+                "score": 14.014145,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-autenticao-multifator-e-credenciais",
+                "score": 13.421447,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "rag-seguranca-008",
+                "score": 12.394036,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-firewall-e-segmentao",
+                "score": 10.365702,
+                "area": "Segurança da Informação"
+              },
+              {
+                "id": "seed-segurana-da-informao-controle-de-acesso",
+                "score": 9.551504,
+                "area": "Segurança da Informação"
+              }
+            ],
+            "query_fingerprint": "c90182a9f5647f30"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4671,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "STEM",
+        "created_at": "2026-11-19T19:45:52.426027+00:00",
+        "payload": {
+          "enunciado": "Um aplicativo de atualização automática baixa arquivos de instalação a partir de um servidor público. O requisito principal é garantir que o arquivo recebido não tenha sido alterado durante a transmissão, sem necessidade de confidencialidade ou de autenticação entre as partes. Qual mecanismo criptográfico deve ser adotado para atender a esse requisito?",
+          "resposta_correta": "Hash criptográfico",
+          "explicacao": "Um hash criptográfico gera um resumo de tamanho fixo que varia de forma imprevisível diante de qualquer mudança no conteúdo, permitindo detectar alterações. Como o objetivo é apenas integridade e não há necessidade de confidencialidade (exigida pela criptografia simétrica) nem de autenticação ou assinatura digital (fornecida pela criptografia assimétrica), o hash é o mecanismo mais adequado e eficiente.",
+          "competencia": "Analisar mecanismos básicos de segurança da informação.",
+          "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+          "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 805,
+            "total_tokens": 3229
+          }
+        }
+      },
+      {
+        "id": 4672,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T19:45:52.439729+00:00",
+        "payload": {
+          "enunciado": "Um aplicativo de atualização automática baixa arquivos de instalação a partir de um servidor público. O requisito principal é garantir que o arquivo recebido não tenha sido alterado durante a transmissão, sem necessidade de confidencialidade ou de autenticação entre as partes. Qual mecanismo criptográfico deve ser adotado para atender a esse requisito?",
+          "resposta_correta": "Hash criptográfico",
+          "explicacao": "Um hash criptográfico gera um resumo de tamanho fixo que varia de forma imprevisível diante de qualquer mudança no conteúdo, permitindo detectar alterações. Como o objetivo é apenas integridade e não há necessidade de confidencialidade (exigida pela criptografia simétrica) nem de autenticação ou assinatura digital (fornecida pela criptografia assimétrica), o hash é o mecanismo mais adequado e eficiente.",
+          "competencia": "Analisar mecanismos básicos de segurança da informação.",
+          "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+          "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 805,
+            "total_tokens": 3229
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4673,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T19:46:19.214906+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 1,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 4674,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T19:46:49.939951+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 2,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 4675,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T19:47:24.203085+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 3,
+          "pool_size": 0
+        }
+      },
+      {
+        "id": 4676,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T19:47:49.013122+00:00",
+        "payload": {
+          "message": "lote incremental sem candidatos utilizáveis após pós-filtro",
+          "missing": 4
+        },
+        "provenance": {
+          "round": 4,
+          "pool_size": 0
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2590,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T19:45:48.603063+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q066",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir objetivos e usos de hash, criptografia simétrica e criptografia assimétrica.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos básicos de segurança da informação.",
+          "habilidade": "Selecionar o mecanismo criptográfico adequado ao objetivo apresentado.",
+          "objeto_conhecimento": "Hash e criptografia simétrica e assimétrica.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2591,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T19:45:50.136757+00:00",
+        "evidence": {
+          "id": "seed-segurana-da-informao-criptografia-simtrica-e-assimtrica"
+        }
+      },
+      {
+        "id": 2592,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T19:45:52.431242+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 805,
+            "total_tokens": 3229
+          }
+        }
+      },
+      {
+        "id": 2593,
+        "request_id": "813a9b88-a6e4-4e59-9444-1ec58e750d13",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "GENERATION_FAILED",
+        "component": "HAILA",
+        "reason": "execução interrompida por exceção",
+        "created_at": "2026-11-19T19:47:49.019759+00:00",
+        "evidence": {
+          "excecao": "RuntimeError",
+          "mensagem": "SLM local ficou sem progresso; pool preservado=0/4 após 4 rodadas",
+          "checkpoints_preservados": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [],
+      "final_warning_count": 0,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 4,
+        "distractor_batches": 0,
+        "candidates_generated": 0,
+        "candidates_accepted_active": 0,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": null,
+        "reserve_distractors": null,
+        "candidate_bank_size": null,
+        "duration_seconds": 120.42
+      }
+    }
+  },
+  "estado": "GENERATION_FAILED",
+  "finalizado": true
+}

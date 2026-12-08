@@ -1,0 +1,1419 @@
+{
+  "case_id": "Q008",
+  "area": "Sistemas Distribuídos",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q008",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+    "dificuldade": 3,
+    "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+    "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+    "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795106698.7370095,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version": {
+          "id": "f3e74446-201b-4a0a-a5e9-6ef055e334a5",
+          "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+          "version_number": 1,
+          "created_at": "2026-11-19T16:46:42.173171+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Em um sistema distribuído de comércio eletrônico, uma operação de compra envolve atualizar o estoque em três serviços diferentes. O arquiteto precisa escolher entre utilizar o protocolo Two-Phase Commit (2PC) ou adotar o padrão de coordenação SAGA para garantir a correta finalização da transação diante de possíveis falhas de processos ou de rede. Qual afirmação descreve corretamente a diferença principal entre 2PC e SAGA quanto à garantia de atomicidade quando ocorre falha em um dos participantes?",
+            "alternativas": [
+              "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+              "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.",
+              "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+              "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+              "2PC garante atomicidade mesmo com falhas, enquanto SAGA não garante atomicidade e recorre a transações compensatórias."
+            ],
+            "correta": 4,
+            "explicacao": "O Two-Phase Commit coordena todos os participantes para que, após a fase de preparação, ou todos confirmem (commit) ou todos abortem, preservando a atomicidade mesmo em caso de falhas de processo ou de rede. O padrão SAGA, por sua vez, divide a operação em sub‑transações independentes e, em caso de falha, executa ações compensatórias, não assegurando atomicidade estrita, mas oferecendo eventual consistência.",
+            "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+            "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+            "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 1
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 103.4656
+    }
+  ],
+  "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+  "history": {
+    "request": {
+      "id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+      "solicitante_id": "comparacao-v2-smollm3-Q008",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-11-19T16:44:58.725870+00:00",
+      "updated_at": "2026-11-19T16:46:42.198277+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q008",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+        "dificuldade": 3,
+        "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+        "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+        "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "f3e74446-201b-4a0a-a5e9-6ef055e334a5",
+        "version_number": 1,
+        "created_at": "2026-11-19T16:46:42.173171+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "f3e74446-201b-4a0a-a5e9-6ef055e334a5",
+      "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+      "version_number": 1,
+      "created_at": "2026-11-19T16:46:42.173171+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Em um sistema distribuído de comércio eletrônico, uma operação de compra envolve atualizar o estoque em três serviços diferentes. O arquiteto precisa escolher entre utilizar o protocolo Two-Phase Commit (2PC) ou adotar o padrão de coordenação SAGA para garantir a correta finalização da transação diante de possíveis falhas de processos ou de rede. Qual afirmação descreve corretamente a diferença principal entre 2PC e SAGA quanto à garantia de atomicidade quando ocorre falha em um dos participantes?",
+        "alternativas": [
+          "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+          "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.",
+          "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+          "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+          "2PC garante atomicidade mesmo com falhas, enquanto SAGA não garante atomicidade e recorre a transações compensatórias."
+        ],
+        "correta": 4,
+        "explicacao": "O Two-Phase Commit coordena todos os participantes para que, após a fase de preparação, ou todos confirmem (commit) ou todos abortem, preservando a atomicidade mesmo em caso de falhas de processo ou de rede. O padrão SAGA, por sua vez, divide a operação em sub‑transações independentes e, em caso de falha, executa ações compensatórias, não assegurando atomicidade estrita, mas oferecendo eventual consistência.",
+        "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+        "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+        "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 1
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 3718,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T16:45:00.105776+00:00",
+        "payload": {
+          "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+          "texto": "[Fonte 1: seed-sistemas-distribudos-modelos-de-sistemas-distribudos | Sistemas Distribuídos | Modelos de sistemas distribuídos]\nSistemas distribuídos são compostos por processos em máquinas conectadas que coordenam ações por mensagens. A ausência de memória compartilhada global e incertezas de tempo e falhas tornam coordenação mais complexa.\n\n[Fonte 2: seed-sistemas-distribudos-commit-distribudo | Sistemas Distribuídos | Commit distribuído]\nTwo-Phase Commit coordena participantes para decidir commit ou abort de uma transação distribuída. O protocolo preserva atomicidade, mas pode bloquear sob determinadas falhas do coordenador.\n\n[Fonte 3: rag-distribuidos-microsservicos-012 | Sistemas Distribuídos | Microsserviços e sistemas distribuídos]\nSistemas distribuídos coordenam componentes executados em computadores conectados por rede. Microsserviços dividem uma aplicação em serviços implantáveis de maneira independente, favorecendo evolução e escalabilidade seletiva. Essa decomposição também introduz desafios de comunicação, observabilidade, consistência e tolerância a falhas.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Sistemas Distribuídos",
+            "subarea": "Fundamentos",
+            "habilidade": "Analisar ausência de memória e relógio globais",
+            "objeto_conhecimento": "Modelos de sistemas distribuídos",
+            "palavras_chave": [
+              "sistemas distribuídos",
+              "mensagens",
+              "falha",
+              "coordenação"
+            ],
+            "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 116,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Sistemas Distribuídos",
+            "top_k": 3,
+            "fontes_ids": [
+              "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+              "seed-sistemas-distribudos-commit-distribudo",
+              "rag-distribuidos-microsservicos-012"
+            ],
+            "fontes": [
+              {
+                "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+                "area": "Sistemas Distribuídos",
+                "subarea": "Fundamentos",
+                "objeto_conhecimento": "Modelos de sistemas distribuídos",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+                "score": 17.469988,
+                "focus_coverage": 0.0,
+                "termos_recuperados": [
+                  "coordenacao",
+                  "coordenacao__distribuidos",
+                  "distribuidos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "distribuidas",
+                    "documento": "distribuidos",
+                    "score": 0.917
+                  }
+                ]
+              },
+              {
+                "id": "seed-sistemas-distribudos-commit-distribudo",
+                "area": "Sistemas Distribuídos",
+                "subarea": "Transações",
+                "objeto_conhecimento": "Commit distribuído",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Distributed Systems.",
+                "score": 16.98023,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "2pc",
+                  "distribuidos",
+                  "transacao"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "distribuidas",
+                    "documento": "distribuida",
+                    "score": 0.957
+                  }
+                ]
+              },
+              {
+                "id": "rag-distribuidos-microsservicos-012",
+                "area": "Sistemas Distribuídos",
+                "subarea": null,
+                "objeto_conhecimento": "Microsserviços e sistemas distribuídos",
+                "referencia": "TANENBAUM, A. S.; VAN STEEN, M. Sistemas Distribuídos.",
+                "score": 14.998889,
+                "focus_coverage": 0.25,
+                "termos_recuperados": [
+                  "consistencia",
+                  "distribuidas",
+                  "distribuidos"
+                ],
+                "fuzzy": []
+              }
+            ],
+            "candidatas_relevantes": 7,
+            "consulta_normalizada": [
+              "2pc",
+              "alternativas",
+              "apresentado",
+              "consistencia",
+              "coordenacao",
+              "distribuidas",
+              "distribuidos",
+              "mecanismos",
+              "relacionar",
+              "saga",
+              "transacao"
+            ],
+            "ranking": [
+              {
+                "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos",
+                "score": 17.469988,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-commit-distribudo",
+                "score": 16.98023,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "rag-distribuidos-microsservicos-012",
+                "score": 14.998889,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-replicao-e-consistncia",
+                "score": 10.319745,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-microsservios-e-comunicao",
+                "score": 8.701077,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-relgios-lgicos-de-lamport",
+                "score": 6.5906,
+                "area": "Sistemas Distribuídos"
+              },
+              {
+                "id": "seed-sistemas-distribudos-consenso-sob-falhas",
+                "score": 5.619947,
+                "area": "Sistemas Distribuídos"
+              }
+            ],
+            "query_fingerprint": "f2b4975a6738ad12"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 3719,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "STEM",
+        "created_at": "2026-11-19T16:45:02.514298+00:00",
+        "payload": {
+          "enunciado": "Em um sistema distribuído de comércio eletrônico, uma operação de compra envolve atualizar o estoque em três serviços diferentes. O arquiteto precisa escolher entre utilizar o protocolo Two-Phase Commit (2PC) ou adotar o padrão de coordenação SAGA para garantir a correta finalização da transação diante de possíveis falhas de processos ou de rede. Qual afirmação descreve corretamente a diferença principal entre 2PC e SAGA quanto à garantia de atomicidade quando ocorre falha em um dos participantes?",
+          "resposta_correta": "2PC garante atomicidade mesmo com falhas, enquanto SAGA não garante atomicidade e recorre a transações compensatórias.",
+          "explicacao": "O Two-Phase Commit coordena todos os participantes para que, após a fase de preparação, ou todos confirmem (commit) ou todos abortem, preservando a atomicidade mesmo em caso de falhas de processo ou de rede. O padrão SAGA, por sua vez, divide a operação em sub‑transações independentes e, em caso de falha, executa ações compensatórias, não assegurando atomicidade estrita, mas oferecendo eventual consistência.",
+          "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+          "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+          "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2468,
+            "completion_tokens": 686,
+            "total_tokens": 3154
+          }
+        }
+      },
+      {
+        "id": 3720,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T16:45:02.530361+00:00",
+        "payload": {
+          "enunciado": "Em um sistema distribuído de comércio eletrônico, uma operação de compra envolve atualizar o estoque em três serviços diferentes. O arquiteto precisa escolher entre utilizar o protocolo Two-Phase Commit (2PC) ou adotar o padrão de coordenação SAGA para garantir a correta finalização da transação diante de possíveis falhas de processos ou de rede. Qual afirmação descreve corretamente a diferença principal entre 2PC e SAGA quanto à garantia de atomicidade quando ocorre falha em um dos participantes?",
+          "resposta_correta": "2PC garante atomicidade mesmo com falhas, enquanto SAGA não garante atomicidade e recorre a transações compensatórias.",
+          "explicacao": "O Two-Phase Commit coordena todos os participantes para que, após a fase de preparação, ou todos confirmem (commit) ou todos abortem, preservando a atomicidade mesmo em caso de falhas de processo ou de rede. O padrão SAGA, por sua vez, divide a operação em sub‑transações independentes e, em caso de falha, executa ações compensatórias, não assegurando atomicidade estrita, mas oferecendo eventual consistência.",
+          "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+          "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+          "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2468,
+            "completion_tokens": 686,
+            "total_tokens": 3154
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 3721,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T16:45:31.854286+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 1,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 441,
+                "output_tokens": 108,
+                "atingiu_limite": false,
+                "segundos": 29.196,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 441,
+                  "prompt_ms": 17069.558,
+                  "prompt_per_token_ms": 38.706480725623585,
+                  "prompt_per_second": 25.8354668586029,
+                  "predicted_n": 108,
+                  "predicted_ms": 12054.298,
+                  "predicted_per_token_ms": 112.65699065420561,
+                  "predicted_per_second": 8.876501974648377
+                },
+                "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 441,
+              "output_tokens": 108,
+              "total_tokens": 549
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 3722,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:45:31.860661+00:00",
+        "payload": {
+          "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 1,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 441,
+                  "output_tokens": 108,
+                  "atingiu_limite": false,
+                  "segundos": 29.196,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 441,
+                    "prompt_ms": 17069.558,
+                    "prompt_per_token_ms": 38.706480725623585,
+                    "prompt_per_second": 25.8354668586029,
+                    "predicted_n": 108,
+                    "predicted_ms": 12054.298,
+                    "predicted_per_token_ms": 112.65699065420561,
+                    "predicted_per_second": 8.876501974648377
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 441,
+                "output_tokens": 108,
+                "total_tokens": 549
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 3723,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:45:31.865928+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3724,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T16:46:01.598996+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 3
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 3,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 441,
+              "output_tokens": 108,
+              "atingiu_limite": false,
+              "segundos": 29.635,
+              "amostra": 2,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 441,
+                "prompt_ms": 16727.491,
+                "prompt_per_token_ms": 37.93081859410431,
+                "prompt_per_second": 26.363786416026166,
+                "predicted_n": 108,
+                "predicted_ms": 12840.062,
+                "predicted_per_token_ms": 120.00057943925233,
+                "predicted_per_second": 8.333293094690664
+              },
+              "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 441,
+            "output_tokens": 108,
+            "total_tokens": 549
+          },
+          "round": 2,
+          "pool_size": 1
+        }
+      },
+      {
+        "id": 3725,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T16:46:42.091351+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_textual",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 3,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 3,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 441,
+                "output_tokens": 155,
+                "atingiu_limite": false,
+                "segundos": 40.385,
+                "amostra": 3,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 441,
+                  "prompt_ms": 19385.054,
+                  "prompt_per_token_ms": 43.957038548752834,
+                  "prompt_per_second": 22.749485247758404,
+                  "predicted_n": 155,
+                  "predicted_ms": 20928.914,
+                  "predicted_per_token_ms": 135.90203896103895,
+                  "predicted_per_second": 7.35824133062996
+                },
+                "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 441,
+              "output_tokens": 155,
+              "total_tokens": 596
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 3,
+          "missing_before": 3
+        }
+      },
+      {
+        "id": 3726,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:46:42.102371+00:00",
+        "payload": {
+          "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 3,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 441,
+                  "output_tokens": 155,
+                  "atingiu_limite": false,
+                  "segundos": 40.385,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 441,
+                    "prompt_ms": 19385.054,
+                    "prompt_per_token_ms": 43.957038548752834,
+                    "prompt_per_second": 22.749485247758404,
+                    "predicted_n": 155,
+                    "predicted_ms": 20928.914,
+                    "predicted_per_token_ms": 135.90203896103895,
+                    "predicted_per_second": 7.35824133062996
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 441,
+                "output_tokens": 155,
+                "total_tokens": 596
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 3727,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:46:42.109016+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3728,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:46:42.117678+00:00",
+        "payload": {
+          "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 3,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 441,
+                  "output_tokens": 155,
+                  "atingiu_limite": false,
+                  "segundos": 40.385,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 441,
+                    "prompt_ms": 19385.054,
+                    "prompt_per_token_ms": 43.957038548752834,
+                    "prompt_per_second": 22.749485247758404,
+                    "predicted_n": 155,
+                    "predicted_ms": 20928.914,
+                    "predicted_per_token_ms": 135.90203896103895,
+                    "predicted_per_second": 7.35824133062996
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 441,
+                "output_tokens": 155,
+                "total_tokens": 596
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 3729,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:46:42.124581+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3730,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T16:46:42.134382+00:00",
+        "payload": {
+          "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_textual",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 3,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 3,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 441,
+                  "output_tokens": 155,
+                  "atingiu_limite": false,
+                  "segundos": 40.385,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 441,
+                    "prompt_ms": 19385.054,
+                    "prompt_per_token_ms": 43.957038548752834,
+                    "prompt_per_second": 22.749485247758404,
+                    "predicted_n": 155,
+                    "predicted_ms": 20928.914,
+                    "predicted_per_token_ms": 135.90203896103895,
+                    "predicted_per_second": 7.35824133062996
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.\", \"2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 441,
+                "output_tokens": 155,
+                "total_tokens": 596
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 3731,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T16:46:42.141622+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 3732,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T16:46:42.157867+00:00",
+        "payload": [
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "2PC garante atomicidade mesmo com falhas, enquanto SAGA garante atomicidade mesmo com falhas, mas SAGA é mais eficiente que 2PC, mas SAGA é mais simples que 2PC.",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 3733,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T16:46:42.189300+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 3734,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T16:46:42.192440+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [],
+    "events": [
+      {
+        "id": 2250,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T16:44:58.726712+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q008",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir mecanismos de coordenação de transações distribuídas em um cenário.",
+          "dificuldade": 3,
+          "competencia": "Analisar mecanismos de consistência e coordenação em sistemas distribuídos.",
+          "habilidade": "Relacionar 2PC, SAGA e alternativas de coordenação ao problema apresentado.",
+          "objeto_conhecimento": "Transações distribuídas, 2PC e SAGA.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2251,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T16:45:00.115070+00:00",
+        "evidence": {
+          "id": "seed-sistemas-distribudos-modelos-de-sistemas-distribudos"
+        }
+      },
+      {
+        "id": 2252,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T16:45:02.520808+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2468,
+            "completion_tokens": 686,
+            "total_tokens": 3154
+          }
+        }
+      },
+      {
+        "id": 2253,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T16:46:42.165076+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2254,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version_id": "f3e74446-201b-4a0a-a5e9-6ef055e334a5",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T16:46:42.182213+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2255,
+        "request_id": "af4fc0a0-6c6d-4001-949f-e889929b69c2",
+        "version_id": "f3e74446-201b-4a0a-a5e9-6ef055e334a5",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T16:46:42.198485+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [],
+      "historical_red_flag_count": 0,
+      "treated_occurrences": [],
+      "treated_occurrence_count": 0,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 4,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 0,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 103.47
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

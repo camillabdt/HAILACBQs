@@ -1,0 +1,1532 @@
+{
+  "case_id": "Q034",
+  "area": "Compiladores e Linguagens",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q034",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Distinguir análise léxica, sintática e semântica a partir de um erro ou tarefa de compilação.",
+    "dificuldade": 3,
+    "competencia": "Analisar etapas do processamento de linguagens de programação.",
+    "habilidade": "Relacionar um problema à fase adequada do compilador.",
+    "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795110202.4433727,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version": {
+          "id": "c8430784-1fc8-4011-bf40-a01db4434a34",
+          "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+          "version_number": 1,
+          "created_at": "2026-11-19T17:44:22.567101+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Considere o trecho de código abaixo, escrito em uma linguagem C‑like:\n\n```c\nint main() {\n    int x = 5\n    printf(\"%d\\n\", x);\n    return 0;\n}\n```\nObserve que após o literal 5 falta o ponto‑e‑vírgula. Qual fase do compilador é responsável por identificar esse problema?",
+            "alternativas": [
+              "Compilação",
+              "Análise de erros",
+              "Análise de tipos",
+              "Análise sintática",
+              "Análise de referência"
+            ],
+            "correta": 3,
+            "explicacao": "A análise léxica converte a sequência de caracteres em tokens; nesse trecho os tokens são reconhecidos corretamente (identificador, número, etc.). O erro consiste na ausência do delimitador ';', que viola a gramática da linguagem. A análise sintática verifica a sequência de tokens contra as regras gramaticais e, portanto, detecta a falta do ponto‑e‑vírgula. A análise semântica atua em propriedades como tipos, escopos e coerência de uso, não encontrando esse tipo de erro.",
+            "competencia": "Analisar etapas do processamento de linguagens de programação.",
+            "habilidade": "Relacionar um problema à fase adequada do compilador.",
+            "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 2,
+                "distrator_origem": 0
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 3
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-compiladores-e-linguagens-anlise-lxica",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 4
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          }
+        ],
+        "candidate_bank_size": 4,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 60.1548
+    }
+  ],
+  "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+  "history": {
+    "request": {
+      "id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+      "solicitante_id": "comparacao-v2-smollm3-Q034",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 4,
+      "stem_attempts": 1,
+      "distractor_attempts": 3,
+      "created_at": "2026-11-19T17:43:22.433071+00:00",
+      "updated_at": "2026-11-19T17:44:22.592365+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q034",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Distinguir análise léxica, sintática e semântica a partir de um erro ou tarefa de compilação.",
+        "dificuldade": 3,
+        "competencia": "Analisar etapas do processamento de linguagens de programação.",
+        "habilidade": "Relacionar um problema à fase adequada do compilador.",
+        "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "c8430784-1fc8-4011-bf40-a01db4434a34",
+        "version_number": 1,
+        "created_at": "2026-11-19T17:44:22.567101+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "c8430784-1fc8-4011-bf40-a01db4434a34",
+      "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+      "version_number": 1,
+      "created_at": "2026-11-19T17:44:22.567101+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Considere o trecho de código abaixo, escrito em uma linguagem C‑like:\n\n```c\nint main() {\n    int x = 5\n    printf(\"%d\\n\", x);\n    return 0;\n}\n```\nObserve que após o literal 5 falta o ponto‑e‑vírgula. Qual fase do compilador é responsável por identificar esse problema?",
+        "alternativas": [
+          "Compilação",
+          "Análise de erros",
+          "Análise de tipos",
+          "Análise sintática",
+          "Análise de referência"
+        ],
+        "correta": 3,
+        "explicacao": "A análise léxica converte a sequência de caracteres em tokens; nesse trecho os tokens são reconhecidos corretamente (identificador, número, etc.). O erro consiste na ausência do delimitador ';', que viola a gramática da linguagem. A análise sintática verifica a sequência de tokens contra as regras gramaticais e, portanto, detecta a falta do ponto‑e‑vírgula. A análise semântica atua em propriedades como tipos, escopos e coerência de uso, não encontrando esse tipo de erro.",
+        "competencia": "Analisar etapas do processamento de linguagens de programação.",
+        "habilidade": "Relacionar um problema à fase adequada do compilador.",
+        "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 2,
+            "distrator_origem": 0
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 3
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-compiladores-e-linguagens-anlise-lxica",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 4
+      }
+    },
+    "artifacts": [
+      {
+        "id": 4148,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T17:43:23.768063+00:00",
+        "payload": {
+          "id": "seed-compiladores-e-linguagens-anlise-lxica",
+          "texto": "[Fonte 1: seed-compiladores-e-linguagens-anlise-lxica | Compiladores e Linguagens | Análise léxica]\nAnálise léxica transforma sequência de caracteres em tokens segundo padrões léxicos. Espaços e comentários podem ser descartados conforme a linguagem, enquanto lexemas são associados a classes de tokens.\n\n[Fonte 2: seed-compiladores-e-linguagens-anlise-sinttica | Compiladores e Linguagens | Análise sintática]\nAnálise sintática verifica se a sequência de tokens pode ser derivada pela gramática e constrói uma representação estrutural, como árvore sintática ou AST, para fases posteriores.\n\n[Fonte 3: seed-compiladores-e-linguagens-anlise-semntica-e-tipos | Compiladores e Linguagens | Análise semântica e tipos]\nAnálise semântica verifica propriedades não capturadas apenas pela gramática, como compatibilidade de tipos, escopos e declarações. Tabelas de símbolos mantêm informações sobre identificadores.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Compiladores e Linguagens",
+            "subarea": "Compiladores",
+            "habilidade": "Explicar tokenização de programas",
+            "objeto_conhecimento": "Análise léxica",
+            "palavras_chave": [
+              "lexer",
+              "token",
+              "lexema",
+              "análise léxica"
+            ],
+            "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 111,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": "Compiladores e Linguagens",
+            "top_k": 3,
+            "fontes_ids": [
+              "seed-compiladores-e-linguagens-anlise-lxica",
+              "seed-compiladores-e-linguagens-anlise-sinttica",
+              "seed-compiladores-e-linguagens-anlise-semntica-e-tipos"
+            ],
+            "fontes": [
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-lxica",
+                "area": "Compiladores e Linguagens",
+                "subarea": "Compiladores",
+                "objeto_conhecimento": "Análise léxica",
+                "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+                "score": 25.819946,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "analise",
+                  "analise__lexica",
+                  "lexica",
+                  "linguagens"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "compilador",
+                    "documento": "compiladores",
+                    "score": 0.909
+                  }
+                ]
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-sinttica",
+                "area": "Compiladores e Linguagens",
+                "subarea": "Compiladores",
+                "objeto_conhecimento": "Análise sintática",
+                "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+                "score": 19.574575,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "analise",
+                  "linguagens",
+                  "sintatica"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "compilador",
+                    "documento": "compiladores",
+                    "score": 0.909
+                  }
+                ]
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-semntica-e-tipos",
+                "area": "Compiladores e Linguagens",
+                "subarea": "Compiladores",
+                "objeto_conhecimento": "Análise semântica e tipos",
+                "referencia": "AHO, A. V. et al. Compilers: Principles, Techniques, and Tools.",
+                "score": 17.246183,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "analise",
+                  "linguagens",
+                  "semantica"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "compilador",
+                    "documento": "compiladores",
+                    "score": 0.909
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 5,
+            "consulta_normalizada": [
+              "adequada",
+              "analise",
+              "compilacao",
+              "compilador",
+              "erro",
+              "etapas",
+              "fase",
+              "lexica",
+              "linguagens",
+              "processamento",
+              "programacao",
+              "relacionar",
+              "semantica",
+              "sintatica",
+              "tarefa"
+            ],
+            "ranking": [
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-lxica",
+                "score": 25.819946,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-sinttica",
+                "score": 19.574575,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-anlise-semntica-e-tipos",
+                "score": 17.246183,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-cdigo-intermedirio-e-otimizao",
+                "score": 13.775116,
+                "area": "Compiladores e Linguagens"
+              },
+              {
+                "id": "seed-compiladores-e-linguagens-tipagem-esttica-e-dinmica",
+                "score": 12.727819,
+                "area": "Compiladores e Linguagens"
+              }
+            ],
+            "query_fingerprint": "dd917c97aa402b99"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 4149,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "STEM",
+        "created_at": "2026-11-19T17:43:25.788629+00:00",
+        "payload": {
+          "enunciado": "Considere o trecho de código abaixo, escrito em uma linguagem C‑like:\n\n```c\nint main() {\n    int x = 5\n    printf(\"%d\\n\", x);\n    return 0;\n}\n```\nObserve que após o literal 5 falta o ponto‑e‑vírgula. Qual fase do compilador é responsável por identificar esse problema?",
+          "resposta_correta": "Análise sintática",
+          "explicacao": "A análise léxica converte a sequência de caracteres em tokens; nesse trecho os tokens são reconhecidos corretamente (identificador, número, etc.). O erro consiste na ausência do delimitador ';', que viola a gramática da linguagem. A análise sintática verifica a sequência de tokens contra as regras gramaticais e, portanto, detecta a falta do ponto‑e‑vírgula. A análise semântica atua em propriedades como tipos, escopos e coerência de uso, não encontrando esse tipo de erro.",
+          "competencia": "Analisar etapas do processamento de linguagens de programação.",
+          "habilidade": "Relacionar um problema à fase adequada do compilador.",
+          "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2466,
+            "completion_tokens": 724,
+            "total_tokens": 3190
+          }
+        }
+      },
+      {
+        "id": 4150,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T17:43:25.800096+00:00",
+        "payload": {
+          "enunciado": "Considere o trecho de código abaixo, escrito em uma linguagem C‑like:\n\n```c\nint main() {\n    int x = 5\n    printf(\"%d\\n\", x);\n    return 0;\n}\n```\nObserve que após o literal 5 falta o ponto‑e‑vírgula. Qual fase do compilador é responsável por identificar esse problema?",
+          "resposta_correta": "Análise sintática",
+          "explicacao": "A análise léxica converte a sequência de caracteres em tokens; nesse trecho os tokens são reconhecidos corretamente (identificador, número, etc.). O erro consiste na ausência do delimitador ';', que viola a gramática da linguagem. A análise sintática verifica a sequência de tokens contra as regras gramaticais e, portanto, detecta a falta do ponto‑e‑vírgula. A análise semântica atua em propriedades como tipos, escopos e coerência de uso, não encontrando esse tipo de erro.",
+          "competencia": "Analisar etapas do processamento de linguagens de programação.",
+          "habilidade": "Relacionar um problema à fase adequada do compilador.",
+          "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2466,
+            "completion_tokens": 724,
+            "total_tokens": 3190
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 4151,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T17:43:44.945811+00:00",
+        "payload": [
+          {
+            "texto": "Análise semântica",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de tipos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de erros",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Compilação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 367,
+                "output_tokens": 36,
+                "atingiu_limite": false,
+                "segundos": 19.032,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 367,
+                  "prompt_ms": 14766.96,
+                  "prompt_per_token_ms": 40.23694822888283,
+                  "prompt_per_second": 24.85277944817349,
+                  "predicted_n": 36,
+                  "predicted_ms": 4196.827,
+                  "predicted_per_token_ms": 119.90934285714286,
+                  "predicted_per_second": 8.339633728052169
+                },
+                "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de erros\", \"Compilação\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 367,
+              "output_tokens": 36,
+              "total_tokens": 403
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 4152,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T17:43:44.955547+00:00",
+        "payload": {
+          "texto": "Análise semântica",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Análise semântica\" similaridade=0.824",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Análise semântica"
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 36,
+                  "atingiu_limite": false,
+                  "segundos": 19.032,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14766.96,
+                    "prompt_per_token_ms": 40.23694822888283,
+                    "prompt_per_second": 24.85277944817349,
+                    "predicted_n": 36,
+                    "predicted_ms": 4196.827,
+                    "predicted_per_token_ms": 119.90934285714286,
+                    "predicted_per_second": 8.339633728052169
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de erros\", \"Compilação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 36,
+                "total_tokens": 403
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4153,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:43:44.963275+00:00",
+        "payload": {
+          "texto": "Análise de tipos",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 36,
+                  "atingiu_limite": false,
+                  "segundos": 19.032,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14766.96,
+                    "prompt_per_token_ms": 40.23694822888283,
+                    "prompt_per_second": 24.85277944817349,
+                    "predicted_n": 36,
+                    "predicted_ms": 4196.827,
+                    "predicted_per_token_ms": 119.90934285714286,
+                    "predicted_per_second": 8.339633728052169
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de erros\", \"Compilação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 36,
+                "total_tokens": 403
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4154,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:43:44.967724+00:00",
+        "payload": [
+          {
+            "texto": "Análise de tipos",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4155,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:43:44.972709+00:00",
+        "payload": {
+          "texto": "Análise de erros",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 36,
+                  "atingiu_limite": false,
+                  "segundos": 19.032,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14766.96,
+                    "prompt_per_token_ms": 40.23694822888283,
+                    "prompt_per_second": 24.85277944817349,
+                    "predicted_n": 36,
+                    "predicted_ms": 4196.827,
+                    "predicted_per_token_ms": 119.90934285714286,
+                    "predicted_per_second": 8.339633728052169
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de erros\", \"Compilação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 36,
+                "total_tokens": 403
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4156,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:43:44.978816+00:00",
+        "payload": [
+          {
+            "texto": "Análise de tipos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de erros",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4157,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:43:44.984427+00:00",
+        "payload": {
+          "texto": "Compilação",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 36,
+                  "atingiu_limite": false,
+                  "segundos": 19.032,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14766.96,
+                    "prompt_per_token_ms": 40.23694822888283,
+                    "prompt_per_second": 24.85277944817349,
+                    "predicted_n": 36,
+                    "predicted_ms": 4196.827,
+                    "predicted_per_token_ms": 119.90934285714286,
+                    "predicted_per_second": 8.339633728052169
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de erros\", \"Compilação\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 36,
+                "total_tokens": 403
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 4158,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:43:44.990148+00:00",
+        "payload": [
+          {
+            "texto": "Análise de tipos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de erros",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Compilação",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4159,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_BATCH_ERROR",
+        "created_at": "2026-11-19T17:44:03.359652+00:00",
+        "payload": {
+          "message": "SmolLM3 não produziu candidatos novos; consulte provenance/rastros_smollm3.",
+          "missing": 1
+        },
+        "provenance": {
+          "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+          "adapter_path": "/app/adapters/smollm3-haila-v3",
+          "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+          "prompt_version": "smollm3-v3-exato",
+          "sampling_policy": "ordinal_por_nucleo-v2",
+          "normalizacoes": [
+            "string->objeto",
+            "string->objeto",
+            "string->objeto",
+            "string->objeto"
+          ],
+          "amostras": 1,
+          "candidatos_gerados": 0,
+          "target_count": 1,
+          "modo_incremental": true,
+          "rastros_smollm3": [
+            {
+              "input_tokens": 367,
+              "output_tokens": 36,
+              "atingiu_limite": false,
+              "segundos": 18.243,
+              "amostra": 2,
+              "do_sample": true,
+              "engine": "llama.cpp-cpu",
+              "max_new_tokens": 768,
+              "max_input_tokens": 2048,
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+              "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+              "lora_scale": 1.0,
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 367,
+                "prompt_ms": 14169.721,
+                "prompt_per_token_ms": 38.60959400544959,
+                "prompt_per_second": 25.900298248638773,
+                "predicted_n": 36,
+                "predicted_ms": 4009.702,
+                "predicted_per_token_ms": 114.56291428571429,
+                "predicted_per_second": 8.728828227135084
+              },
+              "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de erros\", \"Análise de tipos\", \"Compilação\"]}",
+              "rejeicoes": [
+                {
+                  "texto": "Análise semântica",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Análise de erros",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Análise de tipos",
+                  "motivo": "vazio_copia_ou_repeticao"
+                },
+                {
+                  "texto": "Compilação",
+                  "motivo": "vazio_copia_ou_repeticao"
+                }
+              ]
+            }
+          ],
+          "semantica": "nao_certificada_pelo_carregador",
+          "device": "cpu-llamacpp",
+          "quantizacao": "Q4_K_M+LoRA-F16",
+          "token_usage_local": {
+            "input_tokens": 367,
+            "output_tokens": 36,
+            "total_tokens": 403
+          },
+          "round": 2,
+          "pool_size": 3
+        }
+      },
+      {
+        "id": 4160,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T17:44:22.530084+00:00",
+        "payload": [
+          {
+            "texto": "Análise de referência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 1,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 1
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 1,
+            "target_count": 1,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 367,
+                "output_tokens": 39,
+                "atingiu_limite": false,
+                "segundos": 19.069,
+                "amostra": 3,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 367,
+                  "prompt_ms": 14403.767,
+                  "prompt_per_token_ms": 39.24732152588556,
+                  "prompt_per_second": 25.479445758876825,
+                  "predicted_n": 39,
+                  "predicted_ms": 4597.935,
+                  "predicted_per_token_ms": 120.99828947368422,
+                  "predicted_per_second": 8.264579642817917
+                },
+                "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de referência\", \"Análise de erros\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Análise semântica",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Análise de tipos",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  },
+                  {
+                    "texto": "Análise de erros",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 367,
+              "output_tokens": 39,
+              "total_tokens": 406
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 1,
+          "round": 3,
+          "missing_before": 1
+        }
+      },
+      {
+        "id": 4161,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T17:44:22.538561+00:00",
+        "payload": {
+          "texto": "Análise de referência",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 3,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 1,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 1
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 1,
+              "target_count": 1,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 367,
+                  "output_tokens": 39,
+                  "atingiu_limite": false,
+                  "segundos": 19.069,
+                  "amostra": 3,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 367,
+                    "prompt_ms": 14403.767,
+                    "prompt_per_token_ms": 39.24732152588556,
+                    "prompt_per_second": 25.479445758876825,
+                    "predicted_n": 39,
+                    "predicted_ms": 4597.935,
+                    "predicted_per_token_ms": 120.99828947368422,
+                    "predicted_per_second": 8.264579642817917
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Análise semântica\", \"Análise de tipos\", \"Análise de referência\", \"Análise de erros\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Análise semântica",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Análise de tipos",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    },
+                    {
+                      "texto": "Análise de erros",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 367,
+                "output_tokens": 39,
+                "total_tokens": 406
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 1
+          }
+        }
+      },
+      {
+        "id": 4162,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T17:44:22.543988+00:00",
+        "payload": [
+          {
+            "texto": "Análise de tipos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de erros",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Compilação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de referência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 3,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 4163,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T17:44:22.554681+00:00",
+        "payload": [
+          {
+            "texto": "Análise de tipos",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de erros",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Compilação",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Análise de referência",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 4,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 0
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 4164,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T17:44:22.580043+00:00",
+        "payload": [],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 4165,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T17:44:22.585749+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            }
+          ],
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 0
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 304,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Análise semântica\" similaridade=0.824",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T17:43:44.952341+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2400,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T17:43:22.433878+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q034",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Distinguir análise léxica, sintática e semântica a partir de um erro ou tarefa de compilação.",
+          "dificuldade": 3,
+          "competencia": "Analisar etapas do processamento de linguagens de programação.",
+          "habilidade": "Relacionar um problema à fase adequada do compilador.",
+          "objeto_conhecimento": "Análise léxica, sintática e semântica.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2401,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T17:43:23.776688+00:00",
+        "evidence": {
+          "id": "seed-compiladores-e-linguagens-anlise-lxica"
+        }
+      },
+      {
+        "id": 2402,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T17:43:25.795121+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2466,
+            "completion_tokens": 724,
+            "total_tokens": 3190
+          }
+        }
+      },
+      {
+        "id": 2403,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T17:44:22.562494+00:00",
+        "evidence": {
+          "candidate_bank_size": 4,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2404,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version_id": "c8430784-1fc8-4011-bf40-a01db4434a34",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T17:44:22.574215+00:00",
+        "evidence": {
+          "candidate_bank_size": 4
+        }
+      },
+      {
+        "id": 2405,
+        "request_id": "c63b9eab-c0b2-4637-b67a-dbf61f43175a",
+        "version_id": "c8430784-1fc8-4011-bf40-a01db4434a34",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T17:44:22.592569+00:00",
+        "evidence": {
+          "warning_count": 1,
+          "candidate_bank_size": 4,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "final_warning_count": 1,
+      "historical_red_flags": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Análise semântica\" similaridade=0.824",
+          "repair_target": "DISTRATORES"
+        }
+      ],
+      "historical_red_flag_count": 1,
+      "treated_occurrences": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Análise semântica\" similaridade=0.824",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Análise semântica",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 1,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 3,
+        "distractor_batches": 2,
+        "candidates_generated": 5,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 0,
+        "structural_rejections": 1,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 0,
+        "candidate_bank_size": 4,
+        "duration_seconds": 60.16
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}

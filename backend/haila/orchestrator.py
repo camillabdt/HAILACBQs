@@ -592,13 +592,20 @@ class HailaOrchestrator:
         rejected = self._rejected_texts(request_id)
         known = {_candidate_key(d.texto) for d in pool}
         rejected_keys = {_candidate_key(x) for x in rejected}
+        fallback_rounds = 0
 
         while len(pool) < 4:
             round_no += 1
             missing = 4 - len(pool)
             avoid = [d.texto for d in pool] + rejected
             try:
-                if hasattr(distractor_generator, "generate_candidates"):
+                if no_progress >= no_progress_limit and fallback_rounds < 2:
+                    from .haila_fallback import gerar
+                    fallback_rounds += 1
+                    candidates, prov = gerar(nucleo, [d.texto for d in pool], rejected, missing)
+                elif no_progress >= no_progress_limit:
+                    raise RuntimeError(f"Não foi possível reunir quatro distratores; pool preservado={len(pool)}/4")
+                elif hasattr(distractor_generator, "generate_candidates"):
                     candidates, prov = distractor_generator.generate_candidates(
                         nucleo,
                         feedback,
@@ -614,7 +621,7 @@ class HailaOrchestrator:
                     request_id,
                     "DISTRACTOR_BATCH_ERROR",
                     {"message": str(exc)[:1200], "missing": missing},
-                    {"round": round_no, "pool_size": len(pool)},
+                    {**getattr(exc, "provenance", {}), "round": round_no, "pool_size": len(pool)},
                 )
                 feedback = [
                     {
@@ -626,11 +633,8 @@ class HailaOrchestrator:
                     }
                 ]
                 no_progress += 1
-                if no_progress >= no_progress_limit:
-                    raise RuntimeError(
-                        "SLM local ficou sem progresso; "
-                        f"pool preservado={len(pool)}/4 após {round_no} rodadas"
-                    ) from exc
+                if no_progress >= no_progress_limit and fallback_rounds >= 2:
+                    raise RuntimeError(f"Recuperação sem candidatos; pool preservado={len(pool)}/4") from exc
                 continue
 
             self.repo.increment_attempt(request_id, "distractor")
@@ -723,11 +727,8 @@ class HailaOrchestrator:
                 no_progress += 1
             feedback = round_feedback or feedback
 
-            if no_progress >= no_progress_limit:
-                raise RuntimeError(
-                    "SLM local produziu lotes, mas nenhum candidato novo foi aceito; "
-                    f"pool preservado={len(pool)}/4"
-                )
+            if no_progress >= no_progress_limit and fallback_rounds >= 2:
+                raise RuntimeError(f"Recuperação sem progresso; pool preservado={len(pool)}/4")
 
         return pool, feedback
 
@@ -763,7 +764,11 @@ class HailaOrchestrator:
             validator = distractor_generator.validate_candidates_semantically
 
         if not enabled or validator is None:
-            return pool, feedback, [], {
+            return pool, feedback, [RedFlag(
+                "auditoria_semantica_nao_executada", "DISTRATORES", "alternativas",
+                "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+                "DISTRATORES",
+            )], {
                 "enabled": False,
                 "verified": False,
                 "reason": "disabled_or_validator_unavailable",
@@ -1118,6 +1123,7 @@ class HailaOrchestrator:
                 "llm": stem_generator.model,
                 "slm": distractor_generator.model,
                 "pipeline": "sustainable-quality-v3",
+                "fallback_llm_attempted": bool(quality_gate_summary.get("fallback_attempted")),
                 "candidate_bank_size": len(pool),
             },
         )

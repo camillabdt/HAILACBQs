@@ -1,0 +1,1719 @@
+{
+  "case_id": "Q096",
+  "area": "Teoria da Computação",
+  "payload": {
+    "solicitante_id": "comparacao-v2-smollm3-Q096",
+    "curso": "Computação",
+    "exame": "ENADE",
+    "componente": "ESPECIFICO",
+    "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+    "dificuldade": 3,
+    "competencia": "Analisar fundamentos formais da computação.",
+    "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+    "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+    "restricoes": [
+      "Gerar uma questão contextualizada e autocontida.",
+      "Avaliar uma única decisão principal.",
+      "Manter somente uma alternativa defensável como correta.",
+      "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+      "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+    ],
+    "max_tentativas": 3,
+    "max_tentativas_distratores": 3
+  },
+  "modelo": "smollm3",
+  "tentativas": [
+    {
+      "inicio_unix": 1795127047.1227255,
+      "em_andamento": false,
+      "resposta": {
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version": {
+          "id": "af1ebcd9-a739-4f56-b596-b1ef1d2a7352",
+          "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+          "version_number": 1,
+          "created_at": "2026-11-19T22:25:02.485400+00:00",
+          "question": {
+            "exame": "ENADE",
+            "enunciado": "Um compilador deve reconhecer, entre os símbolos {a,b}, os lexemas cujo número de ocorrências do símbolo 'a' seja par, independentemente da quantidade de 'b'. Considere que o reconhecedor será implementado como um autômato finito. Qual modelo de autômato é suficiente e necessário para reconhecer exatamente essa linguagem?",
+            "alternativas": [
+              "Autômato de Pila (AP)",
+              "Autômato de Pila Não Determinístico (APND)",
+              "Autômato Finito Determinístico (AFD)",
+              "Autômato de Pilha Não Determinístico (APND)",
+              "Autômato de Pila"
+            ],
+            "correta": 2,
+            "explicacao": "A linguagem descrita é regular, pois pode ser expressa por uma expressão regular ((b*ab*a)*b*). Linguagens regulares são reconhecidas por autômatos finitos determinísticos; portanto um AFD é suficiente. Embora um AFN também reconheça a linguagem, a questão pede o modelo suficiente e necessário, e o AFD representa o menor classe capaz de reconhecer todas as linguagens regulares. Autômatos de pilha (PDA) e máquinas de Turing (MT) são mais poderosos e desnecessários para esse caso.",
+            "competencia": "Analisar fundamentos formais da computação.",
+            "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+            "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+            "tem_imagem": false,
+            "recurso_visual": null,
+            "rastreio_distratores": [
+              {
+                "indice_final": 0,
+                "distrator_origem": 2
+              },
+              {
+                "indice_final": 1,
+                "distrator_origem": 1
+              },
+              {
+                "indice_final": 3,
+                "distrator_origem": 3
+              },
+              {
+                "indice_final": 4,
+                "distrator_origem": 0
+              }
+            ]
+          },
+          "provenance": {
+            "rag_id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+            "llm": "openai/gpt-oss-120b",
+            "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+            "pipeline": "sustainable-quality-v3",
+            "candidate_bank_size": 5
+          }
+        },
+        "state": "GENERATION_COMPLETED",
+        "red_flags": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: finito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "quality_warnings": [
+          {
+            "codigo": "auditoria_semantica_nao_executada",
+            "etapa": "DISTRATORES",
+            "campo": "alternativas",
+            "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+            "reparo": "DISTRATORES"
+          },
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: finito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "candidate_bank_size": 5,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "distractor_quality_gate": {
+          "enabled": false,
+          "verified": false,
+          "reason": "disabled_or_validator_unavailable"
+        },
+        "stem_locked": true
+      },
+      "segundos": 55.3863
+    }
+  ],
+  "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+  "history": {
+    "request": {
+      "id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+      "solicitante_id": "comparacao-v2-smollm3-Q096",
+      "state": "GENERATION_COMPLETED",
+      "max_attempts": 3,
+      "max_distractor_attempts": 3,
+      "attempts": 3,
+      "stem_attempts": 1,
+      "distractor_attempts": 2,
+      "created_at": "2026-11-19T22:24:07.091293+00:00",
+      "updated_at": "2026-11-19T22:25:02.504673+00:00",
+      "specification": {
+        "solicitante_id": "comparacao-v2-smollm3-Q096",
+        "curso": "Computação",
+        "exame": "ENADE",
+        "componente": "ESPECIFICO",
+        "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+        "dificuldade": 3,
+        "competencia": "Analisar fundamentos formais da computação.",
+        "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+        "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+        "restricoes": [
+          "Gerar uma questão contextualizada e autocontida.",
+          "Avaliar uma única decisão principal.",
+          "Manter somente uma alternativa defensável como correta.",
+          "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+          "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+        ]
+      }
+    },
+    "versions": [
+      {
+        "id": "af1ebcd9-a739-4f56-b596-b1ef1d2a7352",
+        "version_number": 1,
+        "created_at": "2026-11-19T22:25:02.485400+00:00"
+      }
+    ],
+    "latest_version": {
+      "id": "af1ebcd9-a739-4f56-b596-b1ef1d2a7352",
+      "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+      "version_number": 1,
+      "created_at": "2026-11-19T22:25:02.485400+00:00",
+      "question": {
+        "exame": "ENADE",
+        "enunciado": "Um compilador deve reconhecer, entre os símbolos {a,b}, os lexemas cujo número de ocorrências do símbolo 'a' seja par, independentemente da quantidade de 'b'. Considere que o reconhecedor será implementado como um autômato finito. Qual modelo de autômato é suficiente e necessário para reconhecer exatamente essa linguagem?",
+        "alternativas": [
+          "Autômato de Pila (AP)",
+          "Autômato de Pila Não Determinístico (APND)",
+          "Autômato Finito Determinístico (AFD)",
+          "Autômato de Pilha Não Determinístico (APND)",
+          "Autômato de Pila"
+        ],
+        "correta": 2,
+        "explicacao": "A linguagem descrita é regular, pois pode ser expressa por uma expressão regular ((b*ab*a)*b*). Linguagens regulares são reconhecidas por autômatos finitos determinísticos; portanto um AFD é suficiente. Embora um AFN também reconheça a linguagem, a questão pede o modelo suficiente e necessário, e o AFD representa o menor classe capaz de reconhecer todas as linguagens regulares. Autômatos de pilha (PDA) e máquinas de Turing (MT) são mais poderosos e desnecessários para esse caso.",
+        "competencia": "Analisar fundamentos formais da computação.",
+        "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+        "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+        "tem_imagem": false,
+        "recurso_visual": null,
+        "rastreio_distratores": [
+          {
+            "indice_final": 0,
+            "distrator_origem": 2
+          },
+          {
+            "indice_final": 1,
+            "distrator_origem": 1
+          },
+          {
+            "indice_final": 3,
+            "distrator_origem": 3
+          },
+          {
+            "indice_final": 4,
+            "distrator_origem": 0
+          }
+        ]
+      },
+      "provenance": {
+        "rag_id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+        "llm": "openai/gpt-oss-120b",
+        "slm": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+        "pipeline": "sustainable-quality-v3",
+        "candidate_bank_size": 5
+      }
+    },
+    "artifacts": [
+      {
+        "id": 5199,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "REFERENCE",
+        "created_at": "2026-11-19T22:24:08.634969+00:00",
+        "payload": {
+          "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+          "texto": "[Fonte 1: seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares | Teoria da Computação | Autômatos finitos e expressões regulares]\nAutômatos finitos determinísticos e não determinísticos reconhecem exatamente as linguagens regulares; expressões regulares possuem poder expressivo equivalente para essa classe.\n\n[Fonte 2: seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha | Teoria da Computação | Gramáticas livres de contexto e pilha]\nGramáticas livres de contexto descrevem uma classe mais expressiva que linguagens regulares. Autômatos de pilha reconhecem linguagens livres de contexto e usam uma pilha como memória auxiliar.",
+          "exame": "ACERVO_CONCEITUAL_HAILA",
+          "ano": 2026,
+          "metadados": {
+            "curso": "Computação",
+            "componente": "ESPECIFICO",
+            "area": "Teoria da Computação",
+            "subarea": "Linguagens Regulares",
+            "habilidade": "Relacionar modelos para linguagens regulares",
+            "objeto_conhecimento": "Autômatos finitos e expressões regulares",
+            "palavras_chave": [
+              "DFA",
+              "NFA",
+              "expressão regular",
+              "linguagem regular"
+            ],
+            "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+            "fonte_tipo": "sintese_conceitual_curada",
+            "origem": "HAILA_SEED_ENADE_POSCOMP_2026",
+            "linha": 107,
+            "corpus": "/app/backend/fontes_rag.jsonl",
+            "retrieval": "hybrid-bm25-phrase-fuzzy-metadata-v4",
+            "area_inferida": null,
+            "top_k": 2,
+            "fontes_ids": [
+              "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+              "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha"
+            ],
+            "fontes": [
+              {
+                "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+                "area": "Teoria da Computação",
+                "subarea": "Linguagens Regulares",
+                "objeto_conhecimento": "Autômatos finitos e expressões regulares",
+                "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+                "score": 37.989262,
+                "focus_coverage": 0.75,
+                "termos_recuperados": [
+                  "automatos",
+                  "automatos__finitos",
+                  "finitos",
+                  "linguagens",
+                  "modelos",
+                  "reconhecem",
+                  "relacionar",
+                  "relacionar__modelos"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "classes",
+                    "documento": "classe",
+                    "score": 0.923
+                  }
+                ]
+              },
+              {
+                "id": "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha",
+                "area": "Teoria da Computação",
+                "subarea": "Linguagens Livres de Contexto",
+                "objeto_conhecimento": "Gramáticas livres de contexto e pilha",
+                "referencia": "SIPSER, M. Introduction to the Theory of Computation.",
+                "score": 17.241933,
+                "focus_coverage": 0.5,
+                "termos_recuperados": [
+                  "automatos",
+                  "linguagens",
+                  "reconhecem",
+                  "relacionar"
+                ],
+                "fuzzy": [
+                  {
+                    "consulta": "classes",
+                    "documento": "classe",
+                    "score": 0.923
+                  }
+                ]
+              }
+            ],
+            "candidatas_relevantes": 2,
+            "consulta_normalizada": [
+              "automatos",
+              "classes",
+              "finitos",
+              "formais",
+              "fundamentos",
+              "linguagens",
+              "modelos",
+              "reconhecem",
+              "reconhecimento",
+              "relacionar"
+            ],
+            "ranking": [
+              {
+                "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares",
+                "score": 37.989262,
+                "area": "Teoria da Computação"
+              },
+              {
+                "id": "seed-teoria-da-computao-gramticas-livres-de-contexto-e-pilha",
+                "score": 17.241933,
+                "area": "Teoria da Computação"
+              }
+            ],
+            "query_fingerprint": "b44ee5516ad05f7c"
+          }
+        },
+        "provenance": {}
+      },
+      {
+        "id": 5200,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "STEM",
+        "created_at": "2026-11-19T22:24:11.984701+00:00",
+        "payload": {
+          "enunciado": "Um compilador deve reconhecer, entre os símbolos {a,b}, os lexemas cujo número de ocorrências do símbolo 'a' seja par, independentemente da quantidade de 'b'. Considere que o reconhecedor será implementado como um autômato finito. Qual modelo de autômato é suficiente e necessário para reconhecer exatamente essa linguagem?",
+          "resposta_correta": "Autômato Finito Determinístico (AFD)",
+          "explicacao": "A linguagem descrita é regular, pois pode ser expressa por uma expressão regular ((b*ab*a)*b*). Linguagens regulares são reconhecidas por autômatos finitos determinísticos; portanto um AFD é suficiente. Embora um AFN também reconheça a linguagem, a questão pede o modelo suficiente e necessário, e o AFD representa o menor classe capaz de reconhecer todas as linguagens regulares. Autômatos de pilha (PDA) e máquinas de Turing (MT) são mais poderosos e desnecessários para esse caso.",
+          "competencia": "Analisar fundamentos formais da computação.",
+          "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+          "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1068,
+            "total_tokens": 3203
+          }
+        }
+      },
+      {
+        "id": 5201,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "STEM_CHECKPOINT",
+        "created_at": "2026-11-19T22:24:11.997908+00:00",
+        "payload": {
+          "enunciado": "Um compilador deve reconhecer, entre os símbolos {a,b}, os lexemas cujo número de ocorrências do símbolo 'a' seja par, independentemente da quantidade de 'b'. Considere que o reconhecedor será implementado como um autômato finito. Qual modelo de autômato é suficiente e necessário para reconhecer exatamente essa linguagem?",
+          "resposta_correta": "Autômato Finito Determinístico (AFD)",
+          "explicacao": "A linguagem descrita é regular, pois pode ser expressa por uma expressão regular ((b*ab*a)*b*). Linguagens regulares são reconhecidas por autômatos finitos determinísticos; portanto um AFD é suficiente. Embora um AFN também reconheça a linguagem, a questão pede o modelo suficiente e necessário, e o AFD representa o menor classe capaz de reconhecer todas as linguagens regulares. Autômatos de pilha (PDA) e máquinas de Turing (MT) são mais poderosos e desnecessários para esse caso.",
+          "competencia": "Analisar fundamentos formais da computação.",
+          "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+          "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+          "tem_imagem": false,
+          "recurso_visual": null
+        },
+        "provenance": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1068,
+            "total_tokens": 3203
+          },
+          "locked": true,
+          "quality_flags": [],
+          "policy": "one_remote_stem_then_local_incremental_completion"
+        }
+      },
+      {
+        "id": 5202,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T22:24:37.687706+00:00",
+        "payload": [
+          {
+            "texto": "Autômato Finito Não Determinístico (AFND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Finito Determinístico (APFD)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 4,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 4
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 4,
+            "target_count": 4,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 380,
+                "output_tokens": 63,
+                "atingiu_limite": false,
+                "segundos": 25.567,
+                "amostra": 1,
+                "do_sample": false,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 380,
+                  "prompt_ms": 18013.713,
+                  "prompt_per_token_ms": 47.40450789473684,
+                  "prompt_per_second": 21.095040206313932,
+                  "predicted_n": 63,
+                  "predicted_ms": 7477.874,
+                  "predicted_per_token_ms": 120.61087096774193,
+                  "predicted_per_second": 8.291126595607254
+                },
+                "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila\", \"Autômato de Pila Não Determinístico (APND)\", \"Autômato de Pila Finito Determinístico (APFD)\"]}",
+                "rejeicoes": []
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 380,
+              "output_tokens": 63,
+              "total_tokens": 443
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 4,
+          "round": 1,
+          "missing_before": 4
+        }
+      },
+      {
+        "id": 5203,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T22:24:37.697085+00:00",
+        "payload": {
+          "texto": "Autômato Finito Não Determinístico (AFND)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 0,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Autômato Finito Não Determinístico (AFND)\" similaridade=0.932",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Autômato Finito Não Determinístico (AFND)"
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.567,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 18013.713,
+                    "prompt_per_token_ms": 47.40450789473684,
+                    "prompt_per_second": 21.095040206313932,
+                    "predicted_n": 63,
+                    "predicted_ms": 7477.874,
+                    "predicted_per_token_ms": 120.61087096774193,
+                    "predicted_per_second": 8.291126595607254
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila\", \"Autômato de Pila Não Determinístico (APND)\", \"Autômato de Pila Finito Determinístico (APFD)\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 63,
+                "total_tokens": 443
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 5204,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T22:24:37.702641+00:00",
+        "payload": {
+          "texto": "Autômato de Pila",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.567,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 18013.713,
+                    "prompt_per_token_ms": 47.40450789473684,
+                    "prompt_per_second": 21.095040206313932,
+                    "predicted_n": 63,
+                    "predicted_ms": 7477.874,
+                    "predicted_per_token_ms": 120.61087096774193,
+                    "predicted_per_second": 8.291126595607254
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila\", \"Autômato de Pila Não Determinístico (APND)\", \"Autômato de Pila Finito Determinístico (APFD)\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 63,
+                "total_tokens": 443
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 5205,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T22:24:37.706861+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 1,
+          "active_count": 1,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 5206,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T22:24:37.712313+00:00",
+        "payload": {
+          "texto": "Autômato de Pila Não Determinístico (APND)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 2,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.567,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 18013.713,
+                    "prompt_per_token_ms": 47.40450789473684,
+                    "prompt_per_second": 21.095040206313932,
+                    "predicted_n": 63,
+                    "predicted_ms": 7477.874,
+                    "predicted_per_token_ms": 120.61087096774193,
+                    "predicted_per_second": 8.291126595607254
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila\", \"Autômato de Pila Não Determinístico (APND)\", \"Autômato de Pila Finito Determinístico (APFD)\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 63,
+                "total_tokens": 443
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 5207,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T22:24:37.717085+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 1,
+          "accepted_total": 2,
+          "active_count": 2,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 5208,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_REJECTED",
+        "created_at": "2026-11-19T22:24:37.726529+00:00",
+        "payload": {
+          "texto": "Autômato de Pila Finito Determinístico (APFD)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 1,
+          "index": 3,
+          "flags": [
+            {
+              "codigo": "distrator_parafraseia_gabarito",
+              "etapa": "DISTRATORES",
+              "campo": "distratores[0]",
+              "evidencia": "distratores[0]=\"Autômato de Pila Finito Determinístico (APFD)\" similaridade=0.883",
+              "reparo": "DISTRATORES",
+              "alternativa_rejeitada": "Autômato de Pila Finito Determinístico (APFD)"
+            }
+          ],
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 4,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 4
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 4,
+              "target_count": 4,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 63,
+                  "atingiu_limite": false,
+                  "segundos": 25.567,
+                  "amostra": 1,
+                  "do_sample": false,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 18013.713,
+                    "prompt_per_token_ms": 47.40450789473684,
+                    "prompt_per_second": 21.095040206313932,
+                    "predicted_n": 63,
+                    "predicted_ms": 7477.874,
+                    "predicted_per_token_ms": 120.61087096774193,
+                    "predicted_per_second": 8.291126595607254
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila\", \"Autômato de Pila Não Determinístico (APND)\", \"Autômato de Pila Finito Determinístico (APFD)\"]}",
+                  "rejeicoes": []
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 63,
+                "total_tokens": 443
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 4
+          }
+        }
+      },
+      {
+        "id": 5209,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_BATCH",
+        "created_at": "2026-11-19T22:25:02.438742+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila (AP)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pilha Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Finito (APF)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+          "familia": "resposta_curta",
+          "roteador": "hybrid-v10-incremental",
+          "modo_incremental": true,
+          "target_count": 2,
+          "fontes": [
+            {
+              "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adicionados": 3
+            }
+          ],
+          "slm": {
+            "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+            "adapter_path": "/app/adapters/smollm3-haila-v3",
+            "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+            "prompt_version": "smollm3-v3-exato",
+            "sampling_policy": "ordinal_por_nucleo-v2",
+            "normalizacoes": [
+              "string->objeto",
+              "string->objeto",
+              "string->objeto",
+              "string->objeto"
+            ],
+            "amostras": 1,
+            "candidatos_gerados": 3,
+            "target_count": 2,
+            "modo_incremental": true,
+            "rastros_smollm3": [
+              {
+                "input_tokens": 380,
+                "output_tokens": 62,
+                "atingiu_limite": false,
+                "segundos": 24.627,
+                "amostra": 2,
+                "do_sample": true,
+                "engine": "llama.cpp-cpu",
+                "max_new_tokens": 768,
+                "max_input_tokens": 2048,
+                "quantizacao": "Q4_K_M+LoRA-F16",
+                "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                "lora_scale": 1.0,
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 380,
+                  "prompt_ms": 15984.382,
+                  "prompt_per_token_ms": 42.06416315789473,
+                  "prompt_per_second": 23.77320562033615,
+                  "predicted_n": 62,
+                  "predicted_ms": 8581.223,
+                  "predicted_per_token_ms": 140.6757868852459,
+                  "predicted_per_second": 7.108543852082623
+                },
+                "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila (AP)\", \"Autômato de Pilha Não Determinístico (APND)\", \"Autômato de Pila Finito (APF)\"]}",
+                "rejeicoes": [
+                  {
+                    "texto": "Autômato Finito Não Determinístico (AFND)",
+                    "motivo": "vazio_copia_ou_repeticao"
+                  }
+                ]
+              }
+            ],
+            "semantica": "nao_certificada_pelo_carregador",
+            "device": "cpu-llamacpp",
+            "quantizacao": "Q4_K_M+LoRA-F16",
+            "token_usage_local": {
+              "input_tokens": 380,
+              "output_tokens": 62,
+              "total_tokens": 442
+            }
+          },
+          "pos_filtro_rejeitados": [],
+          "candidatos_no_lote": 3,
+          "round": 2,
+          "missing_before": 2
+        }
+      },
+      {
+        "id": 5210,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T22:25:02.444319+00:00",
+        "payload": {
+          "texto": "Autômato de Pila (AP)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 0,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 62,
+                  "atingiu_limite": false,
+                  "segundos": 24.627,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 15984.382,
+                    "prompt_per_token_ms": 42.06416315789473,
+                    "prompt_per_second": 23.77320562033615,
+                    "predicted_n": 62,
+                    "predicted_ms": 8581.223,
+                    "predicted_per_token_ms": 140.6757868852459,
+                    "predicted_per_second": 7.108543852082623
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila (AP)\", \"Autômato de Pilha Não Determinístico (APND)\", \"Autômato de Pila Finito (APF)\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Autômato Finito Não Determinístico (AFND)",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 62,
+                "total_tokens": 442
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 5211,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T22:25:02.449016+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila (AP)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 3,
+          "active_count": 3,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 5212,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_ACCEPTED",
+        "created_at": "2026-11-19T22:25:02.455302+00:00",
+        "payload": {
+          "texto": "Autômato de Pilha Não Determinístico (APND)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 1,
+          "role": "active",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 62,
+                  "atingiu_limite": false,
+                  "segundos": 24.627,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 15984.382,
+                    "prompt_per_token_ms": 42.06416315789473,
+                    "prompt_per_second": 23.77320562033615,
+                    "predicted_n": 62,
+                    "predicted_ms": 8581.223,
+                    "predicted_per_token_ms": 140.6757868852459,
+                    "predicted_per_second": 7.108543852082623
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila (AP)\", \"Autômato de Pilha Não Determinístico (APND)\", \"Autômato de Pila Finito (APF)\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Autômato Finito Não Determinístico (AFND)",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 62,
+                "total_tokens": 442
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 5213,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T22:25:02.459874+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila (AP)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pilha Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 4,
+          "active_count": 4,
+          "reserve_count": 0,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 5214,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_CANDIDATE_RESERVE",
+        "created_at": "2026-11-19T22:25:02.465455+00:00",
+        "payload": {
+          "texto": "Autômato de Pila Finito (APF)",
+          "erro": "",
+          "por_que_e_falso": ""
+        },
+        "provenance": {
+          "round": 2,
+          "index": 2,
+          "role": "reserve",
+          "source": {
+            "modelo": "hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3)",
+            "familia": "resposta_curta",
+            "roteador": "hybrid-v10-incremental",
+            "modo_incremental": true,
+            "target_count": 2,
+            "fontes": [
+              {
+                "fonte": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+                "adicionados": 3
+              }
+            ],
+            "slm": {
+              "modelo": "HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3",
+              "adapter_path": "/app/adapters/smollm3-haila-v3",
+              "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+              "prompt_version": "smollm3-v3-exato",
+              "sampling_policy": "ordinal_por_nucleo-v2",
+              "normalizacoes": [
+                "string->objeto",
+                "string->objeto",
+                "string->objeto",
+                "string->objeto"
+              ],
+              "amostras": 1,
+              "candidatos_gerados": 3,
+              "target_count": 2,
+              "modo_incremental": true,
+              "rastros_smollm3": [
+                {
+                  "input_tokens": 380,
+                  "output_tokens": 62,
+                  "atingiu_limite": false,
+                  "segundos": 24.627,
+                  "amostra": 2,
+                  "do_sample": true,
+                  "engine": "llama.cpp-cpu",
+                  "max_new_tokens": 768,
+                  "max_input_tokens": 2048,
+                  "quantizacao": "Q4_K_M+LoRA-F16",
+                  "llama_commit": "0a76757469ea94ad5f88d14e18cc7370b9931f99",
+                  "base_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+                  "base_gguf_sha256": "b40e9d770651985f1bbd54e3f381702b1fc5c00d3f6a0391620fedd67328d993",
+                  "adapter_gguf_sha256": "a2e3c416c566a98e1f549552ec1ed3ac8431900fe0c3d46be9fc3dbea3182e34",
+                  "lora_scale": 1.0,
+                  "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 380,
+                    "prompt_ms": 15984.382,
+                    "prompt_per_token_ms": 42.06416315789473,
+                    "prompt_per_second": 23.77320562033615,
+                    "predicted_n": 62,
+                    "predicted_ms": 8581.223,
+                    "predicted_per_token_ms": 140.6757868852459,
+                    "predicted_per_second": 7.108543852082623
+                  },
+                  "resposta_bruta": "{\"distratores\": [\"Autômato Finito Não Determinístico (AFND)\", \"Autômato de Pila (AP)\", \"Autômato de Pilha Não Determinístico (APND)\", \"Autômato de Pila Finito (APF)\"]}",
+                  "rejeicoes": [
+                    {
+                      "texto": "Autômato Finito Não Determinístico (AFND)",
+                      "motivo": "vazio_copia_ou_repeticao"
+                    }
+                  ]
+                }
+              ],
+              "semantica": "nao_certificada_pelo_carregador",
+              "device": "cpu-llamacpp",
+              "quantizacao": "Q4_K_M+LoRA-F16",
+              "token_usage_local": {
+                "input_tokens": 380,
+                "output_tokens": 62,
+                "total_tokens": 442
+              }
+            },
+            "pos_filtro_rejeitados": [],
+            "candidatos_no_lote": 3
+          }
+        }
+      },
+      {
+        "id": 5215,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTOR_POOL_CHECKPOINT",
+        "created_at": "2026-11-19T22:25:02.470723+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila (AP)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pilha Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Finito (APF)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "round": 2,
+          "accepted_total": 5,
+          "active_count": 4,
+          "reserve_count": 1,
+          "required": 4,
+          "bank_max": 6
+        }
+      },
+      {
+        "id": 5216,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DISTRACTORS",
+        "created_at": "2026-11-19T22:25:02.477757+00:00",
+        "payload": [
+          {
+            "texto": "Autômato de Pila",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pila (AP)",
+            "erro": "",
+            "por_que_e_falso": ""
+          },
+          {
+            "texto": "Autômato de Pilha Não Determinístico (APND)",
+            "erro": "",
+            "por_que_e_falso": ""
+          }
+        ],
+        "provenance": {
+          "modelo": "best-of-n(hybrid-v9(HuggingFaceTB/SmolLM3-3B+LoRA:smollm3-haila-v3))",
+          "modo_incremental": true,
+          "candidate_bank_size": 5,
+          "selection": {
+            "modelo": "quality_verified_active_pool",
+            "indices_selecionados": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reserve_count": 1
+          },
+          "legacy_attempt_limit_used_as_terminal": false
+        }
+      },
+      {
+        "id": 5217,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "DETERMINISTIC_RED_FLAGS",
+        "created_at": "2026-11-19T22:25:02.493913+00:00",
+        "payload": [
+          {
+            "codigo": "iwf_repeticao_entrega_gabarito",
+            "etapa": "DETERMINISTICA",
+            "campo": "enunciado",
+            "evidencia": "termos exclusivos repetidos no gabarito: finito",
+            "reparo": "NUCLEO"
+          }
+        ],
+        "provenance": {
+          "modelo": "haila-deterministic-redflags-v3",
+          "catalog_version": "haila-redflags-3.1.0",
+          "tipo": "deterministico",
+          "policy": "advisory_after_structural_validation"
+        }
+      },
+      {
+        "id": 5218,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "kind": "QUALITY_SUMMARY",
+        "created_at": "2026-11-19T22:25:02.500436+00:00",
+        "payload": {
+          "warnings": [
+            {
+              "codigo": "auditoria_semantica_nao_executada",
+              "etapa": "DISTRATORES",
+              "campo": "alternativas",
+              "evidencia": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+              "reparo": "DISTRATORES"
+            },
+            {
+              "codigo": "iwf_repeticao_entrega_gabarito",
+              "etapa": "DETERMINISTICA",
+              "campo": "enunciado",
+              "evidencia": "termos exclusivos repetidos no gabarito: finito",
+              "reparo": "NUCLEO"
+            }
+          ],
+          "warning_count": 2,
+          "candidate_bank_size": 5,
+          "stem_locked": true,
+          "jev_completed": false,
+          "distractor_quality_gate": {
+            "enabled": false,
+            "verified": false,
+            "reason": "disabled_or_validator_unavailable"
+          },
+          "active_distractors": 4,
+          "reserve_distractors": 1
+        },
+        "provenance": {
+          "policy": "professor_final_decision",
+          "full_regeneration_on_warning": false
+        }
+      }
+    ],
+    "red_flags": [
+      {
+        "id": 349,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Autômato Finito Não Determinístico (AFND)\" similaridade=0.932",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T22:24:37.693684+00:00"
+      },
+      {
+        "id": 350,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "code": "distrator_parafraseia_gabarito",
+        "stage": "DISTRATORES",
+        "field": "distratores[0]",
+        "evidence": "distratores[0]=\"Autômato de Pila Finito Determinístico (APFD)\" similaridade=0.883",
+        "repair_target": "DISTRATORES",
+        "created_at": "2026-11-19T22:24:37.722771+00:00"
+      },
+      {
+        "id": 351,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "code": "iwf_repeticao_entrega_gabarito",
+        "stage": "DETERMINISTICA",
+        "field": "enunciado",
+        "evidence": "termos exclusivos repetidos no gabarito: finito",
+        "repair_target": "NUCLEO",
+        "created_at": "2026-11-19T22:25:02.497572+00:00"
+      }
+    ],
+    "events": [
+      {
+        "id": 2778,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version_id": null,
+        "from_state": null,
+        "to_state": "REQUESTED",
+        "component": "HAILA",
+        "reason": "solicitação registrada",
+        "created_at": "2026-11-19T22:24:07.092677+00:00",
+        "evidence": {
+          "solicitante_id": "comparacao-v2-smollm3-Q096",
+          "curso": "Computação",
+          "exame": "ENADE",
+          "componente": "ESPECIFICO",
+          "objetivo_pedagogico": "Relacionar modelos de autômatos às classes de linguagens que reconhecem.",
+          "dificuldade": 3,
+          "competencia": "Analisar fundamentos formais da computação.",
+          "habilidade": "Distinguir modelos de reconhecimento de linguagens formais.",
+          "objeto_conhecimento": "Autômatos finitos e linguagens formais.",
+          "restricoes": [
+            "Gerar uma questão contextualizada e autocontida.",
+            "Avaliar uma única decisão principal.",
+            "Manter somente uma alternativa defensável como correta.",
+            "Produzir quatro distratores plausíveis e do mesmo nível conceitual do gabarito.",
+            "Evitar pistas lexicais, alternativas absurdas e formulações ambíguas."
+          ]
+        }
+      },
+      {
+        "id": 2779,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version_id": null,
+        "from_state": "REQUESTED",
+        "to_state": "REFERENCE_RETRIEVED",
+        "component": "HAILA_RAG",
+        "reason": "referência recuperada",
+        "created_at": "2026-11-19T22:24:08.641291+00:00",
+        "evidence": {
+          "id": "seed-teoria-da-computao-autmatos-finitos-e-expresses-regulares"
+        }
+      },
+      {
+        "id": 2780,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version_id": null,
+        "from_state": "REFERENCE_RETRIEVED",
+        "to_state": "STEM_GENERATED",
+        "component": "HAILA_LLM",
+        "reason": "núcleo gerado",
+        "created_at": "2026-11-19T22:24:11.990668+00:00",
+        "evidence": {
+          "modelo": "openai/gpt-oss-120b",
+          "prompt_version": "enade-stem-1.2.0",
+          "token_usage_remote": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1068,
+            "total_tokens": 3203
+          }
+        }
+      },
+      {
+        "id": 2781,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version_id": null,
+        "from_state": "STEM_GENERATED",
+        "to_state": "DISTRACTORS_GENERATED",
+        "component": "HAILA_SLM",
+        "reason": "quatro distratores válidos reunidos incrementalmente",
+        "created_at": "2026-11-19T22:25:02.482110+00:00",
+        "evidence": {
+          "candidate_bank_size": 5,
+          "selected": 4
+        }
+      },
+      {
+        "id": 2782,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version_id": "af1ebcd9-a739-4f56-b596-b1ef1d2a7352",
+        "from_state": "DISTRACTORS_GENERATED",
+        "to_state": "ITEM_ASSEMBLED",
+        "component": "HAILA_ASSEMBLER",
+        "reason": "item montado a partir de checkpoints",
+        "created_at": "2026-11-19T22:25:02.490153+00:00",
+        "evidence": {
+          "candidate_bank_size": 5
+        }
+      },
+      {
+        "id": 2783,
+        "request_id": "bf788716-9b07-4ea6-aefb-7ccea6d673ec",
+        "version_id": "af1ebcd9-a739-4f56-b596-b1ef1d2a7352",
+        "from_state": "ITEM_ASSEMBLED",
+        "to_state": "GENERATION_COMPLETED",
+        "component": "HAILA_QUALITY",
+        "reason": "geração concluída com alertas preservados para revisão humana",
+        "created_at": "2026-11-19T22:25:02.504907+00:00",
+        "evidence": {
+          "warning_count": 2,
+          "candidate_bank_size": 5,
+          "stem_reused": true
+        }
+      }
+    ],
+    "reviews": [],
+    "quality_trace": {
+      "final_warnings": [
+        {
+          "code": "auditoria_semantica_nao_executada",
+          "stage": "DISTRATORES",
+          "field": "alternativas",
+          "evidence": "Auditor semântico desativado ou indisponível; plausibilidade e unicidade semântica exigem avaliação separada.",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: finito",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "final_warning_count": 2,
+      "historical_red_flags": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Autômato Finito Não Determinístico (AFND)\" similaridade=0.932",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Autômato de Pila Finito Determinístico (APFD)\" similaridade=0.883",
+          "repair_target": "DISTRATORES"
+        },
+        {
+          "code": "iwf_repeticao_entrega_gabarito",
+          "stage": "DETERMINISTICA",
+          "field": "enunciado",
+          "evidence": "termos exclusivos repetidos no gabarito: finito",
+          "repair_target": "NUCLEO"
+        }
+      ],
+      "historical_red_flag_count": 3,
+      "treated_occurrences": [
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Autômato Finito Não Determinístico (AFND)\" similaridade=0.932",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Autômato Finito Não Determinístico (AFND)",
+          "action": "distrator_rejeitado"
+        },
+        {
+          "code": "distrator_parafraseia_gabarito",
+          "stage": "DISTRATORES",
+          "field": "distratores[0]",
+          "evidence": "distratores[0]=\"Autômato de Pila Finito Determinístico (APFD)\" similaridade=0.883",
+          "repair_target": "DISTRATORES",
+          "type": "red_flag_tratada",
+          "candidate": "Autômato de Pila Finito Determinístico (APFD)",
+          "action": "distrator_rejeitado"
+        }
+      ],
+      "treated_occurrence_count": 2,
+      "reserve_promotions": [],
+      "reserve_promotion_count": 0,
+      "metrics": {
+        "stem_attempts": 1,
+        "slm_calls": 2,
+        "distractor_batches": 2,
+        "candidates_generated": 7,
+        "candidates_accepted_active": 4,
+        "candidates_saved_as_reserve": 1,
+        "structural_rejections": 2,
+        "quality_rejections": 0,
+        "quality_gate_checks": 0,
+        "active_distractors": 4,
+        "reserve_distractors": 1,
+        "candidate_bank_size": 5,
+        "duration_seconds": 55.41
+      }
+    }
+  },
+  "estado": "GENERATION_COMPLETED",
+  "finalizado": true
+}
