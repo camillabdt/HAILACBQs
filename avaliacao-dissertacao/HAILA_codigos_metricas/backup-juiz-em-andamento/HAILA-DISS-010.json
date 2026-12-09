@@ -1,0 +1,75 @@
+{
+  "id": "HAILA-DISS-010",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Mantém a propriedade de heap (max‑heap).",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que um heap binário mantém ordem parcial e que em um max‑heap o maior elemento fica na raiz, indicando a presença da propriedade de heap."
+      },
+      {
+        "texto": "Coloca o elemento de maior prioridade na raiz.",
+        "sustentada": true,
+        "justificativa": "O contexto indica que, em um max‑heap, o maior elemento fica na raiz; a afirmação associa \"maior elemento\" à prioridade, o que está implícito no contexto."
+      },
+      {
+        "texto": "Um heap binário, especificamente um max‑heap, garante que o maior elemento esteja sempre na raiz.",
+        "sustentada": true,
+        "justificativa": "O contexto declara explicitamente que em um max‑heap o maior elemento fica na raiz, confirmando a garantia."
+      },
+      {
+        "texto": "O maior elemento é o de maior prioridade.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona \"maior elemento\" mas não relaciona esse conceito a \"prioridade\"."
+      },
+      {
+        "texto": "Permite sua remoção em O(log n).",
+        "sustentada": true,
+        "justificativa": "O contexto informa que inserção e remoção do elemento prioritário custam O(log n)."
+      },
+      {
+        "texto": "As operações de inserção mantêm a ordem parcial do heap.",
+        "sustentada": false,
+        "justificativa": "O contexto descreve a ordem parcial do heap, mas não afirma explicitamente que a inserção a preserva."
+      },
+      {
+        "texto": "As operações de remoção mantêm a ordem parcial do heap.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona explicitamente que a remoção preserva a ordem parcial."
+      },
+      {
+        "texto": "Essas operações atendem ao requisito de desempenho da fila de prioridade.",
+        "sustentada": false,
+        "justificativa": "O contexto fornece custos O(log n) mas não faz referência ao requisito de desempenho da fila de prioridade."
+      },
+      {
+        "texto": "Outras estruturas (lista ordenada, árvore de busca ou vetor ordenado) não oferecem ambas as operações no mesmo custo logarítmico.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona outras estruturas nem compara seus custos."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto descreve a propriedade de ordem parcial de um heap, a posição do maior elemento em um max‑heap e os custos O(log n) de inserção e remoção, informações essenciais para relacionar heaps a prioridades e responder à questão sobre a propriedade que torna a estrutura adequada para uma fila de prioridade."
+    }
+  },
+  "suporte_factual": 0.4444444444444444,
+  "uso_tokens": {
+    "completion_tokens": 1958,
+    "prompt_tokens": 608,
+    "total_tokens": 2566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1396,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.309828369,
+    "prompt_time": 0.034047606,
+    "completion_time": 4.091311878,
+    "total_time": 4.125359484
+  },
+  "segundos": 4.59,
+  "modelo": "openai/gpt-oss-120b"
+}

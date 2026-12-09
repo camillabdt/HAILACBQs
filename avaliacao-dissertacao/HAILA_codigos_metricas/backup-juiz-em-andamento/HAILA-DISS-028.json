@@ -1,0 +1,60 @@
+{
+  "id": "HAILA-DISS-028",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O algoritmo deve relatar a existência de um ciclo de peso negativo alcançável a partir de s.",
+        "sustentada": true,
+        "justificativa": "O contexto indica que o Bellman‑Ford pode detectar ciclo negativo alcançável quando ainda há relaxação possível após as passagens previstas, o que sustenta a conclusão de que o algoritmo deve relatar tal ciclo."
+      },
+      {
+        "texto": "Bellman‑Ford realiza |V|-1 passagens relaxando todas as arestas;",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que o algoritmo relaxa repetidamente as arestas, mas não especifica o número de passagens (|V|-1)."
+      },
+      {
+        "texto": "se após essas passagens ainda houver alguma aresta que possa ser relaxada, isso indica a presença de um ciclo de peso negativo que é alcançável a partir da fonte.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que o algoritmo pode detectar ciclo negativo alcançável quando uma relaxação ainda é possível após as passagens previstas, corroborando a afirmação."
+      },
+      {
+        "texto": "No grafo descrito, o caminho s→a→b→c→a tem peso 4+(-6)+3+2=3,",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não contém informações sobre o grafo específico nem sobre os pesos das arestas, portanto não há suporte para essa afirmação."
+      },
+      {
+        "texto": "mas ao relaxar novamente a aresta (a,b) o peso pode ser reduzido indefinidamente, revelando um ciclo de peso negativo.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a aresta (a,b) nem descreve redução indefinida de peso; assim a afirmação não é sustentada."
+      },
+      {
+        "texto": "Portanto o algoritmo deve sinalizar que há um ciclo negativo alcançável.",
+        "sustentada": true,
+        "justificativa": "Com base no que o contexto indica sobre a capacidade de detecção de ciclos negativos quando ainda há relaxação possível, a conclusão de que o algoritmo deve sinalizar tal ciclo está apoiada."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto aborda diretamente as propriedades fundamentais do algoritmo Bellman‑Ford relacionadas a pesos negativos e à detecção de ciclos negativos, que são exatamente o foco do objetivo pedagógico e da questão proposta."
+    }
+  },
+  "suporte_factual": 0.5,
+  "uso_tokens": {
+    "completion_tokens": 1567,
+    "prompt_tokens": 698,
+    "total_tokens": 2265,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1053,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.208479752,
+    "prompt_time": 0.039173253,
+    "completion_time": 3.300615822,
+    "total_time": 3.339789075
+  },
+  "segundos": 3.687,
+  "modelo": "openai/gpt-oss-120b"
+}

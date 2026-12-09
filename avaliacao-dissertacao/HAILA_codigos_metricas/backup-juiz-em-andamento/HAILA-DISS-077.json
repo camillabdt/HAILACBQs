@@ -1,0 +1,53 @@
+{
+  "id": "HAILA-DISS-077",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Na hierarquia do DNS, apenas o servidor que contém a zona \"exemplo.com\" tem autoridade direta sobre esse domínio.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que DNS é hierárquico, mas não afirma que somente o servidor que contém a zona tem autoridade direta."
+      },
+      {
+        "texto": "Esse servidor armazena os registros definitivos (A, AAAA, MX etc.) para os nomes dentro da zona.",
+        "sustentada": false,
+        "justificativa": "O contexto lista tipos de registros (A, AAAA) mas não indica que o servidor autoritativo armazena os registros definitivos."
+      },
+      {
+        "texto": "Os servidores raiz e TLD são apenas delegadores que apontam para servidores autoritativos de níveis inferiores.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona servidores raiz nem servidores TLD."
+      },
+      {
+        "texto": "O resolver recursivo apenas encaminha a consulta sem autoridade sobre a zona consultada.",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre o papel do resolver recursivo."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.5,
+      "justificativa": "O contexto indica que DNS é um sistema distribuído e hierárquico e descreve tipos de registros, o que está relacionado ao objetivo de explicar a resolução hierárquica de nomes. Contudo, não fornece detalhes sobre autoridade de servidores, delegação ou o papel do resolver recursivo, limitando sua pertinência direta à questão."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1411,
+    "prompt_tokens": 657,
+    "total_tokens": 2068,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1081,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.242560969,
+    "prompt_time": 0.362228149,
+    "completion_time": 3.121040055,
+    "total_time": 3.483268204
+  },
+  "segundos": 3.805,
+  "modelo": "openai/gpt-oss-120b"
+}

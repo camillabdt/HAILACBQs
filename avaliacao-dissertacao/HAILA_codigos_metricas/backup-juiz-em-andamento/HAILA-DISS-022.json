@@ -1,0 +1,108 @@
+{
+  "id": "HAILA-DISS-022",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Prim mantém um conjunto de vértices já conectados.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que \"Prim expande uma árvore a partir de um conjunto já conectado\", o que implica a existência de um conjunto de vértices já conectados."
+      },
+      {
+        "texto": "Prim, a cada iteração, escolhe a aresta de menor peso que liga esse conjunto a um vértice externo.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a escolha da aresta de menor peso, apenas que Prim expande a partir de um conjunto conectado."
+      },
+      {
+        "texto": "Kruskal mantém um conjunto de componentes.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve a manutenção de componentes por Kruskal."
+      },
+      {
+        "texto": "Kruskal, a cada iteração, escolhe a aresta de menor peso que une duas componentes distintas.",
+        "sustentada": true,
+        "justificativa": "O contexto indica que Kruskal \"escolhe arestas em ordem crescente evitando ciclos\", o que equivale a escolher a menor aresta que conecta componentes distintas a cada passo."
+      },
+      {
+        "texto": "Prim garante conectividade expandindo gradualmente uma única componente.",
+        "sustentada": true,
+        "justificativa": "A frase do contexto \"Prim expande uma árvore a partir de um conjunto já conectado\" suporta a ideia de expansão gradual de uma única componente."
+      },
+      {
+        "texto": "Prim inicia com um vértice.",
+        "sustentada": false,
+        "justificativa": "O contexto não especifica como Prim inicia o algoritmo."
+      },
+      {
+        "texto": "Prim mantém o conjunto S dos vértices já incluídos.",
+        "sustentada": false,
+        "justificativa": "O conjunto S não é mencionado no contexto."
+      },
+      {
+        "texto": "Prim seleciona, entre todas as arestas que cruzam S, a de menor peso.",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre a seleção da aresta de menor peso entre as que cruzam o conjunto."
+      },
+      {
+        "texto": "Prim adiciona o vértice oposto a S.",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a esse detalhe está presente no contexto."
+      },
+      {
+        "texto": "Kruskal trata inicialmente cada vértice como um componente separado.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve a inicialização dos componentes em Kruskal."
+      },
+      {
+        "texto": "Kruskal percorre as arestas ordenadas por peso.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que Kruskal \"escolhe arestas em ordem crescente\"."
+      },
+      {
+        "texto": "Kruskal une duas componentes apenas se a aresta não criar ciclo.",
+        "sustentada": true,
+        "justificativa": "A expressão \"evitando ciclos\" no contexto indica que Kruskal só adiciona arestas que não formam ciclos, ou seja, que conectam componentes distintas."
+      },
+      {
+        "texto": "Kruskal usa a estrutura de união‑busca.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a estrutura de união‑busca."
+      },
+      {
+        "texto": "A diferença está no critério de seleção: Prim busca a aresta que conecta S a V\\\\S.",
+        "sustentada": false,
+        "justificativa": "O contexto não detalha o critério de seleção de Prim além de expandir a partir de um conjunto conectado."
+      },
+      {
+        "texto": "Kruskal busca a aresta que conecta duas componentes diferentes.",
+        "sustentada": false,
+        "justificativa": "Embora o contexto indique que Kruskal evita ciclos, não há menção explícita ao critério de conectar duas componentes diferentes."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.8,
+      "justificativa": "O contexto recuperado contém as ideias centrais que distinguem Prim (expansão a partir de um conjunto conectado) e Kruskal (escolha de arestas em ordem crescente evitando ciclos). Essas informações são diretamente relevantes para o objetivo pedagógico de comparar os mecanismos de garantia de conectividade dos dois algoritmos, embora não forneça detalhes mais finos presentes nas respostas."
+    }
+  },
+  "suporte_factual": 0.3333333333333333,
+  "uso_tokens": {
+    "completion_tokens": 2821,
+    "prompt_tokens": 750,
+    "total_tokens": 3571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1955,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.206431222,
+    "prompt_time": 1.030865934,
+    "completion_time": 9.637362053,
+    "total_time": 10.668227987
+  },
+  "segundos": 10.962,
+  "modelo": "openai/gpt-oss-120b"
+}

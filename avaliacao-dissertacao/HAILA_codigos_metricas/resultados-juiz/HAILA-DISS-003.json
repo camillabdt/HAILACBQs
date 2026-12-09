@@ -1,0 +1,50 @@
+{
+  "id": "HAILA-DISS-003",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A assinatura digital, ao ser gerada com a chave privada do emissor e verificável com a chave pública, permite provar que aquele emissor específico produziu a mensagem, fornecendo a garantia de não repúdio.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona apenas que a assinatura digital usa criptografia assimétrica para autenticidade e integridade verificável, não detalha o uso de chave privada/pública nem a garantia de não repúdio."
+      },
+      {
+        "texto": "Uma função hash oferece apenas integridade (não impede alterações).",
+        "sustentada": false,
+        "justificativa": "O contexto apenas indica que o hash produz um resumo de tamanho fixo, sem afirmar que fornece apenas integridade ou que não impede alterações."
+      },
+      {
+        "texto": "Um MAC oferece integridade e autenticidade entre partes que compartilham a chave.",
+        "sustentada": true,
+        "justificativa": "O contexto descreve o MAC como combinando segredo e mensagem para autenticar integridade e origem entre partes que compartilham a chave, correspondendo à afirmação."
+      },
+      {
+        "texto": "Nenhum deles permite que terceiros provem a autoria da mensagem, logo não fornecem não repúdio.",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda a capacidade de terceiros provarem autoria nem menciona a propriedade de não repúdio para hash ou MAC."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.6,
+      "justificativa": "O contexto apresenta as funções básicas de hash, MAC e assinatura digital, ajudando a distinguir suas garantias conceituais, mas não menciona a propriedade de não repúdio, que é central para a questão. Assim, é moderadamente relevante para o objetivo pedagógico."
+    }
+  },
+  "suporte_factual": 0.25,
+  "uso_tokens": {
+    "completion_tokens": 1455,
+    "prompt_tokens": 635,
+    "total_tokens": 2090,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1088,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.24133009,
+    "prompt_time": 0.033829815,
+    "completion_time": 3.057612591,
+    "total_time": 3.091442406
+  },
+  "segundos": 3.479,
+  "modelo": "openai/gpt-oss-120b"
+}

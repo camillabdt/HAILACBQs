@@ -1,0 +1,78 @@
+{
+  "id": "HAILA-DISS-024",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A autoridade certificadora raiz fornece a chave pública que permite verificar a assinatura da autoridade intermediária.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que cadeias de confiança permitem verificar se um certificado deriva de uma raiz confiável, mas não especifica que a raiz fornece a chave pública para verificar a assinatura da intermediária."
+      },
+      {
+        "texto": "A autoridade certificadora raiz encerra a cadeia de confiança até um ponto de confiança pré‑estabelecido.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que cadeias de confiança permitem verificar se um certificado apresentado deriva de uma raiz confiável, o que implica que a raiz funciona como ponto final da cadeia de confiança."
+      },
+      {
+        "texto": "A cadeia de confiança começa no certificado raiz, que é auto‑assinado e confiado pelo cliente.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona que o certificado raiz é auto‑assinado nem que é explicitamente confiado pelo cliente."
+      },
+      {
+        "texto": "O cliente usa a chave pública da raiz para validar a assinatura da autoridade intermediária.",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre o uso da chave pública da raiz pelo cliente está presente no contexto."
+      },
+      {
+        "texto": "Ao confirmar essa assinatura, o cliente aceita a autoridade intermediária como confiável e, consequentemente, pode validar o certificado do servidor assinado por ela.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o processo de aceitação da autoridade intermediária nem a validação subsequente do certificado do servidor."
+      },
+      {
+        "texto": "Assim, a raiz não verifica diretamente o certificado do servidor, mas ancoram a confiança ao validar a assinatura da intermediária.",
+        "sustentada": false,
+        "justificativa": "O contexto não faz distinção entre verificação direta da raiz sobre o certificado do servidor e a validação da assinatura da intermediária."
+      },
+      {
+        "texto": "Erros comuns incluem acreditar que a raiz verifica diretamente o certificado do servidor.",
+        "sustentada": false,
+        "justificativa": "Nenhum erro comum é mencionado no contexto recuperado."
+      },
+      {
+        "texto": "Erros comuns incluem acreditar que a raiz verifica listas de revogação de certificados intermediários.",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda verificação de listas de revogação."
+      },
+      {
+        "texto": "Erros comuns incluem acreditar que a confiança depende apenas da validade temporal do certificado do servidor.",
+        "sustentada": false,
+        "justificativa": "O contexto não trata da validade temporal nem de sua relação com a confiança."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.6,
+      "justificativa": "O contexto recuperado traz a ideia geral de que certificados associam identidades a chaves públicas por meio de assinaturas de autoridades certificadoras e que cadeias de confiança permitem verificar a origem de um certificado a partir de uma raiz confiável. Esses pontos são relevantes para o objetivo pedagógico de explicar confiança em certificados e para a questão, que trata do papel da autoridade raiz na verificação da cadeia. Contudo, o texto é muito resumido e não fornece detalhes específicos sobre o funcionamento da raiz (por exemplo, fornecimento da chave pública ou papel como ponto de confiança), limitando sua capacidade de sustentar a maioria das afirmações apresentadas."
+    }
+  },
+  "suporte_factual": 0.1111111111111111,
+  "uso_tokens": {
+    "completion_tokens": 2094,
+    "prompt_tokens": 653,
+    "total_tokens": 2747,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1407,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.311104198,
+    "prompt_time": 0.019229043,
+    "completion_time": 5.929959867,
+    "total_time": 5.94918891
+  },
+  "segundos": 6.644,
+  "modelo": "openai/gpt-oss-120b"
+}

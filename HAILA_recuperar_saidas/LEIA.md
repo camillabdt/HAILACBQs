@@ -1,0 +1,5 @@
+Recuperação offline, sem inferência/LLM/JEV. Mantém questões montadas byte a byte. Copia os 200 registros para nova pasta e recupera só valores JSON completos do campo distratores, aceitando string ou lista. Não inventa texto nem fecha strings truncadas. Deduplica e exclui cópia literal normalizada do gabarito. Uma lista completa pode ser recuperada mesmo se metadados posteriores estiverem truncados; registro bruto fica preservado.
+
+Teste com os 100 arquivos Smol enviados: Q047 passa de 3 para 4 candidatos; total92 montadas; outros8 não têm candidatos distintos suficientes. Não são questões aprovadas: somente montadas para avaliação. Candidatos semanticamente equivalentes ou ruins ainda podem estar presentes, e devem ser medidos. Novo protocolo marcado em completion_protocol e origem do candidato, com hash dos200 arquivos de entrada em origem_recuperacao.json.
+
+python3 HAILA_recuperar_saidas/recuperar.py --fonte runtime/haila-questoes-100-complemento-v2 --nucleos runtime/haila-pareado/nucleos --saida runtime/haila-questoes-recuperadas-v3

@@ -1,0 +1,73 @@
+{
+  "id": "HAILA-DISS-047",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Na arquitetura TCP/IP, cada camada adiciona seu próprio cabeçalho.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que cada camada adiciona informações de controle durante o encapsulamento, o que implica a adição de seu próprio cabeçalho."
+      },
+      {
+        "texto": "Na arquitetura TCP/IP, cada camada forma unidades de dados distintas.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a formação de unidades de dados distintas (PDUs) por cada camada."
+      },
+      {
+        "texto": "O protocolo TCP na camada de transporte encapsula os dados da aplicação.",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre o protocolo TCP ou sua ação de encapsular dados da aplicação."
+      },
+      {
+        "texto": "A PDU resultante recebe o nome de segmento (ou TCP segment).",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a nomes de PDUs, como segmento, está presente no contexto."
+      },
+      {
+        "texto": "O segmento contém os campos de porta, sequência, reconhecimento e checksum.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve os campos presentes no segmento."
+      },
+      {
+        "texto": "Ao ser entregue à camada de internet, esse segmento passa a ser parte do datagrama IP.",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda a transição do segmento para datagrama IP."
+      },
+      {
+        "texto": "Ao chegar à camada de enlace, esse segmento torna‑se um quadro Ethernet.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a conversão do segmento em quadro Ethernet."
+      },
+      {
+        "texto": "A unidade de dados que circula na camada de transporte é o segmento.",
+        "sustentada": false,
+        "justificativa": "O contexto não indica qual é a unidade de dados na camada de transporte."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.5,
+      "justificativa": "O contexto recuperado menciona que a arquitetura TCP/IP possui camadas que adicionam informações de controle durante o encapsulamento, o que está alinhado ao objetivo de relacionar camadas e protocolos. Contudo, não traz detalhes sobre unidades de dados específicas (segmento, datagrama, quadro) nem sobre o protocolo TCP, limitando sua utilidade para responder à questão."
+    }
+  },
+  "suporte_factual": 0.125,
+  "uso_tokens": {
+    "completion_tokens": 2010,
+    "prompt_tokens": 666,
+    "total_tokens": 2676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1526,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.781679704,
+    "prompt_time": 1.341763847,
+    "completion_time": 7.586647664,
+    "total_time": 8.928411511
+  },
+  "segundos": 9.827,
+  "modelo": "openai/gpt-oss-120b"
+}

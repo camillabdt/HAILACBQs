@@ -1,0 +1,70 @@
+{
+  "id": "HAILA-DISS-040",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A consistência oferecida por esse banco é eventual",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona o tipo de consistência oferecida pelo banco."
+      },
+      {
+        "texto": "A replicação assíncrona permite que as atualizações sejam propagadas aos nós replicados com atraso",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre replicação assíncrona está presente no contexto."
+      },
+      {
+        "texto": "Enquanto a gravação é confirmada localmente, as réplicas podem ainda não refletir a mudança",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda confirmação de gravação nem estado das réplicas."
+      },
+      {
+        "texto": "Leituras posteriores podem ou não observar o valor recém-escrito",
+        "sustentada": false,
+        "justificativa": "O contexto não fala sobre leituras nem sobre visibilidade de valores recém-escritos."
+      },
+      {
+        "texto": "Esse comportamento caracteriza a consistência eventual",
+        "sustentada": false,
+        "justificativa": "O conceito de consistência eventual não é mencionado no contexto."
+      },
+      {
+        "texto": "O sistema garante que, na ausência de novas atualizações, todas as réplicas convergirão para o mesmo estado",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre garantia de convergência das réplicas está presente no contexto."
+      },
+      {
+        "texto": "O sistema não oferece garantias imediatas de leitura do último valor escrito",
+        "sustentada": false,
+        "justificativa": "O contexto não discute garantias de leitura imediata."
+      },
+      {
+        "texto": "Consistência forte (ou linearizável) exigiria que todas as leituras retornassem o valor mais recente imediatamente após a gravação",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve consistência forte nem requisitos de leitura."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.4,
+      "justificativa": "O contexto menciona que a escolha do modelo NoSQL pode depender do modelo de consistência, o que é parcialmente relevante para o objetivo de comparar modelos e para a questão sobre consistência. Contudo, não fornece detalhes sobre tipos de consistência (eventual, forte) nem sobre replicação, limitando sua utilidade para responder à pergunta."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1689,
+    "prompt_tokens": 662,
+    "total_tokens": 2351,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 963,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.154563156,
+    "prompt_time": 0.032641018,
+    "completion_time": 3.5538907760000003,
+    "total_time": 3.586531794
+  },
+  "segundos": 3.873,
+  "modelo": "openai/gpt-oss-120b"
+}

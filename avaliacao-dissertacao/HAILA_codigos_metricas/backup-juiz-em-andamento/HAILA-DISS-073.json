@@ -1,0 +1,58 @@
+{
+  "id": "HAILA-DISS-073",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "É um filtro aplicado aos grupos resultantes da agregação.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que HAVING filtra grupos após a agregação, o que indica que funciona como filtro sobre os grupos resultantes."
+      },
+      {
+        "texto": "A cláusula HAVING opera após a fase de agregação.",
+        "sustentada": true,
+        "justificativa": "O contexto indica que HAVING filtra grupos após a agregação, implicando que sua operação ocorre depois da fase de agregação."
+      },
+      {
+        "texto": "A cláusula HAVING agrupa os resultados produzidos por GROUP BY.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que GROUP BY define grupos e que HAVING filtra esses grupos, mas não diz que HAVING agrupa resultados."
+      },
+      {
+        "texto": "A expressão SUM(valor) > 50000 filtra apenas os grupos (vendedores) cujo total agregado de valor satisfaça a condição.",
+        "sustentada": true,
+        "justificativa": "O contexto descreve que HAVING filtra grupos após a agregação, o que sustenta que uma condição sobre SUM(valor) age como filtro nos grupos agregados."
+      },
+      {
+        "texto": "O WHERE filtra linhas antes da agregação.",
+        "sustentada": true,
+        "justificativa": "O contexto explicitamente afirma que WHERE filtra linhas antes da etapa lógica de agregação."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.95,
+      "justificativa": "O contexto traz definições claras de GROUP BY e HAVING, explicando que HAVING filtra grupos após a agregação, o que é essencial para compreender a característica da cláusula solicitada e está alinhado ao objetivo de construir consultas agregadas."
+    }
+  },
+  "suporte_factual": 0.8,
+  "uso_tokens": {
+    "completion_tokens": 1522,
+    "prompt_tokens": 592,
+    "total_tokens": 2114,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1155,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.242688202,
+    "prompt_time": 0.066327161,
+    "completion_time": 5.374544353,
+    "total_time": 5.440871514
+  },
+  "segundos": 6.044,
+  "modelo": "openai/gpt-oss-120b"
+}

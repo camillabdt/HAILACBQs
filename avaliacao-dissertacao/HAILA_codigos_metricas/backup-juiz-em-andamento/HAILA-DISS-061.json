@@ -1,0 +1,103 @@
+{
+  "id": "HAILA-DISS-061",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Um quadro Ethernet broadcast contém um ARP request.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona quadros broadcast nem ARP request."
+      },
+      {
+        "texto": "O ARP request solicita o endereço MAC associado ao IPv4 192.168.1.25.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o conteúdo de um ARP request nem endereços específicos."
+      },
+      {
+        "texto": "Os dois hosts estão na mesma sub‑rede.",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre a sub‑rede dos hosts está presente no contexto."
+      },
+      {
+        "texto": "Computador C não encaminha o pacote ao gateway.",
+        "sustentada": false,
+        "justificativa": "O contexto só indica que o host resolve o MAC do gateway quando o destino está fora da sub‑rede; não afirma o comportamento quando o destino está na mesma sub‑rede."
+      },
+      {
+        "texto": "C precisa descobrir o MAC de 192.168.1.25.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a necessidade de descoberta de MAC para um endereço específico."
+      },
+      {
+        "texto": "C gera um ARP request.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve a geração de ARP request por parte de C."
+      },
+      {
+        "texto": "O ARP request é encapsulado em um quadro Ethernet cujo endereço MAC de destino é FF:FF:FF:FF:FF:FF (broadcast).",
+        "sustentada": false,
+        "justificativa": "Nenhum detalhe sobre endereçamento MAC de destino ou broadcast está no contexto."
+      },
+      {
+        "texto": "Todos os dispositivos da LAN recebem o quadro.",
+        "sustentada": false,
+        "justificativa": "O contexto não fala sobre a disseminação de quadros na LAN."
+      },
+      {
+        "texto": "O host com o IPv4 192.168.1.25 responde com um ARP reply contendo seu MAC.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve respostas ARP nem endereços específicos."
+      },
+      {
+        "texto": "Esse ARP reply permite que C envie o datagrama IP diretamente ao destino.",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda o fluxo posterior ao ARP reply."
+      },
+      {
+        "texto": "Erros comuns incluem confundir ARP request com unicast.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona tipos de erro ou confusões sobre ARP request."
+      },
+      {
+        "texto": "Erros comuns incluem afirmar que ARP resolve MAC para IP.",
+        "sustentada": false,
+        "justificativa": "O contexto não discute erros de interpretação sobre a direção da resolução ARP."
+      },
+      {
+        "texto": "Na verdade ARP resolve IP para MAC.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que \"ARP associa um endereço IPv4 a um endereço MAC dentro da rede local\", o que implica que ARP resolve IP para MAC."
+      },
+      {
+        "texto": "Erros comuns incluem afirmar que o broadcast seria enviado ao gateway quando o destino está na mesma sub‑rede.",
+        "sustentada": false,
+        "justificativa": "O contexto não contém informação sobre esse tipo de erro."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.6,
+      "justificativa": "O contexto define a função básica do ARP (associação IPv4‑MAC) e menciona o comportamento quando o destino está fora da sub‑rede, o que é parcialmente relevante para explicar a necessidade de ARP dentro da mesma sub‑rede. Contudo, não fornece detalhes sobre broadcast, formato de quadros Ethernet ou o procedimento específico de ARP request/reply exigido pela questão, limitando sua relevância ao objetivo pedagógico."
+    }
+  },
+  "suporte_factual": 0.07142857142857142,
+  "uso_tokens": {
+    "completion_tokens": 2252,
+    "prompt_tokens": 707,
+    "total_tokens": 2959,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1475,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.311572072,
+    "prompt_time": 0.048219432,
+    "completion_time": 7.651777912,
+    "total_time": 7.699997344
+  },
+  "segundos": 8.427,
+  "modelo": "openai/gpt-oss-120b"
+}

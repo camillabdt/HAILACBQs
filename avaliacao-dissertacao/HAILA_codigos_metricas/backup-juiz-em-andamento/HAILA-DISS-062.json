@@ -1,0 +1,78 @@
+{
+  "id": "HAILA-DISS-062",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Fator de balanceamento do nó desbalanceado = +2",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona valores específicos de fator de balanceamento, apenas fala de restrição geral sobre a diferença de alturas."
+      },
+      {
+        "texto": "Fator de balanceamento do seu filho esquerdo = +1",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre o fator de balanceamento do filho esquerdo."
+      },
+      {
+        "texto": "Em uma árvore AVL, o fator de balanceamento (altura da subárvore esquerda menos altura da subárvore direita) deve permanecer entre -1 e +1",
+        "sustentada": false,
+        "justificativa": "O contexto indica que há restrição sobre a diferença de alturas, mas não especifica o intervalo numérico -1 a +1."
+      },
+      {
+        "texto": "A inserção pode provocar um fator de +2 no nó X",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a fatores de +2 ou ao efeito de inserções no contexto."
+      },
+      {
+        "texto": "O filho esquerdo Y pode ter fator de +1 (ou 0 imediatamente após a inserção)",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece valores de fator de balanceamento para nós filhos."
+      },
+      {
+        "texto": "Quando isso ocorre, o caso LL ocorre",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o caso LL nem as condições que o caracterizam."
+      },
+      {
+        "texto": "A correção é feita por uma rotação simples à direita sobre X",
+        "sustentada": false,
+        "justificativa": "Embora o contexto mencione o uso de rotações, não especifica que a rotação simples à direita é a correção para o caso LL."
+      },
+      {
+        "texto": "Essa condição garante que a rotação restaure a propriedade de balanceamento",
+        "sustentada": false,
+        "justificativa": "O contexto fala de usar rotações para preservar a altura, mas não afirma que elas restauram explicitamente a propriedade de balanceamento."
+      },
+      {
+        "texto": "A rotação mantém a altura O(log n)",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que as AVL usam rotações após atualizações para preservar altura O(log n), sustentando que a rotação mantém essa complexidade."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.6,
+      "justificativa": "O contexto recuperado aborda conceitos gerais de AVL, como restrição de diferença de alturas e uso de rotações para manter a altura O(log n), o que é relevante para o objetivo de explicar balanceamento de árvores. Contudo, não fornece detalhes específicos sobre a condição de rotação simples à direita (caso LL), limitando sua pertinência direta à questão."
+    }
+  },
+  "suporte_factual": 0.1111111111111111,
+  "uso_tokens": {
+    "completion_tokens": 1943,
+    "prompt_tokens": 615,
+    "total_tokens": 2558,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1358,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.154784538,
+    "prompt_time": 0.20428552,
+    "completion_time": 6.485226149,
+    "total_time": 6.689511669
+  },
+  "segundos": 6.945,
+  "modelo": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "HAILA-DISS-005",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Uso de consultas parametrizadas (prepared statements)",
+        "sustentada": true,
+        "justificativa": "O contexto menciona que consultas parametrizadas reduzem o risco de injeção, confirmando que seu uso é uma técnica de mitigação."
+      },
+      {
+        "texto": "Consultas parametrizadas separam a lógica da instrução SQL dos dados fornecidos pelo usuário",
+        "sustentada": true,
+        "justificativa": "O contexto fala em \"separação entre dados e comandos\", o que sustenta a afirmação de separação da lógica dos dados."
+      },
+      {
+        "texto": "Consultas parametrizadas permitem que o driver do banco trate os valores como parâmetros e não como parte da sintaxe da query",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o papel do driver nem como os valores são tratados internamente."
+      },
+      {
+        "texto": "Caracteres especiais inseridos na entrada não são interpretados como comandos SQL quando se usa consultas parametrizadas",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o tratamento de caracteres especiais nem a não interpretação como comandos."
+      },
+      {
+        "texto": "O uso de consultas parametrizadas elimina a possibilidade de injeção",
+        "sustentada": false,
+        "justificativa": "O contexto indica que o risco é reduzido, mas não afirma eliminação total da possibilidade."
+      },
+      {
+        "texto": "Essa prática é combinada com validação de tipos e limites de entrada",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre combinação com validação de tipos ou limites."
+      },
+      {
+        "texto": "Essa prática é recomendada pelos principais guias de segurança (OWASP, Stallings)",
+        "sustentada": false,
+        "justificativa": "O contexto não cita OWASP, Stallings ou recomendações de guias externos."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto descreve falhas de injeção e afirma que consultas parametrizadas reduzem o risco, o que está diretamente ligado ao objetivo de identificar vulnerabilidades de injeção e à pergunta sobre a técnica de mitigação mais eficaz. Embora não detalhe o funcionamento da técnica, fornece base suficiente para responder à questão."
+    }
+  },
+  "suporte_factual": 0.2857142857142857,
+  "uso_tokens": {
+    "completion_tokens": 1684,
+    "prompt_tokens": 600,
+    "total_tokens": 2284,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1223,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.239655908,
+    "prompt_time": 0.550812496,
+    "completion_time": 5.775292317,
+    "total_time": 6.326104813
+  },
+  "segundos": 6.74,
+  "modelo": "openai/gpt-oss-120b"
+}

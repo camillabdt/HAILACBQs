@@ -1,0 +1,88 @@
+{
+  "id": "HAILA-DISS-072",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "EmpID determina todos os atributos",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado contém apenas definições gerais sobre modelo relacional e normalização, não menciona EmpID nem suas determinações."
+      },
+      {
+        "texto": "EmpID é a chave primária única",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre chaves primárias ou EmpID está presente no contexto recuperado."
+      },
+      {
+        "texto": "Isso garante 1FN",
+        "sustentada": false,
+        "justificativa": "O contexto não relaciona a determinação de atributos por EmpID com a Primeira Forma Normal."
+      },
+      {
+        "texto": "Isso garante 2FN",
+        "sustentada": false,
+        "justificativa": "O contexto não estabelece vínculo entre a determinação completa por EmpID e a Segunda Forma Normal."
+      },
+      {
+        "texto": "Não há dependência parcial de uma chave composta",
+        "sustentada": false,
+        "justificativa": "O contexto não discute chaves compostas nem dependências parciais para o caso apresentado."
+      },
+      {
+        "texto": "DeptID determina DeptNome",
+        "sustentada": false,
+        "justificativa": "O contexto não contém informações sobre DeptID ou suas dependências."
+      },
+      {
+        "texto": "DeptID determina GerenteID",
+        "sustentada": false,
+        "justificativa": "O contexto não contém informações sobre DeptID ou suas dependências."
+      },
+      {
+        "texto": "GerenteID determina GerenteNome",
+        "sustentada": false,
+        "justificativa": "O contexto não contém informações sobre GerenteID ou suas dependências."
+      },
+      {
+        "texto": "O determinante não é superchave",
+        "sustentada": false,
+        "justificativa": "O contexto não define quais determinantes são superchaves nas dependências apresentadas."
+      },
+      {
+        "texto": "Essas dependências transitivas violam a 3FN",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona as dependências transitivas específicas nem sua relação com a 3FN."
+      },
+      {
+        "texto": "A forma normal mais alta alcançada é a 2FN",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece análise das formas normais da relação descrita."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.8,
+      "justificativa": "O contexto recuperado aborda de forma geral o modelo relacional e a normalização, tópicos centrais ao objetivo pedagógico de projetar esquemas relacionais e à questão sobre a forma normal da relação. Contudo, carece de detalhes específicos sobre as dependências funcionais e critérios de normalização necessários para responder à pergunta, limitando sua utilidade direta."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1302,
+    "prompt_tokens": 620,
+    "total_tokens": 1922,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 755,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.309870366,
+    "prompt_time": 0.188385316,
+    "completion_time": 2.976155694,
+    "total_time": 3.1645410099999998
+  },
+  "segundos": 3.555,
+  "modelo": "openai/gpt-oss-120b"
+}

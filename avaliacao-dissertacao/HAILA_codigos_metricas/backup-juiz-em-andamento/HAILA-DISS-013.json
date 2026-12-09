@@ -1,0 +1,73 @@
+{
+  "id": "HAILA-DISS-013",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Existe algum i tal que D[i][i] < 0",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que ciclos negativos podem ser detectados quando alguma distância diagonal se torna negativa, o que corresponde exatamente a D[i][i] < 0 para algum i."
+      },
+      {
+        "texto": "No algoritmo Floyd‑Warshall, D[i][i representa o menor custo de um caminho que parte de i e retorna a i",
+        "sustentada": true,
+        "justificativa": "O contexto indica que o algoritmo calcula distâncias entre todos os pares de vértices, incluindo o par (i,i), logo D[i][i] é a menor distância de i para ele mesmo, isto é, o menor custo de um caminho que parte e retorna a i."
+      },
+      {
+        "texto": "Se, ao final da execução, algum valor da diagonal for negativo, significa que foi encontrado um caminho de custo total negativo que parte e chega ao mesmo vértice",
+        "sustentada": true,
+        "justificativa": "O contexto menciona que a presença de um valor diagonal negativo indica a existência de ciclo negativo, ou seja, um caminho de custo total negativo que começa e termina no mesmo vértice."
+      },
+      {
+        "texto": "Esse caminho caracteriza um ciclo negativo",
+        "sustentada": true,
+        "justificativa": "A definição de ciclo negativo no contexto está implícita ao dizer que ciclos negativos são detectados por diagonais negativas; portanto, um caminho de custo negativo que volta ao mesmo vértice constitui um ciclo negativo."
+      },
+      {
+        "texto": "Essa verificação é suficiente porque o algoritmo já considerou todas as combinações de vértices",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que Floyd‑Warshall calcula distâncias entre todos os pares de vértices, o que implica que todas as combinações foram consideradas, tornando a verificação da diagonal suficiente."
+      },
+      {
+        "texto": "Um ciclo negativo afetaria a distância de um vértice para ele mesmo",
+        "sustentada": true,
+        "justificativa": "Como o contexto indica que ciclos negativos são detectados quando a distância diagonal se torna negativa, um ciclo negativo necessariamente altera D[i][i]."
+      },
+      {
+        "texto": "Caso nenhum D[i][i] seja negativo, o grafo não possui ciclos de peso total negativo",
+        "sustentada": true,
+        "justificativa": "O contexto estabelece que a presença de diagonais negativas é a condição para detectar ciclos negativos; a ausência delas implica que não há tais ciclos."
+      },
+      {
+        "texto": "A complexidade da execução continua O(n³)",
+        "sustentada": true,
+        "justificativa": "O contexto informa explicitamente que Floyd‑Warshall tem tempo de execução O(n³)."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.95,
+      "justificativa": "O contexto descreve o funcionamento básico do algoritmo Floyd‑Warshall, seu custo computacional O(n³) e a forma de detectar ciclos negativos via valores diagonais negativos, informações diretamente necessárias para responder à questão proposta e atender ao objetivo pedagógico de compreender caminhos mínimos entre todos os pares."
+    }
+  },
+  "suporte_factual": 1.0,
+  "uso_tokens": {
+    "completion_tokens": 2239,
+    "prompt_tokens": 646,
+    "total_tokens": 2885,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1600,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.312059253,
+    "prompt_time": 0.3441216,
+    "completion_time": 5.498950296,
+    "total_time": 5.843071896
+  },
+  "segundos": 6.235,
+  "modelo": "openai/gpt-oss-120b"
+}

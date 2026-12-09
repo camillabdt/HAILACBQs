@@ -1,0 +1,78 @@
+{
+  "id": "HAILA-DISS-085",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O protocolo de transporte é baseado em datagramas",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que UDP oferece serviço sem conexão, mas não faz referência a \"datagramas\" ou a ser \"baseado em datagramas\"."
+      },
+      {
+        "texto": "UDP oferece um serviço de transporte baseado em datagramas",
+        "sustentada": false,
+        "justificativa": "Nenhuma das fontes citadas descreve o serviço de UDP como \"baseado em datagramas\"; apenas fala de serviço sem conexão."
+      },
+      {
+        "texto": "UDP envia unidades independentes (datagramas) sem estabelecer conexão prévia",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o envio de unidades independentes nem o termo \"datagramas\"."
+      },
+      {
+        "texto": "UDP não garante entrega",
+        "sustentada": true,
+        "justificativa": "Fonte 1 e Fonte 2 afirmam que UDP \"sem garantir entrega\"."
+      },
+      {
+        "texto": "UDP não garante ordem",
+        "sustentada": true,
+        "justificativa": "Fonte 1 e Fonte 2 indicam que UDP não garante ordenação dos pacotes."
+      },
+      {
+        "texto": "UDP não garante retransmissão",
+        "sustentada": true,
+        "justificativa": "Fonte 1 declara que UDP não garante retransmissão."
+      },
+      {
+        "texto": "Essa característica torna o UDP adequado a aplicações que priorizam baixa latência",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre latência como critério de adequação do UDP."
+      },
+      {
+        "texto": "Essa característica torna o UDP adequado a aplicações que toleram perdas",
+        "sustentada": true,
+        "justificativa": "Fonte 1 afirma que UDP é adequado quando a aplicação tolera perdas."
+      },
+      {
+        "texto": "Streaming ao vivo é um exemplo de aplicação que prioriza baixa latência e tolera perdas",
+        "sustentada": false,
+        "justificativa": "Nenhuma das fontes menciona streaming ao vivo ou exemplos específicos de aplicações."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.8,
+      "justificativa": "O contexto recuperado descreve claramente que UDP oferece serviço sem conexão, sem garantias de entrega, ordem ou retransmissão, e que é adequado para aplicações que toleram perdas, o que cobre a maior parte da diferença conceitual entre TCP e UDP requerida pelo objetivo pedagógico. Falta, porém, menção explícita ao termo \"datagramas\" e a exemplos de aplicações, reduzindo ligeiramente a completude da relevância."
+    }
+  },
+  "suporte_factual": 0.4444444444444444,
+  "uso_tokens": {
+    "completion_tokens": 1688,
+    "prompt_tokens": 715,
+    "total_tokens": 2403,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1158,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.311208137,
+    "prompt_time": 0.40920744,
+    "completion_time": 6.543949194,
+    "total_time": 6.953156634
+  },
+  "segundos": 7.342,
+  "modelo": "openai/gpt-oss-120b"
+}

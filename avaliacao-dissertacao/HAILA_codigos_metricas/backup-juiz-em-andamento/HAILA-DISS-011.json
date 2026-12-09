@@ -1,0 +1,70 @@
+{
+  "id": "HAILA-DISS-011",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A medida de mitigação descrita corresponde ao escapamento contextual da saída.",
+        "sustentada": true,
+        "justificativa": "O contexto recuperado menciona 'Codificação contextual de saída' como técnica de mitigação contra XSS, confirmando que a medida corresponde ao escapamento contextual da saída."
+      },
+      {
+        "texto": "Escapamento contextual da saída consiste em codificar dados antes de inseri‑los na resposta HTTP.",
+        "sustentada": false,
+        "justificativa": "O contexto não especifica que a codificação ocorre antes de inserir os dados na resposta HTTP."
+      },
+      {
+        "texto": "Escapamento contextual da saída converte caracteres especiais em entidades que o navegador interpreta como texto literal.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o mecanismo de conversão de caracteres em entidades."
+      },
+      {
+        "texto": "Escapamento contextual da saída impede a execução de código injetado.",
+        "sustentada": false,
+        "justificativa": "O contexto não afirma que a codificação impede a execução de código injetado."
+      },
+      {
+        "texto": "Escapamento contextual da saída atua no ponto de saída.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona explicitamente o ponto de atuação da técnica."
+      },
+      {
+        "texto": "Validação ou sanitização de entrada não atuam no ponto de saída.",
+        "sustentada": false,
+        "justificativa": "O contexto não faz referência a validação ou sanitização de entrada."
+      },
+      {
+        "texto": "Uso de CSP, sanitização de entrada ou validação de entrada abordam a mitigação em outros estágios.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona CSP, sanitização ou validação de entrada."
+      },
+      {
+        "texto": "Uso de CSP, sanitização de entrada ou validação de entrada não correspondem ao ato de codificar a saída antes da renderização.",
+        "sustentada": false,
+        "justificativa": "O contexto não contém informação sobre CSP ou outras técnicas comparadas ao escapamento de saída."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto recuperado traz informações sobre XSS e menciona explicitamente 'Codificação contextual de saída', que está diretamente relacionada ao conceito de escapamento de saída abordado na questão, tornando-o altamente relevante para o objetivo pedagógico de analisar execução de scripts no cliente."
+    }
+  },
+  "suporte_factual": 0.125,
+  "uso_tokens": {
+    "completion_tokens": 2375,
+    "prompt_tokens": 627,
+    "total_tokens": 3002,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1880,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.207842377,
+    "prompt_time": 0.028102433,
+    "completion_time": 4.98816887,
+    "total_time": 5.016271303
+  },
+  "segundos": 5.325,
+  "modelo": "openai/gpt-oss-120b"
+}

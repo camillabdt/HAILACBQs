@@ -1,0 +1,98 @@
+{
+  "id": "HAILA-DISS-050",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Reduz a superfície de ataque ao expor somente o serviço HTTPS ao tráfego externo",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que firewalls aplicam regras e que segmentação reduz exposição lateral, mas não fala sobre expor apenas HTTPS nem sobre redução da superfície de ataque por esse motivo."
+      },
+      {
+        "texto": "Impede acesso não autorizado a outras zonas",
+        "sustentada": true,
+        "justificativa": "O contexto indica que a segmentação reduz exposição lateral ao separar zonas e limitar fluxos, o que implica impedir acesso não autorizado entre zonas."
+      },
+      {
+        "texto": "Dificulta movimentos laterais",
+        "sustentada": true,
+        "justificativa": "A afirmação está alinhada ao que o contexto diz sobre segmentação reduzir exposição lateral, o que dificulta movimentos laterais."
+      },
+      {
+        "texto": "A regra única permite apenas conexões HTTPS ao servidor da DMZ",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre regras específicas de portas ou sobre o servidor da DMZ."
+      },
+      {
+        "texto": "A regra única aplica o princípio do menor privilégio",
+        "sustentada": false,
+        "justificativa": "O princípio do menor privilégio não é mencionado no contexto recuperado."
+      },
+      {
+        "texto": "Todas as demais portas são bloqueadas",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a bloqueio de portas adicionais está presente no contexto."
+      },
+      {
+        "texto": "Bloquear todas as demais portas limita a exposição da rede a vulnerabilidades externas",
+        "sustentada": false,
+        "justificativa": "O contexto não discute bloqueio de portas nem relação direta com vulnerabilidades externas."
+      },
+      {
+        "texto": "A segmentação em zonas garante que, mesmo que o servidor da DMZ seja comprometido, o atacante não terá acesso direto às estações de trabalho",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que a segmentação reduz exposição lateral ao separar zonas, o que sustenta a ideia de impedir acesso direto entre zonas."
+      },
+      {
+        "texto": "A segmentação em zonas garante que, mesmo que o servidor da DMZ seja comprometido, o atacante não terá acesso direto aos bancos de dados",
+        "sustentada": true,
+        "justificativa": "Mesmo raciocínio do item anterior, suportado pela descrição de segmentação que limita fluxos entre zonas."
+      },
+      {
+        "texto": "O tráfego inter‑zona está restrito",
+        "sustentada": true,
+        "justificativa": "O contexto menciona que a segmentação limita fluxos entre zonas conforme necessidade de negócio e segurança."
+      },
+      {
+        "texto": "Essa combinação reduz a superfície de ataque",
+        "sustentada": true,
+        "justificativa": "Firewalls aplicam regras e a segmentação reduz exposição lateral; juntos, conforme o contexto, contribuem para redução da superfície de ataque."
+      },
+      {
+        "texto": "Essa combinação reduz a possibilidade de movimento lateral dentro da rede",
+        "sustentada": true,
+        "justificativa": "A redução de exposição lateral descrita no contexto indica que a combinação diminui movimentos laterais."
+      },
+      {
+        "texto": "Reduzir a superfície de ataque e o movimento lateral são os principais benefícios de segurança buscados em projetos de firewall e segmentação",
+        "sustentada": false,
+        "justificativa": "O contexto não afirma que esses são os principais benefícios, apenas descreve a redução de exposição lateral."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.7,
+      "justificativa": "O contexto recuperado traz definições gerais sobre firewalls e segmentação, mencionando que firewalls aplicam regras e que a segmentação reduz exposição lateral ao separar zonas e limitar fluxos. Essas informações são pertinentes ao objetivo pedagógico de analisar controles de rede e à questão, que pede a vantagem de segurança da combinação firewall + segmentação. Contudo, o contexto não detalha regras específicas (ex.: porta 443) nem o princípio do menor privilégio, limitando sua completude para sustentar todas as afirmações do gabarito e da explicação."
+    }
+  },
+  "suporte_factual": 0.5384615384615384,
+  "uso_tokens": {
+    "completion_tokens": 2263,
+    "prompt_tokens": 694,
+    "total_tokens": 2957,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1442,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.20888988,
+    "prompt_time": 0.481061368,
+    "completion_time": 7.220893538,
+    "total_time": 7.701954906
+  },
+  "segundos": 7.983,
+  "modelo": "openai/gpt-oss-120b"
+}

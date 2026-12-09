@@ -1,0 +1,60 @@
+{
+  "id": "HAILA-DISS-015",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A anomalia observada na operação de leitura realizada por T2 é leitura suja",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado define leitura suja, mas não descreve a situação de T2 ou T1; portanto o enunciado não está suportado pelo contexto."
+      },
+      {
+        "texto": "No nível READ UNCOMMITTED, as leituras podem acessar dados modificados por transações ainda não confirmadas",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona níveis de isolamento nem o comportamento de READ UNCOMMITTED."
+      },
+      {
+        "texto": "T2 lê o saldo alterado por T1 antes de seu COMMIT, caracterizando a anomalia conhecida como leitura suja",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não contém informações sobre as transações T1 e T2 nem sobre a ordem de commit."
+      },
+      {
+        "texto": "Outros erros conceituais plausíveis (não‑repetível, fantasma, perda de atualização) não se aplicam ao cenário descrito",
+        "sustentada": false,
+        "justificativa": "O cenário não está presente no contexto recuperado, logo não há como confirmar a inaplicabilidade desses erros."
+      },
+      {
+        "texto": "Esses erros dependem de confirmações ou de alterações de conjunto de linhas",
+        "sustentada": true,
+        "justificativa": "O contexto define leitura não repetível como mudança de linha confirmada entre leituras e leitura fantasma como mudança no conjunto de linhas que satisfaz uma condição, indicando dependência de confirmações ou alterações de conjunto de linhas."
+      },
+      {
+        "texto": "No cenário descrito, não ocorre confirmação ou alteração de conjunto de linhas",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não descreve o cenário, portanto não há suporte para essa afirmação."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto fornece definições claras das anomalias de isolamento (leitura suja, não repetível e fantasma), que são essenciais para distinguir a anomalia correta na questão. Embora não contenha detalhes do cenário específico, ele sustenta o entendimento conceitual necessário ao objetivo pedagógico de diferenciar anomalias concorrentes."
+    }
+  },
+  "suporte_factual": 0.16666666666666666,
+  "uso_tokens": {
+    "completion_tokens": 1950,
+    "prompt_tokens": 616,
+    "total_tokens": 2566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1470,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.318197139,
+    "prompt_time": 0.134538323,
+    "completion_time": 4.080780298,
+    "total_time": 4.215318621
+  },
+  "segundos": 4.709,
+  "modelo": "openai/gpt-oss-120b"
+}

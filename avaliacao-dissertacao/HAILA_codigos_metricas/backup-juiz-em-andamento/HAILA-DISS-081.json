@@ -1,0 +1,103 @@
+{
+  "id": "HAILA-DISS-081",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "POST não é idempotente",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona idempotência de nenhum método HTTP."
+      },
+      {
+        "texto": "POST pode gerar efeitos colaterais no servidor",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não indica que POST produz efeitos colaterais."
+      },
+      {
+        "texto": "O método POST solicita que o servidor processe a entidade enviada",
+        "sustentada": false,
+        "justificativa": "O contexto apenas afirma que POST é um método que expressa operações, sem detalhar sua semântica."
+      },
+      {
+        "texto": "O método POST normalmente cria um novo recurso",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre criação de recursos está presente no contexto."
+      },
+      {
+        "texto": "O método POST executa uma operação que produz efeitos colaterais",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona efeitos colaterais associados ao POST."
+      },
+      {
+        "texto": "POST não é seguro",
+        "sustentada": false,
+        "justificativa": "Segurança dos métodos não é abordada no contexto."
+      },
+      {
+        "texto": "POST pode mudar o estado do servidor",
+        "sustentada": false,
+        "justificativa": "O contexto não indica que POST altera o estado do servidor."
+      },
+      {
+        "texto": "Repetir a mesma requisição POST pode criar recursos adicionais",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a repetição de requisições ou criação de recursos no contexto."
+      },
+      {
+        "texto": "GET é seguro",
+        "sustentada": false,
+        "justificativa": "O contexto apenas indica que GET é um método que expressa operações, sem características de segurança."
+      },
+      {
+        "texto": "GET é idempotente",
+        "sustentada": false,
+        "justificativa": "Idempotência de GET não é mencionada no contexto."
+      },
+      {
+        "texto": "PUT é idempotente",
+        "sustentada": false,
+        "justificativa": "O contexto não fala sobre o método PUT."
+      },
+      {
+        "texto": "PUT não é seguro",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre segurança de PUT está presente no contexto."
+      },
+      {
+        "texto": "DELETE é idempotente",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda o método DELETE."
+      },
+      {
+        "texto": "DELETE pode ter efeitos colaterais",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a efeitos colaterais de DELETE no contexto."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.5,
+      "justificativa": "O contexto recuperado menciona que HTTP organiza a comunicação em requisições e respostas e que métodos como GET e POST expressam operações, o que é parcialmente relevante para o objetivo de analisar a comunicação Web e o modelo requisição-resposta. Contudo, não fornece informações sobre segurança, idempotência ou efeitos colaterais, que são centrais para a questão. Assim, a relevância é moderada."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1916,
+    "prompt_tokens": 635,
+    "total_tokens": 2551,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 950,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.208238089,
+    "prompt_time": 0.126966716,
+    "completion_time": 5.000841126,
+    "total_time": 5.127807842
+  },
+  "segundos": 5.681,
+  "modelo": "openai/gpt-oss-120b"
+}

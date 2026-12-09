@@ -1,0 +1,75 @@
+{
+  "id": "HAILA-DISS-027",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "R está em 1NF porque os atributos são atômicos.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não contém informação sobre a relação R nem sobre a atomicidade de seus atributos."
+      },
+      {
+        "texto": "Não há dependências parciais de atributos não‑chave em relação à chave candidata.",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece detalhes das dependências funcionais da relação R para confirmar a ausência de dependências parciais."
+      },
+      {
+        "texto": "Portanto, R está em 2NF.",
+        "sustentada": false,
+        "justificativa": "A conclusão depende de informações específicas da relação R que não estão presentes no contexto."
+      },
+      {
+        "texto": "Existe dependência transitiva DEPT_ID → DEPT_NAME.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona essa dependência funcional específica."
+      },
+      {
+        "texto": "Existe dependência transitiva DEPT_ID → MANAGER_ID.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona essa dependência funcional específica."
+      },
+      {
+        "texto": "DEPT_ID não é chave.",
+        "sustentada": false,
+        "justificativa": "O contexto não indica quais atributos são chaves na relação R."
+      },
+      {
+        "texto": "DEPT_ID determina outros atributos.",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece informação sobre determinantes na relação R."
+      },
+      {
+        "texto": "Isso impede a BCNF.",
+        "sustentada": false,
+        "justificativa": "A afirmação depende de propriedades da relação R que não são abordadas no contexto."
+      },
+      {
+        "texto": "A forma normal mais alta alcançada é a 3ª Forma Normal (3FN).",
+        "sustentada": false,
+        "justificativa": "O contexto não contém evidência que confirme que R atinge exatamente a 3FN."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.3,
+      "justificativa": "O contexto oferece definições gerais sobre normalização e dependências funcionais, o que é parcialmente útil para compreender o objetivo pedagógico, mas não fornece informações específicas sobre a relação R nem sobre as dependências apresentadas no enunciado, limitando sua relevância para responder à questão."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1132,
+    "prompt_tokens": 680,
+    "total_tokens": 1812,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 665,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.249305028,
+    "prompt_time": 0.160422407,
+    "completion_time": 2.393110886,
+    "total_time": 2.553533293
+  },
+  "segundos": 2.949,
+  "modelo": "openai/gpt-oss-120b"
+}

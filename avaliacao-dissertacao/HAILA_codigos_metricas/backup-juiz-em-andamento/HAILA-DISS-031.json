@@ -1,0 +1,80 @@
+{
+  "id": "HAILA-DISS-031",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "TLB (Translation Lookaside Buffer)",
+        "sustentada": true,
+        "justificativa": "O contexto menciona \"uma TLB\" que armazena traduções recentes, confirmando que a estrutura referida é a TLB."
+      },
+      {
+        "texto": "A TLB é um cache associativo",
+        "sustentada": false,
+        "justificativa": "O contexto não indica que a TLB seja um cache associativo; apenas afirma que armazena traduções recentes."
+      },
+      {
+        "texto": "A TLB guarda pares de número de página virtual e número de quadro físico",
+        "sustentada": false,
+        "justificativa": "O contexto não detalha o conteúdo exato armazenado pela TLB, apenas que guarda traduções recentes."
+      },
+      {
+        "texto": "Quando ocorre um acesso à memória, o hardware verifica primeiro a TLB",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve a ordem de verificação entre TLB e tabela de páginas."
+      },
+      {
+        "texto": "Se houver acerto na TLB, a tradução é obtida sem consultar a tabela de páginas na memória principal",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o comportamento em caso de acerto nem a ausência de consulta à tabela de páginas."
+      },
+      {
+        "texto": "A obtenção da tradução sem consultar a tabela de páginas reduz significativamente o tempo de acesso",
+        "sustentada": false,
+        "justificativa": "O contexto não quantifica o impacto no tempo de acesso."
+      },
+      {
+        "texto": "A TLB desempenha o papel de acelerar a tradução de endereços em sistemas paginados",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que a TLB \"armazena traduções recentes para reduzir custo de acesso\", o que implica aceleração da tradução."
+      },
+      {
+        "texto": "Outras estruturas, como cache de instruções, não têm a finalidade de armazenar traduções recentes de endereços virtuais para físicos",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona outras estruturas nem suas finalidades."
+      },
+      {
+        "texto": "Outras estruturas, como registrador de segmento, não têm a finalidade de armazenar traduções recentes de endereços virtuais para físicos",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona registrador de segmento."
+      },
+      {
+        "texto": "Outras estruturas, como buffer de escrita, não têm a finalidade de armazenar traduções recentes de endereços virtuais para físicos",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona buffer de escrita."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto recuperado traz definições de paginação, memória virtual e, especificamente, descreve a TLB como estrutura que armazena traduções recentes para reduzir custo de acesso, o que está diretamente alinhado ao objetivo pedagógico de analisar tradução de endereços e à pergunta sobre a estrutura de hardware responsável por esse armazenamento."
+    }
+  },
+  "suporte_factual": 0.2,
+  "uso_tokens": {
+    "completion_tokens": 2029,
+    "prompt_tokens": 661,
+    "total_tokens": 2690,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1406,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.204020507,
+    "prompt_time": 0.115514328,
+    "completion_time": 4.373634206,
+    "total_time": 4.489148534
+  },
+  "segundos": 5.058,
+  "modelo": "openai/gpt-oss-120b"
+}

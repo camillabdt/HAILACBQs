@@ -1,0 +1,78 @@
+{
+  "id": "HAILA-DISS-070",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A arquitetura orientada a serviços possui acoplamento mais frouto entre os componentes do que a arquitetura em camadas.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não traz informação comparativa sobre o nível de acoplamento entre as duas arquiteturas."
+      },
+      {
+        "texto": "Na arquitetura em camadas, cada camada depende diretamente das camadas imediatamente inferiores.",
+        "sustentada": false,
+        "justificativa": "O contexto apenas afirma que arquiteturas em camadas separam responsabilidades por níveis, sem detalhar dependências diretas."
+      },
+      {
+        "texto": "Essa dependência cria dependências rígidas ao longo da hierarquia.",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a dependências rígidas está presente no contexto recuperado."
+      },
+      {
+        "texto": "A arquitetura orientada a serviços (ou microsserviços) encapsula funcionalidades em serviços autônomos.",
+        "sustentada": true,
+        "justificativa": "O contexto indica que arquiteturas orientadas a serviços ou microsserviços \"decompõem capacidades em serviços com interfaces explícitas\", o que implica encapsulamento em serviços separados."
+      },
+      {
+        "texto": "Esses serviços se comunicam por meio de contratos explícitos (APIs).",
+        "sustentada": true,
+        "justificativa": "O contexto menciona que tais serviços têm \"interfaces explícitas\", o que corresponde a contratos ou APIs."
+      },
+      {
+        "texto": "Isso permite que cada serviço evolua independentemente.",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda a capacidade de evolução independente dos serviços."
+      },
+      {
+        "texto": "Isso permite que cada serviço seja implantado independentemente.",
+        "sustentada": false,
+        "justificativa": "Embora o contexto diga que a escolha afeta implantação, não especifica que os serviços podem ser implantados de forma independente."
+      },
+      {
+        "texto": "Isso permite que cada serviço seja dimensionado independentemente.",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre dimensionamento independente está presente no contexto."
+      },
+      {
+        "texto": "Essas características reduzem o acoplamento entre os componentes.",
+        "sustentada": false,
+        "justificativa": "O contexto indica que a escolha afeta o acoplamento, mas não afirma que as características descritas reduzem o acoplamento."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.7,
+      "justificativa": "O contexto recuperado descreve, de forma geral, as diferenças entre arquiteturas em camadas e orientadas a serviços, mencionando separação por níveis, decomposição em serviços com interfaces explícitas e que a escolha impacta acoplamento, implantação e operação. Essas informações são pertinentes ao objetivo de comparar estilos arquiteturais e ao foco da questão sobre acoplamento, embora não forneçam detalhes específicos sobre o grau de acoplamento, justificando uma relevância moderada-alta."
+    }
+  },
+  "suporte_factual": 0.2222222222222222,
+  "uso_tokens": {
+    "completion_tokens": 2362,
+    "prompt_tokens": 629,
+    "total_tokens": 2991,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1770,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.309827515,
+    "prompt_time": 0.440367852,
+    "completion_time": 6.478419818,
+    "total_time": 6.91878767
+  },
+  "segundos": 7.971,
+  "modelo": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "HAILA-DISS-067",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O sinal de controle que precisa estar ativo para permitir a escrita do resultado no banco de registradores é RegWrite.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado menciona apenas que a unidade de controle coordena registradores, ALU e memória, sem citar o sinal específico RegWrite."
+      },
+      {
+        "texto": "No datapath de ciclo único, o sinal RegWrite controla a habilitação da escrita no banco de registradores.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve detalhes do datapath de ciclo único nem menciona o sinal RegWrite."
+      },
+      {
+        "texto": "Para instruções R, após a ALU produzir o resultado, RegWrite deve ser ativado para que o valor seja armazenado no registrador especificado por rd.",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre o fluxo de dados de instruções R nem sobre a necessidade de ativar RegWrite."
+      },
+      {
+        "texto": "Outros sinais como RegDst, MemRead ou MemWrite não realizam a escrita no registrador de destino, sendo fontes comuns de erro conceitual.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona os sinais RegDst, MemRead ou MemWrite, nem discute suas funções."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.5,
+      "justificativa": "O contexto aborda de forma geral a execução de instruções e o papel da unidade de controle, o que está alinhado ao objetivo pedagógico de analisar ciclo de instrução e datapath. Contudo, não fornece detalhes sobre datapath de ciclo único nem sobre sinais de controle específicos (RegWrite, RegDst, etc.), limitando sua utilidade para responder à questão proposta."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 970,
+    "prompt_tokens": 584,
+    "total_tokens": 1554,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 598,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.310261883,
+    "prompt_time": 0.023662778,
+    "completion_time": 2.359970523,
+    "total_time": 2.383633301
+  },
+  "segundos": 3.095,
+  "modelo": "openai/gpt-oss-120b"
+}

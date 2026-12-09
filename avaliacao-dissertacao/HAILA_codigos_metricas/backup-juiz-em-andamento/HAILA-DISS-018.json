@@ -1,0 +1,73 @@
+{
+  "id": "HAILA-DISS-018",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "45 em binário é 00101101.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não fornece a representação binária de 45."
+      },
+      {
+        "texto": "Para representar –45 em complemento de dois de 8 bits, primeiro escreve‑se 45 em binário.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o procedimento de escrever o valor absoluto em binário antes de aplicar o complemento de dois."
+      },
+      {
+        "texto": "Inverte‑se cada bit de 00101101, obtendo 11010010.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a operação de inversão de bits."
+      },
+      {
+        "texto": "Soma‑se 1 ao resultado, resultando em 11010011.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve a adição de 1 após a inversão."
+      },
+      {
+        "texto": "A sequência 11010011 tem o bit mais significativo igual a 1.",
+        "sustentada": false,
+        "justificativa": "O contexto não indica o valor específico do bit mais significativo da sequência apresentada."
+      },
+      {
+        "texto": "O bit mais significativo igual a 1 indica número negativo.",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que o bit mais significativo participa do peso negativo, o que implica que, quando é 1, o número representado é negativo."
+      },
+      {
+        "texto": "A sequência 11010011 corresponde ao valor –45 no complemento de dois de 8 bits.",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece a correspondência entre essa sequência específica e o valor –45."
+      },
+      {
+        "texto": "O intervalo do complemento de dois de 8 bits é –128 a 127.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que a faixa é assimétrica em torno de zero, mas não especifica os limites exatos."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto descreve princípios fundamentais do complemento de dois (representação de sinais, peso negativo do bit mais significativo e assimetria da faixa), que são diretamente relevantes para o objetivo pedagógico de interpretar representações binárias e para a questão que pede a codificação de –45 em 8 bits."
+    }
+  },
+  "suporte_factual": 0.125,
+  "uso_tokens": {
+    "completion_tokens": 1839,
+    "prompt_tokens": 583,
+    "total_tokens": 2422,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1343,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.311017302,
+    "prompt_time": 0.287165728,
+    "completion_time": 5.227965895,
+    "total_time": 5.515131623
+  },
+  "segundos": 5.917,
+  "modelo": "openai/gpt-oss-120b"
+}

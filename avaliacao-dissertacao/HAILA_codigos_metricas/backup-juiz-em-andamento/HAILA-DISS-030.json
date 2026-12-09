@@ -1,0 +1,63 @@
+{
+  "id": "HAILA-DISS-030",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A consulta utilizou LEFT OUTER JOIN.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado descreve apenas o comportamento geral de INNER JOIN e de junções externas, sem mencionar o tipo de junção usado na consulta específica."
+      },
+      {
+        "texto": "O resultado contém todas as linhas da tabela CLIENTES, inclusive a de \"Carla\", que não possui registros correspondentes em PEDIDOS.",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece informações sobre o conjunto de resultados nem sobre as tabelas CLIENTES e PEDIDOS."
+      },
+      {
+        "texto": "Para essa linha, o atributo valor aparece como NULL.",
+        "sustentada": false,
+        "justificativa": "Nenhum detalhe sobre valores nulos no resultado está presente no contexto."
+      },
+      {
+        "texto": "Esse comportamento corresponde a uma junção externa que preserva as linhas da tabela da esquerda (LEFT OUTER JOIN).",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que \"Junções externas preservam linhas de um ou ambos os lados mesmo quando não existe correspondência, preenchendo atributos ausentes com NULL\", o que sustenta a afirmação de que uma junção externa pode preservar as linhas da esquerda."
+      },
+      {
+        "texto": "Uma INNER JOIN teria eliminado \"Carla\" porque não há correspondência.",
+        "sustentada": true,
+        "justificativa": "O contexto indica que \"INNER JOIN retorna combinações que satisfazem a condição de junção\", implicando que linhas sem correspondência são descartadas."
+      },
+      {
+        "texto": "Um RIGHT OUTER JOIN preservaria linhas de PEDIDOS, não de CLIENTES.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona especificamente o comportamento do RIGHT OUTER JOIN."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto traz definições essenciais sobre INNER JOIN e junções externas, incluindo a preservação de linhas e o uso de NULLs, o que é diretamente pertinente ao objetivo de interpretar operações de junção e à questão que pede identificar o tipo de junção usado."
+    }
+  },
+  "suporte_factual": 0.3333333333333333,
+  "uso_tokens": {
+    "completion_tokens": 1606,
+    "prompt_tokens": 703,
+    "total_tokens": 2309,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1169,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.20793788,
+    "prompt_time": 0.02012562,
+    "completion_time": 7.760156079,
+    "total_time": 7.780281699
+  },
+  "segundos": 8.065,
+  "modelo": "openai/gpt-oss-120b"
+}

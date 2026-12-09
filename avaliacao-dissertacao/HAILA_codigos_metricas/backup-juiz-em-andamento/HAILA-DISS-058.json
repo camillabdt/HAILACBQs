@@ -1,0 +1,45 @@
+{
+  "id": "HAILA-DISS-058",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A propriedade de Durabilidade assegura que, uma vez que uma transação foi confirmada (commit), seus efeitos são gravados de forma permanente em armazenamento estável.",
+        "sustentada": true,
+        "justificativa": "O contexto recuperado afirma que a durabilidade \"preserva efeitos confirmados mesmo após falhas\", o que implica gravação permanente em armazenamento estável."
+      },
+      {
+        "texto": "Falhas de energia ou falhas do sistema não podem eliminar ou reverter esses efeitos.",
+        "sustentada": true,
+        "justificativa": "O mesmo trecho do contexto indica que a durabilidade mantém os efeitos mesmo após falhas, portanto eles não podem ser eliminados ou revertidos."
+      },
+      {
+        "texto": "Esses efeitos já foram persistidos em disco ou outro meio não volátil.",
+        "sustentada": true,
+        "justificativa": "Embora o contexto não mencione explicitamente \"disco\" ou \"meio não volátil\", ele fala de \"armazenamento estável\", que é sinônimo de meio não volátil, sustentando a afirmação."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto descreve as quatro propriedades ACID, incluindo a durabilidade, que é exatamente a propriedade abordada na questão e no objetivo pedagógico de explicar as propriedades transacionais. Assim, o contexto é altamente relevante para responder à pergunta."
+    }
+  },
+  "suporte_factual": 1.0,
+  "uso_tokens": {
+    "completion_tokens": 1299,
+    "prompt_tokens": 523,
+    "total_tokens": 1822,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1002,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.243517667,
+    "prompt_time": 0.027086429,
+    "completion_time": 2.740155042,
+    "total_time": 2.767241471
+  },
+  "segundos": 3.404,
+  "modelo": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "HAILA-DISS-038",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O prefixo CIDR atribuído ao Departamento C é /28.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado apenas descreve genericamente VLSM e a estratégia de começar pelas maiores necessidades, não fornece informações sobre o prefixo específico para o Departamento C."
+      },
+      {
+        "texto": "Para atender 12 hosts utilizáveis são necessários 14 endereços (12 + rede + broadcast).",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o cálculo de endereços necessários para 12 hosts nem a inclusão de endereços de rede e broadcast."
+      },
+      {
+        "texto": "O menor bloco que fornece pelo menos 14 endereços tem 16 endereços.",
+        "sustentada": false,
+        "justificativa": "Nenhum detalhe numérico sobre tamanhos de blocos ou potências de 2 está presente no contexto."
+      },
+      {
+        "texto": "Esse bloco corresponde ao prefixo /28.",
+        "sustentada": false,
+        "justificativa": "O contexto não relaciona blocos de 16 endereços ao prefixo /28."
+      },
+      {
+        "texto": "Foi alocado /26 para o Departamento A, que contém 64 endereços.",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece informações sobre alocações específicas nem sobre o tamanho do bloco /26."
+      },
+      {
+        "texto": "Foi alocado /27 para o Departamento B, que contém 32 endereços.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona alocações específicas nem o tamanho do bloco /27."
+      },
+      {
+        "texto": "Restam 64 endereços após essas alocações.",
+        "sustentada": false,
+        "justificativa": "O contexto não contém dados sobre o número de endereços restantes após alocações."
+      },
+      {
+        "texto": "O próximo maior bloco que comporta 12 hosts é /28.",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação no contexto indica qual bloco é o próximo maior que suporta 12 hosts."
+      },
+      {
+        "texto": "Esse bloco será usado para o Departamento C.",
+        "sustentada": false,
+        "justificativa": "O contexto não especifica a atribuição de blocos a departamentos."
+      },
+      {
+        "texto": "Isso deixa espaço suficiente para o Departamento D, que pode usar /29 ou menor.",
+        "sustentada": false,
+        "justificativa": "O contexto não discute a disponibilidade de espaço para o Departamento D nem o uso de /29."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.8,
+      "justificativa": "O contexto recuperado apresenta a ideia geral de VLSM e a prática de iniciar a alocação pelas maiores necessidades, o que está alinhado ao objetivo pedagógico de aplicar VLSM e à estratégia solicitada na questão. Contudo, não fornece detalhes numéricos ou exemplos específicos que suportem as afirmações da solução, limitando sua relevância direta ao cálculo solicitado."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1363,
+    "prompt_tokens": 652,
+    "total_tokens": 2015,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 751,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.310768009,
+    "prompt_time": 0.037367812,
+    "completion_time": 2.8881935800000003,
+    "total_time": 2.925561392
+  },
+  "segundos": 3.361,
+  "modelo": "openai/gpt-oss-120b"
+}

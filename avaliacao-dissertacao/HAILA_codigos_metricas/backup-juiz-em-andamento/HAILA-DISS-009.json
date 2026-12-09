@@ -1,0 +1,80 @@
+{
+  "id": "HAILA-DISS-009",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "OSPF utiliza o algoritmo de Dijkstra",
+        "sustentada": false,
+        "justificativa": "O contexto menciona que OSPF faz cálculo de menor caminho, mas não cita explicitamente o algoritmo de Dijkstra."
+      },
+      {
+        "texto": "OSPF utiliza o algoritmo de Dijkstra sobre a base de dados de estado de enlace",
+        "sustentada": false,
+        "justificativa": "O contexto indica que OSPF usa uma visão do estado de enlace e cálculo de menor caminho, porém não especifica o algoritmo nem a relação direta com a base de dados."
+      },
+      {
+        "texto": "OSPF determina o caminho de menor custo dentro da área",
+        "sustentada": true,
+        "justificativa": "O trecho do contexto afirma que OSPF realiza cálculo de menor caminho dentro de uma área."
+      },
+      {
+        "texto": "Protocolos de estado de enlace disseminam informações completas da topologia para todos os roteadores da área",
+        "sustentada": true,
+        "justificativa": "O contexto declara que protocolos de estado de enlace disseminam informações da topologia para que roteadores calculem caminhos, o que sustenta a afirmação."
+      },
+      {
+        "texto": "OSPF é um protocolo de estado de enlace",
+        "sustentada": true,
+        "justificativa": "O contexto indica que OSPF utiliza uma visão do estado de enlaces, implicando que ele é um protocolo de estado de enlace."
+      },
+      {
+        "texto": "Cada roteador constrói uma base de dados de estado de enlace idêntica",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a construção de bases de dados idênticas por cada roteador."
+      },
+      {
+        "texto": "Cada roteador executa o algoritmo de Dijkstra a partir da base de dados de estado de enlace",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção ao algoritmo de Dijkstra ou à sua execução pelos roteadores está presente no contexto."
+      },
+      {
+        "texto": "O algoritmo de Dijkstra gera a árvore de caminhos de menor custo",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o funcionamento interno do algoritmo de Dijkstra."
+      },
+      {
+        "texto": "Essa combinação garante que todos os roteadores escolham o mesmo caminho ótimo dentro da área",
+        "sustentada": false,
+        "justificativa": "O contexto não afirma que a combinação de disseminação e cálculo assegura escolha de caminho ótimo por todos os roteadores."
+      },
+      {
+        "texto": "O caminho escolhido é independente da origem ou destino da comunicação",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda a independência do caminho em relação à origem ou destino."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto recuperado traz informações essenciais sobre protocolos de estado de enlace e menciona que OSPF utiliza visão de estado de enlace e cálculo de menor caminho dentro de uma área, o que está diretamente ligado ao objetivo pedagógico de comparar algoritmos de roteamento e à questão que pergunta sobre a característica que garante o caminho de menor custo. Embora não detalhe o algoritmo Dijkstra, fornece base suficiente para responder ao enunciado."
+    }
+  },
+  "suporte_factual": 0.3,
+  "uso_tokens": {
+    "completion_tokens": 2186,
+    "prompt_tokens": 669,
+    "total_tokens": 2855,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1543,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.31201454,
+    "prompt_time": 0.028296294,
+    "completion_time": 4.553279806,
+    "total_time": 4.5815761
+  },
+  "segundos": 5.317,
+  "modelo": "openai/gpt-oss-120b"
+}

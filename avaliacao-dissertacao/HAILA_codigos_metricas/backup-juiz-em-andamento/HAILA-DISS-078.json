@@ -1,0 +1,63 @@
+{
+  "id": "HAILA-DISS-078",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O novo prefixo CIDR que atende ao requisito é /19",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona explicitamente o prefixo /19 como solução para a divisão em oito sub‑redes."
+      },
+      {
+        "texto": "Para obter 8 sub‑redes a partir de /16, é necessário emprestar 3 bits do campo de host (2³ = 8)",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que cada bit adicional dobra o número de sub‑redes, permitindo inferir que 3 bits dão 2³ = 8 sub‑redes."
+      },
+      {
+        "texto": "Cada bit emprestado aumenta o prefixo em 1, resultando em /16 + 3 = /19",
+        "sustentada": true,
+        "justificativa": "O contexto indica que aumentar o prefixo adiciona bits ao campo de rede, portanto cada bit emprestado incrementa o prefixo em 1."
+      },
+      {
+        "texto": "A máscara /19 gera oito sub‑redes iguais",
+        "sustentada": true,
+        "justificativa": "Com base no princípio de que cada bit adicional dobra sub‑redes, /19 (3 bits adicionais) produz 8 sub‑redes, conforme o contexto."
+      },
+      {
+        "texto": "Cada sub‑rede tem 8192 endereços",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece o cálculo específico de 2¹³ = 8192 endereços por sub‑rede."
+      },
+      {
+        "texto": "Cada sub‑rede tem 8190 endereços utilizáveis",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a quantidade de endereços utilizáveis após excluir rede e broadcast."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto traz princípios fundamentais de subnetting IPv4, CIDR e máscara de rede, que são diretamente pertinentes ao objetivo de dividir uma rede em sub‑redes e à questão proposta, embora não contenha os valores numéricos exatos da solução."
+    }
+  },
+  "suporte_factual": 0.5,
+  "uso_tokens": {
+    "completion_tokens": 1913,
+    "prompt_tokens": 757,
+    "total_tokens": 2670,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1466,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.208002617,
+    "prompt_time": 0.026595713,
+    "completion_time": 9.743390418,
+    "total_time": 9.769986131
+  },
+  "segundos": 10.321,
+  "modelo": "openai/gpt-oss-120b"
+}

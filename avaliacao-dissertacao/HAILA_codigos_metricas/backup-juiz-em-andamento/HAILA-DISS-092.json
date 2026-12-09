@@ -1,0 +1,58 @@
+{
+  "id": "HAILA-DISS-092",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Um prefixo /26 possui 32 bits – 26 bits de rede e 6 bits de host, totalizando 2^6=64 endereços.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado só menciona que /24 equivale a 24 bits de prefixo e que aumentar o prefixo reduz a quantidade de endereços, não fornecendo informação sobre /26, número de bits de host ou quantidade de endereços."
+      },
+      {
+        "texto": "O intervalo vai de 192.168.10.0 (endereço de rede) até 192.168.10.63.",
+        "sustentada": false,
+        "justificativa": "O contexto não traz nenhum detalhe sobre a rede 192.168.10.0/26 nem sobre limites de intervalo."
+      },
+      {
+        "texto": "O último endereço é o broadcast.",
+        "sustentada": false,
+        "justificativa": "O contexto não define o que constitui o endereço de broadcast nem relaciona‑o ao último endereço de um intervalo."
+      },
+      {
+        "texto": "O broadcast da sub‑rede é 192.168.10.63.",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação no contexto indica que 192.168.10.63 seja o broadcast da sub‑rede."
+      },
+      {
+        "texto": "O endereço IP de broadcast da sub‑rede é 192.168.10.63.",
+        "sustentada": false,
+        "justificativa": "O contexto não contém dados que confirmem esse valor como broadcast."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.4,
+      "justificativa": "O contexto apresenta conceitos gerais de máscara de sub‑rede e CIDR (bits de prefixo, efeito de aumentar o prefixo), o que é parcialmente relevante para o objetivo de calcular broadcast. Contudo, não fornece detalhes específicos sobre /26, número de bits de host, cálculo de intervalo ou identificação do broadcast, limitando sua utilidade direta para responder à questão."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1197,
+    "prompt_tokens": 553,
+    "total_tokens": 1750,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 779,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.243157138,
+    "prompt_time": 0.42261507,
+    "completion_time": 2.682255053,
+    "total_time": 3.104870123
+  },
+  "segundos": 3.694,
+  "modelo": "openai/gpt-oss-120b"
+}

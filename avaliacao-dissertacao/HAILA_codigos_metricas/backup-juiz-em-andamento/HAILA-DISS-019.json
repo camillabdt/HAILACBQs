@@ -1,0 +1,60 @@
+{
+  "id": "HAILA-DISS-019",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Ao terminar a operação de I/O, o processo deixa o estado bloqueado.",
+        "sustentada": false,
+        "justificativa": "O contexto menciona o estado bloqueado, mas não afirma que o processo deixa esse estado ao concluir I/O."
+      },
+      {
+        "texto": "Ao terminar a operação de I/O, o processo é colocado na fila de processos prontos (ready).",
+        "sustentada": false,
+        "justificativa": "O contexto lista o estado pronto, porém não indica que processos bloqueados são movidos para a fila pronta após I/O."
+      },
+      {
+        "texto": "No estado pronto, o processo aguarda a alocação da CPU pelo escalonador.",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve o comportamento do processo no estado pronto nem a espera pela CPU."
+      },
+      {
+        "texto": "O escalonador só então fará o processo transitar para o estado executando.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona a ação do escalonador nem a transição do pronto para executando."
+      },
+      {
+        "texto": "A transição do estado pronto para executando é distinta da troca direta para executando.",
+        "sustentada": false,
+        "justificativa": "O contexto não faz distinção entre tipos de transição entre estados."
+      },
+      {
+        "texto": "O escalonamento decide quando o processo será realmente executado.",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda como o escalonamento determina o momento da execução."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.85,
+      "justificativa": "O contexto recuperado enumera os principais estados de processos (pronto, executando, bloqueado) e menciona a troca de contexto, o que fornece a base conceitual necessária para responder à pergunta sobre o estado posterior à I/O, alinhando-se ao objetivo pedagógico de analisar o ciclo de vida dos processos."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1408,
+    "prompt_tokens": 543,
+    "total_tokens": 1951,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1004,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.248869876,
+    "prompt_time": 0.140194591,
+    "completion_time": 2.95062111,
+    "total_time": 3.090815701
+  },
+  "segundos": 3.653,
+  "modelo": "openai/gpt-oss-120b"
+}

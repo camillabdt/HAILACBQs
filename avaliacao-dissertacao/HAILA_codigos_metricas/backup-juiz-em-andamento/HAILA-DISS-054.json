@@ -1,0 +1,53 @@
+{
+  "id": "HAILA-DISS-054",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Perda de informação de diagnóstico da exceção original",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que capturas excessivamente genéricas podem ocultar falhas e dificultar o diagnóstico, o que implica perda de informação diagnóstica da exceção original."
+      },
+      {
+        "texto": "Ao capturar uma exceção genérica e relançar outra sem preservar a exceção original, o stack trace e a mensagem da falha original são descartados",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona stack trace nem descarte de mensagens; apenas indica que capturas genéricas podem ocultar falhas."
+      },
+      {
+        "texto": "Isso dificulta a identificação da origem do erro",
+        "sustentada": true,
+        "justificativa": "O contexto indica que capturas genéricas dificultam o diagnóstico, o que inclui dificuldade em identificar a origem do erro."
+      },
+      {
+        "texto": "Prejudica o diagnóstico e a manutenção do sistema",
+        "sustentada": true,
+        "justificativa": "Ao dificultar o diagnóstico, o contexto sugere impacto negativo na manutenção do sistema."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto aborda exatamente os conceitos de exceções, captura genérica e suas consequências para diagnóstico, alinhado ao objetivo pedagógico de projetar tratamento de falhas e à pergunta sobre o padrão de re‑lançamento sem causa."
+    }
+  },
+  "suporte_factual": 0.75,
+  "uso_tokens": {
+    "completion_tokens": 1384,
+    "prompt_tokens": 534,
+    "total_tokens": 1918,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1081,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.207634379,
+    "prompt_time": 0.014341457,
+    "completion_time": 2.9788410279999997,
+    "total_time": 2.993182485
+  },
+  "segundos": 3.549,
+  "modelo": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "HAILA-DISS-035",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A rota padrão é utilizada como último recurso",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que uma rota padrão é usada quando nenhuma rota mais específica corresponde ao destino, o que implica seu uso como último recurso."
+      },
+      {
+        "texto": "A rota padrão encaminha o pacote para o gateway 192.168.1.1",
+        "sustentada": false,
+        "justificativa": "O endereço do gateway (192.168.1.1) não consta no contexto recuperado."
+      },
+      {
+        "texto": "Nenhuma rota mais específica corresponde ao destino",
+        "sustentada": true,
+        "justificativa": "O contexto indica que a rota padrão é usada quando nenhuma rota mais específica corresponde ao destino."
+      },
+      {
+        "texto": "A rota padrão (0.0.0.0/0) só é considerada quando a busca na tabela de roteamento não encontra uma entrada que cubra o endereço de destino",
+        "sustentada": true,
+        "justificativa": "Corresponde à definição presente no contexto sobre o uso da rota padrão."
+      },
+      {
+        "texto": "No exemplo, 192.0.2.45 não está nas sub-redes 10.0.0.0/24 nem 172.16.5.0/24",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece informações sobre o endereço 192.0.2.45 nem sobre as sub‑redes citadas."
+      },
+      {
+        "texto": "Portanto o roteador recorre à rota padrão e encaminha o pacote ao gateway especificado",
+        "sustentada": false,
+        "justificativa": "Embora o recurso à rota padrão esteja suportado, a parte que menciona o encaminhamento ao gateway específico não consta no contexto."
+      },
+      {
+        "texto": "Erros comuns incluem confundir a rota padrão com uma rota estática específica",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona erros comuns nem faz comparação entre rota padrão e rota estática."
+      },
+      {
+        "texto": "Erros comuns incluem acreditar que a rota padrão tem prioridade sobre rotas mais específicas",
+        "sustentada": false,
+        "justificativa": "Não há menção a esse tipo de erro no contexto recuperado."
+      },
+      {
+        "texto": "Erros comuns incluem acreditar que a rota padrão serve exclusivamente para tráfego da Internet",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda esse equívoco."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto descreve o papel da rota padrão em relação a rotas mais específicas, o que está diretamente ligado ao objetivo pedagógico de compreender decisões de encaminhamento e ao enunciado que pergunta sobre a função da rota padrão."
+    }
+  },
+  "suporte_factual": 0.3333333333333333,
+  "uso_tokens": {
+    "completion_tokens": 1604,
+    "prompt_tokens": 700,
+    "total_tokens": 2304,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1043,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.20522796,
+    "prompt_time": 0.044978048,
+    "completion_time": 3.3441169840000002,
+    "total_time": 3.389095032
+  },
+  "segundos": 3.769,
+  "modelo": "openai/gpt-oss-120b"
+}

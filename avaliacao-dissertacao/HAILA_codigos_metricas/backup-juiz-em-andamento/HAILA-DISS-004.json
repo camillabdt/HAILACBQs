@@ -1,0 +1,60 @@
+{
+  "id": "HAILA-DISS-004",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O laço externo executa n vezes.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado apenas define notações assintóticas e não fornece informação sobre a quantidade de iterações do laço externo do algoritmo."
+      },
+      {
+        "texto": "Para cada i, o laço interno executa (n - i + 1) iterações.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona a estrutura de loops nem a contagem de iterações internas."
+      },
+      {
+        "texto": "O total de iterações é Σ_{i=1}^{n} (n - i + 1) = n(n+1)/2.",
+        "sustentada": false,
+        "justificativa": "A soma e o cálculo apresentado não são abordados no contexto recuperado."
+      },
+      {
+        "texto": "O total de iterações cresce proporcionalmente a n^2.",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não contém dados que relacionem o número de iterações ao crescimento n^2."
+      },
+      {
+        "texto": "O tempo de execução no pior caso é limitado inferior e superior por funções lineares em n^2.",
+        "sustentada": false,
+        "justificativa": "Não há menção no contexto recuperado sobre limites inferiores e superiores específicos para este algoritmo."
+      },
+      {
+        "texto": "O algoritmo tem complexidade Θ(n^2).",
+        "sustentada": false,
+        "justificativa": "Embora o contexto defina a notação Θ, não fornece evidência de que este algoritmo possua essa complexidade."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.6,
+      "justificativa": "O contexto recuperado apresenta definições gerais de notações assintóticas (O, Ω, Θ), o que é pertinente ao objetivo de analisar eficiência computacional e à questão que pede a notação assintótica. Contudo, não aborda detalhes sobre contagem de iterações ou análise de loops, limitando sua utilidade direta para responder ao problema específico."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1217,
+    "prompt_tokens": 719,
+    "total_tokens": 1936,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 788,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.244796627,
+    "prompt_time": 0.126777947,
+    "completion_time": 2.548190103,
+    "total_time": 2.67496805
+  },
+  "segundos": 3.299,
+  "modelo": "openai/gpt-oss-120b"
+}

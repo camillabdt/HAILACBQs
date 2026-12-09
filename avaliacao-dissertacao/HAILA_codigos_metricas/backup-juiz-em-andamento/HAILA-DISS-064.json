@@ -1,0 +1,78 @@
+{
+  "id": "HAILA-DISS-064",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "A gramática é LL(1)",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado apenas define análise sintática de forma geral e não menciona classificação LL(1) ou propriedades da gramática."
+      },
+      {
+        "texto": "Para cada não-terminal, os símbolos terminais nas primeiras posições das produções são distintos",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre FIRST sets ou distinção de símbolos terminais nas produções."
+      },
+      {
+        "texto": "Os conjuntos FIRST não se sobrepõem",
+        "sustentada": false,
+        "justificativa": "Nenhuma menção a conjuntos FIRST está presente no contexto."
+      },
+      {
+        "texto": "Não há conflitos de FOLLOW nos casos em que a produção pode gerar ε",
+        "sustentada": false,
+        "justificativa": "O contexto não discute FOLLOW nem produções que geram ε."
+      },
+      {
+        "texto": "A tabela preditiva pode ser construída com um único símbolo de lookahead",
+        "sustentada": false,
+        "justificativa": "O contexto não aborda tabelas preditivas nem lookahead."
+      },
+      {
+        "texto": "Isso caracteriza a gramática como LL(1)",
+        "sustentada": false,
+        "justificativa": "A classificação LL(1) não é mencionada no contexto."
+      },
+      {
+        "texto": "Gramáticas LR(0) ou SLR(1) exigiriam um analisador bottom‑up",
+        "sustentada": false,
+        "justificativa": "O contexto não fala sobre gramáticas LR(0), SLR(1) ou analisadores bottom‑up."
+      },
+      {
+        "texto": "Gramáticas ambíguas ou que necessitam de fatoração adicional não seriam reconhecíveis por um parser preditivo sem backtrack",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação sobre ambiguidade ou necessidade de fatoração está presente no contexto."
+      },
+      {
+        "texto": "Isso não ocorre aqui",
+        "sustentada": false,
+        "justificativa": "A afirmação refere‑se a propriedades da gramática que não são abordadas no contexto."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.2,
+      "justificativa": "O contexto recuperado fornece apenas uma definição genérica de análise sintática, sem detalhes sobre LL(1), FIRST/FOLLOW, tabelas preditivas ou comparações com outros tipos de gramáticas, sendo portanto pouco relevante para responder à questão que exige conhecimento específico de análise preditiva."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1478,
+    "prompt_tokens": 631,
+    "total_tokens": 2109,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 971,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.243243987,
+    "prompt_time": 0.47749596,
+    "completion_time": 4.589852972,
+    "total_time": 5.067348932
+  },
+  "segundos": 5.75,
+  "modelo": "openai/gpt-oss-120b"
+}

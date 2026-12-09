@@ -1,0 +1,63 @@
+{
+  "id": "HAILA-DISS-012",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O switch realiza flooding",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado menciona que switches aprendem associações MAC‑porta e encaminham quadros segundo sua tabela, mas não descreve o comportamento de flooding."
+      },
+      {
+        "texto": "O switch envia o quadro por todas as portas exceto a de origem",
+        "sustentada": false,
+        "justificativa": "Nenhuma informação no contexto indica que o switch encaminha o quadro para todas as portas exceto a de origem."
+      },
+      {
+        "texto": "Quando o switch não tem a associação MAC‑porta para o endereço de destino, ele não pode encaminhar o quadro de forma seletiva",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que switches encaminham quadros de acordo com sua tabela de comutação; sem associação na tabela, não há como encaminhar seletivamente."
+      },
+      {
+        "texto": "O comportamento padrão definido pelo padrão Ethernet é inundar (flooding) o quadro em todas as interfaces, exceto a porta onde o quadro chegou",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o comportamento padrão de flooding."
+      },
+      {
+        "texto": "O flooding garante que o dispositivo destinatário receba o quadro",
+        "sustentada": false,
+        "justificativa": "Não há menção no contexto sobre a garantia de entrega ao destinatário por meio de flooding."
+      },
+      {
+        "texto": "O flooding permite que o switch aprenda a associação MAC‑porta quando o quadro de resposta retornar",
+        "sustentada": false,
+        "justificativa": "Embora o contexto indique que switches aprendem associações MAC‑porta, não relaciona esse aprendizado ao mecanismo de flooding."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.7,
+      "justificativa": "O contexto aborda conceitos centrais ao objetivo pedagógico (endereços MAC, aprendizado de associações e encaminhamento baseado em tabela), o que ajuda a entender a necessidade de um mecanismo alternativo quando a associação falta. Contudo, não descreve explicitamente o comportamento de flooding, limitando sua completude para responder à questão."
+    }
+  },
+  "suporte_factual": 0.16666666666666666,
+  "uso_tokens": {
+    "completion_tokens": 1540,
+    "prompt_tokens": 559,
+    "total_tokens": 2099,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1104,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.213085938,
+    "prompt_time": 0.155001691,
+    "completion_time": 4.266272776,
+    "total_time": 4.421274467
+  },
+  "segundos": 4.989,
+  "modelo": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "HAILA-DISS-025",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "O modelo de consistência adequado é consistência eventual",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona consistência eventual nem indica que esse seja o modelo adequado para o cenário descrito."
+      },
+      {
+        "texto": "Na replicação primário-backup descrita, as escritas são confirmadas antes da propagação assíncrona",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não fornece informações sobre a ordem de confirmação das escritas ou sobre propagação assíncrona."
+      },
+      {
+        "texto": "Na replicação primário-backup descrita, nem todos os nós refletem imediatamente a atualização",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não aborda a atualização imediata ou retardada dos nós."
+      },
+      {
+        "texto": "As leituras podem ser atendidas por réplicas desatualizadas",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona a possibilidade de leituras em réplicas desatualizadas."
+      },
+      {
+        "texto": "O sistema garante que, eventualmente, todas as cópias convergirão para o mesmo valor",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não afirma que o sistema garante convergência eventual das cópias."
+      },
+      {
+        "texto": "Esse modelo permite divergência temporária entre réplicas",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não descreve características de divergência temporária de nenhum modelo de consistência."
+      },
+      {
+        "texto": "Esse modelo assegura convergência ao longo do tempo",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não indica que algum modelo assegura convergência ao longo do tempo."
+      },
+      {
+        "texto": "Esse modelo difere de consistência forte, linearizável ou sequencial",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não compara modelos de consistência entre si."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.5,
+      "justificativa": "O contexto recuperado menciona genericamente que a replicação requer definir quando as cópias convergem e que modelos de consistência determinam valores observados por operações concorrentes, o que é relevante para o objetivo de analisar replicaação e consistência. Contudo, não fornece detalhes sobre o mecanismo primário-backup assíncrono nem sobre consistência eventual, limitando sua utilidade para responder especificamente à questão."
+    }
+  },
+  "suporte_factual": 0.0,
+  "uso_tokens": {
+    "completion_tokens": 1902,
+    "prompt_tokens": 641,
+    "total_tokens": 2543,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1108,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.242832688,
+    "prompt_time": 0.039779438,
+    "completion_time": 4.470047495,
+    "total_time": 4.509826933
+  },
+  "segundos": 4.834,
+  "modelo": "openai/gpt-oss-120b"
+}

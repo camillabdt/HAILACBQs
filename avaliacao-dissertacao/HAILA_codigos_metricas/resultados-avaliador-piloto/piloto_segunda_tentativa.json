@@ -1,0 +1,51 @@
+{
+  "registro": "haila-fechamento/dados/registros/HAILA-DISS-001.json",
+  "avaliador": "openai/gpt-oss-120b",
+  "tipo": "piloto_experimental_llm_como_avaliador",
+  "suporte_factual": 0.0,
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Alocação contígua",
+        "sustentada": false,
+        "justificativa": "O contexto recuperado não menciona nem define a alocação contígua, limitando-se a dizer que estratégias de alocação afetam acesso e fragmentação."
+      },
+      {
+        "texto": "A estratégia descrita reserva blocos adjacentes para um arquivo inteiro, buscando o primeiro conjunto contíguo de espaço livre suficiente",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece detalhes sobre reserva de blocos adjacentes ou busca do primeiro conjunto contíguo."
+      },
+      {
+        "texto": "Essa é a definição clássica de alocação contígua, que permite acesso direto rápido, mas pode gerar fragmentação externa e dificulta a expansão de arquivos",
+        "sustentada": false,
+        "justificativa": "Nenhuma dessas características da alocação contígua está presente no contexto recuperado."
+      },
+      {
+        "texto": "As demais estratégias – alocação ligada (blocos ligados por ponteiros), alocação indexada (tabela de índices) e alocação por lista de blocos livres – não exigem que os blocos estejam consecutivos, portanto não correspondem ao cenário apresentado",
+        "sustentada": false,
+        "justificativa": "O contexto não descreve essas estratégias nem suas propriedades de consecutividade."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.2,
+      "justificativa": "O contexto recuperado apenas menciona que estratégias de alocação e estruturas de índices afetam acesso e fragmentação, sem detalhar as estratégias específicas nem a política descrita na questão, sendo portanto de baixa utilidade para validar as afirmações ou atender ao objetivo pedagógico."
+    }
+  },
+  "uso_tokens": {
+    "completion_tokens": 1089,
+    "prompt_tokens": 715,
+    "total_tokens": 1804,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 728,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.243755658,
+    "prompt_time": 0.229716952,
+    "completion_time": 2.329953887,
+    "total_time": 2.559670839
+  },
+  "tempo_segundos": 3.19
+}

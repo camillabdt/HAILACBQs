@@ -1,0 +1,73 @@
+{
+  "id": "HAILA-DISS-034",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "Um endereço IPv4 possui 32 bits.",
+        "sustentada": true,
+        "justificativa": "A frase está presente no contexto recuperado."
+      },
+      {
+        "texto": "O prefixo identifica a rede e os bits restantes identificam endereços dentro da sub‑rede.",
+        "sustentada": true,
+        "justificativa": "A frase está presente no contexto recuperado."
+      },
+      {
+        "texto": "A notação CIDR /n informa quantos bits pertencem ao prefixo.",
+        "sustentada": true,
+        "justificativa": "A frase está presente no contexto recuperado."
+      },
+      {
+        "texto": "Para obter pelo menos 500 hosts utilizáveis, calcula‑se o número mínimo de bits de host h tal que 2^h - 2 ≥ 500.",
+        "sustentada": false,
+        "justificativa": "O contexto não contém informação sobre cálculo de hosts ou a fórmula 2^h - 2."
+      },
+      {
+        "texto": "2^9 = 512 → 512 - 2 = 510 ≥ 500, portanto h = 9.",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona valores numéricos nem o processo de determinação de h."
+      },
+      {
+        "texto": "O comprimento do prefixo é n = 32 - h = 32 - 9 = 23.",
+        "sustentada": false,
+        "justificativa": "A relação n = 32 - h não é apresentada no contexto."
+      },
+      {
+        "texto": "O menor comprimento de prefixo que garante ao menos 500 endereços de host utilizáveis é /23.",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece informação sobre o tamanho mínimo de prefixo para 500 hosts."
+      },
+      {
+        "texto": "Logo a sub‑rede deve ser /23.",
+        "sustentada": false,
+        "justificativa": "O contexto não indica que a sub-rede resultante deve ser /23."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.6,
+      "justificativa": "O contexto traz informações básicas sobre IPv4 (32 bits) e notação CIDR, que são relevantes para o objetivo de interpretar endereços e prefixos. Contudo, não fornece detalhes sobre cálculo de hosts ou determinação de tamanho de sub-rede, reduzindo sua relevância para a questão específica."
+    }
+  },
+  "suporte_factual": 0.375,
+  "uso_tokens": {
+    "completion_tokens": 1718,
+    "prompt_tokens": 586,
+    "total_tokens": 2304,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1105,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.241167705,
+    "prompt_time": 0.285840319,
+    "completion_time": 7.03084771,
+    "total_time": 7.316688029
+  },
+  "segundos": 8.042,
+  "modelo": "openai/gpt-oss-120b"
+}

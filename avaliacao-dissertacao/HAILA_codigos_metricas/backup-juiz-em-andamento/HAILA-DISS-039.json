@@ -1,0 +1,73 @@
+{
+  "id": "HAILA-DISS-039",
+  "avaliacao": {
+    "afirmacoes": [
+      {
+        "texto": "DMA reduz mais significativamente a participação da CPU durante a transferência",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que DMA permite transferências com menor intervenção da CPU, o que sustenta a afirmação de redução da participação da CPU."
+      },
+      {
+        "texto": "A CPU só recebe uma interrupção ao final da transferência",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o número de interrupções geradas pelo DMA."
+      },
+      {
+        "texto": "Com DMA o controlador realiza a cópia diretamente entre o dispositivo e a memória",
+        "sustentada": true,
+        "justificativa": "O contexto indica que DMA permite transferências entre dispositivo e memória, implicando que o controlador efetua a cópia direta."
+      },
+      {
+        "texto": "Com DMA, a CPU exige apenas a configuração inicial",
+        "sustentada": false,
+        "justificativa": "O contexto não traz informação sobre a necessidade de configuração inicial da CPU."
+      },
+      {
+        "texto": "Com DMA, a CPU recebe apenas uma interrupção ao concluir a operação",
+        "sustentada": false,
+        "justificativa": "O contexto não especifica quantas interrupções são geradas pelo DMA."
+      },
+      {
+        "texto": "No método baseado em interrupções por palavra, a CPU deve atender a milhares de interrupções",
+        "sustentada": false,
+        "justificativa": "O contexto não fornece detalhes sobre a quantidade de interrupções no método por palavra."
+      },
+      {
+        "texto": "No método baseado em interrupções por palavra, a carga da CPU aumenta drasticamente",
+        "sustentada": false,
+        "justificativa": "O contexto não menciona o impacto da carga da CPU no método baseado em interrupções por palavra."
+      },
+      {
+        "texto": "DMA minimiza a intervenção da CPU",
+        "sustentada": true,
+        "justificativa": "O contexto afirma que DMA permite transferências com menor intervenção da CPU, sustentando a afirmação."
+      }
+    ],
+    "relevancia_contexto": {
+      "nota": 0.9,
+      "justificativa": "O contexto recuperado descreve tanto interrupções quanto DMA e destaca a diferença de intervenção da CPU, o que está diretamente alinhado ao objetivo pedagógico de relacionar CPU e dispositivos e à questão que compara as duas técnicas."
+    }
+  },
+  "suporte_factual": 0.375,
+  "uso_tokens": {
+    "completion_tokens": 2057,
+    "prompt_tokens": 550,
+    "total_tokens": 2607,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1604,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    },
+    "queue_time": 0.311877008,
+    "prompt_time": 0.021310476,
+    "completion_time": 7.723304429,
+    "total_time": 7.744614905
+  },
+  "segundos": 8.425,
+  "modelo": "openai/gpt-oss-120b"
+}
