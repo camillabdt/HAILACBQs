@@ -18,6 +18,7 @@ function traceFrom(history) {
 async function loadLastGeneration() {
   const requestId = localStorage.getItem(STORAGE_KEY);
   if (!requestId) return;
+  byId("dashboard").hidden = false;
   try {
     const history = await api.history(requestId);
     const trace = traceFrom(history);

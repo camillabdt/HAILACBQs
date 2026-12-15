@@ -7,7 +7,7 @@
   <meta name="description" content="Geração, revisão e rastreabilidade de questões ENADE com HAILA.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=20261021-front-final-v1">
-  <link rel="stylesheet" href="studio-theme.css?v=20261021-front-final-v1">
+  <link rel="stylesheet" href="studio-theme.css?v=20261215">
   <link rel="stylesheet" href="states.css?v=20261021-front-final-v1">
   <script type="module" src="app/studio.js?v=20261021-front-final-v1"></script>
 </head>
@@ -28,9 +28,8 @@
     <div id="notice" role="status" hidden></div>
     <section id="create-screen" class="studio-screen create-screen" aria-labelledby="create-title">
       <div class="create-intro">
-        <span class="eyebrow">GERAÇÃO ASSISTIDA · ENADE</span>
-        <h1 id="create-title">Criar uma questão.</h1>
-        <p>Defina a intenção pedagógica. A HAILA cuida do percurso.</p>
+        <h1 id="create-title">Criar questão ENADE</h1>
+        <p>Informe o conteúdo e o que o estudante deve demonstrar.</p>
       </div>
 
       <section class="create-card">
@@ -110,7 +109,6 @@
           <button class="primary generate-button" id="generate" type="submit">Gerar questão <span>↗</span></button>
           <div class="create-footer-actions">
             <button type="button" id="example" class="ghost-button">Ver exemplo</button>
-            <span>Checkpoint · pool incremental · qualidade local</span>
           </div>
         </form>
       </section>
@@ -120,7 +118,6 @@
       <div class="result-shell">
         <div class="result-toolbar">
           <div>
-            <span class="eyebrow">HAILA · QUESTÃO</span>
             <h2 id="result-heading">Geração e revisão</h2>
           </div>
           <div class="result-toolbar-actions">
@@ -150,13 +147,13 @@
 
             <section id="review-panel" class="review-panel" hidden>
               <div class="review-heading">
-                <div><span class="eyebrow">REVISÃO HUMANA</span><h3>Decisão sobre a questão</h3></div>
+                <h3>Revisão docente</h3>
                 <div id="audit-assignments" class="audit-assignments"></div>
               </div>
 
               <section class="ai-review-panel" aria-labelledby="jury-title">
                 <div class="ai-review-top">
-                  <div><span class="eyebrow">APOIO OPCIONAL</span><h4 id="jury-title">Avaliação automática complementar</h4></div>
+                  <h4 id="jury-title">Avaliação automática</h4>
                   <button id="run-jury" type="button" class="secondary jury-button">Avaliar com IA</button>
                 </div>
                 <div id="jury-status" class="jury-status">Não solicitada</div>
