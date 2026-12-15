@@ -23,7 +23,8 @@ def _estados(repo, rid):
     return [(e["from_state"], e["to_state"]) for e in repo.history(rid)["events"]]
 
 
-def test_primeira_saida_invalida_da_llm_nao_quebra_a_maquina(tmp_path):
+def test_pipeline_legado_registra_bloqueios_ate_esgotar_tentativas(tmp_path, monkeypatch):
+    monkeypatch.setenv("HAILA_SUSTAINABLE_PIPELINE", "0")
     repo, orq = _orq(tmp_path)
     rid = orq.solicitar("u", {"tema": "x"}, max_attempts=2)["id"]
     out = orq.executar(rid, lambda s: ReferenciaRAG("r", "texto"), _FalhaSempre(), _FalhaSempre(), None)
@@ -31,6 +32,20 @@ def test_primeira_saida_invalida_da_llm_nao_quebra_a_maquina(tmp_path):
     eventos = _estados(repo, rid)
     assert ("REFERENCE_RETRIEVED", "BLOCKED_BY_RED_FLAGS") in eventos
     assert ("BLOCKED_BY_RED_FLAGS", "BLOCKED_BY_RED_FLAGS") in eventos
+
+
+def test_pipeline_incremental_registra_saida_invalida_como_falha(tmp_path, monkeypatch):
+    monkeypatch.setenv("HAILA_SUSTAINABLE_PIPELINE", "1")
+    repo, orq = _orq(tmp_path)
+    rid = orq.solicitar("u", {"tema": "x"}, max_attempts=2)["id"]
+
+    with pytest.raises(ValueError, match="JSON inválido"):
+        orq.executar(rid, lambda _: ReferenciaRAG("r", "texto"), _FalhaSempre(), _FalhaSempre(), None)
+
+    history = repo.history(rid)
+    assert history["request"]["state"] == Estado.GENERATION_FAILED.value
+    assert history["latest_version"] is None
+    assert ("REFERENCE_RETRIEVED", "GENERATION_FAILED") in _estados(repo, rid)
 
 
 def test_rag_sem_referencia_termina_em_generation_failed(tmp_path):

@@ -509,3 +509,61 @@ def test_curated_database_key_family_uses_real_sibling_concepts():
     textos = {d.texto for d in distratores}
     assert textos == {"Chave primária", "Chave candidata", "Chave composta", "Superchave"}
     assert provenance["estrategia"] == "familia_conceitual_curada"
+
+
+def test_studio_e_cli_compartilham_pipeline_e_rastreabilidade(tmp_path, monkeypatch):
+    import json
+    import sys
+
+    from fastapi.testclient import TestClient
+
+    from haila import api, cli, generation
+
+    def jev(question, specification, reference):
+        return {"avaliado": True}, {"modelo": "fake-jev", "mode": "shadow"}
+
+    jev.blocking_flags = lambda _: []
+    monkeypatch.setenv("HAILA_SUSTAINABLE_PIPELINE", "1")
+    monkeypatch.setenv("HAILA_DB", str(tmp_path / "cli.sqlite3"))
+    monkeypatch.setattr(generation, "rag_from_env", _Rag)
+    monkeypatch.setattr(generation, "stem_generator_from_env", _Stem)
+    monkeypatch.setattr(generation, "slm_generator_from_env", _IncrementalDistractors)
+    monkeypatch.setattr(generation, "deterministic_analyzer_from_env", _AdvisoryAnalyzer)
+    monkeypatch.setattr(generation, "jev_evaluator_from_env", lambda: jev)
+
+    repository = HailaRepository(tmp_path / "studio.sqlite3")
+    monkeypatch.setattr(api, "repo", repository)
+    monkeypatch.setattr(api, "haila", HailaOrchestrator(repository))
+
+    objetivo = "Selecionar estruturas de dados para processamento em ordem de chegada"
+    objeto = "Filas e pilhas"
+    specification = {
+        "solicitante_id": "paridade",
+        "objetivo_pedagogico": objetivo,
+        "objeto_conhecimento": objeto,
+    }
+
+    with TestClient(api.app) as client:
+        created = client.post("/requests", json=specification)
+        assert created.status_code == 201, created.text
+        request_url = f"/requests/{created.json()['id']}"
+        generated = client.post(f"{request_url}/generate")
+        assert generated.status_code == 200, generated.text
+        studio_history = client.get(request_url).json()
+
+    output = tmp_path / "cli.json"
+    monkeypatch.setattr(sys, "argv", [
+        "haila.cli", "--objeto", objeto, "--objetivo", objetivo,
+        "--solicitante", "paridade", "--saida", str(output), "--historico",
+    ])
+    assert cli.main() == 0
+    cli_history = json.loads(output.read_text(encoding="utf-8"))["historico"]
+
+    assert studio_history["request"]["specification"] == cli_history["request"]["specification"]
+    assert studio_history["request"]["state"] == cli_history["request"]["state"] == "GENERATION_COMPLETED"
+    assert studio_history["request"]["stem_attempts"] == cli_history["request"]["stem_attempts"] == 1
+    for field, key in (("events", "to_state"), ("artifacts", "kind"), ("red_flags", "code")):
+        assert [item[key] for item in studio_history[field]] == [item[key] for item in cli_history[field]]
+    for history in (studio_history, cli_history):
+        assert len(history["latest_version"]["question"]["alternativas"]) == 5
+        assert sum(event["kind"] == "JEV_SEMANTIC_EVALUATION" for event in history["artifacts"]) == 1

@@ -5,10 +5,8 @@ import json
 import os
 from pathlib import Path
 
-from .generator import slm_generator_from_env, stem_generator_from_env
+from .generation import generate_from_env
 from .orchestrator import HailaOrchestrator
-from .rag import rag_from_env
-from .redflags import deterministic_analyzer_from_env
 from .repository import HailaRepository
 
 
@@ -23,6 +21,7 @@ def main() -> int:
     parser.add_argument("--tentativas-nucleo", type=int, default=3)
     parser.add_argument("--tentativas-distratores", type=int, default=3)
     parser.add_argument("--saida", type=Path, default=Path("runtime/ultima_questao.json"))
+    parser.add_argument("--historico", action="store_true", help="inclui o histórico no JSON de saída")
     args = parser.parse_args()
 
     default_db = Path(__file__).resolve().parents[2] / "runtime" / "haila.sqlite3"
@@ -35,6 +34,10 @@ def main() -> int:
         "objetivo_pedagogico": args.objetivo,
         "objeto_conhecimento": args.objeto,
         "dificuldade": args.dificuldade,
+        "competencia": None,
+        "habilidade": None,
+        "restricoes": [],
+        "solicitante_id": args.solicitante,
     }
     solicitacao = motor.solicitar(
         args.solicitante,
@@ -42,13 +45,9 @@ def main() -> int:
         max_attempts=args.tentativas_nucleo,
         max_distractor_attempts=args.tentativas_distratores,
     )
-    resultado = motor.executar(
-        solicitacao["id"],
-        rag_from_env(),
-        stem_generator_from_env(),
-        slm_generator_from_env(),
-        deterministic_analyzer_from_env(),
-    )
+    resultado = generate_from_env(motor, solicitacao["id"])
+    if args.historico:
+        resultado["historico"] = repo.history(solicitacao["id"])
     args.saida.parent.mkdir(parents=True, exist_ok=True)
     args.saida.write_text(json.dumps(resultado, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(resultado, ensure_ascii=False, indent=2))

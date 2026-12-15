@@ -2,6 +2,29 @@
 
 O Studio recebe a especificação pedagógica e a API valida a entrada. No fluxo padrão, o orquestrador recupera uma referência do acervo local, gera e salva o núcleo da questão, reúne quatro distratores e encaminha a questão montada à revisão docente.
 
+## Arquitetura do software
+
+O HAILA usa uma arquitetura cliente-servidor. O backend é um monólito modular em camadas. A API e o executor local usam o mesmo ponto de execução para carregar os componentes e chamar o orquestrador, incluindo o JEV quando configurado.
+
+```mermaid
+flowchart TD
+    S["Studio"] --> A["API HTTP"]
+    A --> O["Backend · orquestração"]
+    C["Executor local"] --> O
+    O --> M["RAG, LLM, SLM e avaliação"]
+    O --> P["Repositório SQLite"]
+```
+
+| Componente | Recebe | Entrega |
+|---|---|---|
+| RAG | Especificação pedagógica | Referência identificada e texto recuperado |
+| LLM | Especificação, referência e feedback | Núcleo da questão e proveniência do modelo |
+| SLM | Núcleo, feedback e textos a evitar | Candidatos a distrator e proveniência da geração |
+| Red flags finais | Questão montada, especificação e referência | Alertas determinísticos e proveniência |
+| JEV opcional | Questão montada, especificação e referência | Avaliação semântica e proveniência |
+
+## Percurso da questão
+
 ```mermaid
 flowchart TD
     S["Studio e API"] --> R["RAG · recupera uma referência"]
@@ -29,3 +52,32 @@ As verificações estruturais e a triagem de candidatos atuam durante a geraçã
 ## Rastreabilidade e experimentos
 
 A persistência registra solicitações, versões, referências, checkpoints, tentativas, artefatos, alertas e pareceres. O percurso acima descreve o fluxo incremental padrão do Studio. O executor legado e os experimentos podem aplicar outras políticas de bloqueio e reparo. As condições experimentais e os critérios de comparação estão em [evaluation/EXPERIMENT.md](../evaluation/EXPERIMENT.md).
+
+### Um caso observado na campanha
+
+O item **HAILA-DISS-007**, de redes sem fio, ilustra o reaproveitamento do núcleo. O registro mostra uma tentativa de núcleo, dois lotes de SLM, sete candidatos gerados e uma rejeição estrutural. A questão montada teve zero red flags finais. O JEV registrou 0,37 para plausibilidade dos distratores.
+
+```mermaid
+flowchart TD
+    A["Redes sem fio · referência Wi-Fi"] --> B["Núcleo · uma tentativa"]
+    B --> C["SLM · dois lotes e sete candidatos"]
+    C --> D["Triagem · uma rejeição estrutural"]
+    D --> E["Questão montada"]
+    E --> F["Red flags finais · zero"]
+    E --> G["JEV · plausibilidade 0,37"]
+```
+
+Fonte: [tabela da campanha por questão](metricas/campanha/tabela_mestra_corrigida.csv).
+
+## Executar pelo terminal e exportar a trilha
+
+Com o mesmo ambiente usado para iniciar a API, execute a partir da raiz do repositório:
+
+```bash
+PYTHONPATH=backend .venv/bin/python -m haila.cli \
+  --objeto 'Filas e pilhas' \
+  --objetivo 'Selecionar estruturas de dados para processamento em ordem de chegada' \
+  --historico --saida runtime/piloto-haila.json
+```
+
+O teste de paridade usa a mesma especificação na API e no executor local, com componentes simulados. Ele compara os estados, os tipos de artefato e os alertas registrados. O executor de ablação C1–C3 mantém seu protocolo próprio, que omite componentes conforme a condição.

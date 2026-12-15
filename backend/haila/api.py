@@ -7,14 +7,14 @@ from pathlib import Path
 from typing import Any, Literal
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field, SecretStr
-from .generator import slm_generator_from_env, stem_generator_from_env
+from .generation import generate_from_env
+from .generator import stem_generator_from_env
 from .iwf import evaluate_iwf
 from .ablation import AblationCondition,run_condition
 from .generator import BestOfNDistractorGenerator,DeterministicPoolSelector,QwenDistractorGenerator
 from .domain import Estado
 from .rag import rag_from_env
 from .orchestrator import HailaOrchestrator
-from .redflags import deterministic_analyzer_from_env
 from .repository import HailaRepository
 from .slm_config import resolve_adapter_path, runtime_status, slm_base_model, slm_backend
 from .jev import jev_evaluator_from_env, jev_runtime_status
@@ -187,14 +187,7 @@ def criar_solicitacao(payload:Solicitacao):
 @app.post("/requests/{request_id}/generate")
 def gerar(request_id:str):
     try:
-        return executar(lambda:haila.executar(
-            request_id,
-            rag_from_env(),
-            stem_generator_from_env(),
-            slm_generator_from_env(),
-            deterministic_analyzer_from_env(),
-            jev_evaluator_from_env(),
-        ))
+        return executar(lambda:generate_from_env(haila, request_id))
     except HTTPException:
         raise
     except Exception as exc:
