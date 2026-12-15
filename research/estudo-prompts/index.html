@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliador de Questões LLM</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        .header {
+            background: white;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 24px;
+            color: #333;
+        }
+
+        .header p {
+            font-size: 12px;
+            color: #999;
+            margin-top: 4px;
+        }
+
+        .btn-exportar {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .btn-exportar:hover {
+            background: #2563eb;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 20px;
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .main-content {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .questao-numero {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 8px;
+        }
+
+        .questao-titulo {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 4px;
+        }
+
+        .questao-conteudo {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-size: 14px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .avaliacao-container {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .metrica-atual {
+            margin-bottom: 20px;
+        }
+
+        .metrica-titulo {
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .metrica-descricao {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .rating-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+
+        .rating-btn {
+            width: 50px;
+            height: 50px;
+            border: 2px solid #ddd;
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.2s;
+        }
+
+        .rating-btn:hover {
+            border-color: #3b82f6;
+            background: #eff6ff;
+            transform: scale(1.05);
+        }
+
+        .rating-btn.selecionado {
+            background: #3b82f6;
+            color: white;
+            border-color: #3b82f6;
+        }
+
+        .metrica.fluidez .rating-btn.selecionado { background: #22c55e; border-color: #22c55e; }
+        .metrica.capacidade .rating-btn.selecionado { background: #3b82f6; border-color: #3b82f6; }
+        .metrica.diversidade .rating-btn.selecionado { background: #a855f7; border-color: #a855f7; }
+        .metrica.complexidade .rating-btn.selecionado { background: #f59e0b; border-color: #f59e0b; }
+        .metrica.relevancia .rating-btn.selecionado { background: #ec4899; border-color: #ec4899; }
+
+        .progresso-metricas {
+            display: flex;
+            gap: 8px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+
+        .passo {
+            flex: 1;
+            height: 6px;
+            background: #e5e7eb;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .passo.completo {
+            background: #22c55e;
+        }
+
+        .passo.ativo {
+            background: #3b82f6;
+        }
+
+        .observacoes-area {
+            margin-top: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .observacoes-area label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 14px;
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        .checkbox-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            background: #fee2e2;
+            border: 1px solid #fecaca;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .checkbox-area input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .checkbox-area label {
+            cursor: pointer;
+            margin: 0;
+            font-size: 14px;
+            color: #991b1b;
+        }
+
+        .btn-proximo {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 16px;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .btn-proximo:hover:not(:disabled) {
+            background: #2563eb;
+        }
+
+        .btn-proximo:disabled {
+            background: #d1d5db;
+            cursor: not-allowed;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+
+
+        .avaliacao-container {
+            animation: slideIn 0.4s ease-out;
+        }
+
+        .metrica-titulo {
+            animation: fadeInScale 0.5s ease-out;
+        }
+
+        .rating-buttons {
+            animation: fadeInScale 0.6s ease-out;
+        }
+
+        .rating-btn.selecionado {
+            animation: pulse 0.4s ease-out;
+        }
+
+        .painel-editar {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+
+        .painel-titulo {
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .btn-editar {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 8px;
+            border: 2px solid #e5e7eb;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+
+        .btn-editar:hover {
+            border-color: #3b82f6;
+            background: #eff6ff;
+        }
+
+        .btn-editar.ativo {
+            border-color: #3b82f6;
+            background: #3b82f6;
+            color: white;
+        }
+
+        .btn-editar.preenchido:not(.ativo) {
+            border-color: #22c55e;
+            background: #f0fdf4;
+        }
+
+        .btn-editar-label {
+            font-weight: 500;
+        }
+
+        .btn-editar-valor {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .stats {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 20px;
+            height: fit-content;
+        }
+
+        .stats h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .progresso-label {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .progresso-bar {
+            width: 100%;
+            height: 8px;
+            background: #e5e7eb;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 8px;
+        }
+
+        .progresso-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #22c55e, #3b82f6);
+            transition: width 0.3s ease;
+        }
+
+        .progresso-texto {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 15px;
+        }
+
+        .stat-row {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 12px;
+            background: #f9fafb;
+            border-radius: 6px;
+        }
+
+        .stat-numero {
+            font-size: 28px;
+            font-weight: 700;
+            color: #3b82f6;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #999;
+            margin-top: 4px;
+        }
+
+        .medias-container {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .medias-titulo {
+            font-size: 13px;
+            font-weight: 600;
+            color: #666;
+            margin-bottom: 12px;
+        }
+
+        .media-linha {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0;
+            font-size: 13px;
+        }
+
+        .media-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #666;
+        }
+
+        .media-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .media-dot.fluidez { background: #22c55e; }
+        .media-dot.capacidade { background: #3b82f6; }
+        .media-dot.diversidade { background: #a855f7; }
+        .media-dot.complexidade { background: #f59e0b; }
+        .media-dot.relevancia { background: #ec4899; }
+
+        .media-valor {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .fim-mensagem {
+            text-align: center;
+            padding: 40px;
+            background: #f0fdf4;
+            border-radius: 8px;
+            border: 2px solid #22c55e;
+        }
+
+        .fim-mensagem h2 {
+            color: #166534;
+            margin-bottom: 10px;
+        }
+
+        .fim-mensagem p {
+            color: #4b5563;
+        }
+
+        .input-nome {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>Avaliador de Questões LLM</h1>
+            <p>Avalie questões geradas por modelos de linguagem</p>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <input type="text" id="nomeProfessor" placeholder="Nome do Professor" class="input-nome">
+            <button class="btn-exportar" onclick="exportar()">⬇️ Exportar CSV</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="main-content" id="main">
+            <!-- Conteúdo será preenchido pelo JavaScript -->
+        </div>
+
+        <div class="stats">
+            <h3>Estatísticas</h3>
+            
+            <div class="progresso-label">Progresso de Avaliação</div>
+            <div class="progresso-bar">
+                <div class="progresso-fill" id="progresso-fill" style="width: 0%"></div>
+            </div>
+            <div class="progresso-texto" id="progresso-texto">0 de 150 (0%)</div>
+            
+            <div class="stat-row">
+                <div class="stat-item">
+                    <div class="stat-numero" id="total">0</div>
+                    <div class="stat-label">TOTAL</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-numero" id="avaliadas">0</div>
+                    <div class="stat-label">AVALIADAS</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-numero" id="incompletas">0</div>
+                    <div class="stat-label">INCOMPLETAS</div>
+                </div>
+            </div>
+            
+            <div class="medias-container">
+                <div class="medias-titulo">Média de Notas</div>
+                <div class="media-linha">
+                    <div class="media-label">
+                        <div class="media-dot fluidez"></div>
+                        <span>Fluidez</span>
+                    </div>
+                    <div class="media-valor" id="media-fluidez">0.0</div>
+                </div>
+                <div class="media-linha">
+                    <div class="media-label">
+                        <div class="media-dot capacidade"></div>
+                        <span>Capacidade</span>
+                    </div>
+                    <div class="media-valor" id="media-capacidade">0.0</div>
+                </div>
+                <div class="media-linha">
+                    <div class="media-label">
+                        <div class="media-dot diversidade"></div>
+                        <span>Diversidade</span>
+                    </div>
+                    <div class="media-valor" id="media-diversidade">0.0</div>
+                </div>
+                <div class="media-linha">
+                    <div class="media-label">
+                        <div class="media-dot complexidade"></div>
+                        <span>Complexidade</span>
+                    </div>
+                    <div class="media-valor" id="media-complexidade">0.0</div>
+                </div>
+                <div class="media-linha">
+                    <div class="media-label">
+                        <div class="media-dot relevancia"></div>
+                        <span>Relevância</span>
+                    </div>
+                    <div class="media-valor" id="media-relevancia">0.0</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let questoes = [];
+        let questaoAtual = 0;
+        let metricaAtual = 0;
+        const metricas = ['fluidez', 'capacidade', 'diversidade', 'complexidade', 'relevancia'];
+        const metricasTitulos = {
+            fluidez: 'Fluidez Gramatical',
+            capacidade: 'Capacidade de Resposta',
+            diversidade: 'Diversidade',
+            complexidade: 'Complexidade',
+            relevancia: 'Relevância'
+        };
+        const metricasDescricoes = {
+            fluidez: 'Clareza e correção gramatical da resposta',
+            capacidade: 'Adequação e completude da resposta à pergunta',
+            diversidade: 'Variedade de perspectivas e abordagens',
+            complexidade: 'Profundidade e sofisticação do conteúdo',
+            relevancia: 'Importância e pertinência do tema'
+        };
+
+        async function carregar() {
+            try {
+                const resp = await fetch('questoes.json');
+                questoes = await resp.json();
+            } catch (e) {
+                console.error('Erro ao carregar:', e);
+                questoes = [];
+            }
+
+            questoes = questoes.map(q => ({
+                ...q,
+                avaliacao: {
+                    fluidez: null,
+                    capacidade: null,
+                    diversidade: null,
+                    complexidade: null,
+                    relevancia: null,
+                    observacoes: '',
+                    incompleta: false
+                }
+            }));
+
+            document.getElementById('total').textContent = questoes.length;
+            renderizar();
+            atualizarStats();
+        }
+
+        function renderizar() {
+            const main = document.getElementById('main');
+            const q = questoes[questaoAtual];
+
+            if (!q) {
+                main.innerHTML = `
+                    <div class="fim-mensagem">
+                        <h2>🎉 Parabéns!</h2>
+                        <p>Você avaliou todas as 150 questões com sucesso!</p>
+                        <p style="margin-top: 10px;">Clique em "Exportar CSV" para baixar os resultados.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const metrica = metricas[metricaAtual];
+            const valor = q.avaliacao[metrica];
+
+            let html = `
+                <div class="questao-numero">Questão ${q.question_number} de ${questoes.length}</div>
+                <div class="questao-titulo">${q.llm} • ${q.prompt_technique}</div>
+                <div class="questao-conteudo">${q.response}</div>
+
+                <div class="avaliacao-container metrica ${metrica}">
+                    <div class="metrica-titulo">${metricasTitulos[metrica]}</div>
+                    <div class="metrica-descricao">${metricasDescricoes[metrica]}</div>
+                    <div class="rating-buttons">
+                        ${[1,2,3,4,5].map(n => `
+                            <button class="rating-btn ${valor === n ? 'selecionado' : ''}" onclick="selecionarNota(${n})">
+                                ${n}
+                            </button>
+                        `).join('')}
+
+                    </div>
+                    <div class="progresso-metricas">
+                        ${metricas.map((m, idx) => `
+                            <div class="passo ${idx < metricaAtual ? 'completo' : ''} ${idx === metricaAtual ? 'ativo' : ''}"></div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+
+            if (metricaAtual === metricas.length - 1) {
+                html += `
+                    <div class="observacoes-area">
+                        <label>Observações</label>
+                        <textarea placeholder="Adicione observações sobre a questão..." onchange="salvarObservacoes(this.value)">${q.avaliacao.observacoes}</textarea>
+                        <div class="checkbox-area">
+                            <input type="checkbox" id="incompleta" ${q.avaliacao.incompleta ? 'checked' : ''} onchange="salvarIncompleta(this.checked)">
+                            <label for="incompleta">Marcar como questão incompleta</label>
+                        </div>
+                    </div>
+                `;
+            }
+
+            if (metricaAtual === metricas.length - 1) {
+                html += `<button class="btn-proximo" onclick="proximaQuestao()">Próxima Questão →</button>`;
+            }
+
+            html += `
+                <div class="painel-editar">
+                    <div class="painel-titulo">Editar Avaliações</div>
+                    ${metricas.map((m, idx) => `
+                        <button class="btn-editar ${idx === metricaAtual ? 'ativo' : ''} ${q.avaliacao[m] ? 'preenchido' : ''}" onclick="editarMetrica(${idx})">
+                            <span class="btn-editar-label">${metricasTitulos[m]}</span>
+                            <span class="btn-editar-valor">${q.avaliacao[m] || '-'}</span>
+                        </button>
+                    `).join('')}
+                </div>
+            `;
+
+            main.innerHTML = html;
+        }
+
+        function selecionarNota(nota) {
+            const q = questoes[questaoAtual];
+            const metrica = metricas[metricaAtual];
+            q.avaliacao[metrica] = nota;
+            atualizarStats();
+            
+            setTimeout(() => {
+                if (metricaAtual < metricas.length - 1) {
+                    metricaAtual++;
+                    renderizar();
+                } else {
+                    renderizar();
+                }
+            }, 500);
+        }
+
+        function editarMetrica(idx) {
+            metricaAtual = idx;
+            renderizar();
+        }
+
+
+
+        document.addEventListener('keydown', function(event) {
+            const tecla = event.key;
+            if (tecla >= '1' && tecla <= '5') {
+                const nota = parseInt(tecla);
+                selecionarNota(nota);
+            }
+        });
+
+        function salvarObservacoes(valor) {
+            questoes[questaoAtual].avaliacao.observacoes = valor;
+        }
+
+        function salvarIncompleta(valor) {
+            questoes[questaoAtual].avaliacao.incompleta = valor;
+            atualizarStats();
+        }
+
+        function proximaQuestao() {
+            questaoAtual++;
+            metricaAtual = 0;
+            renderizar();
+            atualizarStats();
+        }
+
+        function atualizarStats() {
+            const avaliadas = questoes.filter(q => 
+                q.avaliacao.fluidez && q.avaliacao.capacidade && 
+                q.avaliacao.diversidade && q.avaliacao.complexidade && 
+                q.avaliacao.relevancia && !q.avaliacao.incompleta
+            ).length;
+            const incompletas = questoes.filter(q => q.avaliacao.incompleta).length;
+            const total = questoes.length;
+
+            document.getElementById('avaliadas').textContent = avaliadas;
+            document.getElementById('incompletas').textContent = incompletas;
+
+            const percentual = total > 0 ? Math.round((avaliadas / total) * 100) : 0;
+            document.getElementById('progresso-fill').style.width = percentual + '%';
+            document.getElementById('progresso-texto').textContent = avaliadas + ' de ' + total + ' (' + percentual + '%)';
+
+            metricas.forEach(metrica => {
+                const notas = questoes
+                    .filter(q => q.avaliacao[metrica] !== null)
+                    .map(q => q.avaliacao[metrica]);
+                const media = notas.length > 0 ? (notas.reduce((a, b) => a + b, 0) / notas.length).toFixed(1) : '0.0';
+                document.getElementById('media-' + metrica).textContent = media;
+            });
+        }
+
+        function exportar() {
+            const nomeProfessor = document.getElementById('nomeProfessor').value || 'Professor';
+            
+            if (!nomeProfessor || nomeProfessor === 'Professor') {
+                alert('Por favor, digite o nome do professor!');
+                document.getElementById('nomeProfessor').focus();
+                return;
+            }
+
+            let csv = 'Professor,Questão,Fluidez Gramatical,Capacidade de Resposta,Diversidade,Complexidade,Relevância,Avaliação Total,Incompleta,Observações\n';
+            
+            questoes.forEach(q => {
+                const av = q.avaliacao;
+                const total = (av.fluidez || 0) + (av.capacidade || 0) + (av.diversidade || 0) + (av.complexidade || 0) + (av.relevancia || 0);
+                const media = av.fluidez && av.capacidade && av.diversidade && av.complexidade && av.relevancia 
+                    ? (total / 5).toFixed(2) 
+                    : 'Não avaliada';
+                const incompleta = av.incompleta ? 'Sim' : 'Não';
+                const obs = av.observacoes.replace(/"/g, '""').replace(/\n/g, ' ');
+                
+                csv += `"${nomeProfessor}","Questão ${q.question_number}",${av.fluidez || 0},${av.capacidade || 0},${av.diversidade || 0},${av.complexidade || 0},${av.relevancia || 0},${media},${incompleta},"${obs}"\n`;
+            });
+
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `avaliacoes_${nomeProfessor}_${new Date().toISOString().split('T')[0]}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        carregar();
+    </script>
+</body>
+</html>
+
