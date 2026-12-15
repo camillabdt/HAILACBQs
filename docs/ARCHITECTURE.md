@@ -81,3 +81,13 @@ PYTHONPATH=backend .venv/bin/python -m haila.cli \
 ```
 
 O teste de paridade usa a mesma especificação na API e no executor local, com componentes simulados. Ele compara os estados, os tipos de artefato e os alertas registrados. O executor de ablação C1–C3 mantém seu protocolo próprio, que omite componentes conforme a condição.
+
+## Piloto com a API do Studio
+
+Com a API configurada e em execução, o comando a seguir envia uma solicitação pelos mesmos endpoints do Studio e salva a especificação, a configuração pública da API, o ID, a questão e o histórico disponível.
+
+```bash
+.venv/bin/python scripts/piloto_operacional.py --saida runtime/piloto-operacional.json
+```
+
+Se o provedor interromper uma tentativa, rode o mesmo comando com `--retomar` para usar a solicitação já registrada. Após corrigir uma configuração apontada pelo diagnóstico, `--retomar` também reaproveita o arquivo de saída anterior. Uma execução independente usa um arquivo de saída novo.
