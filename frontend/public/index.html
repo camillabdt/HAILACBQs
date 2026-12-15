@@ -6,14 +6,14 @@
   <title>HAILA · Criação e revisão de questões ENADE</title>
   <meta name="description" content="Criação assistida de questões no formato ENADE com referências, verificações automáticas e revisão docente.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="landing.css?v=20261215">
+  <link rel="stylesheet" href="landing.css?v=20261215-architecture">
   <script type="module" src="app/home.js?v=20261215"></script>
 </head>
 <body>
   <header class="site-header layout">
     <a class="wordmark" href="index.html" aria-label="HAILA início">HAILA<span>.</span></a>
     <nav aria-label="Navegação principal">
-      <a href="#como">Como funciona</a>
+      <a href="#como">Arquitetura</a>
       <a href="studio.html?new=1">Estúdio</a>
     </nav>
   </header>
@@ -31,12 +31,42 @@
     </section>
 
     <section class="process" id="como" aria-labelledby="process-title">
-      <h2 id="process-title">Como a questão é criada</h2>
-      <dl class="process-list">
-        <div><dt>Contexto</dt><dd>O RAG busca referências no acervo a partir do objetivo pedagógico.</dd></div>
-        <div><dt>Geração</dt><dd>O LLM escreve o enunciado, o gabarito e a explicação. O SLM gera as alternativas incorretas.</dd></div>
-        <div><dt>Revisão</dt><dd>As red flags sinalizam problemas e o JEV pode complementar a análise. O professor revisa a questão e registra a decisão.</dd></div>
-      </dl>
+      <header class="process-heading">
+        <p class="label">Arquitetura · HAILA 1.0</p>
+        <h2 id="process-title">O percurso de uma questão</h2>
+      </header>
+
+      <ol class="process-list">
+        <li>
+          <h3>Especificação docente</h3>
+          <p>Curso, tema, objetivo pedagógico e dificuldade orientam a solicitação no Studio.</p>
+        </li>
+        <li>
+          <h3>Referência <span>RAG</span></h3>
+          <p>O orquestrador recupera uma referência do acervo local e a registra para reutilização.</p>
+        </li>
+        <li>
+          <h3>Núcleo <span>LLM</span></h3>
+          <p>O modelo gera o enunciado, a resposta correta e a explicação. O núcleo validado é salvo como checkpoint.</p>
+        </li>
+        <li>
+          <h3>Distratores <span>SLM</span></h3>
+          <p>O modelo local propõe candidatos. O orquestrador filtra e reúne quatro distratores, preservando o núcleo e reaproveitando os candidatos válidos.</p>
+        </li>
+        <li>
+          <h3>Montagem e qualidade</h3>
+          <p>O sistema monta a questão e valida sua estrutura. As red flags sinalizam problemas e o JEV pode acrescentar uma avaliação semântica, quando configurado.</p>
+        </li>
+        <li>
+          <h3>Revisão docente</h3>
+          <p>O professor consulta a questão e os alertas no Studio e registra seu parecer sobre a versão revisada.</p>
+        </li>
+      </ol>
+
+      <aside class="trace-note" aria-labelledby="trace-title">
+        <h3 id="trace-title">Rastreabilidade</h3>
+        <p>Da solicitação ao parecer, o histórico registra a referência, os modelos, as tentativas, os alertas e as versões da questão.</p>
+      </aside>
     </section>
 
     <section id="dashboard" class="activity" aria-labelledby="activity-title" hidden>

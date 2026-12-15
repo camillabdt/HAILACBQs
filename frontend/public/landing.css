@@ -76,11 +76,59 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 
 .process, .activity { padding-block: clamp(30px, 5vw, 64px); border-top: 1px solid var(--line); }
 h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.055em; margin: 0; }
-.process { display: grid; grid-template-columns: 1fr 1.55fr; gap: 28px; }
-.process-list, .generation-metrics { margin: 0; }
-.process-list > div { display: grid; grid-template-columns: minmax(96px, 1fr) 3fr; gap: 16px; padding-block: 14px; }
-.process-list > div + div { border-top: 1px solid var(--line); }
-.process-list > div:first-child { padding-top: 0; }
+.process-heading .label { margin: 0 0 8px; }
+.process-list {
+  --timeline-indent: 30px;
+  margin: 32px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+.process-list li {
+  position: relative;
+  padding: 0 0 28px var(--timeline-indent);
+}
+.process-list li:last-child { padding-bottom: 0; }
+.process-list li:not(:last-child)::before {
+  position: absolute;
+  inset: 0 auto 0 5px;
+  width: 1px;
+  background: var(--line);
+  content: "";
+}
+.process-list li::after {
+  position: absolute;
+  top: 0.42em;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: #fbfafc;
+  content: "";
+}
+.process-list li:last-child::after { background: var(--accent); }
+.process-list h3, .trace-note h3 { margin: 0; font-size: 1.12rem; }
+.process-list h3 span {
+  margin-left: 0.4em;
+  color: var(--accent);
+  font-size: 0.8em;
+  font-weight: 700;
+}
+.process-list p, .trace-note p {
+  max-width: 65ch;
+  margin: 5px 0 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.trace-note {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--line);
+}
+.generation-metrics { margin: 0; }
 dt { font-weight: 800; }
 dd { margin: 0; color: var(--muted); line-height: 1.6; }
 .activity-heading, .generation-metrics { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px 24px; }
@@ -91,11 +139,10 @@ dd { margin: 0; color: var(--muted); line-height: 1.6; }
 
 @media (max-width: 700px) {
   .layout { width: calc(100% - 36px); }
-  .hero, .process { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; }
   .hero-illustration img { max-height: 310px; }
 }
 
 @media (max-width: 360px) {
   .site-header, .site-header nav { gap: 12px; }
-  .process-list > div { grid-template-columns: 1fr; gap: 4px; }
 }

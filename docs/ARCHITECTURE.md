@@ -1,26 +1,31 @@
-# Arquitetura da HAILA
+# Arquitetura do HAILA 1.0
 
-## Camadas operacionais
+O Studio recebe a especificação pedagógica e a API valida a entrada. No fluxo padrão, o orquestrador recupera uma referência do acervo local, gera e salva o núcleo da questão, reúne quatro distratores e encaminha a questão montada à revisão docente.
 
-1. **Frontend** recebe a intenção pedagógica, exibe rastreabilidade e registra o parecer humano.
-2. **API** valida entradas e expõe solicitações, geração, histórico e avaliações humanas.
-3. **Orquestrador** controla estados, tentativas e o destino de cada regeneração.
-4. **RAG** seleciona uma referência relevante de um corpus local auditável.
-5. **LLM** gera somente o núcleo: enunciado, gabarito, explicação e metadados pedagógicos.
-6. **SLM** gera os quatro distratores; o backend seleciona candidatos sem reescrevê-los.
-7. **Validação determinística** aplica regras reproduzíveis antes de liberar uma candidata.
-8. **Persistência** registra solicitações, versões, artefatos, proveniência, eventos, red flags e pareceres.
+```mermaid
+flowchart TD
+    S["Studio e API"] --> R["RAG · recupera uma referência"]
+    R --> L["LLM · gera e registra o núcleo"]
+    L --> D["SLM · propõe distratores"]
+    D --> F{"Quatro distratores válidos?"}
+    F -->|Faltam candidatos| D
+    F -->|Conjunto completo| M["Montagem e validação estrutural"]
+    M --> Q["Red flags finais"]
+    Q --> H["Studio · revisão docente"]
+    Q -.-> J["JEV · avaliação opcional"]
+    J -.-> H
+```
 
-## Fronteira entre sistema e pesquisa
+## Geração e retomada
 
-O backend não usa uma segunda LLM para aprovar questões. Avaliação automática por modelos externos pode ser executada em estudos comparativos, mas não altera o estado de produção nem substitui o professor. Essa separação evita apresentar opinião probabilística como red flag determinística.
+O núcleo contém o enunciado, o gabarito e a explicação. A validação inicial registra alertas do núcleo e barra a montagem quando faltam campos essenciais. Um núcleo válido é salvo como checkpoint.
 
-## Estados principais
+O SLM local propõe distratores em lotes. O orquestrador filtra candidatos inadequados ou duplicados, preserva os candidatos aproveitáveis e tenta completar o conjunto dentro do orçamento configurado. A montagem usa um gabarito e quatro distratores. Uma estrutura inválida interrompe a geração. Falhas transitórias de provedores permitem retomar a solicitação com os checkpoints já salvos.
 
-`REQUESTED → REFERENCE_RETRIEVED → STEM_GENERATED → DISTRACTORS_GENERATED → ITEM_ASSEMBLED → GENERATION_COMPLETED`
+## Qualidade e decisão docente
 
-Uma falha verificável leva a `BLOCKED_BY_RED_FLAGS` e à regeneração do núcleo ou dos distratores. O esgotamento dos limites leva a `ATTEMPTS_EXHAUSTED`.
+As verificações estruturais e a triagem de candidatos atuam durante a geração. Após a montagem, as red flags finais são registradas como alertas consultáveis no Studio. O JEV, se configurado, registra uma avaliação semântica da questão montada. O Júri é outro recurso opcional, acionado sob demanda no Studio. O professor registra seu parecer sobre uma versão da questão.
 
-## Correspondência com a figura da dissertação
+## Rastreabilidade e experimentos
 
-Na figura anterior, o bloco “Júri” deve ser separado do pipeline. O fluxo operacional termina em “Candidata à revisão humana”. “Juízes LLM” e “Agregação” pertencem ao protocolo experimental de avaliação. O “Catálogo de Red Flags” alimenta regras determinísticas e não participa de votação.
+A persistência registra solicitações, versões, referências, checkpoints, tentativas, artefatos, alertas e pareceres. O percurso acima descreve o fluxo incremental padrão do Studio. O executor legado e os experimentos podem aplicar outras políticas de bloqueio e reparo. As condições experimentais e os critérios de comparação estão em [evaluation/EXPERIMENT.md](../evaluation/EXPERIMENT.md).
