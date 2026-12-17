@@ -91,3 +91,22 @@ Com a API configurada e em execução, o comando a seguir envia uma solicitaçã
 ```
 
 Se o provedor interromper uma tentativa, rode o mesmo comando com `--retomar` para usar a solicitação já registrada. Após corrigir uma configuração apontada pelo diagnóstico, `--retomar` também reaproveita o arquivo de saída anterior. Uma execução independente usa um arquivo de saída novo.
+
+## Piloto de arquitetura com banco de distratores
+
+O piloto de reparo localizado parte de um núcleo congelado e uma questão já montada. A integração com a API e o preenchimento automático do banco são etapas seguintes. Neste piloto, o banco de reserva contém candidatos preparados manualmente para anomalias de isolamento.
+
+```mermaid
+flowchart TD
+    A["Núcleo aprovado na pré-validação"] --> B["Montar com distratores iniciais"]
+    B --> C{"Red flags determinísticas?"}
+    C -->|Não| D["JEV · questão e cada distrator"]
+    C -->|Defeito estrutural| E["Buscar substituto no banco"]
+    D -->|Todos os critérios aprovados| F["Questão aprovada pelo JEV"]
+    D -->|Distrator reprovado| E
+    D -->|Critério do núcleo reprovado| G["Encaminhar núcleo para revisão"]
+    E -->|Candidato disponível| C
+    E -->|Banco esgotado| H["Registrar esgotamento do banco"]
+```
+
+Cada intervenção troca uma alternativa e preserva o enunciado, a explicação, o gabarito e a posição das demais. O executor aplica a pré-validação à nova montagem antes de consultar o JEV e registra os 17 critérios no limiar de 0,80. Se o coletivo reprovar sem um distrator individual reprovado, o executor registra esse desfecho para inspeção. Na proposta de integração, o SLM gera uma substituição quando o banco não oferece candidato adequado, e o LLM revisa o núcleo quando o problema pertence ao enunciado ou ao gabarito.
