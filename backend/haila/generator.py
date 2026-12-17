@@ -442,6 +442,18 @@ class TinyLlamaLoraDistractorGenerator:
                              "normalizacoes": normalizacoes, "prompt_version": "slm-distractors-3.0.0"}
 
 
+def _orientacao_reparo_extensao(resposta: str, feedback) -> str:
+    codigos = {item.get("codigo") or item.get("code") for item in (feedback or [])}
+    if "iwf_gabarito_mais_longo" not in codigos:
+        return ""
+    palavras = len(re.findall(r"\w+", resposta))
+    return (
+        f" O gabarito tem {palavras} palavras. Escreva cada distrator com "
+        f"cerca de {palavras} palavras e com o mesmo formato da resposta correta. "
+        "Use diferenças conceituais plausíveis e mantenha o JSON solicitado."
+    )
+
+
 class QwenDistractorGenerator:
     """Qwen pequeno local, com LoRA opcional, usando o template de chat nativo."""
     def __init__(self, base_model: str, adapter_path: str | Path | None = None):
@@ -516,6 +528,7 @@ class QwenDistractorGenerator:
                 "ou reformulações lexicais da resposta correta. Use conceitos vizinhos "
                 "que sejam realmente incorretos no cenário."
             )
+        instrucao_reparo += _orientacao_reparo_extensao(nucleo.resposta_correta, feedback)
         texto = self._tokenizer.apply_chat_template(
             [
                 {"role": "system", "content": SYSTEM_DISTRACTORES_QWEN + instrucao_reparo},
@@ -857,6 +870,7 @@ class QwenDistractorGenerator:
                 "realmente incorretos no cenário."
             )
 
+        instrucao_reparo += _orientacao_reparo_extensao(nucleo.resposta_correta, feedback)
         texto = self._tokenizer.apply_chat_template(
             [
                 {"role": "system", "content": SYSTEM_DISTRACTORES_QWEN + instrucao_reparo},
