@@ -1,0 +1,18 @@
+{
+  "version": "isolamento-v1",
+  "area": "Banco de Dados",
+  "tipo": "classificacao_de_anomalia",
+  "sources": {
+    "pg18": "https://www.postgresql.org/docs/18/transaction-iso.html",
+    "berenson1995": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-95-51.pdf"
+  },
+  "concepts": [
+    {"id":"dirty_read","label":"Leitura suja","aliases":["dirty read"],"definition":"Uma transação observa uma alteração de outra antes da confirmação.","source":"pg18"},
+    {"id":"nonrepeatable_read","label":"Leitura não repetível","aliases":["non-repeatable read","nonrepeatable read"],"definition":"A mesma informação é relida e apresenta mudança confirmada por outra transação.","source":"pg18"},
+    {"id":"phantom_read","label":"Leitura fantasma","aliases":["phantom read","phantom"],"definition":"Repetir uma consulta por condição revela mudança nas linhas que satisfazem o predicado.","source":"pg18"},
+    {"id":"lost_update","label":"Atualização perdida","aliases":["lost update","perda de atualização"],"definition":"Uma escrita baseada em leitura anterior elimina o efeito de uma atualização concorrente.","source":"berenson1995"},
+    {"id":"dirty_write","label":"Escrita suja","aliases":["dirty write","gravação suja"],"definition":"Uma escrita concorrente substitui uma alteração ainda não confirmada.","source":"berenson1995"},
+    {"id":"read_skew","label":"Distorção de leitura","aliases":["read skew","leitura enviesada","desvio de leitura"],"definition":"A leitura de itens relacionados em instantes distintos combina estados incompatíveis.","source":"berenson1995"},
+    {"id":"write_skew","label":"Distorção de escrita","aliases":["write skew","desvio de escrita"],"definition":"Escritas concorrentes em itens diferentes podem violar uma restrição que os relaciona.","source":"berenson1995"}
+  ]
+}
