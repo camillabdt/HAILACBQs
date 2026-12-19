@@ -339,4 +339,11 @@ def rag_from_env() -> CorpusJsonlRAG:
     path = Path(os.getenv("HAILA_RAG_CORPUS", str(default))).expanduser()
     if not path.is_absolute():
         path = project_root / path
-    return CorpusJsonlRAG(path.resolve())
+    mode = os.getenv("HAILA_RAG_MODE", "lexical").strip().lower()
+    if mode == "lexical":
+        return CorpusJsonlRAG(path.resolve())
+    if mode not in ("hybrid", "rerank"):
+        raise ValueError("HAILA_RAG_MODE deve ser lexical, hybrid ou rerank")
+    from .rag_semantic import SemanticRAG
+    return SemanticRAG(path.resolve(), mode=mode)
+
