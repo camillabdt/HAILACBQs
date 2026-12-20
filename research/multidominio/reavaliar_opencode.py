@@ -1,10 +1,8 @@
 """Auditoria pareada de avaliadores em itens congelados. OpenCode Jev 1.13 gratuito.
 Nenhuma inferência por SLM ou LLM paga. Não sobrescreve resultados Jev 1.14.
 """
-import argparse, hashlib, json, math, os, time
+import argparse, hashlib, json, math, os, time, subprocess, tempfile
 from pathlib import Path
-from urllib.request import Request,urlopen
-from urllib.error import HTTPError,URLError
 import executar_v2 as v2
 import diagnostico_sql_v4 as diag
 
@@ -29,15 +27,27 @@ def validate(raw,criteria):
     return scores
 def check(key,state,criteria):
     payload={"model":MODEL,"state":state,"questions":{k:{"type":"noul","instructions":v,"criteria":{"true":"O critério está atendido.","false":"O critério não está atendido."}} for k,v in criteria.items()}}
-    req=Request(URL,data=json.dumps(payload,ensure_ascii=False).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"},method="POST")
     start=time.perf_counter()
-    # Do not auto-repeat a request of uncertain outcome. Explicit rerun resumes checkpoint.
-    try:
-        with urlopen(req,timeout=120) as r:raw=json.load(r)
-    except HTTPError as exc:
-        pause=exc.headers.get("Retry-After")
-        raise RuntimeError(f"OpenCode HTTP {exc.code}; Retry-After={pause}. Retome depois; respostas anteriores preservadas.") from None
-    except URLError as exc:raise RuntimeError("Falha de comunicação com OpenCode; retome depois.") from None
+    # Match the successful curl smoke test. The credential stays out of argv.
+    # No automatic repeat: the remote service may have processed a failed call.
+    if "\r" in key or "\n" in key:raise ValueError("Chave inválida.")
+    with tempfile.TemporaryFile(mode="w+b") as headers:
+        headers.write(("Authorization: Bearer "+key+"\nContent-Type: application/json\n").encode())
+        headers.seek(0)
+        proc=subprocess.run(["curl","-sS","--max-time","120","--request","POST",URL,
+            "--header","@/proc/self/fd/"+str(headers.fileno()),"--data-binary","@-",
+            "--write-out","\n%{http_code}"],input=json.dumps(payload,ensure_ascii=False).encode(),
+            stdout=subprocess.PIPE,stderr=subprocess.PIPE,pass_fds=(headers.fileno(),),check=False)
+    if proc.returncode!=0:
+        reason=proc.stderr.decode(errors="replace").replace(key,"[REDACTED]")[:350]
+        raise RuntimeError("Falha no curl: "+reason+"; retome após resolver a conexão.")
+    body,sep,status=proc.stdout.rpartition(b"\n")
+    if not sep or len(status)!=3 or not status.isdigit():raise RuntimeError("Status HTTP ausente.")
+    if status!=b"200":
+        reason=body.decode(errors="replace").replace(key,"[REDACTED]")[:650]
+        raise RuntimeError("OpenCode HTTP "+status.decode()+"; corpo: "+reason+"; respostas anteriores preservadas.")
+    try:raw=json.loads(body)
+    except ValueError:raise RuntimeError("Resposta HTTP 200 sem JSON válido.") from None
     return {"model":raw["model"],"provider":"opencode","scores":validate(raw,criteria),"usage":raw.get("usage"),"seconds":round(time.perf_counter()-start,4),"raw":raw}
 def make_cases(only_controls):
     f=read(diag.SOURCE)
