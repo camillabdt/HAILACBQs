@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="style.css?v=20261021-front-final-v1">
   <link rel="stylesheet" href="studio-theme.css?v=20261021-front-final-v1">
   <link rel="stylesheet" href="states.css?v=20261021-front-final-v1">
-  <script type="module" src="app/studio.js?v=20261021-front-final-v1"></script>
+  <script type="module" src="app/studio.js?v=20261223-jury-human-v1"></script>
 </head>
 <body class="studio-page" data-studio-mode="create">
   <header class="studio-topbar">
@@ -163,6 +163,21 @@
                 <div id="jury-results" class="jury-results"></div>
               </section>
 
+              <section class="ai-review-panel" aria-labelledby="human-jury-title">
+                <h4 id="human-jury-title">Juiz humano — rubrica da questão</h4>
+                <p id="human-jury-status" class="jury-status">Não avaliada por juiz humano</p>
+                <details id="human-jury-details">
+                  <summary>Preencher avaliação humana (RF1–RF8)</summary>
+                  <form id="human-jury-form" class="review-form">
+                    <p>Use os campos de nome e avaliador do parecer docente abaixo. Marque explicitamente se cada problema está presente; descreva a evidência dos problemas identificados.</p>
+                    <div id="human-jury-fields"></div>
+                    <label for="human-jury-comments">Observações da rubrica</label>
+                    <textarea id="human-jury-comments" rows="2" maxlength="5000"></textarea>
+                    <button id="save-human-jury" type="submit" class="secondary">Registrar avaliação humana</button>
+                  </form>
+                </details>
+                <div id="human-jury-results" class="jury-results"></div>
+              </section>
               <div class="review-form">
                 <div class="review-form-grid">
                   <div><label for="review-role">Avaliador</label><select id="review-role"><option value="PROFESSOR_RESPONSAVEL">Professor responsável</option><option value="PROFESSOR_CONVIDADO">Professor convidado</option></select></div>
@@ -201,3 +216,4 @@
   </main>
 </body>
 </html>
+
