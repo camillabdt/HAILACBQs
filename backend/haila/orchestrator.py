@@ -102,6 +102,24 @@ class HailaOrchestrator:
         )
         return self.repo.get_request(rid)
 
+    def regenerar(self, request_id: str) -> dict:
+        """Clone the specification, not the generated version or its reviews."""
+        parent = self.repo.get_request(request_id)
+        if Estado(parent["state"]) not in ESTADOS_TERMINAIS:
+            raise ValueError("A solicitação anterior ainda está em andamento.")
+        child = self.solicitar(parent["solicitante_id"], parent["specification"], 0, 0)
+        try:
+            version = self.repo.latest_version(request_id)
+        except RuntimeError:
+            version = None
+        stem = (version or {}).get("question", {}).get("enunciado")
+        if not stem:
+            stem = ((self.repo.latest_artifact(request_id, "STEM") or {}).get("payload") or {}).get("enunciado")
+        self.repo.save_artifact(child["id"], "REGENERATION_SOURCE",
+            {"request_id": request_id, "version_id": (version or {}).get("id"), "previous_stem": stem},
+            {"mode": "manual_new_request"})
+        return child
+
     def _transition_if_possible(
         self,
         request_id: str,
@@ -477,15 +495,15 @@ class HailaOrchestrator:
         return next((r for r in reversed(repairs)
                      if target is None or r["payload"]["target"] == target), None)
 
-    def _block_and_plan(self, request_id, flags, version_id=None, pool=None):
+    def _block_and_plan(self, request_id, flags, version_id=None, pool=None, gate="deterministic"):
         """Persist rejected attempt and schedule a new one without weakening rules."""
         req = self.repo.get_request(request_id)
         payload = [flag.to_dict() for flag in flags]
-        self.repo.save_artifact(request_id, "DETERMINISTIC_BLOCK",
+        self.repo.save_artifact(request_id, "DETERMINISTIC_BLOCK" if gate == "deterministic" else "DISTRACTOR_QUALITY_BLOCK",
             {"version_id": version_id, "flags": payload, "blocking_count": len(payload)},
-            {"policy": "blocking_before_release_v2", "release": False})
+            {"policy": "blocking_before_release_v3", "release": False, "gate": gate})
         self._transition_if_possible(request_id, version_id, Estado.BLOCKED_BY_RED_FLAGS,
-            "HAILA_RED_FLAGS", "tentativa bloqueada pelas verificações determinísticas",
+            "HAILA_RED_FLAGS" if gate == "deterministic" else "HAILA_QUALITY", "tentativa bloqueada antes da liberação",
             {"red_flags": payload, "release": False})
         last_core = self._last_repair(request_id, "NUCLEO")
         repairs = self.repo.artifacts_by_kind(request_id, "DETERMINISTIC_REPAIR")
@@ -509,7 +527,7 @@ class HailaOrchestrator:
         self.repo.save_artifact(request_id, "DETERMINISTIC_REPAIR",
             {"target": target, "flags": payload, "retained_pool": retained,
              "rejected_texts": [d.texto for d in (pool or [])[:4]] if target == "DISTRATORES" else []},
-            {"policy": "retry_until_deterministic_clear", "unlimited": req["max_attempts"] == 0})
+            {"policy": "retry_until_gate_clear", "gate": gate, "unlimited": req["max_attempts"] == 0})
         return {"retry": True, "target": target}
 
     def _load_or_generate_stem(
@@ -540,7 +558,13 @@ class HailaOrchestrator:
             return nucleo, flags
 
         # A nucleus repair invalidates the prior nucleus and its distractors.
-        feedback = (repair or {}).get("payload", {}).get("flags", [])
+        feedback = list((repair or {}).get("payload", {}).get("flags", []))
+        source = (self.repo.latest_artifact(request_id, "REGENERATION_SOURCE") or {}).get("payload", {})
+        previous_stem = source.get("previous_stem")
+        if previous_stem:
+            feedback.append({"codigo": "regeneracao_manual", "etapa": "NUCLEO", "campo": "enunciado",
+                             "evidencia": "Crie cenário diferente do anterior: " + previous_stem[:3000],
+                             "reparo": "NUCLEO"})
         try:
             nucleo, prov = stem_generator(req["specification"], referencia, feedback)
         except ValueError:
@@ -558,6 +582,9 @@ class HailaOrchestrator:
         )
 
         flags = avaliar_nucleo(nucleo, referencia.texto)
+        if previous_stem and _candidate_key(previous_stem) == _candidate_key(nucleo.enunciado):
+            flags.append(RedFlag("enunciado_repetido_na_regeneracao", "NUCLEO", "enunciado",
+                                 "enunciado coincide com o da solicitação anterior", "NUCLEO"))
         if flags:
             payload = [f.to_dict() for f in flags]
             self.repo.record_flags(request_id, payload)
@@ -820,12 +847,15 @@ class HailaOrchestrator:
         elif hasattr(distractor_generator, "validate_candidates_semantically"):
             validator = distractor_generator.validate_candidates_semantically
 
-        if not enabled or validator is None:
+        if not enabled:
             return pool, feedback, [], {
                 "enabled": False,
                 "verified": False,
-                "reason": "disabled_or_validator_unavailable",
+                "reason": "disabled_by_env",
             }
+
+        if validator is None:
+            raise RuntimeError("Auditor local dos distratores indisponível; nenhuma questão foi liberada.")
 
         max_repairs = max(
             0,
@@ -870,13 +900,15 @@ class HailaOrchestrator:
                 {**provenance, "compatibility_alias": True},
             )
 
-            if not provenance.get("parse_ok", True):
+            if provenance.get("enabled") is False:
+                raise RuntimeError("Auditor local dos distratores indisponível; nenhuma questão foi liberada.")
+            if provenance.get("parse_ok") is not True:
                 warnings = [
                     RedFlag(
                         "auditoria_qualidade_distratores_inconclusiva",
                         "DISTRATORES",
                         "alternativas",
-                        "o auditor local não devolveu JSON interpretável; candidatos preservados para revisão humana",
+                        "o auditor local não devolveu JSON válido; é necessário tentar novamente",
                         "DISTRATORES",
                     )
                 ]
@@ -922,9 +954,8 @@ class HailaOrchestrator:
                     "reserve_count": max(0, len(pool) - 4),
                 }
 
-            # Do not loop forever. If the local auditor still rejects candidates
-            # after the repair budget, deliver the item with explicit warnings for
-            # the professor rather than resetting the entire question.
+            # The local budget limits work on one nucleus, not release quality.
+            # The orchestrator schedules another repair/nucleus, never delivery.
             if repairs >= max_repairs:
                 for item in rejections:
                     if not isinstance(item, dict):
@@ -956,7 +987,7 @@ class HailaOrchestrator:
                     "rejected_total": rejected_total + len(rejected_indices),
                     "active_count": 4,
                     "reserve_count": max(0, len(pool) - 4),
-                    "reason": "repair_budget_exhausted_advisory_delivery",
+                    "reason": "repair_budget_exhausted_blocking",
                 }
 
             round_feedback: list[dict[str, Any]] = []
@@ -1099,10 +1130,10 @@ class HailaOrchestrator:
                 "resumed": True,
             }
         if current == Estado.REJECTED_BY_RED_FLAGS:
-            block = self.repo.latest_artifact(request_id, "DETERMINISTIC_BLOCK")
+            block = max((b for b in [self.repo.latest_artifact(request_id, "DETERMINISTIC_BLOCK"), self.repo.latest_artifact(request_id, "DISTRACTOR_QUALITY_BLOCK")] if b), key=lambda b: b["id"], default=None)
             return {"request_id": request_id, "state": current.value,
                     "red_flags": (block or {}).get("payload", {}).get("flags", []),
-                    "error": "Questão bloqueada pelas Red Flags determinísticas. Nenhum item foi liberado."}
+                    "error": "Questão bloqueada pelo controle de qualidade. Nenhum item foi liberado."}
         if current in {Estado.ATTEMPTS_EXHAUSTED, Estado.GENERATION_FAILED}:
             raise RuntimeError(
                 "solicitação antiga já está em estado terminal; crie uma nova para usar o pipeline sustentável"
@@ -1146,6 +1177,10 @@ class HailaOrchestrator:
                            str(exc)[:500], "NUCLEO")
             self.repo.record_flags(request_id, [flag.to_dict()])
             return self._block_and_plan(request_id, [flag])
+
+        if quality_gate_warnings:
+            self.repo.record_flags(request_id, [f.to_dict() for f in quality_gate_warnings])
+            return self._block_and_plan(request_id, quality_gate_warnings, pool=pool, gate="local_semantic")
 
         selected, selection_prov = self._select_four(
             nucleo,
@@ -1203,7 +1238,7 @@ class HailaOrchestrator:
                 "rag_id": referencia.id,
                 "llm": stem_generator.model,
                 "slm": distractor_generator.model,
-                "pipeline": "sustainable-quality-v3-strict-retry-v2",
+                "pipeline": "sustainable-quality-v3-strict-retry-v3",
                 "candidate_bank_size": len(pool),
             },
         )
@@ -1232,7 +1267,7 @@ class HailaOrchestrator:
             [f.to_dict() for f in deterministic_flags],
             {
                 **deterministic_prov,
-                "policy": "blocking_before_release_v2",
+                "policy": "blocking_before_release_v3",
             },
         )
         if deterministic_flags:
