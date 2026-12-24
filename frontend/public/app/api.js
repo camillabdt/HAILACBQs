@@ -67,6 +67,12 @@ export class HailaApi {
     return this.request("/requests", { method: "POST", body: specification });
   }
 
+  regenerateRequest(requestId) {
+    return this.request(`/requests/${encodeURIComponent(requestId)}/regenerate`, {
+      method: "POST", body: {},
+    });
+  }
+
   generate(requestId) {
     return this.request(`/requests/${encodeURIComponent(requestId)}/generate`, {
       method: "POST",
@@ -106,4 +112,5 @@ export class HailaApi {
   }
 
 }
+
 
