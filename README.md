@@ -75,3 +75,41 @@ explicitamente configurados e calibrados contra avaliações docentes.
 ## Métricas da dissertação
 
 Consulte as [tabelas e os gráficos](docs/metricas/README.md) da campanha final e o relatório separado da ablação de tokens.
+
+
+## Júri final sob demanda
+
+O JEV e as Red Flags da geração permanecem no fluxo operacional original.
+A avaliação final é complementar, aplicada à questão já montada:
+
+- **IA:** júri LLM existente (juiz de conteúdo e juiz pedagógico via Groq,
+  modelos configuráveis por `HAILA_JURY_AREA_MODEL` e
+  `HAILA_JURY_PEDAGOGICAL_MODEL`). Não é chamado automaticamente pela geração.
+- **Humano:** no Studio, abra "Preencher avaliação humana (RF1–RF8)" e
+  responda os oito critérios, com evidência para cada problema detectado.
+  Não exige API de IA nem GPU. A identidade é declarada pelo avaliador,
+  no ambiente local; não constitui autenticação de professores.
+- **Ambos:** os relatórios permanecem independentes, vinculados à versão
+  da questão. Não há média entre humanos e LLMs nem aprovação automática.
+  O parecer docente "Usaria/Não usaria" continua independente e disponível.
+  A avaliação humana estruturada não é cega: o Studio apresenta o gabarito.
+
+A API expõe `GET /settings/jury` (rubrica e disponibilidade),
+`POST /requests/{id}/jury-evaluation` (LLM, existente) e
+`POST /requests/{id}/human-jury-evaluation` (humano).
+O parecer humano é salvo como artefato incremental
+`JURY_HUMAN_EVALUATION` no SQLite, sem alterar a questão ou a geração.
+A ausência de avaliação humana equivale a não avaliada, nunca a nota zero.
+A recomendação da rubrica é informativa e não substitui validação pedagógica.
+A classificação de gravidade humana é derivada pelo sistema da categoria
+da flag; confiança não é mensurada nesta versão (valor padrão do esquema).
+
+Teste local (sem chamadas a provedores):
+
+```bash
+PYTHONPATH=backend .venv/bin/python -m unittest discover -s backend/tests -p 'test_human_jury.py' -v
+```
+
+Os resultados históricos das campanhas ENADE/POSCOMP não são recalculados
+por esta integração. Qualquer nova avaliação experimental deverá registrar
+os modelos, a rubrica, as versões das questões e seu próprio protocolo.
