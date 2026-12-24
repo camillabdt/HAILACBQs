@@ -87,6 +87,12 @@ export class HailaApi {
     });
   }
 
+  saveHumanJury(requestId, report) {
+    return this.request(`/requests/${encodeURIComponent(requestId)}/human-jury-evaluation`, {
+      method: "POST", body: report, timeout: 30_000,
+    });
+  }
+
   jurySettings() {
     return this.request("/settings/jury");
   }
@@ -100,3 +106,4 @@ export class HailaApi {
   }
 
 }
+
