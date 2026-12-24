@@ -167,6 +167,7 @@ async function configureGroq() {
     setNotice("Chave validada. Agora preencha o objetivo e clique em Gerar questão.", "success");
     byId("result-status").textContent = "Pronto para gerar";
     await checkHealth();
+    await loadJurySettings();
   } catch (error) {
     setNotice(error.message, "error");
   } finally {
@@ -222,7 +223,10 @@ async function restoreLastRequest() {
     const providerError = [...(history.artifacts ?? [])]
       .reverse()
       .find((artifact) => artifact.kind === "provider_error");
-    const error = providerError?.payload?.message
+    const deterministicBlock = [...(history.artifacts ?? [])].reverse()
+      .find(artifact => artifact.kind === "DETERMINISTIC_BLOCK");
+    const error = (deterministicBlock ? "Questão bloqueada pelas Red Flags determinísticas. Nenhum item foi liberado." : null)
+      || providerError?.payload?.message
       || providerError?.payload?.mensagem
       || (history.latest_version?.question
         ? "A questão foi montada, mas a revisão automática não terminou."
@@ -748,6 +752,7 @@ function renderReviewPanel() {
   }
   renderJuryPanel(record);
   renderHumanJuryPanel(record);
+  if (!state.jurySettings?.enabled || !state.jurySettings?.configured) void loadJurySettings();
 }
 
 const juryFlagNames = {
@@ -885,9 +890,16 @@ function renderJuryPanel(record = currentRecord()) {
   root.replaceChildren();
 
   const settings = state.jurySettings;
-  if (!settings?.enabled) {
+  if (!settings || settings.error) {
     button.disabled = true;
-    status.textContent = "Júri LLM indisponível nesta sessão";
+    status.textContent = settings?.error
+      ? "Falha ao consultar o júri: " + settings.error
+      : "Consultando configuração do júri…";
+    return;
+  }
+  if (!settings.enabled) {
+    button.disabled = true;
+    status.textContent = "Júri LLM desativado no backend (HAILA_JURY_ENABLED).";
     return;
   }
   if (!settings?.configured) {
@@ -974,8 +986,8 @@ function renderJuryPanel(record = currentRecord()) {
 async function loadJurySettings() {
   try {
     state.jurySettings = await api.jurySettings();
-  } catch {
-    state.jurySettings = { enabled: false, configured: false };
+  } catch (error) {
+    state.jurySettings = { error: error.message || "Endpoint indisponível" };
   }
   if (!byId("review-panel").hidden) renderJuryPanel();
 }
@@ -1003,8 +1015,8 @@ async function runJuryEvaluation() {
     renderJuryPanel(record);
     setNotice(error.message, error.status === 429 ? "warning" : "error");
   } finally {
-    button.disabled = false;
     button.textContent = "Avaliar com IA";
+    renderJuryPanel(currentRecord());
   }
 }
 
@@ -1273,7 +1285,7 @@ async function generateOne(payload, index, total) {
     } catch {
       // O resultado pode ser mantido mesmo sem o histórico final.
     }
-    return { index, requestId, result, history };
+    return { index, requestId, result, history, error: result.error || null };
   } catch (error) {
     if (requestId) {
       try {
@@ -1390,6 +1402,12 @@ async function generate(event) {
     byId("quantity").disabled = false;
     updateQuantityLabel();
     setStudioMode(state.mode);
+    // The result was rendered while generation was still busy. Re-render
+    // both judge controls after release so they do not remain disabled.
+    if (!byId("review-panel").hidden && isCompleted(currentRecord())) {
+      renderReviewPanel();
+      void loadJurySettings();
+    }
     checkHealth();
   }
 }
@@ -1647,6 +1665,7 @@ byId("export-pdf").addEventListener("click", exportPdf);
 byId("export-md").addEventListener("click", exportMarkdown);
 byId("export-flags").addEventListener("click", exportFlags);
 byId("run-jury").addEventListener("click", runJuryEvaluation);
+byId("refresh-jury").addEventListener("click", loadJurySettings);
 byId("human-jury-form").addEventListener("submit", submitHumanJury);
 byId("approve-question").addEventListener("click", () => saveHumanReview("APROVAR"));
 byId("reject-question").addEventListener("click", () => saveHumanReview("REJEITAR"));
@@ -1681,4 +1700,5 @@ Promise.all([checkHealth(), loadGroqSettings(), loadJurySettings()]).then(async 
   }
 });
 if (new URLSearchParams(location.search).get("demo") === "1") showDemo();
+
 
