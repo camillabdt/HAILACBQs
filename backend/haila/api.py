@@ -27,7 +27,7 @@ _DEFAULT_DB = _PROJECT_ROOT / "runtime" / "haila.sqlite3"
 _db_raw = Path(os.getenv("HAILA_DB", str(_DEFAULT_DB))).expanduser()
 _DB_PATH = _db_raw if _db_raw.is_absolute() else _PROJECT_ROOT / _db_raw
 repo=HailaRepository(str(_DB_PATH.resolve())); haila=HailaOrchestrator(repo)
-API_BUILD="20261223-sustainable-quality-strict-retry-v2"
+API_BUILD="20261223-sustainable-quality-strict-retry-v3"
 
 _OBJETIVO_GENERICO = {
     "analisar", "analise", "compreender", "entender", "saber", "responder",
@@ -125,8 +125,8 @@ def health():
         "distractor_memory":os.getenv("HAILA_USE_CURATED_MEMORY","1") == "1",
         "distractor_rules":os.getenv("HAILA_USE_DETERMINISTIC_DISTRACTOR_RULES","1") == "1",
         "rag_corpus":os.getenv("HAILA_RAG_CORPUS",str(Path(__file__).resolve().parents[1]/"fontes_rag.jsonl")),
-        "red_flags":"deterministic-v3.1",
-        "deterministic_release_policy":"blocking_before_release_v2",
+        "red_flags":"deterministic-v3.2-alias-catalog",
+        "deterministic_release_policy":"blocking_before_release_v3",
         "deterministic_retry_policy":"until_clear_if_request_limits_zero",
         "jev_enabled":jev["enabled"],
         "jev_configured":jev["configured"],
@@ -149,7 +149,8 @@ def health():
         "distractor_quality_gate":os.getenv("HAILA_DISTRACTOR_QUALITY_GATE", os.getenv("HAILA_LOCAL_SEMANTIC_GATE", "1")) == "1",
         "distractor_quality_criteria":["terminologia_padronizada","mesmo_dominio","plausibilidade","incorrecao_contextual","unicidade_do_gabarito"],
         "candidate_reserve_bank":True,
-        "quality_gate_policy":"reject_only_affected_candidate_promote_reserve_then_refill",
+        "quality_gate_policy":"block_on_local_rejection_or_inconclusive_then_retry",
+        "manual_regeneration":True,
         "quality_trace_ui":True,
     }
 
@@ -186,6 +187,10 @@ def criar_solicitacao(payload:Solicitacao):
             "Descreva a habilidade e o conceito a avaliar. Exemplo: diferenciar leitura suja de leitura não repetível.")
     data=payload.model_dump(); ma=data.pop("max_tentativas"); md=data.pop("max_tentativas_distratores")
     return executar(lambda:haila.solicitar(payload.solicitante_id,data,ma,md))
+
+@app.post("/requests/{request_id}/regenerate",status_code=201)
+def regenerar(request_id:str):
+    return executar(lambda:haila.regenerar(request_id))
 
 @app.post("/requests/{request_id}/generate")
 def gerar(request_id:str):
