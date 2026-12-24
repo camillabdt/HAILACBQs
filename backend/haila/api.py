@@ -27,7 +27,7 @@ _DEFAULT_DB = _PROJECT_ROOT / "runtime" / "haila.sqlite3"
 _db_raw = Path(os.getenv("HAILA_DB", str(_DEFAULT_DB))).expanduser()
 _DB_PATH = _db_raw if _db_raw.is_absolute() else _PROJECT_ROOT / _db_raw
 repo=HailaRepository(str(_DB_PATH.resolve())); haila=HailaOrchestrator(repo)
-API_BUILD="20261020-sustainable-quality-v3-trace1"
+API_BUILD="20261223-sustainable-quality-strict-retry-v2"
 
 _OBJETIVO_GENERICO = {
     "analisar", "analise", "compreender", "entender", "saber", "responder",
@@ -54,8 +54,8 @@ class Solicitacao(BaseModel):
     objetivo_pedagogico:str; dificuldade:int=Field(default=3,ge=1,le=5)
     competencia:str|None=None; habilidade:str|None=None; objeto_conhecimento:str|None=None
     restricoes:list[str]=Field(default_factory=list)
-    max_tentativas:int=Field(default=3,ge=1,le=20)
-    max_tentativas_distratores:int=Field(default=3,ge=1,le=20)
+    max_tentativas:int=Field(default=0,ge=0,le=20)
+    max_tentativas_distratores:int=Field(default=0,ge=0,le=20)
 
 class ConfiguracaoGroq(BaseModel):
     api_key:SecretStr
@@ -126,7 +126,8 @@ def health():
         "distractor_rules":os.getenv("HAILA_USE_DETERMINISTIC_DISTRACTOR_RULES","1") == "1",
         "rag_corpus":os.getenv("HAILA_RAG_CORPUS",str(Path(__file__).resolve().parents[1]/"fontes_rag.jsonl")),
         "red_flags":"deterministic-v3.1",
-        "deterministic_release_policy":"blocking_before_release_v1",
+        "deterministic_release_policy":"blocking_before_release_v2",
+        "deterministic_retry_policy":"until_clear_if_request_limits_zero",
         "jev_enabled":jev["enabled"],
         "jev_configured":jev["configured"],
         "jev_mode":jev["mode"],
@@ -347,5 +348,6 @@ def executar_ablacao(payload:ExecucaoAblacao):
         if name in {"APITimeoutError","APIConnectionError"}:
             raise HTTPException(504,f"Falha temporária de comunicação com a Groq: {name}.") from exc
         raise HTTPException(500,f"{name}: {exc}") from exc
+
 
 
