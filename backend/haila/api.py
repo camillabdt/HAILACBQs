@@ -126,6 +126,7 @@ def health():
         "distractor_rules":os.getenv("HAILA_USE_DETERMINISTIC_DISTRACTOR_RULES","1") == "1",
         "rag_corpus":os.getenv("HAILA_RAG_CORPUS",str(Path(__file__).resolve().parents[1]/"fontes_rag.jsonl")),
         "red_flags":"deterministic-v3.1",
+        "deterministic_release_policy":"blocking_before_release_v1",
         "jev_enabled":jev["enabled"],
         "jev_configured":jev["configured"],
         "jev_mode":jev["mode"],
@@ -271,6 +272,8 @@ def consultar(request_id:str):return executar(lambda:repo.history(request_id))
 @app.post("/requests/{request_id}/reviews",status_code=201)
 def registrar_avaliacao(request_id:str,payload:AvaliacaoHumana):
     def salvar():
+        if repo.get_request(request_id)["state"] != Estado.GENERATION_COMPLETED.value:
+            raise ValueError("Parecer disponível somente para geração concluída.")
         version=repo.latest_version(request_id)
         return repo.add_review(
             request_id,version["id"],payload.reviewer_role,payload.reviewer_name,"HUMANO",
@@ -344,4 +347,5 @@ def executar_ablacao(payload:ExecucaoAblacao):
         if name in {"APITimeoutError","APIConnectionError"}:
             raise HTTPException(504,f"Falha temporária de comunicação com a Groq: {name}.") from exc
         raise HTTPException(500,f"{name}: {exc}") from exc
+
 
