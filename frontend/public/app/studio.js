@@ -461,7 +461,10 @@ function appendQualityIssue(root, issue, tone = "treated") {
   row.append(title);
   if (issue.candidate) row.append(element("p", `Alternativa: “${issue.candidate}”`, "quality-candidate"));
   if (issue.evidence) row.append(element("p", issue.evidence));
-  const action = issue.action === "distrator_rejeitado" ? "Rejeitado e preservados os demais candidatos." : "Mantido para revisão humana.";
+  const action = issue.action === "distrator_rejeitado" ? "Rejeitado e preservados os demais candidatos."
+    : issue.action === "reparo_solicitado" ? "Nova tentativa solicitada; consulte o resultado final."
+    : issue.action === "bloqueio_obrigatorio" ? "Questão bloqueada; não liberada para uso."
+    : "Mantido para revisão humana.";
   row.append(element("small", action));
   root.append(row);
 }
@@ -489,6 +492,8 @@ function renderQualityTrace(data, { demo = false } = {}) {
   chips.append(
     metricChip("tratadas", trace.treated_occurrence_count),
     metricChip("rejeições de qualidade", metrics.quality_rejections),
+    metricChip("reparos solicitados", metrics.deterministic_repairs ?? 0),
+    metricChip("chamadas LLM", metrics.stem_attempts),
     metricChip("chamadas SLM", metrics.slm_calls),
     metricChip("candidatos gerados", metrics.candidates_generated),
   );
@@ -501,7 +506,9 @@ function renderQualityTrace(data, { demo = false } = {}) {
   finalSection.append(element("summary", `⚑ Red Flags finais (${trace.final_warning_count})`));
   const finalBody = element("div", undefined, "quality-details-body");
   if (!trace.final_warning_count) {
-    finalBody.append(element("p", "Nenhuma Red Flag permaneceu na questão entregue.", "quality-empty"));
+    finalBody.append(element("p", data?.request?.state === "GENERATION_COMPLETED"
+      ? "Nenhuma Red Flag permaneceu na questão entregue."
+      : "Nenhuma questão foi liberada nesta etapa.", "quality-empty"));
   } else {
     for (const warning of trace.final_warnings ?? []) appendQualityIssue(finalBody, warning, "final");
   }
@@ -1176,8 +1183,8 @@ function buildPayload() {
     objetivo_pedagogico: fieldValue("objective").trim(),
     dificuldade: Number(fieldValue("difficulty")),
     restricoes: fieldValue("constraints").split("\n").map((item) => item.trim()).filter(Boolean),
-    max_tentativas: 3,
-    max_tentativas_distratores: 3,
+    max_tentativas: 0,
+    max_tentativas_distratores: 0,
     competencia: fieldValue("competence").trim() || null,
     habilidade: fieldValue("skill").trim() || null,
     objeto_conhecimento: fieldValue("subject").trim() || null,
@@ -1277,7 +1284,11 @@ async function generateOne(payload, index, total) {
       }
     }, 4_000);
 
-    const result = await api.generate(requestId);
+    let result = await api.generate(requestId);
+    while (result.retry_pending) {
+      byId("result-status").textContent = "Reparando questão bloqueada…";
+      result = await api.generate(requestId);
+    }
     clearInterval(poll);
     try {
       history = await api.history(requestId);
@@ -1700,5 +1711,6 @@ Promise.all([checkHealth(), loadGroqSettings(), loadJurySettings()]).then(async 
   }
 });
 if (new URLSearchParams(location.search).get("demo") === "1") showDemo();
+
 
 
