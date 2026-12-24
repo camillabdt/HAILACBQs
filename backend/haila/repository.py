@@ -38,7 +38,7 @@ def _quality_trace(req, artifacts, flags, events):
     ]
 
     if req.get("state") in {"REJECTED_BY_RED_FLAGS", "BLOCKED_BY_RED_FLAGS"}:
-        block = next((a for a in reversed(artifacts) if a.get("kind") == "DETERMINISTIC_BLOCK"), None)
+        block = next((a for a in reversed(artifacts) if a.get("kind") in {"DETERMINISTIC_BLOCK", "DISTRACTOR_QUALITY_BLOCK"}), None)
         if block:
             final_warnings = [
                 {**_normalizar_flag_visual(item), "action": "bloqueio_obrigatorio"}
@@ -55,7 +55,7 @@ def _quality_trace(req, artifacts, flags, events):
         if kind == "DETERMINISTIC_REPAIR":
             for raw in payload.get("flags", []):
                 treated.append({**_normalizar_flag_visual(raw),
-                    "type": "reparo_deterministico", "action": "reparo_solicitado"})
+                    "type": "reparo_semantico" if prov.get("gate") == "local_semantic" else "reparo_deterministico", "action": "reparo_solicitado"})
         elif kind == "DISTRACTOR_CANDIDATE_REJECTED":
             artifact_flags = prov.get("flags") or []
             if artifact_flags:
