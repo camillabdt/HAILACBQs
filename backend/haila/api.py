@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 import re
 import unicodedata
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
 from fastapi import FastAPI, HTTPException
@@ -196,12 +197,25 @@ def criar_solicitacao(payload:Solicitacao):
 def regenerar(request_id:str):
     return executar(lambda:haila.regenerar(request_id))
 
+@lru_cache(maxsize=1)
+def _cached_studio_rag(config, corpus_version):
+    return rag_from_env(default_mode="hybrid")
+
+
+def _studio_rag():
+    corpus = Path(os.getenv("HAILA_RAG_CORPUS", str(_PROJECT_ROOT / "backend/fontes_rag.jsonl"))).expanduser()
+    if not corpus.is_absolute():
+        corpus = _PROJECT_ROOT / corpus
+    config = tuple(sorted((k,v) for k,v in os.environ.items() if k.startswith("HAILA_RAG_")))
+    return _cached_studio_rag(config, (str(corpus.resolve()), corpus.stat().st_mtime_ns))
+
+
 @app.post("/requests/{request_id}/generate")
 def gerar(request_id:str):
     try:
         return executar(lambda:haila.executar(
             request_id,
-            rag_from_env(default_mode="hybrid"),
+            _studio_rag(),
             stem_generator_from_env(),
             slm_generator_from_env(),
             deterministic_analyzer_from_env(),
