@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import os
 import random
+import time
 import re
 import unicodedata
 from typing import Any
@@ -71,6 +72,10 @@ def _flagged_indices(flags: list[RedFlag], question: dict[str, Any]) -> set[int]
     return {i for i in indices if i >= 0 and i < max(4, len(alternativas)) and i != correta}
 
 
+class DistractorStalled(RuntimeError):
+    """A sequence of generation batches yielded no usable candidate."""
+
+
 class HailaOrchestrator:
     """Sustainable HAILA pipeline with checkpoints and incremental distractor reuse."""
 
@@ -84,8 +89,11 @@ class HailaOrchestrator:
         max_attempts: int = 3,
         max_distractor_attempts: int = 3,
     ) -> dict:
-        if min(max_attempts, max_distractor_attempts) < 1:
-            raise ValueError("limites devem ser positivos")
+        if min(max_attempts, max_distractor_attempts) < 0:
+            raise ValueError("limites devem ser não negativos (0 = sem limite global)")
+        if not max_attempts or not max_distractor_attempts:
+            if os.getenv("HAILA_SUSTAINABLE_PIPELINE", "1") != "1":
+                raise ValueError("modo sem limite requer pipeline incremental")
         rid = self.repo.create_request(
             solicitante_id,
             specification,
@@ -464,6 +472,46 @@ class HailaOrchestrator:
         )
         return referencia
 
+    def _last_repair(self, request_id, target=None):
+        repairs = self.repo.artifacts_by_kind(request_id, "DETERMINISTIC_REPAIR")
+        return next((r for r in reversed(repairs)
+                     if target is None or r["payload"]["target"] == target), None)
+
+    def _block_and_plan(self, request_id, flags, version_id=None, pool=None):
+        """Persist rejected attempt and schedule a new one without weakening rules."""
+        req = self.repo.get_request(request_id)
+        payload = [flag.to_dict() for flag in flags]
+        self.repo.save_artifact(request_id, "DETERMINISTIC_BLOCK",
+            {"version_id": version_id, "flags": payload, "blocking_count": len(payload)},
+            {"policy": "blocking_before_release_v2", "release": False})
+        self._transition_if_possible(request_id, version_id, Estado.BLOCKED_BY_RED_FLAGS,
+            "HAILA_RED_FLAGS", "tentativa bloqueada pelas verificações determinísticas",
+            {"red_flags": payload, "release": False})
+        last_core = self._last_repair(request_id, "NUCLEO")
+        repairs = self.repo.artifacts_by_kind(request_id, "DETERMINISTIC_REPAIR")
+        distractor_repairs = sum(r["payload"]["target"] == "DISTRATORES"
+                                 and (last_core is None or r["id"] > last_core["id"])
+                                 for r in repairs)
+        # No global cap in unlimited mode. Rotate the nucleus when localized
+        # distractor repair stagnates, rather than retrying the same stem forever.
+        local_budget = req["max_distractor_attempts"] or 3
+        target = "NUCLEO" if any(f.reparo != "DISTRATORES" for f in flags) else "DISTRATORES"
+        if target == "DISTRATORES" and distractor_repairs >= max(0, local_budget - 1):
+            target = "NUCLEO"
+        if target == "NUCLEO" and req["max_attempts"] and req["stem_attempts"] >= req["max_attempts"]:
+            self.repo.transition(request_id, version_id, Estado.REJECTED_BY_RED_FLAGS,
+                "HAILA_RED_FLAGS", "limite configurado de núcleos atingido sem item liberado",
+                {"red_flags": payload})
+            return {"request_id": request_id, "state": Estado.REJECTED_BY_RED_FLAGS.value,
+                    "red_flags": payload, "error": "Questão bloqueada; limite configurado atingido."}
+        # Only unselected reserves can be reused with the exact same nucleus.
+        retained = [d.to_dict() for d in (pool or [])[4:]] if target == "DISTRATORES" else []
+        self.repo.save_artifact(request_id, "DETERMINISTIC_REPAIR",
+            {"target": target, "flags": payload, "retained_pool": retained,
+             "rejected_texts": [d.texto for d in (pool or [])[:4]] if target == "DISTRATORES" else []},
+            {"policy": "retry_until_deterministic_clear", "unlimited": req["max_attempts"] == 0})
+        return {"retry": True, "target": target}
+
     def _load_or_generate_stem(
         self,
         request_id: str,
@@ -472,7 +520,8 @@ class HailaOrchestrator:
         stem_generator,
     ) -> tuple[NucleoQuestao, list[RedFlag]]:
         checkpoint = self.repo.latest_artifact(request_id, "STEM_CHECKPOINT")
-        if checkpoint is not None:
+        repair = self._last_repair(request_id, "NUCLEO")
+        if checkpoint is not None and (repair is None or checkpoint["id"] > repair["id"]):
             nucleo = NucleoQuestao(**checkpoint["payload"])
             flags = [
                 RedFlag(**item)
@@ -490,8 +539,13 @@ class HailaOrchestrator:
             )
             return nucleo, flags
 
-        # Interactive sustainable mode: one remote LLM generation per question.
-        nucleo, prov = stem_generator(req["specification"], referencia, [])
+        # A nucleus repair invalidates the prior nucleus and its distractors.
+        feedback = (repair or {}).get("payload", {}).get("flags", [])
+        try:
+            nucleo, prov = stem_generator(req["specification"], referencia, feedback)
+        except ValueError:
+            self.repo.increment_attempt(request_id, "stem")
+            raise
         self.repo.increment_attempt(request_id, "stem")
         self.repo.save_artifact(request_id, "STEM", nucleo.to_dict(), prov)
         self._transition_if_possible(
@@ -511,14 +565,7 @@ class HailaOrchestrator:
                 request_id,
                 "STEM_QUALITY_FLAGS",
                 payload,
-                {"blocking_policy": "essential_fields_only"},
-            )
-
-        fatais = [f for f in flags if f.codigo in _FATAL_STEM_CODES]
-        if fatais:
-            raise RuntimeError(
-                "núcleo sem campos essenciais para montagem: "
-                + ", ".join(sorted({f.codigo for f in fatais}))
+                {"blocking_policy": "strict_before_slm"},
             )
 
         self.repo.save_artifact(
@@ -529,13 +576,18 @@ class HailaOrchestrator:
                 **prov,
                 "locked": True,
                 "quality_flags": [f.to_dict() for f in flags],
-                "policy": "one_remote_stem_then_local_incremental_completion",
+                "policy": "retry_nucleus_before_local_incremental_completion",
             },
         )
         return nucleo, flags
 
     def _load_pool(self, request_id: str) -> list[DistratorGerado]:
-        raw = self.repo.load_distractor_pool(request_id)
+        checkpoint = self.repo.latest_artifact(request_id, "DISTRACTOR_POOL_CHECKPOINT")
+        repair = self._last_repair(request_id)
+        if repair is not None and (checkpoint is None or checkpoint["id"] < repair["id"]):
+            raw = repair["payload"].get("retained_pool", [])
+        else:
+            raw = (checkpoint or {}).get("payload", [])
         pool: list[DistratorGerado] = []
         vistos = set()
         for item in raw:
@@ -557,13 +609,19 @@ class HailaOrchestrator:
             "DISTRACTOR_CANDIDATE_REJECTED_SEMANTIC",
             "DISTRACTOR_CANDIDATE_REJECTED_QUALITY",
         )
+        core = self._last_repair(request_id, "NUCLEO")
         for kind in kinds:
             for artifact in self.repo.artifacts_by_kind(request_id, kind):
+                if core is not None and artifact["id"] < core["id"]:
+                    continue
                 texto = str((artifact.get("payload") or {}).get("texto") or "").strip()
                 key = _candidate_key(texto)
                 if texto and key not in vistos:
                     vistos.add(key)
                     out.append(texto)
+        for repair in self.repo.artifacts_by_kind(request_id, "DETERMINISTIC_REPAIR"):
+            if core is None or repair["id"] > core["id"]:
+                out.extend(repair["payload"].get("rejected_texts", []))
         return out
 
     def _grow_pool(
@@ -627,7 +685,7 @@ class HailaOrchestrator:
                 ]
                 no_progress += 1
                 if no_progress >= no_progress_limit:
-                    raise RuntimeError(
+                    raise DistractorStalled(
                         "SLM local ficou sem progresso; "
                         f"pool preservado={len(pool)}/4 após {round_no} rodadas"
                     ) from exc
@@ -724,7 +782,7 @@ class HailaOrchestrator:
             feedback = round_feedback or feedback
 
             if no_progress >= no_progress_limit:
-                raise RuntimeError(
+                raise DistractorStalled(
                     "SLM local produziu lotes, mas nenhum candidato novo foi aceito; "
                     f"pool preservado={len(pool)}/4"
                 )
@@ -1005,7 +1063,22 @@ class HailaOrchestrator:
             "reserve_count": max(0, len(pool) - 4),
         }
 
-    def _executar(
+    def _executar(self, request_id, rag, stem_generator, distractor_generator,
+                  red_flag_analyzer, jev_evaluator=None):
+        started = time.monotonic()
+        while True:
+            result = self._executar_attempt(request_id, rag, stem_generator,
+                distractor_generator, red_flag_analyzer, jev_evaluator)
+            if not result.get("retry"):
+                return result
+            # Yield between attempts so an unlimited Studio run does not rely
+            # on a single HTTP connection lasting indefinitely. The next POST
+            # uses the persisted repair marker and the same request.
+            if time.monotonic() - started >= 120:
+                return {"request_id": request_id, "state": Estado.BLOCKED_BY_RED_FLAGS.value,
+                        "retry_pending": True, "repair_target": result["target"]}
+
+    def _executar_attempt(
         self,
         request_id: str,
         rag,
@@ -1037,31 +1110,42 @@ class HailaOrchestrator:
 
         referencia = self._load_reference(request_id, req, rag)
         req = self.repo.get_request(request_id)
-        nucleo, stem_warnings = self._load_or_generate_stem(
-            request_id,
-            req,
-            referencia,
-            stem_generator,
-        )
+        try:
+            nucleo, stem_warnings = self._load_or_generate_stem(
+                request_id, req, referencia, stem_generator)
+        except ValueError as exc:
+            flag = RedFlag("formatacao_quebrada", "NUCLEO", "saida_llm",
+                           str(exc)[:500], "NUCLEO")
+            self.repo.record_flags(request_id, [flag.to_dict()])
+            return self._block_and_plan(request_id, [flag])
+        if stem_warnings:
+            return self._block_and_plan(request_id, stem_warnings)
 
         pool = self._load_pool(request_id)
-        feedback: list[dict[str, Any]] = []
-        pool, feedback = self._grow_pool(
-            request_id,
-            req,
-            nucleo,
-            distractor_generator,
-            feedback,
-            pool,
-        )
-        pool, feedback, quality_gate_warnings, quality_gate_summary = self._quality_gate_pool(
-            request_id,
-            req,
-            nucleo,
-            distractor_generator,
-            pool,
-            feedback,
-        )
+        recent_repair = self._last_repair(request_id)
+        feedback: list[dict[str, Any]] = (recent_repair or {}).get("payload", {}).get("flags", [])
+        try:
+            pool, feedback = self._grow_pool(
+                request_id,
+                req,
+                nucleo,
+                distractor_generator,
+                feedback,
+                pool,
+            )
+            pool, feedback, quality_gate_warnings, quality_gate_summary = self._quality_gate_pool(
+                request_id,
+                req,
+                nucleo,
+                distractor_generator,
+                pool,
+                feedback,
+            )
+        except DistractorStalled as exc:
+            flag = RedFlag("lote_sem_candidato_utilizavel", "DISTRATORES", "saida_slm",
+                           str(exc)[:500], "NUCLEO")
+            self.repo.record_flags(request_id, [flag.to_dict()])
+            return self._block_and_plan(request_id, [flag])
 
         selected, selection_prov = self._select_four(
             nucleo,
@@ -1110,10 +1194,7 @@ class HailaOrchestrator:
         if item_flags:
             payload = [f.to_dict() for f in item_flags]
             self.repo.record_flags(request_id, payload)
-            raise RuntimeError(
-                "montagem estrutural inválida: "
-                + ", ".join(sorted({f.codigo for f in item_flags}))
-            )
+            return self._block_and_plan(request_id, item_flags, pool=pool)
 
         version = self.repo.add_version(
             request_id,
@@ -1122,7 +1203,7 @@ class HailaOrchestrator:
                 "rag_id": referencia.id,
                 "llm": stem_generator.model,
                 "slm": distractor_generator.model,
-                "pipeline": "sustainable-quality-v3-strict-rf-v1",
+                "pipeline": "sustainable-quality-v3-strict-retry-v2",
                 "candidate_bank_size": len(pool),
             },
         )
@@ -1151,7 +1232,7 @@ class HailaOrchestrator:
             [f.to_dict() for f in deterministic_flags],
             {
                 **deterministic_prov,
-                "policy": "blocking_before_release_v1",
+                "policy": "blocking_before_release_v2",
             },
         )
         if deterministic_flags:
@@ -1164,30 +1245,7 @@ class HailaOrchestrator:
         # completed question or invoke a semantic judge on this blocked item.
         blocking_flags = list(stem_warnings) + list(full_flags) + list(deterministic_flags)
         if blocking_flags:
-            blocking_payload = [flag.to_dict() for flag in blocking_flags]
-            self.repo.save_artifact(
-                request_id, "DETERMINISTIC_BLOCK",
-                {"version_id": version["id"], "flags": blocking_payload,
-                 "blocking_count": len(blocking_payload)},
-                {"policy": "blocking_before_release_v1", "release": False},
-            )
-            self.repo.transition(
-                request_id, version["id"], Estado.BLOCKED_BY_RED_FLAGS,
-                "HAILA_RED_FLAGS", "montagem bloqueada pelas verificações determinísticas",
-                {"red_flags": blocking_payload, "release": False},
-            )
-            self.repo.transition(
-                request_id, version["id"], Estado.REJECTED_BY_RED_FLAGS,
-                "HAILA_RED_FLAGS", "modo incremental encerrado sem item liberado",
-                {"red_flags": blocking_payload, "reason": "deterministic_release_gate"},
-            )
-            return {
-                "request_id": request_id,
-                "state": Estado.REJECTED_BY_RED_FLAGS.value,
-                "red_flags": blocking_payload,
-                "error": "Questão bloqueada pelas Red Flags determinísticas. Nenhum item foi liberado.",
-                "blocked_version_id": version["id"],
-            }
+            return self._block_and_plan(request_id, blocking_flags, version["id"], pool)
 
         jev_completed = False
         if jev_evaluator is not None:
@@ -1304,4 +1362,5 @@ def montar_item(
         "recurso_visual": nucleo.recurso_visual,
         "rastreio_distratores": rastreio,
     }
+
 
