@@ -19,6 +19,7 @@ from .repository import HailaRepository
 from .slm_config import resolve_adapter_path, runtime_status, slm_base_model, slm_backend
 from .jev import jev_evaluator_from_env, jev_runtime_status
 from .jury_integration import jury_runtime_status, run_optional_jury
+from .human_jury import HumanJurySubmission, human_rubric, submit_human_jury
 
 app=FastAPI(title="HAILA Backend",version="1.0.0")
 _PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -303,7 +304,12 @@ def avaliar_jev(payload:AvaliacaoJev):
 
 @app.get("/settings/jury")
 def consultar_juri():
-    return jury_runtime_status()
+    return {**jury_runtime_status(), "human_jury_available": True,
+            "human_jury_mode": "independent_on_demand", "human_rubric": human_rubric()}
+
+@app.post("/requests/{request_id}/human-jury-evaluation",status_code=201)
+def avaliar_juri_humano(request_id:str,payload:HumanJurySubmission):
+    return executar(lambda:submit_human_jury(repo,request_id,payload))
 
 @app.post("/requests/{request_id}/jury-evaluation",status_code=201)
 def avaliar_juri_opcional(request_id:str,payload:AvaliacaoJuriOpcional):
@@ -338,3 +344,4 @@ def executar_ablacao(payload:ExecucaoAblacao):
         if name in {"APITimeoutError","APIConnectionError"}:
             raise HTTPException(504,f"Falha temporária de comunicação com a Groq: {name}.") from exc
         raise HTTPException(500,f"{name}: {exc}") from exc
+
