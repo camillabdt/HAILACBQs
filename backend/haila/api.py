@@ -7,18 +7,19 @@ from pathlib import Path
 from typing import Any, Literal
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field, SecretStr
-from .generation import generate_from_env
-from .generator import stem_generator_from_env
+from .generator import slm_generator_from_env, stem_generator_from_env
 from .iwf import evaluate_iwf
 from .ablation import AblationCondition,run_condition
 from .generator import BestOfNDistractorGenerator,DeterministicPoolSelector,QwenDistractorGenerator
 from .domain import Estado
 from .rag import rag_from_env
 from .orchestrator import HailaOrchestrator
+from .redflags import deterministic_analyzer_from_env
 from .repository import HailaRepository
 from .slm_config import resolve_adapter_path, runtime_status, slm_base_model, slm_backend
 from .jev import jev_evaluator_from_env, jev_runtime_status
 from .jury_integration import jury_runtime_status, run_optional_jury
+from .human_jury import HumanJurySubmission, human_rubric, submit_human_jury
 
 app=FastAPI(title="HAILA Backend",version="1.0.0")
 _PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -26,7 +27,7 @@ _DEFAULT_DB = _PROJECT_ROOT / "runtime" / "haila.sqlite3"
 _db_raw = Path(os.getenv("HAILA_DB", str(_DEFAULT_DB))).expanduser()
 _DB_PATH = _db_raw if _db_raw.is_absolute() else _PROJECT_ROOT / _db_raw
 repo=HailaRepository(str(_DB_PATH.resolve())); haila=HailaOrchestrator(repo)
-API_BUILD="20261020-sustainable-quality-v3-trace1"
+API_BUILD="20261223-sustainable-quality-strict-retry-v3"
 
 _OBJETIVO_GENERICO = {
     "analisar", "analise", "compreender", "entender", "saber", "responder",
@@ -53,8 +54,8 @@ class Solicitacao(BaseModel):
     objetivo_pedagogico:str; dificuldade:int=Field(default=3,ge=1,le=5)
     competencia:str|None=None; habilidade:str|None=None; objeto_conhecimento:str|None=None
     restricoes:list[str]=Field(default_factory=list)
-    max_tentativas:int=Field(default=3,ge=1,le=20)
-    max_tentativas_distratores:int=Field(default=3,ge=1,le=20)
+    max_tentativas:int=Field(default=0,ge=0,le=20)
+    max_tentativas_distratores:int=Field(default=0,ge=0,le=20)
 
 class ConfiguracaoGroq(BaseModel):
     api_key:SecretStr
@@ -124,7 +125,9 @@ def health():
         "distractor_memory":os.getenv("HAILA_USE_CURATED_MEMORY","1") == "1",
         "distractor_rules":os.getenv("HAILA_USE_DETERMINISTIC_DISTRACTOR_RULES","1") == "1",
         "rag_corpus":os.getenv("HAILA_RAG_CORPUS",str(Path(__file__).resolve().parents[1]/"fontes_rag.jsonl")),
-        "red_flags":"deterministic-v3.1",
+        "red_flags":"deterministic-v3.2-alias-catalog",
+        "deterministic_release_policy":"blocking_before_release_v3",
+        "deterministic_retry_policy":"until_clear_if_request_limits_zero",
         "jev_enabled":jev["enabled"],
         "jev_configured":jev["configured"],
         "jev_mode":jev["mode"],
@@ -146,7 +149,8 @@ def health():
         "distractor_quality_gate":os.getenv("HAILA_DISTRACTOR_QUALITY_GATE", os.getenv("HAILA_LOCAL_SEMANTIC_GATE", "1")) == "1",
         "distractor_quality_criteria":["terminologia_padronizada","mesmo_dominio","plausibilidade","incorrecao_contextual","unicidade_do_gabarito"],
         "candidate_reserve_bank":True,
-        "quality_gate_policy":"reject_only_affected_candidate_promote_reserve_then_refill",
+        "quality_gate_policy":"block_on_local_rejection_or_inconclusive_then_retry",
+        "manual_regeneration":True,
         "quality_trace_ui":True,
     }
 
@@ -184,10 +188,21 @@ def criar_solicitacao(payload:Solicitacao):
     data=payload.model_dump(); ma=data.pop("max_tentativas"); md=data.pop("max_tentativas_distratores")
     return executar(lambda:haila.solicitar(payload.solicitante_id,data,ma,md))
 
+@app.post("/requests/{request_id}/regenerate",status_code=201)
+def regenerar(request_id:str):
+    return executar(lambda:haila.regenerar(request_id))
+
 @app.post("/requests/{request_id}/generate")
 def gerar(request_id:str):
     try:
-        return executar(lambda:generate_from_env(haila, request_id))
+        return executar(lambda:haila.executar(
+            request_id,
+            rag_from_env(),
+            stem_generator_from_env(),
+            slm_generator_from_env(),
+            deterministic_analyzer_from_env(),
+            jev_evaluator_from_env(),
+        ))
     except HTTPException:
         raise
     except Exception as exc:
@@ -263,6 +278,8 @@ def consultar(request_id:str):return executar(lambda:repo.history(request_id))
 @app.post("/requests/{request_id}/reviews",status_code=201)
 def registrar_avaliacao(request_id:str,payload:AvaliacaoHumana):
     def salvar():
+        if repo.get_request(request_id)["state"] != Estado.GENERATION_COMPLETED.value:
+            raise ValueError("Parecer disponível somente para geração concluída.")
         version=repo.latest_version(request_id)
         return repo.add_review(
             request_id,version["id"],payload.reviewer_role,payload.reviewer_name,"HUMANO",
@@ -296,7 +313,12 @@ def avaliar_jev(payload:AvaliacaoJev):
 
 @app.get("/settings/jury")
 def consultar_juri():
-    return jury_runtime_status()
+    return {**jury_runtime_status(), "human_jury_available": True,
+            "human_jury_mode": "independent_on_demand", "human_rubric": human_rubric()}
+
+@app.post("/requests/{request_id}/human-jury-evaluation",status_code=201)
+def avaliar_juri_humano(request_id:str,payload:HumanJurySubmission):
+    return executar(lambda:submit_human_jury(repo,request_id,payload))
 
 @app.post("/requests/{request_id}/jury-evaluation",status_code=201)
 def avaliar_juri_opcional(request_id:str,payload:AvaliacaoJuriOpcional):
@@ -331,3 +353,6 @@ def executar_ablacao(payload:ExecucaoAblacao):
         if name in {"APITimeoutError","APIConnectionError"}:
             raise HTTPException(504,f"Falha temporária de comunicação com a Groq: {name}.") from exc
         raise HTTPException(500,f"{name}: {exc}") from exc
+
+
+

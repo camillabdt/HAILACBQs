@@ -1,0 +1,60 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 18381.08it/s]
+qwen Q001 {'cosine_media': 0.8804329484701157, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q002 {'cosine_media': 0.8827652782201767, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q003 {'cosine_media': 0.8558849692344666, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q004 {'cosine_media': 0.9045116603374481, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q005 {'cosine_media': 0.8740527331829071, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q006 {'cosine_media': 0.863004520535469, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q007 {'cosine_media': 0.8497633039951324, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+Traceback (most recent call last):
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 196, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 194, in main
+    semantic(a)
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 167, in semantic
+    j=oc.check(key,{"contexto":context,"enunciado":q["enunciado"],"unidades":units},{f"u{i}":f"A afirmação {i} é sustentada pelo contexto técnico recuperado e pelas premissas hipotéticas do enunciado, sem recorrer a informação externa?" for i in range(len(units))})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/reavaliar_opencode.py", line 48, in check
+    raise RuntimeError("OpenCode HTTP "+status.decode()+"; corpo: "+reason+"; respostas anteriores preservadas.")
+RuntimeError: OpenCode HTTP 429; corpo: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"}}; respostas anteriores preservadas.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 17065.01it/s]
+qwen Q001 {'cosine_media': 0.8804329484701157, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q002 {'cosine_media': 0.8827652782201767, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q003 {'cosine_media': 0.8558849692344666, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q004 {'cosine_media': 0.9045116603374481, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q005 {'cosine_media': 0.8740527331829071, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q006 {'cosine_media': 0.863004520535469, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q007 {'cosine_media': 0.8497633039951324, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+Traceback (most recent call last):
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 196, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 194, in main
+    semantic(a)
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 167, in semantic
+    j=oc.check(key,{"contexto":context,"enunciado":q["enunciado"],"unidades":units},{f"u{i}":f"A afirmação {i} é sustentada pelo contexto técnico recuperado e pelas premissas hipotéticas do enunciado, sem recorrer a informação externa?" for i in range(len(units))})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/reavaliar_opencode.py", line 48, in check
+    raise RuntimeError("OpenCode HTTP "+status.decode()+"; corpo: "+reason+"; respostas anteriores preservadas.")
+RuntimeError: OpenCode HTTP 429; corpo: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"}}; respostas anteriores preservadas.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15157.57it/s]
+qwen Q001 {'cosine_media': 0.8804329484701157, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q002 {'cosine_media': 0.8827652782201767, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q003 {'cosine_media': 0.8558849692344666, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q004 {'cosine_media': 0.9045116603374481, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q005 {'cosine_media': 0.8740527331829071, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q006 {'cosine_media': 0.863004520535469, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+qwen Q007 {'cosine_media': 0.8497633039951324, 'faithfulness_adaptada': 1, 'context_relevance_rag1_adaptada': 0.6666666666666666, 'context_relevance_rag2_adaptada': 0.6666666666666666}
+Traceback (most recent call last):
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 196, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 194, in main
+    semantic(a)
+  File "/home/silvio/HAILA-1.0/research/multidominio/metricas_dissertacao.py", line 167, in semantic
+    j=oc.check(key,{"contexto":context,"enunciado":q["enunciado"],"unidades":units},{f"u{i}":f"A afirmação {i} é sustentada pelo contexto técnico recuperado e pelas premissas hipotéticas do enunciado, sem recorrer a informação externa?" for i in range(len(units))})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/reavaliar_opencode.py", line 48, in check
+    raise RuntimeError("OpenCode HTTP "+status.decode()+"; corpo: "+reason+"; respostas anteriores preservadas.")
+RuntimeError: OpenCode HTTP 429; corpo: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"}}; respostas anteriores preservadas.

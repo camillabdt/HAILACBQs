@@ -1,4 +1,4 @@
-import { HailaApi } from "./api.js?v=20261021-front-final-v1";
+import { HailaApi } from "./api.js?v=20261224-regeneration-v3";
 import { demoEvents, demoQuestion } from "./demo.js?v=20260920-9";
 import { registerStudioTools } from "./webmcp.js?v=20260920-9";
 
@@ -16,6 +16,7 @@ const state = {
   activeBatchIndex: -1,
   auditConfig: { owner: 100, guest: 0 },
   jurySettings: null,
+  juryRunning: false,
 };
 const STORAGE_KEY = "haila:last-request-id";
 function isCompatibleBackend(health) {
@@ -34,6 +35,23 @@ function setStudioMode(mode) {
   const resultScreen = byId("result-screen");
   if (createScreen) createScreen.hidden = visualMode !== "create";
   if (resultScreen) resultScreen.hidden = visualMode === "create";
+  syncRegenerateButton();
+}
+
+function syncRegenerateButton() {
+  const button = byId("regenerate-question");
+  if (!button) return;
+  const record = currentRecord();
+  const status = record?.history?.request?.state || record?.result?.state;
+  const terminal = ["GENERATION_COMPLETED", "GENERATION_FAILED", "REJECTED_BY_RED_FLAGS", "ATTEMPTS_EXHAUSTED"].includes(status);
+  button.disabled = state.busy || state.juryRunning || !record?.requestId || !terminal || state.mode === "demo";
+}
+
+async function regenerateQuestion() {
+  if (state.busy || state.juryRunning) return;
+  const record = currentRecord();
+  if (!record?.requestId) return;
+  await generate({ preventDefault() {} }, record.requestId);
 }
 
 function startNewQuestion() {
@@ -167,6 +185,7 @@ async function configureGroq() {
     setNotice("Chave validada. Agora preencha o objetivo e clique em Gerar questão.", "success");
     byId("result-status").textContent = "Pronto para gerar";
     await checkHealth();
+    await loadJurySettings();
   } catch (error) {
     setNotice(error.message, "error");
   } finally {
@@ -212,6 +231,21 @@ async function restoreLastRequest() {
         state: history.request?.state,
         version: history.latest_version,
       };
+      const source = [...(history.artifacts ?? [])].reverse().find(a => a.kind === "REGENERATION_SOURCE");
+      if (source?.payload?.request_id) {
+        try {
+          const parent = await api.history(source.payload.request_id);
+          state.batchResults = [
+            { index: 0, requestId: parent.request.id, history: parent,
+              result: { request_id: parent.request.id, state: parent.request.state, version: parent.latest_version } },
+            { index: 1, requestId, history, result: state.result },
+          ];
+          state.activeBatchIndex = 1;
+          renderBatchResults();
+        } catch {
+          // The saved child remains available even if its parent cannot be loaded.
+        }
+      }
       setStudioMode("review");
       renderQuestion(history.latest_version.question);
       byId("result-status").textContent = "Última geração recuperada";
@@ -222,7 +256,10 @@ async function restoreLastRequest() {
     const providerError = [...(history.artifacts ?? [])]
       .reverse()
       .find((artifact) => artifact.kind === "provider_error");
-    const error = providerError?.payload?.message
+    const deterministicBlock = [...(history.artifacts ?? [])].reverse()
+      .find(artifact => ["DETERMINISTIC_BLOCK", "DISTRACTOR_QUALITY_BLOCK"].includes(artifact.kind));
+    const error = (deterministicBlock ? "Questão bloqueada pelo controle de qualidade. Nenhum item foi liberado." : null)
+      || providerError?.payload?.message
       || providerError?.payload?.mensagem
       || (history.latest_version?.question
         ? "A questão foi montada, mas a revisão automática não terminou."
@@ -457,7 +494,10 @@ function appendQualityIssue(root, issue, tone = "treated") {
   row.append(title);
   if (issue.candidate) row.append(element("p", `Alternativa: “${issue.candidate}”`, "quality-candidate"));
   if (issue.evidence) row.append(element("p", issue.evidence));
-  const action = issue.action === "distrator_rejeitado" ? "Rejeitado e preservados os demais candidatos." : "Mantido para revisão humana.";
+  const action = issue.action === "distrator_rejeitado" ? "Rejeitado e preservados os demais candidatos."
+    : issue.action === "reparo_solicitado" ? "Nova tentativa solicitada; consulte o resultado final."
+    : issue.action === "bloqueio_obrigatorio" ? "Questão bloqueada; não liberada para uso."
+    : "Mantido para revisão humana.";
   row.append(element("small", action));
   root.append(row);
 }
@@ -485,6 +525,8 @@ function renderQualityTrace(data, { demo = false } = {}) {
   chips.append(
     metricChip("tratadas", trace.treated_occurrence_count),
     metricChip("rejeições de qualidade", metrics.quality_rejections),
+    metricChip("reparos solicitados", metrics.deterministic_repairs ?? 0),
+    metricChip("chamadas LLM", metrics.stem_attempts),
     metricChip("chamadas SLM", metrics.slm_calls),
     metricChip("candidatos gerados", metrics.candidates_generated),
   );
@@ -497,7 +539,9 @@ function renderQualityTrace(data, { demo = false } = {}) {
   finalSection.append(element("summary", `⚑ Red Flags finais (${trace.final_warning_count})`));
   const finalBody = element("div", undefined, "quality-details-body");
   if (!trace.final_warning_count) {
-    finalBody.append(element("p", "Nenhuma Red Flag permaneceu na questão entregue.", "quality-empty"));
+    finalBody.append(element("p", data?.request?.state === "GENERATION_COMPLETED"
+      ? "Nenhuma Red Flag permaneceu na questão entregue."
+      : "Nenhuma questão foi liberada nesta etapa.", "quality-empty"));
   } else {
     for (const warning of trace.final_warnings ?? []) appendQualityIssue(finalBody, warning, "final");
   }
@@ -747,6 +791,8 @@ function renderReviewPanel() {
     reviews.append(card);
   }
   renderJuryPanel(record);
+  renderHumanJuryPanel(record);
+  if (!state.jurySettings?.enabled || !state.jurySettings?.configured) void loadJurySettings();
 }
 
 const juryFlagNames = {
@@ -759,6 +805,110 @@ const juryFlagNames = {
   RF7: "Avaliação pouco clara",
   RF8: "Distratores fracos",
 };
+
+function renderHumanJuryPanel(record = currentRecord()) {
+  const version = record?.history?.latest_version?.id;
+  const form = byId("human-jury-form");
+  const fields = byId("human-jury-fields");
+  const root = byId("human-jury-results");
+  const status = byId("human-jury-status");
+  const artifacts = (record?.history?.artifacts ?? []).filter(a =>
+    a.kind === "JURY_HUMAN_EVALUATION" && a.payload?.version_id === version);
+  if (form.dataset.version !== (version || "")) {
+    form.reset();
+    fields.replaceChildren();
+    form.dataset.version = version || "";
+    for (const [id, name] of Object.entries(juryFlagNames)) {
+      const group = element("div", undefined, "jury-report");
+      const label = element("label", `${id} · ${name}`);
+      label.htmlFor = `human-${id}`;
+      const select = element("select");
+      select.id = `human-${id}`;
+      select.required = true;
+      for (const [value, title] of [["", "Selecione"], ["false", "Não detectado"], ["true", "Detectado"]]) {
+        const option = element("option", title);
+        option.value = value;
+        select.append(option);
+      }
+      const evidence = element("textarea");
+      evidence.id = `human-${id}-evidence`;
+      evidence.rows = 2;
+      evidence.maxLength = 2000;
+      evidence.placeholder = "Evidência do problema";
+      evidence.setAttribute("aria-label", `Evidência para ${id}`);
+      evidence.hidden = true;
+      select.addEventListener("change", () => {
+        evidence.hidden = select.value !== "true";
+        evidence.required = select.value === "true";
+        if (evidence.hidden) evidence.value = "";
+      });
+      group.append(label, select, evidence);
+      fields.append(group);
+    }
+  }
+  byId("save-human-jury").disabled = !version || !isCompleted(record) || Boolean(state.busy);
+  status.textContent = artifacts.length
+    ? `${artifacts.length} parecer(es) de juiz humano registrado(s) nesta versão`
+    : "Não avaliada por juiz humano";
+  root.replaceChildren();
+  for (const artifact of artifacts) {
+    const evaluation = artifact.payload.evaluation;
+    const card = element("div", undefined, "jury-report");
+    card.append(element("strong", evaluation.metadata.reviewer_name),
+      element("small", "Juiz humano · " + evaluation.created_at),
+      element("p", "Recomendação da rubrica: " + evaluation.final_action));
+    for (const finding of evaluation.reports[0].findings) {
+      card.append(element("p", `${finding.red_flag_id} · ${finding.detected ? "Detectado" : "Não detectado"}${finding.evidence.length ? ": " + finding.evidence.join(" · ") : ""}`));
+    }
+    if (evaluation.metadata.comments) card.append(element("p", evaluation.metadata.comments));
+    root.append(card);
+  }
+}
+
+async function submitHumanJury(event) {
+  event.preventDefault();
+  const record = currentRecord();
+  const form = byId("human-jury-form");
+  const button = byId("save-human-jury");
+  if (button.disabled || !record?.requestId || !isCompleted(record)) return;
+  const name = fieldValue("reviewer-name").trim();
+  if (name.length < 2) {
+    setNotice("Informe seu nome no parecer docente.", "warning");
+    byId("reviewer-name").focus();
+    return;
+  }
+  const findings = Object.keys(juryFlagNames).map(id => ({
+    red_flag_id: id,
+    detected: byId(`human-${id}`).value === "true",
+    evidence: byId(`human-${id}-evidence`).value.trim(),
+  }));
+  if (findings.some(f => !byId(`human-${f.red_flag_id}`).value || (f.detected && !f.evidence))) {
+    setNotice("Responda todos os critérios e informe as evidências dos problemas.", "warning");
+    return;
+  }
+  button.disabled = true;
+  try {
+    await api.saveHumanJury(record.requestId, {
+      version_id: form.dataset.version,
+      reviewer_role: fieldValue("review-role"),
+      reviewer_name: name,
+      findings,
+      comments: fieldValue("human-jury-comments").trim(),
+    });
+    record.history = await api.history(record.requestId);
+    if (currentRecord()?.requestId === record.requestId) {
+      state.history = record.history;
+      form.dataset.version = "";
+      renderHumanJuryPanel(record);
+      byId("human-jury-details").open = false;
+    }
+    setNotice("Avaliação humana registrada. O parecer de uso permanece independente.", "success");
+  } catch (error) {
+    setNotice(error.message, "error");
+  } finally {
+    button.disabled = !isCompleted(currentRecord()) || Boolean(state.busy);
+  }
+}
 
 function latestJuryArtifact(history) {
   return [...(history?.artifacts ?? [])]
@@ -780,9 +930,16 @@ function renderJuryPanel(record = currentRecord()) {
   root.replaceChildren();
 
   const settings = state.jurySettings;
-  if (!settings?.enabled) {
+  if (!settings || settings.error) {
     button.disabled = true;
-    status.textContent = "Júri LLM indisponível nesta sessão";
+    status.textContent = settings?.error
+      ? "Falha ao consultar o júri: " + settings.error
+      : "Consultando configuração do júri…";
+    return;
+  }
+  if (!settings.enabled) {
+    button.disabled = true;
+    status.textContent = "Júri LLM desativado no backend (HAILA_JURY_ENABLED).";
     return;
   }
   if (!settings?.configured) {
@@ -869,20 +1026,22 @@ function renderJuryPanel(record = currentRecord()) {
 async function loadJurySettings() {
   try {
     state.jurySettings = await api.jurySettings();
-  } catch {
-    state.jurySettings = { enabled: false, configured: false };
+  } catch (error) {
+    state.jurySettings = { error: error.message || "Endpoint indisponível" };
   }
   if (!byId("review-panel").hidden) renderJuryPanel();
 }
 
 async function runJuryEvaluation() {
-  if (state.busy) return;
+  if (state.busy || state.juryRunning) return;
   const record = currentRecord();
   if (!record?.requestId || !isCompleted(record)) {
     setNotice("Selecione uma questão concluída antes de solicitar a avaliação por IA.", "warning");
     return;
   }
   const button = byId("run-jury");
+  state.juryRunning = true;
+  syncRegenerateButton();
   button.disabled = true;
   button.textContent = "Avaliando com IA…";
   byId("jury-status").textContent = "Dois juízes estão analisando a questão";
@@ -898,8 +1057,10 @@ async function runJuryEvaluation() {
     renderJuryPanel(record);
     setNotice(error.message, error.status === 429 ? "warning" : "error");
   } finally {
-    button.disabled = false;
+    state.juryRunning = false;
+    syncRegenerateButton();
     button.textContent = "Avaliar com IA";
+    renderJuryPanel(currentRecord());
   }
 }
 
@@ -1059,8 +1220,8 @@ function buildPayload() {
     objetivo_pedagogico: fieldValue("objective").trim(),
     dificuldade: Number(fieldValue("difficulty")),
     restricoes: fieldValue("constraints").split("\n").map((item) => item.trim()).filter(Boolean),
-    max_tentativas: 3,
-    max_tentativas_distratores: 3,
+    max_tentativas: 0,
+    max_tentativas_distratores: 0,
     competencia: fieldValue("competence").trim() || null,
     habilidade: fieldValue("skill").trim() || null,
     objeto_conhecimento: fieldValue("subject").trim() || null,
@@ -1087,6 +1248,7 @@ function selectBatchResult(index) {
   state.history = record.history ?? null;
   renderBatchResults();
   renderHistory(state.history ?? { events: [], red_flags: [] });
+  syncRegenerateButton();
 
   if (isCompleted(record)) {
     renderQuestion(record.result.version.question);
@@ -1131,12 +1293,12 @@ function renderBatchResults() {
   renderSessionDashboard();
 }
 
-async function generateOne(payload, index, total) {
+async function generateOne(payload, index, total, parentId = null) {
   let poll;
   let requestId;
   let history = null;
   try {
-    const request = await api.createRequest(payload);
+    const request = parentId ? await api.regenerateRequest(parentId) : await api.createRequest(payload);
     requestId = request.id;
     localStorage.setItem(STORAGE_KEY, requestId);
     byId("result-status").textContent = `Gerando ${index + 1} de ${total}`;
@@ -1160,7 +1322,11 @@ async function generateOne(payload, index, total) {
       }
     }, 4_000);
 
-    const result = await api.generate(requestId);
+    let result = await api.generate(requestId);
+    while (result.retry_pending) {
+      byId("result-status").textContent = "Reparando questão bloqueada…";
+      result = await api.generate(requestId);
+    }
     clearInterval(poll);
     try {
       history = await api.history(requestId);
@@ -1168,7 +1334,7 @@ async function generateOne(payload, index, total) {
     } catch {
       // O resultado pode ser mantido mesmo sem o histórico final.
     }
-    return { index, requestId, result, history };
+    return { index, requestId, result, history, error: result.error || null };
   } catch (error) {
     if (requestId) {
       try {
@@ -1184,9 +1350,12 @@ async function generateOne(payload, index, total) {
   }
 }
 
-async function generate(event) {
+async function generate(event, parentId = null) {
   event.preventDefault();
-  if (state.busy) return;
+  if (state.busy || state.juryRunning) return;
+  const previous = parentId ? dashboardRecords().filter(record => record?.requestId) : [];
+  const offset = previous.length;
+  const currentRun = [];
   state.busy = true;
   state.mode = "generating";
   history.replaceState(null, "", "studio.html");
@@ -1201,11 +1370,12 @@ async function generate(event) {
     element("span", "●", "button-progress"),
   );
   setExportAvailability();
-  state.batchResults = [];
+  state.batchResults = [...previous];
   state.activeBatchIndex = -1;
   renderBatchResults();
   byId("question").hidden = true;
-  renderGenerationLoader(0, Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1)));
+  byId("review-panel").hidden = true;
+  renderGenerationLoader(0, parentId ? 1 : Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1)));
   byId("result-status").textContent = "Conectando…";
   setNotice("Verificando o motor antes de iniciar a geração.");
 
@@ -1217,15 +1387,17 @@ async function generate(event) {
     if (!health.llm_configured || !health.slm_configured) {
       throw new Error("O motor precisa ter LLM e SLM configurados para gerar uma questão.");
     }
-    const quantity = Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1));
+    const quantity = parentId ? 1 : Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1));
     byId("quantity").value = String(quantity);
-    state.auditConfig = readAuditConfig();
-    const payload = buildPayload();
+    if (!parentId) state.auditConfig = readAuditConfig();
+    const payload = parentId ? null : buildPayload();
 
     for (let index = 0; index < quantity; index += 1) {
-      const record = await generateOne(payload, index, quantity);
+      const record = await generateOne(payload, index, quantity, parentId);
+      record.index = offset + index;
+      currentRun.push(record);
       state.batchResults.push(record);
-      state.activeBatchIndex = index;
+      state.activeBatchIndex = offset + index;
       renderBatchResults();
       if (isCompleted(record)) {
         state.result = record.result;
@@ -1235,9 +1407,9 @@ async function generate(event) {
       if (record.errorStatus === 429) break;
     }
 
-    const completed = state.batchResults.filter(isCompleted).length;
+    const completed = currentRun.filter(isCompleted).length;
     let lastCompletedIndex = -1;
-    for (let index = state.batchResults.length - 1; index >= 0; index -= 1) {
+    for (let index = state.batchResults.length - 1; index >= offset; index -= 1) {
       if (isCompleted(state.batchResults[index])) {
         lastCompletedIndex = index;
         break;
@@ -1246,12 +1418,12 @@ async function generate(event) {
     const selectedIndex = lastCompletedIndex >= 0 ? lastCompletedIndex : state.batchResults.length - 1;
     selectBatchResult(selectedIndex);
 
-    const attempted = state.batchResults.length;
-    const rateLimited = state.batchResults.some((record) => record.errorStatus === 429);
+    const attempted = currentRun.length;
+    const rateLimited = currentRun.some((record) => record.errorStatus === 429);
     if (completed === quantity) {
       state.mode = "complete";
       byId("result-status").textContent = quantity === 1 ? "Geração concluída" : `${completed} questões concluídas`;
-      setNotice(`${completed} de ${quantity} questões foram concluídas. A revisão humana ainda é necessária.`, "success");
+      setNotice(parentId ? "Nova questão gerada com a mesma especificação. A anterior foi preservada no histórico." : `${completed} de ${quantity} questões foram concluídas. A revisão humana ainda é necessária.`, "success");
     } else if (completed > 0) {
       state.mode = "review";
       byId("result-status").textContent = `${completed} de ${quantity} concluídas`;
@@ -1285,6 +1457,17 @@ async function generate(event) {
     byId("quantity").disabled = false;
     updateQuantityLabel();
     setStudioMode(state.mode);
+    // Availability is restored after releasing the busy state, including failed
+    // attempts (data only). Rendering the result during generation disabled it.
+    const exportRecord = currentRecord();
+    const exportData = Boolean(exportRecord?.requestId || state.history || state.result);
+    setExportAvailability({ data: exportData, question: isCompleted(exportRecord), flags: exportData });
+    // The result was rendered while generation was still busy. Re-render
+    // both judge controls after release so they do not remain disabled.
+    if (!byId("review-panel").hidden && isCompleted(currentRecord())) {
+      renderReviewPanel();
+      void loadJurySettings();
+    }
     checkHealth();
   }
 }
@@ -1387,15 +1570,106 @@ function reportQualityHtml(history) {
   return `<section class="report-quality"><h2>Qualidade e rastreabilidade</h2><div class="metrics"><span><b>⚑ ${trace.final_warning_count ?? 0}</b> Red Flags finais</span><span><b>✓ ${trace.treated_occurrence_count ?? 0}</b> tratadas</span><span><b>◈ ${metrics.slm_calls ?? "—"}</b> chamadas SLM</span><span><b>◷ ${metrics.duration_seconds == null ? "—" : `${Number(metrics.duration_seconds).toFixed(1)} s`}</b> tempo</span></div>${warnings ? `<h3>Red Flags finais</h3><ul>${warnings}</ul>` : ""}${treated ? `<h3>Ocorrências tratadas</h3><ul>${treated}</ul>` : ""}</section>`;
 }
 
+function reportSections(history = {}) {
+  history ||= {};
+  const artifacts = history.artifacts ?? [];
+  const trace = deriveQualityTrace(history);
+  const metrics = trace.metrics ?? {};
+  const sections = [];
+  const line = (label, value) => `${label}: ${value == null || value === "" ? "—" : value}`;
+  const pct = (v) => v == null ? "—" : `${(Number(v) * 100).toFixed(1)}%`;
+  const request = history.request ?? {};
+  sections.push(["Identificação e rastreabilidade", [
+    line("Solicitação", request.id ?? state.result?.request_id),
+    line("Versão", history.latest_version?.id ?? state.result?.version?.id),
+    line("Estado", request.state ?? state.result?.state),
+    line("Reparos solicitados", metrics.deterministic_repairs),
+    line("Chamadas LLM do núcleo", metrics.stem_attempts),
+    line("Chamadas SLM", metrics.slm_calls),
+    line("Candidatos gerados", metrics.candidates_generated),
+    line("Rejeições estruturais", metrics.structural_rejections),
+    line("Rejeições de qualidade", metrics.quality_rejections),
+    line("Reservas promovidas", trace.reserve_promotion_count),
+    line("Tempo registrado (s)", metrics.duration_seconds),
+  ]]);
+  const juryEntries = artifacts.filter(a => a.kind === "JURY_LLM_EVALUATION");
+  if (!juryEntries.length) sections.push(["Júri LLM — avaliação complementar", ["Nenhuma avaliação LLM registrada."]]);
+  for (const a of juryEntries) {
+    const payload = a.payload ?? {};
+    const evaluation = payload.evaluation ?? {};
+    const summary = payload.summary ?? {};
+    const judges = Object.fromEntries((evaluation.profile_snapshot?.judges ?? []).map(j => [j.id, j]));
+    const lines = [
+      line("Avaliação", payload.evaluation_id ?? evaluation.id),
+      line("Versão avaliada", payload.version_id), line("Perfil", evaluation.profile_id),
+      line("Data", evaluation.created_at), line("Estado", evaluation.status),
+      line("Recomendação automática (não altera o parecer docente)", evaluation.final_action),
+      line("Concordância por Red Flag", pct(summary.agreement_rate)),
+      line("Discordâncias", (summary.disagreements ?? []).join(", ") || (summary.agreement_rate == null ? "Não calculadas" : "Nenhuma")),
+      line("Tokens de entrada", summary.input_tokens), line("Tokens de saída", summary.output_tokens),
+      line("Tokens totais", summary.total_tokens), line("Tempo do júri (ms)", payload.wall_latency_ms),
+    ];
+    for (const report of evaluation.reports ?? []) {
+      lines.push(line("Juiz", judges[report.judge_id]?.display_name ?? report.judge_id),
+        line("Modelo", report.model), line("Estado", report.status),
+        line("Tokens entrada / saída / total", [report.input_tokens, report.output_tokens, report.total_tokens].map(v => v ?? "—").join(" / ")),
+        line("Latência (ms)", report.latency_ms));
+      if (report.error) lines.push(line("Erro", report.error));
+      for (const finding of report.findings ?? []) {
+        lines.push(`${finding.red_flag_id} — ${juryFlagNames[finding.red_flag_id] ?? ""}: ${finding.detected ? "Detectado" : "Não detectado"}; gravidade: ${finding.severity ?? "—"}; confiança do juiz: ${pct(finding.confidence)}${finding.evidence?.length ? "; evidências: " + finding.evidence.join(" · ") : ""}${finding.recommendation ? "; recomendação: " + finding.recommendation : ""}`);
+      }
+    }
+    sections.push(["Júri LLM — avaliação complementar", lines]);
+  }
+  for (const a of artifacts.filter(a => a.kind === "JURY_LLM_ERROR")) {
+    sections.push(["Júri LLM — tentativa não concluída", [line("Data", a.created_at), line("Versão", a.payload?.version_id), line("Erro", a.payload?.error ?? a.payload?.message ?? "Consulte o JSON para detalhes.") ]]);
+  }
+  const humanEntries = artifacts.filter(a => a.kind === "JURY_HUMAN_EVALUATION");
+  if (!humanEntries.length) sections.push(["Juiz humano — rubrica RF1–RF8", ["Não avaliada pela rubrica humana. A decisão de uso é um registro independente."]]);
+  for (const a of humanEntries) {
+    const payload = a.payload ?? {};
+    const evaluation = payload.evaluation ?? {};
+    const meta = evaluation.metadata ?? {};
+    const lines = [
+      line("Avaliação", payload.evaluation_id ?? evaluation.id), line("Versão avaliada", payload.version_id),
+      line("Avaliador", meta.reviewer_name), line("Papel", meta.reviewer_role), line("Data", evaluation.created_at),
+      line("Versão da rubrica", meta.rubric_version), line("Recomendação da rubrica", evaluation.final_action),
+    ];
+    for (const report of evaluation.reports ?? []) {
+      for (const finding of report.findings ?? []) {
+        lines.push(`${finding.red_flag_id} — ${juryFlagNames[finding.red_flag_id] ?? ""}: ${finding.detected ? "Detectado" : "Não detectado"}${finding.evidence?.length ? "; evidências: " + finding.evidence.join(" · ") : ""}`);
+      }
+    }
+    if (meta.comments) lines.push(line("Observações", meta.comments));
+    sections.push(["Juiz humano — rubrica RF1–RF8", lines]);
+  }
+  sections.push(["Decisão docente de uso", (history.reviews ?? []).length
+    ? history.reviews.map(r => [r.reviewer_name, r.reviewer_role, r.decision, r.created_at,
+          r.audit_percentage == null ? null : `cobertura ${r.audit_percentage}%`, r.comments].filter(Boolean).join(" · "))
+    : ["Nenhuma decisão docente registrada."]]);
+  if (history.events?.length) sections.push(["Percurso técnico", history.events.map(e =>
+    [e.created_at, e.component, e.reason || e.to_state].filter(Boolean).join(" · "))]);
+  return sections;
+}
+
+function reportSectionsHtml(history) {
+  return reportSections(history).map(([heading, lines]) =>
+    `<section><h2>${escapeHtml(heading)}</h2><ul>${lines.map(l => `<li>${escapeHtml(l)}</li>`).join("")}</ul></section>`).join("");
+}
+
+function reportSectionsMarkdown(history) {
+  return reportSections(history).map(([heading, lines]) =>
+    `## ${heading}\n\n${lines.map(l => "- " + l).join("\n")}\n`).join("\n");
+}
+
 function questionDocument(question, { printable = false, history = state.history } = {}) {
   const options = (question.alternativas ?? []).map((answer, index) => {
     const letter = String.fromCharCode(65 + index);
     const correct = index === question.correta ? " class=\"correct\"" : "";
     return `<li${correct}><b>${letter}</b> <span>${escapeHtml(answer)}</span></li>`;
   }).join("");
-  const reviews = (history?.reviews ?? []).map((review) => `<li><b>${escapeHtml(review.reviewer_name || review.reviewer_role || "Avaliador")}</b> — ${escapeHtml(review.decision || "")}${review.comments ? ` · ${escapeHtml(review.comments)}` : ""}</li>`).join("");
   const autoPrint = printable ? "<script>addEventListener('load',()=>setTimeout(()=>print(),250))<\/script>" : "";
-  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relatório HAILA</title><style>body{font:14px/1.65 Arial,sans-serif;color:#302a43;max-width:900px;margin:36px auto;padding:0 30px}.meta{color:#5a45ba;font-size:10px;letter-spacing:1px;font-weight:700}h1{font-size:24px}h2{font-size:16px;margin-top:28px;border-top:1px solid #e7e3ef;padding-top:18px}h3{font-size:12px;margin:16px 0 6px}.stem p{margin:0 0 10px}.stem pre{white-space:pre-wrap;background:#f5faf9;border-left:3px solid #159f95;padding:12px 14px;border-radius:6px;font:11px/1.65 monospace}ol.options{list-style:none;padding:0}.options li{display:flex;gap:10px;border:1px solid #e4dfeb;border-radius:8px;margin:8px 0;padding:10px}.options li b{color:#5a45ba}.options .correct{background:#eef9f7;border-color:#b8ded8}.answer{margin-top:20px;padding-top:14px;border-top:1px solid #e7e3ef}.metrics{display:flex;flex-wrap:wrap;gap:8px}.metrics span{border:1px solid #e4dfeb;border-radius:20px;padding:5px 8px;font-size:10px}.report-quality li{margin:6px 0}.report-quality li b{color:#7c263c}.reviews{font-size:11px}@media print{body{margin:0;max-width:none}.correct{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="meta">HAILA · RELATÓRIO DE QUESTÃO</div><h1>Questão gerada</h1><div class="stem">${stemToHtml(question.enunciado)}</div><ol class="options">${options}</ol><section class="answer"><b>Gabarito: ${String.fromCharCode(65 + question.correta)}</b><p>${escapeHtml(question.explicacao || "Sem justificativa.")}</p></section>${reportQualityHtml(history)}${reviews ? `<section class="reviews"><h2>Revisão humana</h2><ul>${reviews}</ul></section>` : ""}${autoPrint}</body></html>`;
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relatório HAILA</title><style>body{font:14px/1.65 Arial,sans-serif;color:#302a43;max-width:900px;margin:36px auto;padding:0 30px}.meta{color:#5a45ba;font-size:10px;letter-spacing:1px;font-weight:700}h1{font-size:24px}h2{font-size:16px;margin-top:28px;border-top:1px solid #e7e3ef;padding-top:18px}h3{font-size:12px;margin:16px 0 6px}.stem p{margin:0 0 10px}.stem pre{white-space:pre-wrap;background:#f5faf9;border-left:3px solid #159f95;padding:12px 14px;border-radius:6px;font:11px/1.65 monospace}ol.options{list-style:none;padding:0}.options li{display:flex;gap:10px;border:1px solid #e4dfeb;border-radius:8px;margin:8px 0;padding:10px}.options li b{color:#5a45ba}.options .correct{background:#eef9f7;border-color:#b8ded8}.answer{margin-top:20px;padding-top:14px;border-top:1px solid #e7e3ef}.metrics{display:flex;flex-wrap:wrap;gap:8px}.metrics span{border:1px solid #e4dfeb;border-radius:20px;padding:5px 8px;font-size:10px}.report-quality li{margin:6px 0}.report-quality li b{color:#7c263c}.reviews{font-size:11px}@media print{body{margin:0;max-width:none}.correct{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="meta">HAILA · RELATÓRIO DE QUESTÃO</div><h1>Questão gerada</h1><div class="stem">${stemToHtml(question.enunciado)}</div><ol class="options">${options}</ol><section class="answer"><b>Gabarito: ${String.fromCharCode(65 + question.correta)}</b><p>${escapeHtml(question.explicacao || "Sem justificativa.")}</p></section>${reportQualityHtml(history)}${reportSectionsHtml(history)}${autoPrint}</body></html>`;
 }
 
 function exportResult() {
@@ -1418,8 +1692,9 @@ function exportResult() {
 }
 
 function csvEscape(value) {
-  const text = value == null ? "" : String(value);
-  return /[",\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+  let text = value == null ? "" : String(value);
+  if (typeof value === "string" && /^[\s]*[=+@-]/.test(text)) text = "'" + text;
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 }
 
 function exportCsv() {
@@ -1431,12 +1706,21 @@ function exportCsv() {
   const header = [
     "questao", "request_id", "estado", "red_flags_finais", "ocorrencias_tratadas",
     "rejeicoes_qualidade", "reservas_promovidas", "chamadas_slm", "candidatos_gerados",
-    "tempo_segundos", "decisao_humana",
+    "tempo_segundos", "decisao_humana", "versao_id", "chamadas_llm", "reparos",
+    "juri_llm_estado", "juri_llm_recomendacao", "juri_llm_concordancia",
+    "juri_llm_discordancias", "juri_llm_tokens_entrada", "juri_llm_tokens_saida",
+    "juri_llm_tokens_total", "juri_llm_tempo_ms", "rubricas_humanas_registradas",
   ];
   const rows = records.map((record, index) => {
     const history = record.history ?? {};
     const trace = deriveQualityTrace(history);
     const metrics = trace.metrics ?? {};
+    const currentVersion = history.latest_version?.id ?? record.result?.version?.id;
+    const jury = [...(history.artifacts ?? [])].reverse().find(a =>
+      a.kind === "JURY_LLM_EVALUATION" && a.payload?.version_id === currentVersion)?.payload;
+    const humanRubrics = (history.artifacts ?? []).filter(a =>
+      a.kind === "JURY_HUMAN_EVALUATION" && a.payload?.version_id === currentVersion).length;
+    const summary = jury?.summary ?? {};
     return [
       index + 1,
       record.requestId || record.result?.request_id || history.request?.id || "",
@@ -1449,6 +1733,18 @@ function exportCsv() {
       metrics.candidates_generated ?? 0,
       metrics.duration_seconds ?? "",
       latestHumanDecision(history),
+      currentVersion ?? "",
+      metrics.stem_attempts ?? "",
+      metrics.deterministic_repairs ?? "",
+      jury?.evaluation?.status ?? "NAO_AVALIADA",
+      jury?.evaluation?.final_action ?? "",
+      summary.agreement_rate ?? "",
+      (summary.disagreements ?? []).join("; "),
+      summary.input_tokens ?? "",
+      summary.output_tokens ?? "",
+      summary.total_tokens ?? "",
+      jury?.wall_latency_ms ?? "",
+      humanRubrics,
     ];
   });
   const csv = [header, ...rows].map((row) => row.map(csvEscape).join(",")).join("\n");
@@ -1496,10 +1792,7 @@ function markdownReport(question, history) {
   const treated = (trace.treated_occurrences ?? []).length
     ? (trace.treated_occurrences ?? []).map((item) => `- **${humanizeQualityCode(item.code)}**${item.candidate ? ` — \`${item.candidate}\`` : ""}: ${item.evidence || "Ocorrência tratada."}`).join("\n")
     : "- Nenhuma ocorrência tratada.";
-  const reviews = (history?.reviews ?? []).length
-    ? history.reviews.map((review) => `- **${review.reviewer_name || review.reviewer_role || "Avaliador"}** — ${review.decision || ""}${review.comments ? `: ${review.comments}` : ""}`).join("\n")
-    : "- Nenhum parecer humano registrado.";
-  return `# Questão HAILA\n\n**Request ID:** ${state.result?.request_id || history?.request?.id || "—"}\n\n## Enunciado\n\n${question.enunciado}\n\n## Alternativas\n\n${alternatives}\n\n## Gabarito\n\n**${String.fromCharCode(65 + question.correta)}**\n\n${question.explicacao || "Sem justificativa."}\n\n## Qualidade automática\n\n- ⚑ Red Flags finais: **${trace.final_warning_count ?? 0}**\n- ✓ Ocorrências tratadas: **${trace.treated_occurrence_count ?? 0}**\n- Rejeições de qualidade: **${metrics.quality_rejections ?? 0}**\n- Reservas promovidas: **${trace.reserve_promotion_count ?? 0}**\n- Chamadas SLM: **${metrics.slm_calls ?? 0}**\n- Candidatos gerados: **${metrics.candidates_generated ?? 0}**\n- Tempo: **${metrics.duration_seconds == null ? "—" : `${Number(metrics.duration_seconds).toFixed(2)} s`}**\n\n### Red Flags finais\n\n${warnings}\n\n### Ocorrências tratadas\n\n${treated}\n\n## Revisão humana\n\n${reviews}\n`;
+  return `# Questão HAILA\n\n**Request ID:** ${state.result?.request_id || history?.request?.id || "—"}\n\n## Enunciado\n\n${question.enunciado}\n\n## Alternativas\n\n${alternatives}\n\n## Gabarito\n\n**${String.fromCharCode(65 + question.correta)}**\n\n${question.explicacao || "Sem justificativa."}\n\n## Qualidade automática\n\n- ⚑ Red Flags finais: **${trace.final_warning_count ?? 0}**\n- ✓ Ocorrências tratadas: **${trace.treated_occurrence_count ?? 0}**\n- Rejeições de qualidade: **${metrics.quality_rejections ?? 0}**\n- Reservas promovidas: **${trace.reserve_promotion_count ?? 0}**\n- Chamadas SLM: **${metrics.slm_calls ?? 0}**\n- Candidatos gerados: **${metrics.candidates_generated ?? 0}**\n- Tempo: **${metrics.duration_seconds == null ? "—" : `${Number(metrics.duration_seconds).toFixed(2)} s`}**\n\n### Red Flags finais\n\n${warnings}\n\n### Ocorrências tratadas\n\n${treated}\n\n${reportSectionsMarkdown(history)}\n`;
 }
 
 function exportMarkdown() {
@@ -1542,9 +1835,12 @@ byId("export-pdf").addEventListener("click", exportPdf);
 byId("export-md").addEventListener("click", exportMarkdown);
 byId("export-flags").addEventListener("click", exportFlags);
 byId("run-jury").addEventListener("click", runJuryEvaluation);
+byId("refresh-jury").addEventListener("click", loadJurySettings);
+byId("human-jury-form").addEventListener("submit", submitHumanJury);
 byId("approve-question").addEventListener("click", () => saveHumanReview("APROVAR"));
 byId("reject-question").addEventListener("click", () => saveHumanReview("REJEITAR"));
 byId("new-question").addEventListener("click", startNewQuestion);
+byId("regenerate-question").addEventListener("click", regenerateQuestion);
 
 for (const key of ["question", "trace"]) {
   byId(`${key}-tab`).addEventListener("click", () => setTab(key));
@@ -1575,3 +1871,6 @@ Promise.all([checkHealth(), loadGroqSettings(), loadJurySettings()]).then(async 
   }
 });
 if (new URLSearchParams(location.search).get("demo") === "1") showDemo();
+
+
+

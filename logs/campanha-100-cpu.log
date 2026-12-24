@@ -1,0 +1,1307 @@
+Traceback (most recent call last):
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 192, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 141, in main
+    if not key:raise RuntimeError("OPENCODE_API_KEY não configurada.")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: OPENCODE_API_KEY não configurada.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5928.24it/s]
+Q001 preparado
+Q002 preparado
+Q003 preparado
+{
+  "preparacao": {
+    "estados": {
+      "preparado": 3,
+      "em_andamento": 1
+    },
+    "llm_tentativas": 3,
+    "llm_segundos_registrados": 5.8587,
+    "llm_uso_reportado": {
+      "chamadas": 3,
+      "segundos": 5.8587,
+      "tokens_entrada": 13374,
+      "tokens_saida": 2615,
+      "custo_reportado": null,
+      "chamadas_com_custo": 0
+    },
+    "llm_tentativas_com_uso": 3,
+    "rag1_segundos": 0.1218,
+    "rag2_segundos": 0.4235
+  },
+  "modelos": {
+    "qwen": {
+      "planejadas_maximo": 100,
+      "nucleos_preparados": 3,
+      "registradas": 3,
+      "terminadas": 3,
+      "estados": {
+        "gabarito_confirmado_revisao_qualidade": 3
+      },
+      "gabaritos_confirmados": 3,
+      "estritas_c2": 0,
+      "estritas_individual_e_global": 0,
+      "lotes_slm": 9,
+      "candidatos_avaliados": 21,
+      "rf_bloqueados": 3,
+      "erros_parser": 3,
+      "segundos_slm": 230.68110000000001,
+      "tokens_slm_entrada": 10217,
+      "tokens_slm_saida": 660,
+      "jev": {
+        "chamadas": 20,
+        "segundos": 9.6935,
+        "tokens_entrada": 188153,
+        "tokens_saida": 4952,
+        "custo_reportado": 0,
+        "chamadas_com_custo": 20
+      }
+    },
+    "smollm3": {
+      "planejadas_maximo": 100,
+      "nucleos_preparados": 3,
+      "registradas": 3,
+      "terminadas": 3,
+      "estados": {
+        "gabarito_confirmado_revisao_qualidade": 3
+      },
+      "gabaritos_confirmados": 3,
+      "estritas_c2": 0,
+      "estritas_individual_e_global": 0,
+      "lotes_slm": 9,
+      "candidatos_avaliados": 18,
+      "rf_bloqueados": 6,
+      "erros_parser": 3,
+      "segundos_slm": 402.965,
+      "tokens_slm_entrada": 10235,
+      "tokens_slm_saida": 387,
+      "jev": {
+        "chamadas": 24,
+        "segundos": 11.7748,
+        "tokens_entrada": 234747,
+        "tokens_saida": 5829,
+        "custo_reportado": 0,
+        "chamadas_com_custo": 24
+      }
+    }
+  },
+  "pares": {
+    "ambos_terminados": 3,
+    "ids": [
+      "Q001",
+      "Q002",
+      "Q003"
+    ]
+  },
+  "segundos_parede_bracos": {
+    "qwen": 242.2832,
+    "smollm3": 417.2874
+  },
+  "nota": "Novos núcleos compartilhados, especificações originais ENADE/POSCOMP; RAG híbrido em ambas as recuperações; geração livre original C2 por SLM. JEV 1.13 distinto de 1.14; não misturar escores. Revisão não é aprovação. Métricas automáticas não equivalem a avaliação docente."
+}
+Traceback (most recent call last):
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 192, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 171, in main
+    f=read(fp) if fp.exists() and read(fp).get("status")!="em_andamento" else prepare(cid,old,rag,gen,known,protocol)
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 45, in prepare
+    save(path,r);raise RuntimeError(cid+": falha técnica "+type(exc).__name__+"; retome o mesmo comando.") from None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Q004: falha técnica AuthenticationError; retome o mesmo comando.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 17973.78it/s]
+Q001 preparado
+Q002 preparado
+Q003 preparado
+Q004 núcleo 1 salvo
+Q004 preparado
+Aguardando 63 s antes da LLM
+Q005 núcleo 1 salvo
+Q005 preparado
+Aguardando 63 s antes da LLM
+Q006 núcleo 1 salvo
+Q006 preparado
+Aguardando 63 s antes da LLM
+Q007 núcleo 1 salvo
+Q007 preparado
+Aguardando 63 s antes da LLM
+Q008 núcleo 1 salvo
+Q008 preparado
+Aguardando 63 s antes da LLM
+Q009 núcleo 1 salvo
+Q009 preparado
+Aguardando 63 s antes da LLM
+Q010 núcleo 1 salvo
+Q010 preparado
+Aguardando 63 s antes da LLM
+Q011 núcleo 1 salvo
+Q011 preparado
+Aguardando 63 s antes da LLM
+Q012 núcleo 1 salvo
+Q012 preparado
+Aguardando 63 s antes da LLM
+Q013 núcleo 1 salvo
+Q013 preparado
+Aguardando 63 s antes da LLM
+Q014 núcleo 1 salvo
+Q014 preparado
+Aguardando 63 s antes da LLM
+Q015 núcleo 1 salvo
+Q015 preparado
+Aguardando 63 s antes da LLM
+Q016 núcleo 1 salvo
+Q016 preparado
+Aguardando 63 s antes da LLM
+Q017 núcleo 1 salvo
+Q017 preparado
+Aguardando 63 s antes da LLM
+Q018 núcleo 1 salvo
+Q018 preparado
+Aguardando 63 s antes da LLM
+Q019 núcleo 1 salvo
+Q019 preparado
+Aguardando 63 s antes da LLM
+Q020 núcleo 1 salvo
+Q020 preparado
+Aguardando 63 s antes da LLM
+Q021 núcleo 1 bloqueado
+Aguardando 63 s antes da LLM
+Q021 núcleo 2 salvo
+Q021 preparado
+Aguardando 63 s antes da LLM
+Q022 núcleo 1 salvo
+Q022 preparado
+Aguardando 63 s antes da LLM
+Q023 núcleo 1 salvo
+Q023 preparado
+Aguardando 63 s antes da LLM
+Q024 núcleo 1 salvo
+Q024 preparado
+Aguardando 63 s antes da LLM
+Q025 núcleo 1 salvo
+Q025 preparado
+Aguardando 63 s antes da LLM
+Q026 núcleo 1 salvo
+Q026 preparado
+Aguardando 62 s antes da LLM
+Q027 núcleo 1 salvo
+Q027 preparado
+Aguardando 63 s antes da LLM
+Q028 núcleo 1 salvo
+Q028 preparado
+Aguardando 63 s antes da LLM
+Q029 núcleo 1 salvo
+Q029 preparado
+Aguardando 63 s antes da LLM
+Q030 núcleo 1 salvo
+Q030 preparado
+Aguardando 63 s antes da LLM
+Q031 núcleo 1 salvo
+Q031 preparado
+Aguardando 63 s antes da LLM
+Q032 núcleo 1 salvo
+Q032 preparado
+Aguardando 62 s antes da LLM
+Q033 núcleo 1 salvo
+Q033 preparado
+Aguardando 63 s antes da LLM
+Q034 núcleo 1 salvo
+Q034 preparado
+Aguardando 63 s antes da LLM
+Q035 núcleo 1 salvo
+Q035 preparado
+Aguardando 63 s antes da LLM
+Q036 núcleo 1 salvo
+Q036 preparado
+Aguardando 63 s antes da LLM
+Q037 núcleo 1 salvo
+Q037 preparado
+Aguardando 63 s antes da LLM
+Q038 núcleo 1 bloqueado
+Aguardando 63 s antes da LLM
+Q038 núcleo 2 salvo
+Q038 preparado
+Aguardando 63 s antes da LLM
+Q039 núcleo 1 salvo
+Q039 preparado
+Aguardando 63 s antes da LLM
+Q040 núcleo 1 salvo
+Q040 preparado
+Aguardando 63 s antes da LLM
+Q041 núcleo 1 salvo
+Q041 preparado
+Aguardando 63 s antes da LLM
+Q042 núcleo 1 salvo
+Q042 preparado
+Aguardando 63 s antes da LLM
+Q043 núcleo 1 salvo
+Q043 preparado
+Aguardando 63 s antes da LLM
+Q044 núcleo 1 salvo
+Q044 preparado
+Aguardando 63 s antes da LLM
+Q045 núcleo 1 salvo
+Q045 preparado
+Aguardando 63 s antes da LLM
+Q046 núcleo 1 salvo
+Q046 preparado
+Aguardando 63 s antes da LLM
+Q047 núcleo 1 salvo
+Q047 preparado
+Aguardando 63 s antes da LLM
+Q048 núcleo 1 salvo
+Q048 preparado
+Aguardando 63 s antes da LLM
+Q049 núcleo 1 salvo
+Q049 preparado
+Aguardando 63 s antes da LLM
+Q050 núcleo 1 salvo
+Q050 preparado
+Aguardando 63 s antes da LLM
+Q051 núcleo 1 salvo
+Q051 preparado
+Aguardando 63 s antes da LLM
+Q052 núcleo 1 salvo
+Q052 preparado
+Aguardando 63 s antes da LLM
+Q053 núcleo 1 salvo
+Q053 preparado
+Aguardando 63 s antes da LLM
+Q054 núcleo 1 salvo
+Q054 preparado
+Aguardando 63 s antes da LLM
+Q055 núcleo 1 salvo
+Q055 preparado
+Aguardando 63 s antes da LLM
+Q056 núcleo 1 salvo
+Q056 preparado
+Aguardando 63 s antes da LLM
+Q057 núcleo 1 salvo
+Q057 preparado
+Aguardando 62 s antes da LLM
+Q058 núcleo 1 salvo
+Q058 preparado
+Aguardando 63 s antes da LLM
+Q059 núcleo 1 salvo
+Q059 preparado
+Aguardando 63 s antes da LLM
+Q060 núcleo 1 salvo
+Q060 preparado
+Aguardando 63 s antes da LLM
+Q061 núcleo 1 salvo
+Q061 preparado
+Aguardando 63 s antes da LLM
+Q062 núcleo 1 salvo
+Q062 preparado
+Aguardando 63 s antes da LLM
+Q063 núcleo 1 salvo
+Q063 preparado
+Aguardando 63 s antes da LLM
+Q064 núcleo 1 salvo
+Q064 preparado
+Aguardando 63 s antes da LLM
+Q065 núcleo 1 salvo
+Q065 preparado
+Aguardando 63 s antes da LLM
+Q066 núcleo 1 salvo
+Q066 preparado
+Aguardando 63 s antes da LLM
+Q067 núcleo 1 salvo
+Q067 preparado
+Aguardando 63 s antes da LLM
+Q068 núcleo 1 salvo
+Q068 preparado
+Aguardando 63 s antes da LLM
+Q069 núcleo 1 salvo
+Q069 preparado
+Aguardando 63 s antes da LLM
+Q070 núcleo 1 salvo
+Q070 preparado
+Aguardando 63 s antes da LLM
+Q071 núcleo 1 salvo
+Q071 preparado
+Aguardando 63 s antes da LLM
+Q072 núcleo 1 salvo
+Q072 preparado
+Aguardando 63 s antes da LLM
+Q073 núcleo 1 bloqueado
+Aguardando 63 s antes da LLM
+Q073 núcleo 2 salvo
+Q073 preparado
+Aguardando 63 s antes da LLM
+Q074 núcleo 1 salvo
+Q074 preparado
+Aguardando 63 s antes da LLM
+Q075 núcleo 1 salvo
+Q075 preparado
+Aguardando 63 s antes da LLM
+Q076 núcleo 1 salvo
+Q076 preparado
+Aguardando 63 s antes da LLM
+Q077 núcleo 1 salvo
+Q077 preparado
+Aguardando 63 s antes da LLM
+Q078 núcleo 1 salvo
+Q078 preparado
+Aguardando 62 s antes da LLM
+Q079 núcleo 1 salvo
+Q079 preparado
+Aguardando 63 s antes da LLM
+Q080 núcleo 1 salvo
+Q080 preparado
+Aguardando 63 s antes da LLM
+{
+  "preparacao": {
+    "estados": {
+      "preparado": 80,
+      "em_andamento": 1
+    },
+    "llm_tentativas": 83,
+    "llm_segundos_registrados": 150.4028,
+    "llm_uso_reportado": {
+      "chamadas": 83,
+      "segundos": 150.4028,
+      "tokens_entrada": 370014,
+      "tokens_saida": 71441,
+      "custo_reportado": null,
+      "chamadas_com_custo": 0
+    },
+    "llm_tentativas_com_uso": 83,
+    "rag1_segundos": 1.6856,
+    "rag2_segundos": 9.3542
+  },
+  "modelos": {
+    "qwen": {
+      "planejadas_maximo": 100,
+      "nucleos_preparados": 80,
+      "registradas": 3,
+      "terminadas": 3,
+      "estados": {
+        "gabarito_confirmado_revisao_qualidade": 3
+      },
+      "gabaritos_confirmados": 3,
+      "estritas_c2": 0,
+      "estritas_individual_e_global": 0,
+      "lotes_slm": 9,
+      "candidatos_avaliados": 21,
+      "rf_bloqueados": 3,
+      "erros_parser": 3,
+      "segundos_slm": 230.68110000000001,
+      "tokens_slm_entrada": 10217,
+      "tokens_slm_saida": 660,
+      "jev": {
+        "chamadas": 20,
+        "segundos": 9.6935,
+        "tokens_entrada": 188153,
+        "tokens_saida": 4952,
+        "custo_reportado": 0,
+        "chamadas_com_custo": 20
+      }
+    },
+    "smollm3": {
+      "planejadas_maximo": 100,
+      "nucleos_preparados": 80,
+      "registradas": 3,
+      "terminadas": 3,
+      "estados": {
+        "gabarito_confirmado_revisao_qualidade": 3
+      },
+      "gabaritos_confirmados": 3,
+      "estritas_c2": 0,
+      "estritas_individual_e_global": 0,
+      "lotes_slm": 9,
+      "candidatos_avaliados": 18,
+      "rf_bloqueados": 6,
+      "erros_parser": 3,
+      "segundos_slm": 402.965,
+      "tokens_slm_entrada": 10235,
+      "tokens_slm_saida": 387,
+      "jev": {
+        "chamadas": 24,
+        "segundos": 11.7748,
+        "tokens_entrada": 234747,
+        "tokens_saida": 5829,
+        "custo_reportado": 0,
+        "chamadas_com_custo": 24
+      }
+    }
+  },
+  "pares": {
+    "ambos_terminados": 3,
+    "ids": [
+      "Q001",
+      "Q002",
+      "Q003"
+    ]
+  },
+  "segundos_parede_bracos": {
+    "qwen": 242.2832,
+    "smollm3": 417.2874
+  },
+  "nota": "Novos núcleos compartilhados, especificações originais ENADE/POSCOMP; RAG híbrido em ambas as recuperações; geração livre original C2 por SLM. JEV 1.13 distinto de 1.14; não misturar escores. Revisão não é aprovação. Métricas automáticas não equivalem a avaliação docente."
+}
+Traceback (most recent call last):
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 192, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 171, in main
+    f=read(fp) if fp.exists() and read(fp).get("status")!="em_andamento" else prepare(cid,old,rag,gen,known,protocol)
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/silvio/HAILA-1.0/research/multidominio/campanha_original_hibrida.py", line 45, in prepare
+    save(path,r);raise RuntimeError(cid+": falha técnica "+type(exc).__name__+"; retome o mesmo comando.") from None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Q081: falha técnica RateLimitError; retome o mesmo comando.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5375.48it/s]
+Q001 preparado
+Q002 preparado
+Q003 preparado
+Q004 preparado
+Q005 preparado
+Q006 preparado
+Q007 preparado
+Q008 preparado
+Q009 preparado
+Q010 preparado
+Q011 preparado
+Q012 preparado
+Q013 preparado
+Q014 preparado
+Q015 preparado
+Q016 preparado
+Q017 preparado
+Q018 preparado
+Q019 preparado
+Q020 preparado
+Q021 preparado
+Q022 preparado
+Q023 preparado
+Q024 preparado
+Q025 preparado
+Q026 preparado
+Q027 preparado
+Q028 preparado
+Q029 preparado
+Q030 preparado
+Q031 preparado
+Q032 preparado
+Q033 preparado
+Q034 preparado
+Q035 preparado
+Q036 preparado
+Q037 preparado
+Q038 preparado
+Q039 preparado
+Q040 preparado
+Q041 preparado
+Q042 preparado
+Q043 preparado
+Q044 preparado
+Q045 preparado
+Q046 preparado
+Q047 preparado
+Q048 preparado
+Q049 preparado
+Q050 preparado
+Q051 preparado
+Q052 preparado
+Q053 preparado
+Q054 preparado
+Q055 preparado
+Q056 preparado
+Q057 preparado
+Q058 preparado
+Q059 preparado
+Q060 preparado
+Q061 preparado
+Q062 preparado
+Q063 preparado
+Q064 preparado
+Q065 preparado
+Q066 preparado
+Q067 preparado
+Q068 preparado
+Q069 preparado
+Q070 preparado
+Q071 preparado
+Q072 preparado
+Q073 preparado
+Q074 preparado
+Q075 preparado
+Q076 preparado
+Q077 preparado
+Q078 preparado
+Q079 preparado
+Q080 preparado
+Q081 núcleo 1 salvo
+Q081 preparado
+Aguardando 63 s antes da LLM
+Q082 núcleo 1 salvo
+Q082 preparado
+Aguardando 63 s antes da LLM
+Q083 núcleo 1 salvo
+Q083 preparado
+Aguardando 63 s antes da LLM
+Q084 núcleo 1 salvo
+Q084 preparado
+Aguardando 63 s antes da LLM
+Q085 núcleo 1 salvo
+Q085 preparado
+Aguardando 63 s antes da LLM
+Q086 núcleo 1 salvo
+Q086 preparado
+Aguardando 63 s antes da LLM
+Q087 núcleo 1 salvo
+Q087 preparado
+Aguardando 63 s antes da LLM
+Q088 núcleo 1 salvo
+Q088 preparado
+Aguardando 63 s antes da LLM
+Q089 núcleo 1 salvo
+Q089 preparado
+Aguardando 63 s antes da LLM
+Q090 núcleo 1 salvo
+Q090 preparado
+Aguardando 63 s antes da LLM
+Q091 núcleo 1 salvo
+Q091 preparado
+Aguardando 63 s antes da LLM
+Q092 núcleo 1 salvo
+Q092 preparado
+Aguardando 63 s antes da LLM
+Q093 núcleo 1 salvo
+Q093 preparado
+Aguardando 63 s antes da LLM
+Q094 núcleo 1 salvo
+Q094 preparado
+Aguardando 63 s antes da LLM
+Q095 núcleo 1 salvo
+Q095 preparado
+Aguardando 63 s antes da LLM
+Q096 núcleo 1 salvo
+Q096 preparado
+Aguardando 63 s antes da LLM
+Q097 núcleo 1 salvo
+Q097 preparado
+Aguardando 63 s antes da LLM
+Q098 núcleo 1 salvo
+Q098 preparado
+Aguardando 63 s antes da LLM
+Q099 núcleo 1 salvo
+Q099 preparado
+Aguardando 63 s antes da LLM
+Q100 núcleo 1 salvo
+Q100 preparado
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<03:30,  1.60it/s]Loading weights:  83%|████████▎ | 279/338 [00:00<00:00, 517.55it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 443.00it/s]
+qwen Q001 iniciando ou retomando
+qwen Q001 gabarito_confirmado_revisao_qualidade
+qwen Q002 iniciando ou retomando
+qwen Q002 gabarito_confirmado_revisao_qualidade
+qwen Q003 iniciando ou retomando
+qwen Q003 gabarito_confirmado_revisao_qualidade
+qwen Q004 iniciando ou retomando
+qwen Q004 gabarito_confirmado_revisao_qualidade
+qwen Q005 iniciando ou retomando
+qwen Q005 gabarito_confirmado_revisao_qualidade
+qwen Q006 iniciando ou retomando
+qwen Q006 gabarito_confirmado_revisao_qualidade
+qwen Q007 iniciando ou retomando
+qwen Q007 gabarito_confirmado_revisao_qualidade
+qwen Q008 iniciando ou retomando
+qwen Q008 gabarito_confirmado_revisao_qualidade
+qwen Q009 iniciando ou retomando
+qwen Q009 gabarito_confirmado_revisao_qualidade
+qwen Q010 iniciando ou retomando
+qwen Q010 gabarito_confirmado_revisao_qualidade
+qwen Q011 iniciando ou retomando
+qwen Q011 sem_montagem
+qwen Q012 iniciando ou retomando
+qwen Q012 sem_montagem
+qwen Q013 iniciando ou retomando
+qwen Q013 gabarito_confirmado_revisao_qualidade
+qwen Q014 iniciando ou retomando
+qwen Q014 gabarito_confirmado_revisao_qualidade
+qwen Q015 iniciando ou retomando
+qwen Q015 gabarito_confirmado_revisao_qualidade
+qwen Q016 iniciando ou retomando
+qwen Q016 gabarito_confirmado_revisao_qualidade
+qwen Q017 iniciando ou retomando
+qwen Q017 sem_montagem
+qwen Q018 iniciando ou retomando
+qwen Q018 gabarito_confirmado_revisao_qualidade
+qwen Q019 iniciando ou retomando
+qwen Q019 gabarito_confirmado_revisao_qualidade
+qwen Q020 iniciando ou retomando
+qwen Q020 gabarito_confirmado_revisao_qualidade
+qwen Q021 iniciando ou retomando
+qwen Q021 gabarito_confirmado_revisao_qualidade
+qwen Q022 iniciando ou retomando
+qwen Q022 gabarito_confirmado_revisao_qualidade
+qwen Q023 iniciando ou retomando
+qwen Q023 revisao_semantica
+qwen Q024 iniciando ou retomando
+qwen Q024 gabarito_confirmado_revisao_qualidade
+qwen Q025 iniciando ou retomando
+qwen Q025 gabarito_confirmado_revisao_qualidade
+qwen Q026 iniciando ou retomando
+qwen Q026 gabarito_confirmado_revisao_qualidade
+qwen Q027 iniciando ou retomando
+qwen Q027 gabarito_confirmado_revisao_qualidade
+qwen Q028 iniciando ou retomando
+qwen Q028 gabarito_confirmado_revisao_qualidade
+qwen Q029 iniciando ou retomando
+qwen Q029 gabarito_confirmado_revisao_qualidade
+qwen Q030 iniciando ou retomando
+qwen Q030 gabarito_confirmado_revisao_qualidade
+qwen Q031 iniciando ou retomando
+qwen Q031 gabarito_confirmado_revisao_qualidade
+qwen Q032 iniciando ou retomando
+qwen Q032 revisao_semantica
+qwen Q033 iniciando ou retomando
+qwen Q033 gabarito_confirmado_revisao_qualidade
+qwen Q034 iniciando ou retomando
+qwen Q034 gabarito_confirmado_revisao_qualidade
+qwen Q035 iniciando ou retomando
+qwen Q035 gabarito_confirmado_revisao_qualidade
+qwen Q036 iniciando ou retomando
+qwen Q036 gabarito_confirmado_revisao_qualidade
+qwen Q037 iniciando ou retomando
+qwen Q037 gabarito_confirmado_revisao_qualidade
+qwen Q038 iniciando ou retomando
+qwen Q038 gabarito_confirmado_revisao_qualidade
+qwen Q039 iniciando ou retomando
+qwen Q039 gabarito_confirmado_revisao_qualidade
+qwen Q040 iniciando ou retomando
+qwen Q040 gabarito_confirmado_revisao_qualidade
+qwen Q041 iniciando ou retomando
+qwen Q041 gabarito_confirmado_revisao_qualidade
+qwen Q042 iniciando ou retomando
+qwen Q042 gabarito_confirmado_revisao_qualidade
+qwen Q043 iniciando ou retomando
+qwen Q043 gabarito_confirmado_revisao_qualidade
+qwen Q044 iniciando ou retomando
+qwen Q044 gabarito_confirmado_revisao_qualidade
+qwen Q045 iniciando ou retomando
+qwen Q045 gabarito_confirmado_revisao_qualidade
+qwen Q046 iniciando ou retomando
+qwen Q046 gabarito_confirmado_revisao_qualidade
+qwen Q047 iniciando ou retomando
+qwen Q047 gabarito_confirmado_revisao_qualidade
+qwen Q048 iniciando ou retomando
+qwen Q048 gabarito_confirmado_revisao_qualidade
+qwen Q049 iniciando ou retomando
+qwen Q049 gabarito_confirmado_revisao_qualidade
+qwen Q050 iniciando ou retomando
+qwen Q050 gabarito_confirmado_revisao_qualidade
+qwen Q051 iniciando ou retomando
+qwen Q051 gabarito_confirmado_revisao_qualidade
+qwen Q052 iniciando ou retomando
+qwen Q052 gabarito_confirmado_revisao_qualidade
+qwen Q053 iniciando ou retomando
+qwen Q053 gabarito_confirmado_revisao_qualidade
+qwen Q054 iniciando ou retomando
+qwen Q054 sem_montagem
+qwen Q055 iniciando ou retomando
+qwen Q055 gabarito_confirmado_revisao_qualidade
+qwen Q056 iniciando ou retomando
+qwen Q056 gabarito_confirmado_revisao_qualidade
+qwen Q057 iniciando ou retomando
+qwen Q057 gabarito_confirmado_revisao_qualidade
+qwen Q058 iniciando ou retomando
+qwen Q058 gabarito_confirmado_revisao_qualidade
+qwen Q059 iniciando ou retomando
+qwen Q059 gabarito_confirmado_revisao_qualidade
+qwen Q060 iniciando ou retomando
+qwen Q060 gabarito_confirmado_revisao_qualidade
+qwen Q061 iniciando ou retomando
+qwen Q061 gabarito_confirmado_revisao_qualidade
+qwen Q062 iniciando ou retomando
+qwen Q062 gabarito_confirmado_revisao_qualidade
+qwen Q063 iniciando ou retomando
+qwen Q063 gabarito_confirmado_revisao_qualidade
+qwen Q064 iniciando ou retomando
+qwen Q064 gabarito_confirmado_revisao_qualidade
+qwen Q065 iniciando ou retomando
+qwen Q065 sem_montagem
+qwen Q066 iniciando ou retomando
+qwen Q066 revisao_semantica
+qwen Q067 iniciando ou retomando
+qwen Q067 gabarito_confirmado_revisao_qualidade
+qwen Q068 iniciando ou retomando
+qwen Q068 gabarito_confirmado_revisao_qualidade
+qwen Q069 iniciando ou retomando
+qwen Q069 gabarito_confirmado_revisao_qualidade
+qwen Q070 iniciando ou retomando
+qwen Q070 revisao_semantica
+qwen Q071 iniciando ou retomando
+qwen Q071 gabarito_confirmado_revisao_qualidade
+qwen Q072 iniciando ou retomando
+qwen Q072 gabarito_confirmado_revisao_qualidade
+qwen Q073 iniciando ou retomando
+qwen Q073 gabarito_confirmado_revisao_qualidade
+qwen Q074 iniciando ou retomando
+qwen Q074 revisao_semantica
+qwen Q075 iniciando ou retomando
+qwen Q075 gabarito_confirmado_revisao_qualidade
+qwen Q076 iniciando ou retomando
+qwen Q076 gabarito_confirmado_revisao_qualidade
+qwen Q077 iniciando ou retomando
+qwen Q077 gabarito_confirmado_revisao_qualidade
+qwen Q078 iniciando ou retomando
+qwen Q078 gabarito_confirmado_revisao_qualidade
+qwen Q079 iniciando ou retomando
+qwen Q079 gabarito_confirmado_revisao_qualidade
+qwen Q080 iniciando ou retomando
+qwen Q080 gabarito_confirmado_revisao_qualidade
+qwen Q081 iniciando ou retomando
+qwen Q081 lote 1/3 | montagens 1
+qwen Q081 lote 2/3 | montagens 1
+qwen Q081 lote 3/3 | montagens 2
+qwen Q081 gabarito_confirmado_revisao_qualidade
+qwen Q082 iniciando ou retomando
+qwen Q082 lote 1/3 | montagens 1
+qwen Q082 lote 2/3 | montagens 1
+qwen Q082 lote 3/3 | montagens 1
+qwen Q082 gabarito_confirmado_revisao_qualidade
+qwen Q083 iniciando ou retomando
+qwen Q083 lote 1/3 | montagens 0
+qwen Q083 lote 2/3 | montagens 1
+qwen Q083 lote 3/3 | montagens 2
+qwen Q083 gabarito_confirmado_revisao_qualidade
+qwen Q084 iniciando ou retomando
+qwen Q084 lote 1/3 | montagens 1
+qwen Q084 lote 2/3 | montagens 2
+qwen Q084 lote 3/3 | montagens 3
+qwen Q084 gabarito_confirmado_revisao_qualidade
+qwen Q085 iniciando ou retomando
+qwen Q085 lote 1/3 | montagens 1
+qwen Q085 lote 2/3 | montagens 2
+qwen Q085 lote 3/3 | montagens 3
+qwen Q085 gabarito_confirmado_revisao_qualidade
+qwen Q086 iniciando ou retomando
+qwen Q086 lote 1/3 | montagens 1
+qwen Q086 lote 2/3 | montagens 1
+qwen Q086 lote 3/3 | montagens 1
+qwen Q086 gabarito_confirmado_revisao_qualidade
+qwen Q087 iniciando ou retomando
+qwen Q087 lote 1/3 | montagens 0
+qwen Q087 lote 2/3 | montagens 0
+qwen Q087 lote 3/3 | montagens 0
+qwen Q087 sem_montagem
+qwen Q088 iniciando ou retomando
+qwen Q088 lote 1/3 | montagens 1
+qwen Q088 lote 2/3 | montagens 2
+qwen Q088 lote 3/3 | montagens 3
+qwen Q088 gabarito_confirmado_revisao_qualidade
+qwen Q089 iniciando ou retomando
+qwen Q089 lote 1/3 | montagens 1
+qwen Q089 lote 2/3 | montagens 2
+qwen Q089 lote 3/3 | montagens 3
+qwen Q089 gabarito_confirmado_revisao_qualidade
+qwen Q090 iniciando ou retomando
+qwen Q090 lote 1/3 | montagens 1
+qwen Q090 lote 2/3 | montagens 2
+qwen Q090 lote 3/3 | montagens 3
+qwen Q090 gabarito_confirmado_revisao_qualidade
+qwen Q091 iniciando ou retomando
+qwen Q091 lote 1/3 | montagens 1
+qwen Q091 lote 2/3 | montagens 2
+qwen Q091 lote 3/3 | montagens 3
+qwen Q091 gabarito_confirmado_revisao_qualidade
+qwen Q092 iniciando ou retomando
+qwen Q092 lote 1/3 | montagens 1
+qwen Q092 lote 2/3 | montagens 2
+qwen Q092 lote 3/3 | montagens 3
+qwen Q092 gabarito_confirmado_revisao_qualidade
+qwen Q093 iniciando ou retomando
+qwen Q093 lote 1/3 | montagens 1
+qwen Q093 lote 2/3 | montagens 2
+qwen Q093 lote 3/3 | montagens 3
+qwen Q093 gabarito_confirmado_revisao_qualidade
+qwen Q094 iniciando ou retomando
+qwen Q094 lote 1/3 | montagens 1
+qwen Q094 lote 2/3 | montagens 2
+qwen Q094 lote 3/3 | montagens 3
+qwen Q094 gabarito_confirmado_revisao_qualidade
+qwen Q095 iniciando ou retomando
+qwen Q095 lote 1/3 | montagens 0
+qwen Q095 lote 2/3 | montagens 1
+qwen Q095 lote 3/3 | montagens 2
+qwen Q095 gabarito_confirmado_revisao_qualidade
+qwen Q096 iniciando ou retomando
+qwen Q096 lote 1/3 | montagens 0
+qwen Q096 lote 2/3 | montagens 1
+qwen Q096 lote 3/3 | montagens 1
+qwen Q096 gabarito_confirmado_revisao_qualidade
+qwen Q097 iniciando ou retomando
+qwen Q097 lote 1/3 | montagens 1
+qwen Q097 lote 2/3 | montagens 2
+qwen Q097 lote 3/3 | montagens 3
+qwen Q097 gabarito_confirmado_revisao_qualidade
+qwen Q098 iniciando ou retomando
+qwen Q098 lote 1/3 | montagens 1
+qwen Q098 lote 2/3 | montagens 2
+qwen Q098 lote 3/3 | montagens 3
+qwen Q098 gabarito_confirmado_revisao_qualidade
+qwen Q099 iniciando ou retomando
+qwen Q099 lote 1/3 | montagens 1
+qwen Q099 lote 2/3 | montagens 2
+qwen Q099 lote 3/3 | montagens 3
+qwen Q099 gabarito_confirmado_revisao_qualidade
+qwen Q100 iniciando ou retomando
+qwen Q100 lote 1/3 | montagens 1
+qwen Q100 lote 2/3 | montagens 1
+qwen Q100 lote 3/3 | montagens 2
+qwen Q100 gabarito_confirmado_revisao_qualidade
+Loading weights:   0%|          | 0/326 [00:00<?, ?it/s]Loading weights:   0%|          | 1/326 [00:00<01:06,  4.91it/s]Loading weights:  43%|████▎     | 140/326 [00:00<00:00, 569.35it/s]Loading weights:  67%|██████▋   | 220/326 [00:00<00:00, 549.96it/s]Loading weights:  88%|████████▊ | 288/326 [00:00<00:00, 280.57it/s]Loading weights: 100%|██████████| 326/326 [00:01<00:00, 312.35it/s]
+smollm3 Q001 iniciando ou retomando
+smollm3 Q001 gabarito_confirmado_revisao_qualidade
+smollm3 Q002 iniciando ou retomando
+smollm3 Q002 gabarito_confirmado_revisao_qualidade
+smollm3 Q003 iniciando ou retomando
+smollm3 Q003 gabarito_confirmado_revisao_qualidade
+smollm3 Q004 iniciando ou retomando
+smollm3 Q004 gabarito_confirmado_revisao_qualidade
+smollm3 Q005 iniciando ou retomando
+smollm3 Q005 gabarito_confirmado_revisao_qualidade
+smollm3 Q006 iniciando ou retomando
+smollm3 Q006 gabarito_confirmado_revisao_qualidade
+smollm3 Q007 iniciando ou retomando
+smollm3 Q007 gabarito_confirmado_revisao_qualidade
+smollm3 Q008 iniciando ou retomando
+smollm3 Q008 gabarito_confirmado_revisao_qualidade
+smollm3 Q009 iniciando ou retomando
+smollm3 Q009 sem_montagem
+smollm3 Q010 iniciando ou retomando
+smollm3 Q010 gabarito_confirmado_revisao_qualidade
+smollm3 Q011 iniciando ou retomando
+smollm3 Q011 gabarito_confirmado_revisao_qualidade
+smollm3 Q012 iniciando ou retomando
+smollm3 Q012 gabarito_confirmado_revisao_qualidade
+smollm3 Q013 iniciando ou retomando
+smollm3 Q013 gabarito_confirmado_revisao_qualidade
+smollm3 Q014 iniciando ou retomando
+smollm3 Q014 gabarito_confirmado_revisao_qualidade
+smollm3 Q015 iniciando ou retomando
+smollm3 Q015 gabarito_confirmado_revisao_qualidade
+smollm3 Q016 iniciando ou retomando
+smollm3 Q016 gabarito_confirmado_revisao_qualidade
+smollm3 Q017 iniciando ou retomando
+smollm3 Q017 gabarito_confirmado_revisao_qualidade
+smollm3 Q018 iniciando ou retomando
+smollm3 Q018 gabarito_confirmado_revisao_qualidade
+smollm3 Q019 iniciando ou retomando
+smollm3 Q019 gabarito_confirmado_revisao_qualidade
+smollm3 Q020 iniciando ou retomando
+smollm3 Q020 gabarito_confirmado_revisao_qualidade
+smollm3 Q021 iniciando ou retomando
+smollm3 Q021 gabarito_confirmado_revisao_qualidade
+smollm3 Q022 iniciando ou retomando
+smollm3 Q022 gabarito_confirmado_revisao_qualidade
+smollm3 Q023 iniciando ou retomando
+smollm3 Q023 gabarito_confirmado_revisao_qualidade
+smollm3 Q024 iniciando ou retomando
+smollm3 Q024 gabarito_confirmado_revisao_qualidade
+smollm3 Q025 iniciando ou retomando
+smollm3 Q025 gabarito_confirmado_revisao_qualidade
+smollm3 Q026 iniciando ou retomando
+smollm3 Q026 gabarito_confirmado_revisao_qualidade
+smollm3 Q027 iniciando ou retomando
+smollm3 Q027 sem_montagem
+smollm3 Q028 iniciando ou retomando
+smollm3 Q028 gabarito_confirmado_revisao_qualidade
+smollm3 Q029 iniciando ou retomando
+smollm3 Q029 gabarito_confirmado_revisao_qualidade
+smollm3 Q030 iniciando ou retomando
+smollm3 Q030 gabarito_confirmado_revisao_qualidade
+smollm3 Q031 iniciando ou retomando
+smollm3 Q031 gabarito_confirmado_revisao_qualidade
+smollm3 Q032 iniciando ou retomando
+smollm3 Q032 gabarito_confirmado_revisao_qualidade
+smollm3 Q033 iniciando ou retomando
+smollm3 Q033 gabarito_confirmado_revisao_qualidade
+smollm3 Q034 iniciando ou retomando
+smollm3 Q034 gabarito_confirmado_revisao_qualidade
+smollm3 Q035 iniciando ou retomando
+smollm3 Q035 gabarito_confirmado_revisao_qualidade
+smollm3 Q036 iniciando ou retomando
+smollm3 Q036 gabarito_confirmado_revisao_qualidade
+smollm3 Q037 iniciando ou retomando
+smollm3 Q037 gabarito_confirmado_revisao_qualidade
+smollm3 Q038 iniciando ou retomando
+smollm3 Q038 gabarito_confirmado_revisao_qualidade
+smollm3 Q039 iniciando ou retomando
+smollm3 Q039 gabarito_confirmado_revisao_qualidade
+smollm3 Q040 iniciando ou retomando
+smollm3 Q040 gabarito_confirmado_revisao_qualidade
+smollm3 Q041 iniciando ou retomando
+smollm3 Q041 gabarito_confirmado_revisao_qualidade
+smollm3 Q042 iniciando ou retomando
+smollm3 Q042 gabarito_confirmado_revisao_qualidade
+smollm3 Q043 iniciando ou retomando
+smollm3 Q043 sem_montagem
+smollm3 Q044 iniciando ou retomando
+smollm3 Q044 gabarito_confirmado_revisao_qualidade
+smollm3 Q045 iniciando ou retomando
+smollm3 Q045 gabarito_confirmado_revisao_qualidade
+smollm3 Q046 iniciando ou retomando
+smollm3 Q046 gabarito_confirmado_revisao_qualidade
+smollm3 Q047 iniciando ou retomando
+smollm3 Q047 sem_montagem
+smollm3 Q048 iniciando ou retomando
+smollm3 Q048 gabarito_confirmado_revisao_qualidade
+smollm3 Q049 iniciando ou retomando
+smollm3 Q049 gabarito_confirmado_revisao_qualidade
+smollm3 Q050 iniciando ou retomando
+smollm3 Q050 gabarito_confirmado_revisao_qualidade
+smollm3 Q051 iniciando ou retomando
+smollm3 Q051 gabarito_confirmado_revisao_qualidade
+smollm3 Q052 iniciando ou retomando
+smollm3 Q052 sem_montagem
+smollm3 Q053 iniciando ou retomando
+smollm3 Q053 gabarito_confirmado_revisao_qualidade
+smollm3 Q054 iniciando ou retomando
+smollm3 Q054 gabarito_confirmado_revisao_qualidade
+smollm3 Q055 iniciando ou retomando
+smollm3 Q055 gabarito_confirmado_revisao_qualidade
+smollm3 Q056 iniciando ou retomando
+smollm3 Q056 gabarito_confirmado_revisao_qualidade
+smollm3 Q057 iniciando ou retomando
+smollm3 Q057 gabarito_confirmado_revisao_qualidade
+smollm3 Q058 iniciando ou retomando
+smollm3 Q058 sem_montagem
+smollm3 Q059 iniciando ou retomando
+smollm3 Q059 gabarito_confirmado_revisao_qualidade
+smollm3 Q060 iniciando ou retomando
+smollm3 Q060 gabarito_confirmado_revisao_qualidade
+smollm3 Q061 iniciando ou retomando
+smollm3 Q061 gabarito_confirmado_revisao_qualidade
+smollm3 Q062 iniciando ou retomando
+smollm3 Q062 gabarito_confirmado_revisao_qualidade
+smollm3 Q063 iniciando ou retomando
+smollm3 Q063 gabarito_confirmado_revisao_qualidade
+smollm3 Q064 iniciando ou retomando
+smollm3 Q064 gabarito_confirmado_revisao_qualidade
+smollm3 Q065 iniciando ou retomando
+smollm3 Q065 gabarito_confirmado_revisao_qualidade
+smollm3 Q066 iniciando ou retomando
+smollm3 Q066 revisao_semantica
+smollm3 Q067 iniciando ou retomando
+smollm3 Q067 sem_montagem
+smollm3 Q068 iniciando ou retomando
+smollm3 Q068 gabarito_confirmado_revisao_qualidade
+smollm3 Q069 iniciando ou retomando
+smollm3 Q069 gabarito_confirmado_revisao_qualidade
+smollm3 Q070 iniciando ou retomando
+smollm3 Q070 gabarito_confirmado_revisao_qualidade
+smollm3 Q071 iniciando ou retomando
+smollm3 Q071 gabarito_confirmado_revisao_qualidade
+smollm3 Q072 iniciando ou retomando
+smollm3 Q072 gabarito_confirmado_revisao_qualidade
+smollm3 Q073 iniciando ou retomando
+smollm3 Q073 gabarito_confirmado_revisao_qualidade
+smollm3 Q074 iniciando ou retomando
+smollm3 Q074 gabarito_confirmado_revisao_qualidade
+smollm3 Q075 iniciando ou retomando
+smollm3 Q075 gabarito_confirmado_revisao_qualidade
+smollm3 Q076 iniciando ou retomando
+smollm3 Q076 gabarito_confirmado_revisao_qualidade
+smollm3 Q077 iniciando ou retomando
+smollm3 Q077 sem_montagem
+smollm3 Q078 iniciando ou retomando
+smollm3 Q078 gabarito_confirmado_revisao_qualidade
+smollm3 Q079 iniciando ou retomando
+smollm3 Q079 gabarito_confirmado_revisao_qualidade
+smollm3 Q080 iniciando ou retomando
+smollm3 Q080 gabarito_confirmado_revisao_qualidade
+smollm3 Q081 iniciando ou retomando
+smollm3 Q081 lote 1/3 | montagens 1
+smollm3 Q081 lote 2/3 | montagens 1
+smollm3 Q081 lote 3/3 | montagens 1
+smollm3 Q081 gabarito_confirmado_revisao_qualidade
+smollm3 Q082 iniciando ou retomando
+smollm3 Q082 lote 1/3 | montagens 1
+smollm3 Q082 lote 2/3 | montagens 2
+smollm3 Q082 lote 3/3 | montagens 3
+smollm3 Q082 gabarito_confirmado_revisao_qualidade
+smollm3 Q083 iniciando ou retomando
+smollm3 Q083 lote 1/3 | montagens 1
+smollm3 Q083 lote 2/3 | montagens 2
+smollm3 Q083 lote 3/3 | montagens 3
+smollm3 Q083 gabarito_confirmado_revisao_qualidade
+smollm3 Q084 iniciando ou retomando
+smollm3 Q084 lote 1/3 | montagens 1
+smollm3 Q084 lote 2/3 | montagens 2
+smollm3 Q084 lote 3/3 | montagens 3
+smollm3 Q084 gabarito_confirmado_revisao_qualidade
+smollm3 Q085 iniciando ou retomando
+smollm3 Q085 lote 1/3 | montagens 0
+smollm3 Q085 lote 2/3 | montagens 1
+smollm3 Q085 lote 3/3 | montagens 2
+smollm3 Q085 gabarito_confirmado_revisao_qualidade
+smollm3 Q086 iniciando ou retomando
+smollm3 Q086 lote 1/3 | montagens 1
+smollm3 Q086 lote 2/3 | montagens 2
+smollm3 Q086 lote 3/3 | montagens 3
+smollm3 Q086 gabarito_confirmado_revisao_qualidade
+smollm3 Q087 iniciando ou retomando
+smollm3 Q087 lote 1/3 | montagens 0
+smollm3 Q087 lote 2/3 | montagens 1
+smollm3 Q087 lote 3/3 | montagens 1
+smollm3 Q087 gabarito_confirmado_revisao_qualidade
+smollm3 Q088 iniciando ou retomando
+smollm3 Q088 lote 1/3 | montagens 1
+smollm3 Q088 lote 2/3 | montagens 1
+smollm3 Q088 lote 3/3 | montagens 1
+smollm3 Q088 gabarito_confirmado_revisao_qualidade
+smollm3 Q089 iniciando ou retomando
+smollm3 Q089 lote 1/3 | montagens 1
+smollm3 Q089 lote 2/3 | montagens 2
+smollm3 Q089 lote 3/3 | montagens 3
+smollm3 Q089 gabarito_confirmado_revisao_qualidade
+smollm3 Q090 iniciando ou retomando
+smollm3 Q090 lote 1/3 | montagens 0
+smollm3 Q090 lote 2/3 | montagens 1
+smollm3 Q090 lote 3/3 | montagens 2
+smollm3 Q090 gabarito_confirmado_revisao_qualidade
+smollm3 Q091 iniciando ou retomando
+smollm3 Q091 lote 1/3 | montagens 0
+smollm3 Q091 lote 2/3 | montagens 0
+smollm3 Q091 lote 3/3 | montagens 0
+smollm3 Q091 sem_montagem
+smollm3 Q092 iniciando ou retomando
+smollm3 Q092 lote 1/3 | montagens 1
+smollm3 Q092 lote 2/3 | montagens 2
+smollm3 Q092 lote 3/3 | montagens 3
+smollm3 Q092 gabarito_confirmado_revisao_qualidade
+smollm3 Q093 iniciando ou retomando
+smollm3 Q093 lote 1/3 | montagens 1
+smollm3 Q093 lote 2/3 | montagens 2
+smollm3 Q093 lote 3/3 | montagens 3
+smollm3 Q093 gabarito_confirmado_revisao_qualidade
+smollm3 Q094 iniciando ou retomando
+smollm3 Q094 lote 1/3 | montagens 1
+smollm3 Q094 lote 2/3 | montagens 1
+smollm3 Q094 lote 3/3 | montagens 2
+smollm3 Q094 gabarito_confirmado_revisao_qualidade
+smollm3 Q095 iniciando ou retomando
+smollm3 Q095 lote 1/3 | montagens 1
+smollm3 Q095 lote 2/3 | montagens 1
+smollm3 Q095 lote 3/3 | montagens 1
+smollm3 Q095 gabarito_confirmado_revisao_qualidade
+smollm3 Q096 iniciando ou retomando
+smollm3 Q096 lote 1/3 | montagens 0
+smollm3 Q096 lote 2/3 | montagens 1
+smollm3 Q096 lote 3/3 | montagens 2
+smollm3 Q096 gabarito_confirmado_revisao_qualidade
+smollm3 Q097 iniciando ou retomando
+smollm3 Q097 lote 1/3 | montagens 1
+smollm3 Q097 lote 2/3 | montagens 2
+smollm3 Q097 lote 3/3 | montagens 3
+smollm3 Q097 gabarito_confirmado_revisao_qualidade
+smollm3 Q098 iniciando ou retomando
+smollm3 Q098 lote 1/3 | montagens 0
+smollm3 Q098 lote 2/3 | montagens 0
+smollm3 Q098 lote 3/3 | montagens 0
+smollm3 Q098 sem_montagem
+smollm3 Q099 iniciando ou retomando
+smollm3 Q099 lote 1/3 | montagens 1
+smollm3 Q099 lote 2/3 | montagens 1
+smollm3 Q099 lote 3/3 | montagens 1
+smollm3 Q099 gabarito_confirmado_revisao_qualidade
+smollm3 Q100 iniciando ou retomando
+smollm3 Q100 lote 1/3 | montagens 0
+smollm3 Q100 lote 2/3 | montagens 1
+smollm3 Q100 lote 3/3 | montagens 2
+smollm3 Q100 gabarito_confirmado_revisao_qualidade
+{
+  "preparacao": {
+    "estados": {
+      "preparado": 100
+    },
+    "llm_tentativas": 103,
+    "llm_segundos_registrados": 186.7308,
+    "llm_uso_reportado": {
+      "chamadas": 103,
+      "segundos": 186.7308,
+      "tokens_entrada": 459174,
+      "tokens_saida": 88837,
+      "custo_reportado": null,
+      "chamadas_com_custo": 0
+    },
+    "llm_tentativas_com_uso": 103,
+    "rag1_segundos": 2.0697,
+    "rag2_segundos": 11.8696
+  },
+  "modelos": {
+    "qwen": {
+      "planejadas_maximo": 100,
+      "nucleos_preparados": 100,
+      "registradas": 100,
+      "terminadas": 100,
+      "estados": {
+        "gabarito_confirmado_revisao_qualidade": 89,
+        "sem_montagem": 6,
+        "revisao_semantica": 5
+      },
+      "gabaritos_confirmados": 89,
+      "estritas_c2": 0,
+      "estritas_individual_e_global": 0,
+      "lotes_slm": 300,
+      "candidatos_avaliados": 705,
+      "rf_bloqueados": 163,
+      "erros_parser": 83,
+      "segundos_slm": 9602.4586,
+      "tokens_slm_entrada": 347861,
+      "tokens_slm_saida": 31073,
+      "jev": {
+        "chamadas": 660,
+        "segundos": 417.7122,
+        "tokens_entrada": 6263911,
+        "tokens_saida": 163605,
+        "custo_reportado": 0,
+        "chamadas_com_custo": 660
+      }
+    },
+    "smollm3": {
+      "planejadas_maximo": 100,
+      "nucleos_preparados": 100,
+      "registradas": 100,
+      "terminadas": 100,
+      "estados": {
+        "gabarito_confirmado_revisao_qualidade": 89,
+        "sem_montagem": 10,
+        "revisao_semantica": 1
+      },
+      "gabaritos_confirmados": 89,
+      "estritas_c2": 0,
+      "estritas_individual_e_global": 0,
+      "lotes_slm": 300,
+      "candidatos_avaliados": 603,
+      "rf_bloqueados": 301,
+      "erros_parser": 74,
+      "segundos_slm": 12801.3339,
+      "tokens_slm_entrada": 341123,
+      "tokens_slm_saida": 18847,
+      "jev": {
+        "chamadas": 595,
+        "segundos": 381.7069,
+        "tokens_entrada": 5583919,
+        "tokens_saida": 146947,
+        "custo_reportado": 0,
+        "chamadas_com_custo": 595
+      }
+    }
+  },
+  "pares": {
+    "ambos_terminados": 100,
+    "ids": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010",
+      "Q011",
+      "Q012",
+      "Q013",
+      "Q014",
+      "Q015",
+      "Q016",
+      "Q017",
+      "Q018",
+      "Q019",
+      "Q020",
+      "Q021",
+      "Q022",
+      "Q023",
+      "Q024",
+      "Q025",
+      "Q026",
+      "Q027",
+      "Q028",
+      "Q029",
+      "Q030",
+      "Q031",
+      "Q032",
+      "Q033",
+      "Q034",
+      "Q035",
+      "Q036",
+      "Q037",
+      "Q038",
+      "Q039",
+      "Q040",
+      "Q041",
+      "Q042",
+      "Q043",
+      "Q044",
+      "Q045",
+      "Q046",
+      "Q047",
+      "Q048",
+      "Q049",
+      "Q050",
+      "Q051",
+      "Q052",
+      "Q053",
+      "Q054",
+      "Q055",
+      "Q056",
+      "Q057",
+      "Q058",
+      "Q059",
+      "Q060",
+      "Q061",
+      "Q062",
+      "Q063",
+      "Q064",
+      "Q065",
+      "Q066",
+      "Q067",
+      "Q068",
+      "Q069",
+      "Q070",
+      "Q071",
+      "Q072",
+      "Q073",
+      "Q074",
+      "Q075",
+      "Q076",
+      "Q077",
+      "Q078",
+      "Q079",
+      "Q080",
+      "Q081",
+      "Q082",
+      "Q083",
+      "Q084",
+      "Q085",
+      "Q086",
+      "Q087",
+      "Q088",
+      "Q089",
+      "Q090",
+      "Q091",
+      "Q092",
+      "Q093",
+      "Q094",
+      "Q095",
+      "Q096",
+      "Q097",
+      "Q098",
+      "Q099",
+      "Q100"
+    ]
+  },
+  "segundos_parede_bracos": {
+    "qwen": 5072.5359,
+    "smollm3": 13224.2134
+  },
+  "nota": "Novos núcleos compartilhados, especificações originais ENADE/POSCOMP; RAG híbrido em ambas as recuperações; geração livre original C2 por SLM. JEV 1.13 distinto de 1.14; não misturar escores. Revisão não é aprovação. Métricas automáticas não equivalem a avaliação docente."
+}

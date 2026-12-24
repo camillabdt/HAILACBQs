@@ -21,6 +21,45 @@ def _normalizar(texto: str) -> str:
 
 
 
+# Small, explicit terminology registry. Only whole-answer matches count;
+# do not treat arbitrary sentences or broad categories as equivalent.
+_ALIAS_GROUPS = (
+    ("sql_left_join", ("left join", "left outer join", "juncao externa esquerda", "juncao externa a esquerda")),
+    ("sql_right_join", ("right join", "right outer join", "juncao externa direita", "juncao externa a direita")),
+    ("sql_full_join", ("full join", "full outer join", "juncao externa completa", "juncao externa total")),
+    ("sql_inner_join", ("inner join", "juncao interna")),
+    ("sql_cross_join", ("cross join", "produto cartesiano", "juncao cruzada")),
+    ("dirty_read", ("dirty read", "leitura suja")),
+    ("phantom_read", ("phantom read", "leitura fantasma")),
+    ("nonrepeatable_read", ("non repeatable read", "nonrepeatable read", "leitura nao repetivel")),
+    ("lost_update", ("lost update", "atualizacao perdida")),
+)
+_CONCEPT_BY_ALIAS = {alias: concept for concept, aliases in _ALIAS_GROUPS for alias in aliases}
+
+
+def conceito_equivalente(texto: str) -> str | None:
+    return _CONCEPT_BY_ALIAS.get(_normalizar(texto))
+
+
+def validar_rejeicoes_qualidade(data: Any, n: int) -> list[dict]:
+    """Do not interpret missing, malformed or partial JSON as approval."""
+    allowed = {"segunda_resposta", "equivalente_gabarito", "termo_nao_padronizado",
+               "fora_do_dominio", "implausivel", "nivel_conceitual_incompativel"}
+    if not isinstance(data, dict) or not isinstance(data.get("rejeicoes"), list):
+        raise ValueError("resposta de auditoria sem lista de rejeicoes")
+    seen = set()
+    for item in data["rejeicoes"]:
+        if not isinstance(item, dict):
+            raise ValueError("rejeição inválida")
+        i = item.get("indice")
+        if type(i) is not int or not 0 <= i < n or i in seen:
+            raise ValueError("índice de auditoria inválido ou repetido")
+        if item.get("codigo") not in allowed or not isinstance(item.get("motivo"), str) or not item["motivo"].strip():
+            raise ValueError("código ou motivo de auditoria inválido")
+        seen.add(i)
+    return data["rejeicoes"]
+
+
 def _token_base_qualidade(token: str) -> str:
     base = unicodedata.normalize(
         "NFKD",
@@ -570,6 +609,19 @@ def avaliar_distratores(n: NucleoQuestao, distratores: list[DistratorGerado]) ->
     if any(not t for t in textos): add("distrator_vazio", "distratores", "há texto vazio")
     norm = [_normalizar(t) for t in textos]
     if len(norm) != len(set(norm)): add("distratores_duplicados", "distratores", "há textos repetidos")
+    conceito_gabarito = conceito_equivalente(n.resposta_correta)
+    conceitos_vistos = {}
+    for i, texto in enumerate(textos):
+        conceito = conceito_equivalente(texto)
+        if conceito is None:
+            continue
+        if conceito == conceito_gabarito:
+            add("distrator_equivalente_gabarito_catalogo", f"distratores[{i}]",
+                f'"{texto}" e "{n.resposta_correta}" identificam {conceito}')
+        elif conceito in conceitos_vistos:
+            add("distratores_equivalentes_catalogo", f"distratores[{i}]",
+                f'"{texto}" e "{textos[conceitos_vistos[conceito]]}" identificam {conceito}')
+        conceitos_vistos[conceito] = i
     resposta_norm = _normalizar(n.resposta_correta)
     if resposta_norm in norm:
         indice = norm.index(resposta_norm)
@@ -694,6 +746,16 @@ def avaliar_item(questao: dict[str, Any]) -> list[RedFlag]:
     if len(alternativas) != 5: add("quantidade_alternativas_invalida", "alternativas", f"recebidas={len(alternativas)}")
     if not isinstance(correta, int) or not 0 <= correta < len(alternativas): add("gabarito_estruturalmente_invalido", "correta", repr(correta))
     if len({str(a).strip().casefold() for a in alternativas}) != len(alternativas): add("alternativas_duplicadas", "alternativas", "há textos repetidos")
+    conceitos = {}
+    for i, alternativa in enumerate(alternativas):
+        conceito = conceito_equivalente(str(alternativa))
+        if conceito is None:
+            continue
+        if conceito in conceitos:
+            j = conceitos[conceito]
+            codigo = "distrator_equivalente_gabarito_catalogo" if correta in (i,j) else "distratores_equivalentes_catalogo"
+            add(codigo, "alternativas", f"alternativas {chr(65+j)} e {chr(65+i)} identificam {conceito}")
+        conceitos[conceito] = i
     return flags
 
 
@@ -709,3 +771,4 @@ def avaliar_estrutura_enade(questao: dict[str, Any]) -> list[dict[str, Any]]:
         return [f.to_dict() for f in (avaliar_nucleo(nucleo) + avaliar_item(questao))]
     except Exception as exc:
         return [RedFlag("questao_malformada", "ITEM", "questao", str(exc), "NUCLEO").to_dict()]
+

@@ -7,9 +7,9 @@
   <meta name="description" content="Geração, revisão e rastreabilidade de questões ENADE com HAILA.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=20261021-front-final-v1">
-  <link rel="stylesheet" href="studio-theme.css?v=20261215">
+  <link rel="stylesheet" href="studio-theme.css?v=20261021-front-final-v1">
   <link rel="stylesheet" href="states.css?v=20261021-front-final-v1">
-  <script type="module" src="app/studio.js?v=20261021-front-final-v1"></script>
+  <script type="module" src="app/studio.js?v=20261224-reports-v1"></script>
 </head>
 <body class="studio-page" data-studio-mode="create">
   <header class="studio-topbar">
@@ -28,8 +28,9 @@
     <div id="notice" role="status" hidden></div>
     <section id="create-screen" class="studio-screen create-screen" aria-labelledby="create-title">
       <div class="create-intro">
-        <h1 id="create-title">Criar questão ENADE</h1>
-        <p>Informe o conteúdo e o que o estudante deve demonstrar.</p>
+        <span class="eyebrow">GERAÇÃO ASSISTIDA · ENADE</span>
+        <h1 id="create-title">Criar uma questão.</h1>
+        <p>Defina a intenção pedagógica. A HAILA cuida do percurso.</p>
       </div>
 
       <section class="create-card">
@@ -109,6 +110,7 @@
           <button class="primary generate-button" id="generate" type="submit">Gerar questão <span>↗</span></button>
           <div class="create-footer-actions">
             <button type="button" id="example" class="ghost-button">Ver exemplo</button>
+            <span>Checkpoint · pool incremental · qualidade local</span>
           </div>
         </form>
       </section>
@@ -118,10 +120,12 @@
       <div class="result-shell">
         <div class="result-toolbar">
           <div>
+            <span class="eyebrow">HAILA · QUESTÃO</span>
             <h2 id="result-heading">Geração e revisão</h2>
           </div>
           <div class="result-toolbar-actions">
             <span class="status-tag" id="result-status">Pronto</span>
+            <button id="regenerate-question" class="new-question-button" type="button" disabled>Regenerar questão</button>
             <button id="new-question" class="new-question-button" type="button">+ Nova questão</button>
           </div>
         </div>
@@ -147,19 +151,35 @@
 
             <section id="review-panel" class="review-panel" hidden>
               <div class="review-heading">
-                <h3>Revisão docente</h3>
+                <div><span class="eyebrow">REVISÃO HUMANA</span><h3>Decisão sobre a questão</h3></div>
                 <div id="audit-assignments" class="audit-assignments"></div>
               </div>
 
               <section class="ai-review-panel" aria-labelledby="jury-title">
                 <div class="ai-review-top">
-                  <h4 id="jury-title">Avaliação automática</h4>
+                  <div><span class="eyebrow">APOIO OPCIONAL</span><h4 id="jury-title">Avaliação automática complementar</h4></div>
                   <button id="run-jury" type="button" class="secondary jury-button">Avaliar com IA</button>
                 </div>
                 <div id="jury-status" class="jury-status">Não solicitada</div>
+                <button id="refresh-jury" type="button" class="secondary">Verificar disponibilidade do júri</button>
                 <div id="jury-results" class="jury-results"></div>
               </section>
 
+              <section class="ai-review-panel" aria-labelledby="human-jury-title">
+                <h4 id="human-jury-title">Juiz humano — rubrica da questão</h4>
+                <p id="human-jury-status" class="jury-status">Não avaliada por juiz humano</p>
+                <details id="human-jury-details">
+                  <summary>Preencher avaliação humana (RF1–RF8)</summary>
+                  <form id="human-jury-form" class="review-form">
+                    <p>Use os campos de nome e avaliador do parecer docente abaixo. Marque explicitamente se cada problema está presente; descreva a evidência dos problemas identificados.</p>
+                    <div id="human-jury-fields"></div>
+                    <label for="human-jury-comments">Observações da rubrica</label>
+                    <textarea id="human-jury-comments" rows="2" maxlength="5000"></textarea>
+                    <button id="save-human-jury" type="submit" class="secondary">Registrar avaliação humana</button>
+                  </form>
+                </details>
+                <div id="human-jury-results" class="jury-results"></div>
+              </section>
               <div class="review-form">
                 <div class="review-form-grid">
                   <div><label for="review-role">Avaliador</label><select id="review-role"><option value="PROFESSOR_RESPONSAVEL">Professor responsável</option><option value="PROFESSOR_CONVIDADO">Professor convidado</option></select></div>
@@ -198,3 +218,6 @@
   </main>
 </body>
 </html>
+
+
+

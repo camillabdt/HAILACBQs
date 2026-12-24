@@ -20,7 +20,7 @@ class Handler(SimpleHTTPRequestHandler):
 
     def proxy(self):
         path = self.path.removeprefix('/api')
-        allowed = (self.command == 'GET' and re.fullmatch(r'/health|/settings/groq|/requests/[\w-]+', path)) or (self.command == 'POST' and re.fullmatch(r'/settings/groq|/requests|/requests/[\w-]+/(?:generate|reviews)', path))
+        allowed = (self.command == 'GET' and re.fullmatch(r'/health|/settings/(?:groq|jury)|/requests/[\w-]+', path)) or (self.command == 'POST' and re.fullmatch(r'/settings/groq|/requests|/requests/[\w-]+/(?:generate|reviews|jury-evaluation|human-jury-evaluation)', path))
         if not self.path.startswith('/api/') or not allowed:
             return self.send_error(404)
         size = int(self.headers.get('Content-Length', 0))
@@ -29,7 +29,7 @@ class Handler(SimpleHTTPRequestHandler):
         body = self.rfile.read(size) if self.command == 'POST' else None
         try:
             request = Request(self.server.backend + path, data=body, method=self.command, headers={'Content-Type': 'application/json'})
-            timeout = 1800 if path.endswith('/generate') else 10
+            timeout = 1800 if path.endswith('/generate') else 480 if path.endswith('/jury-evaluation') else 30 if path.endswith('/human-jury-evaluation') else 10
             with urlopen(request, timeout=timeout) as response:
                 self.reply(response.status, response.read())
         except HTTPError as exc:
@@ -61,3 +61,4 @@ if __name__ == '__main__':
     print(f'HAILA Studio: http://127.0.0.1:{args.port}', flush=True)
     print(f'Motor HAILA: {server.backend}', flush=True)
     server.serve_forever()
+
