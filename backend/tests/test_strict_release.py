@@ -9,6 +9,7 @@ from haila.domain import Estado
 from haila.orchestrator import HailaOrchestrator
 from haila.redflags import DeterministicRedFlagAnalyzer
 from haila.repository import HailaRepository
+from haila.structural import avaliar_distratores, avaliar_item, validar_rejeicoes_qualidade
 
 
 class StrictReleaseTests(unittest.TestCase):
@@ -26,7 +27,7 @@ class StrictReleaseTests(unittest.TestCase):
         self.llm = Mock(model="llm-test")
         self.slm = Mock(model="slm-test")
 
-    def execute(self, stem_flags=(), clean=False, failures=0):
+    def execute(self, stem_flags=(), clean=False, failures=0, quality_flags=()):
         calls = []
         def reference(*args):
             self.repo.transition(self.rid, None, Estado.REFERENCE_RETRIEVED, "test", "ref")
@@ -51,7 +52,7 @@ class StrictReleaseTests(unittest.TestCase):
              patch.object(self.runner, "_load_or_generate_stem", side_effect=stem), \
              patch.object(self.runner, "_load_pool", return_value=self.pool), \
              patch.object(self.runner, "_grow_pool", return_value=(self.pool, [])), \
-             patch.object(self.runner, "_quality_gate_pool", return_value=(self.pool, [], [], {})), \
+             patch.object(self.runner, "_quality_gate_pool", return_value=(self.pool, [], list(quality_flags), {})), \
              patch("haila.orchestrator.avaliar_distratores", return_value=[]), \
              patch("haila.orchestrator.avaliar_item", return_value=[]), \
              patch("haila.orchestrator.montar_item", return_value=question):
@@ -114,6 +115,70 @@ class StrictReleaseTests(unittest.TestCase):
             result = self.runner._executar(self.rid, None, None, None, None)
         self.assertTrue(result["retry_pending"])
         self.assertEqual(result["request_id"], self.rid)
+
+    def test_equivalent_bilingual_key_blocks_both_candidate_and_item(self):
+        nucleus = NucleoQuestao("Qual é a classificação da operação de junção descrita?",
+            "Junção externa à esquerda", "Explicação.", "competência", "habilidade")
+        flags = avaliar_distratores(nucleus, [DistratorGerado('"Left outer" join')])
+        self.assertIn("distrator_equivalente_gabarito_catalogo", {f.codigo for f in flags})
+        question = {"alternativas": ["Junção externa à esquerda", '"Left outer" join',
+            "Junção interna", "Junção externa à direita", "Junção cruzada"], "correta": 0}
+        self.assertIn("distrator_equivalente_gabarito_catalogo", {f.codigo for f in avaliar_item(question)})
+        question["alternativas"][1] = "Full outer join"
+        self.assertFalse(any("equivalente" in f.codigo for f in avaliar_item(question)))
+
+    def test_different_distractor_aliases_are_duplicate(self):
+        q = {"alternativas": ["Left join", "Right join", "Junção externa à direita",
+            "Inner join", "Cross join"], "correta": 0}
+        self.assertIn("distratores_equivalentes_catalogo", {f.codigo for f in avaliar_item(q)})
+
+    def test_quality_parser_requires_valid_schema(self):
+        for bad in ({}, {"rejeicoes": None}, {"rejeicoes": [{"indice": 9, "codigo": "implausivel", "motivo": "x"}]},
+                    {"rejeicoes": [{"indice": 1, "codigo": "outro", "motivo": "x"}]},
+                    {"rejeicoes": [{"indice": 1, "codigo": "implausivel", "motivo": ""}]}):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                validar_rejeicoes_qualidade(bad, 4)
+        self.assertEqual(validar_rejeicoes_qualidade({"rejeicoes": []}, 4), [])
+        valid = {"rejeicoes": [{"indice": 0, "codigo": "equivalente_gabarito", "motivo": "tradução"}]}
+        self.assertEqual(validar_rejeicoes_qualidade(valid, 4), valid["rejeicoes"])
+
+    def test_semantic_rejection_does_not_release(self):
+        flag = RedFlag("distrator_segunda_resposta", "DISTRATORES", "distratores[0]", "simulado", "DISTRATORES")
+        result, jev = self.execute(clean=True, quality_flags=[flag])
+        self.assertEqual(result["state"], "REJECTED_BY_RED_FLAGS")
+        self.assertNotIn("version", result)
+        self.assertIsNotNone(self.repo.latest_artifact(self.rid, "DISTRACTOR_QUALITY_BLOCK"))
+        self.assertIsNone(self.repo.latest_artifact(self.rid, "DETERMINISTIC_BLOCK"))
+        jev.assert_not_called()
+        self.assertEqual(self.repo.history(self.rid)["quality_trace"]["final_warning_count"], 1)
+
+    def test_quality_gate_parse_failure_or_exhausted_budget_blocks(self):
+        req = self.repo.get_request(self.rid)
+        model = Mock()
+        model.validate_candidates_quality.return_value = ([], {"parse_ok": False})
+        with patch.dict("os.environ", {"HAILA_DISTRACTOR_QUALITY_GATE": "1", "HAILA_DISTRACTOR_QUALITY_MAX_REPAIRS": "0"}):
+            _, _, flags, summary = self.runner._quality_gate_pool(self.rid, req, self.stem, model, self.pool, [])
+            self.assertEqual(flags[0].codigo, "auditoria_qualidade_distratores_inconclusiva")
+            self.assertFalse(summary["verified"])
+            model.validate_candidates_quality.return_value = ([{"indice": 0, "codigo": "equivalente_gabarito", "motivo": "tradução"}], {"parse_ok": True})
+            _, _, flags, summary = self.runner._quality_gate_pool(self.rid, req, self.stem, model, self.pool, [])
+            self.assertEqual(flags[0].codigo, "distrator_equivalente_gabarito")
+            self.assertFalse(summary["verified"])
+
+    def test_regeneration_clones_specification_and_preserves_original(self):
+        with self.assertRaises(ValueError):
+            self.runner.regenerar(self.rid)
+        result, _ = self.execute(clean=True)
+        previous = self.repo.history(self.rid)
+        child = self.runner.regenerar(self.rid)
+        self.assertNotEqual(child["id"], self.rid)
+        self.assertEqual(child["specification"], previous["request"]["specification"])
+        self.assertEqual(child["max_attempts"], 0)
+        self.assertEqual(child["state"], "REQUESTED")
+        source = self.repo.latest_artifact(child["id"], "REGENERATION_SOURCE")["payload"]
+        self.assertEqual(source["request_id"], self.rid)
+        self.assertEqual(source["version_id"], result["version"]["id"])
+        self.assertEqual(self.repo.history(self.rid), previous)
 
 
 if __name__ == "__main__":
