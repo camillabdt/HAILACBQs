@@ -1457,6 +1457,11 @@ async function generate(event, parentId = null) {
     byId("quantity").disabled = false;
     updateQuantityLabel();
     setStudioMode(state.mode);
+    // Availability is restored after releasing the busy state, including failed
+    // attempts (data only). Rendering the result during generation disabled it.
+    const exportRecord = currentRecord();
+    const exportData = Boolean(exportRecord?.requestId || state.history || state.result);
+    setExportAvailability({ data: exportData, question: isCompleted(exportRecord), flags: exportData });
     // The result was rendered while generation was still busy. Re-render
     // both judge controls after release so they do not remain disabled.
     if (!byId("review-panel").hidden && isCompleted(currentRecord())) {
@@ -1565,15 +1570,106 @@ function reportQualityHtml(history) {
   return `<section class="report-quality"><h2>Qualidade e rastreabilidade</h2><div class="metrics"><span><b>⚑ ${trace.final_warning_count ?? 0}</b> Red Flags finais</span><span><b>✓ ${trace.treated_occurrence_count ?? 0}</b> tratadas</span><span><b>◈ ${metrics.slm_calls ?? "—"}</b> chamadas SLM</span><span><b>◷ ${metrics.duration_seconds == null ? "—" : `${Number(metrics.duration_seconds).toFixed(1)} s`}</b> tempo</span></div>${warnings ? `<h3>Red Flags finais</h3><ul>${warnings}</ul>` : ""}${treated ? `<h3>Ocorrências tratadas</h3><ul>${treated}</ul>` : ""}</section>`;
 }
 
+function reportSections(history = {}) {
+  history ||= {};
+  const artifacts = history.artifacts ?? [];
+  const trace = deriveQualityTrace(history);
+  const metrics = trace.metrics ?? {};
+  const sections = [];
+  const line = (label, value) => `${label}: ${value == null || value === "" ? "—" : value}`;
+  const pct = (v) => v == null ? "—" : `${(Number(v) * 100).toFixed(1)}%`;
+  const request = history.request ?? {};
+  sections.push(["Identificação e rastreabilidade", [
+    line("Solicitação", request.id ?? state.result?.request_id),
+    line("Versão", history.latest_version?.id ?? state.result?.version?.id),
+    line("Estado", request.state ?? state.result?.state),
+    line("Reparos solicitados", metrics.deterministic_repairs),
+    line("Chamadas LLM do núcleo", metrics.stem_attempts),
+    line("Chamadas SLM", metrics.slm_calls),
+    line("Candidatos gerados", metrics.candidates_generated),
+    line("Rejeições estruturais", metrics.structural_rejections),
+    line("Rejeições de qualidade", metrics.quality_rejections),
+    line("Reservas promovidas", trace.reserve_promotion_count),
+    line("Tempo registrado (s)", metrics.duration_seconds),
+  ]]);
+  const juryEntries = artifacts.filter(a => a.kind === "JURY_LLM_EVALUATION");
+  if (!juryEntries.length) sections.push(["Júri LLM — avaliação complementar", ["Nenhuma avaliação LLM registrada."]]);
+  for (const a of juryEntries) {
+    const payload = a.payload ?? {};
+    const evaluation = payload.evaluation ?? {};
+    const summary = payload.summary ?? {};
+    const judges = Object.fromEntries((evaluation.profile_snapshot?.judges ?? []).map(j => [j.id, j]));
+    const lines = [
+      line("Avaliação", payload.evaluation_id ?? evaluation.id),
+      line("Versão avaliada", payload.version_id), line("Perfil", evaluation.profile_id),
+      line("Data", evaluation.created_at), line("Estado", evaluation.status),
+      line("Recomendação automática (não altera o parecer docente)", evaluation.final_action),
+      line("Concordância por Red Flag", pct(summary.agreement_rate)),
+      line("Discordâncias", (summary.disagreements ?? []).join(", ") || (summary.agreement_rate == null ? "Não calculadas" : "Nenhuma")),
+      line("Tokens de entrada", summary.input_tokens), line("Tokens de saída", summary.output_tokens),
+      line("Tokens totais", summary.total_tokens), line("Tempo do júri (ms)", payload.wall_latency_ms),
+    ];
+    for (const report of evaluation.reports ?? []) {
+      lines.push(line("Juiz", judges[report.judge_id]?.display_name ?? report.judge_id),
+        line("Modelo", report.model), line("Estado", report.status),
+        line("Tokens entrada / saída / total", [report.input_tokens, report.output_tokens, report.total_tokens].map(v => v ?? "—").join(" / ")),
+        line("Latência (ms)", report.latency_ms));
+      if (report.error) lines.push(line("Erro", report.error));
+      for (const finding of report.findings ?? []) {
+        lines.push(`${finding.red_flag_id} — ${juryFlagNames[finding.red_flag_id] ?? ""}: ${finding.detected ? "Detectado" : "Não detectado"}; gravidade: ${finding.severity ?? "—"}; confiança do juiz: ${pct(finding.confidence)}${finding.evidence?.length ? "; evidências: " + finding.evidence.join(" · ") : ""}${finding.recommendation ? "; recomendação: " + finding.recommendation : ""}`);
+      }
+    }
+    sections.push(["Júri LLM — avaliação complementar", lines]);
+  }
+  for (const a of artifacts.filter(a => a.kind === "JURY_LLM_ERROR")) {
+    sections.push(["Júri LLM — tentativa não concluída", [line("Data", a.created_at), line("Versão", a.payload?.version_id), line("Erro", a.payload?.error ?? a.payload?.message ?? "Consulte o JSON para detalhes.") ]]);
+  }
+  const humanEntries = artifacts.filter(a => a.kind === "JURY_HUMAN_EVALUATION");
+  if (!humanEntries.length) sections.push(["Juiz humano — rubrica RF1–RF8", ["Não avaliada pela rubrica humana. A decisão de uso é um registro independente."]]);
+  for (const a of humanEntries) {
+    const payload = a.payload ?? {};
+    const evaluation = payload.evaluation ?? {};
+    const meta = evaluation.metadata ?? {};
+    const lines = [
+      line("Avaliação", payload.evaluation_id ?? evaluation.id), line("Versão avaliada", payload.version_id),
+      line("Avaliador", meta.reviewer_name), line("Papel", meta.reviewer_role), line("Data", evaluation.created_at),
+      line("Versão da rubrica", meta.rubric_version), line("Recomendação da rubrica", evaluation.final_action),
+    ];
+    for (const report of evaluation.reports ?? []) {
+      for (const finding of report.findings ?? []) {
+        lines.push(`${finding.red_flag_id} — ${juryFlagNames[finding.red_flag_id] ?? ""}: ${finding.detected ? "Detectado" : "Não detectado"}${finding.evidence?.length ? "; evidências: " + finding.evidence.join(" · ") : ""}`);
+      }
+    }
+    if (meta.comments) lines.push(line("Observações", meta.comments));
+    sections.push(["Juiz humano — rubrica RF1–RF8", lines]);
+  }
+  sections.push(["Decisão docente de uso", (history.reviews ?? []).length
+    ? history.reviews.map(r => [r.reviewer_name, r.reviewer_role, r.decision, r.created_at,
+          r.audit_percentage == null ? null : `cobertura ${r.audit_percentage}%`, r.comments].filter(Boolean).join(" · "))
+    : ["Nenhuma decisão docente registrada."]]);
+  if (history.events?.length) sections.push(["Percurso técnico", history.events.map(e =>
+    [e.created_at, e.component, e.reason || e.to_state].filter(Boolean).join(" · "))]);
+  return sections;
+}
+
+function reportSectionsHtml(history) {
+  return reportSections(history).map(([heading, lines]) =>
+    `<section><h2>${escapeHtml(heading)}</h2><ul>${lines.map(l => `<li>${escapeHtml(l)}</li>`).join("")}</ul></section>`).join("");
+}
+
+function reportSectionsMarkdown(history) {
+  return reportSections(history).map(([heading, lines]) =>
+    `## ${heading}\n\n${lines.map(l => "- " + l).join("\n")}\n`).join("\n");
+}
+
 function questionDocument(question, { printable = false, history = state.history } = {}) {
   const options = (question.alternativas ?? []).map((answer, index) => {
     const letter = String.fromCharCode(65 + index);
     const correct = index === question.correta ? " class=\"correct\"" : "";
     return `<li${correct}><b>${letter}</b> <span>${escapeHtml(answer)}</span></li>`;
   }).join("");
-  const reviews = (history?.reviews ?? []).map((review) => `<li><b>${escapeHtml(review.reviewer_name || review.reviewer_role || "Avaliador")}</b> — ${escapeHtml(review.decision || "")}${review.comments ? ` · ${escapeHtml(review.comments)}` : ""}</li>`).join("");
   const autoPrint = printable ? "<script>addEventListener('load',()=>setTimeout(()=>print(),250))<\/script>" : "";
-  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relatório HAILA</title><style>body{font:14px/1.65 Arial,sans-serif;color:#302a43;max-width:900px;margin:36px auto;padding:0 30px}.meta{color:#5a45ba;font-size:10px;letter-spacing:1px;font-weight:700}h1{font-size:24px}h2{font-size:16px;margin-top:28px;border-top:1px solid #e7e3ef;padding-top:18px}h3{font-size:12px;margin:16px 0 6px}.stem p{margin:0 0 10px}.stem pre{white-space:pre-wrap;background:#f5faf9;border-left:3px solid #159f95;padding:12px 14px;border-radius:6px;font:11px/1.65 monospace}ol.options{list-style:none;padding:0}.options li{display:flex;gap:10px;border:1px solid #e4dfeb;border-radius:8px;margin:8px 0;padding:10px}.options li b{color:#5a45ba}.options .correct{background:#eef9f7;border-color:#b8ded8}.answer{margin-top:20px;padding-top:14px;border-top:1px solid #e7e3ef}.metrics{display:flex;flex-wrap:wrap;gap:8px}.metrics span{border:1px solid #e4dfeb;border-radius:20px;padding:5px 8px;font-size:10px}.report-quality li{margin:6px 0}.report-quality li b{color:#7c263c}.reviews{font-size:11px}@media print{body{margin:0;max-width:none}.correct{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="meta">HAILA · RELATÓRIO DE QUESTÃO</div><h1>Questão gerada</h1><div class="stem">${stemToHtml(question.enunciado)}</div><ol class="options">${options}</ol><section class="answer"><b>Gabarito: ${String.fromCharCode(65 + question.correta)}</b><p>${escapeHtml(question.explicacao || "Sem justificativa.")}</p></section>${reportQualityHtml(history)}${reviews ? `<section class="reviews"><h2>Revisão humana</h2><ul>${reviews}</ul></section>` : ""}${autoPrint}</body></html>`;
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relatório HAILA</title><style>body{font:14px/1.65 Arial,sans-serif;color:#302a43;max-width:900px;margin:36px auto;padding:0 30px}.meta{color:#5a45ba;font-size:10px;letter-spacing:1px;font-weight:700}h1{font-size:24px}h2{font-size:16px;margin-top:28px;border-top:1px solid #e7e3ef;padding-top:18px}h3{font-size:12px;margin:16px 0 6px}.stem p{margin:0 0 10px}.stem pre{white-space:pre-wrap;background:#f5faf9;border-left:3px solid #159f95;padding:12px 14px;border-radius:6px;font:11px/1.65 monospace}ol.options{list-style:none;padding:0}.options li{display:flex;gap:10px;border:1px solid #e4dfeb;border-radius:8px;margin:8px 0;padding:10px}.options li b{color:#5a45ba}.options .correct{background:#eef9f7;border-color:#b8ded8}.answer{margin-top:20px;padding-top:14px;border-top:1px solid #e7e3ef}.metrics{display:flex;flex-wrap:wrap;gap:8px}.metrics span{border:1px solid #e4dfeb;border-radius:20px;padding:5px 8px;font-size:10px}.report-quality li{margin:6px 0}.report-quality li b{color:#7c263c}.reviews{font-size:11px}@media print{body{margin:0;max-width:none}.correct{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="meta">HAILA · RELATÓRIO DE QUESTÃO</div><h1>Questão gerada</h1><div class="stem">${stemToHtml(question.enunciado)}</div><ol class="options">${options}</ol><section class="answer"><b>Gabarito: ${String.fromCharCode(65 + question.correta)}</b><p>${escapeHtml(question.explicacao || "Sem justificativa.")}</p></section>${reportQualityHtml(history)}${reportSectionsHtml(history)}${autoPrint}</body></html>`;
 }
 
 function exportResult() {
@@ -1596,8 +1692,9 @@ function exportResult() {
 }
 
 function csvEscape(value) {
-  const text = value == null ? "" : String(value);
-  return /[",\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+  let text = value == null ? "" : String(value);
+  if (typeof value === "string" && /^[\s]*[=+@-]/.test(text)) text = "'" + text;
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 }
 
 function exportCsv() {
@@ -1609,12 +1706,21 @@ function exportCsv() {
   const header = [
     "questao", "request_id", "estado", "red_flags_finais", "ocorrencias_tratadas",
     "rejeicoes_qualidade", "reservas_promovidas", "chamadas_slm", "candidatos_gerados",
-    "tempo_segundos", "decisao_humana",
+    "tempo_segundos", "decisao_humana", "versao_id", "chamadas_llm", "reparos",
+    "juri_llm_estado", "juri_llm_recomendacao", "juri_llm_concordancia",
+    "juri_llm_discordancias", "juri_llm_tokens_entrada", "juri_llm_tokens_saida",
+    "juri_llm_tokens_total", "juri_llm_tempo_ms", "rubricas_humanas_registradas",
   ];
   const rows = records.map((record, index) => {
     const history = record.history ?? {};
     const trace = deriveQualityTrace(history);
     const metrics = trace.metrics ?? {};
+    const currentVersion = history.latest_version?.id ?? record.result?.version?.id;
+    const jury = [...(history.artifacts ?? [])].reverse().find(a =>
+      a.kind === "JURY_LLM_EVALUATION" && a.payload?.version_id === currentVersion)?.payload;
+    const humanRubrics = (history.artifacts ?? []).filter(a =>
+      a.kind === "JURY_HUMAN_EVALUATION" && a.payload?.version_id === currentVersion).length;
+    const summary = jury?.summary ?? {};
     return [
       index + 1,
       record.requestId || record.result?.request_id || history.request?.id || "",
@@ -1627,6 +1733,18 @@ function exportCsv() {
       metrics.candidates_generated ?? 0,
       metrics.duration_seconds ?? "",
       latestHumanDecision(history),
+      currentVersion ?? "",
+      metrics.stem_attempts ?? "",
+      metrics.deterministic_repairs ?? "",
+      jury?.evaluation?.status ?? "NAO_AVALIADA",
+      jury?.evaluation?.final_action ?? "",
+      summary.agreement_rate ?? "",
+      (summary.disagreements ?? []).join("; "),
+      summary.input_tokens ?? "",
+      summary.output_tokens ?? "",
+      summary.total_tokens ?? "",
+      jury?.wall_latency_ms ?? "",
+      humanRubrics,
     ];
   });
   const csv = [header, ...rows].map((row) => row.map(csvEscape).join(",")).join("\n");
@@ -1674,10 +1792,7 @@ function markdownReport(question, history) {
   const treated = (trace.treated_occurrences ?? []).length
     ? (trace.treated_occurrences ?? []).map((item) => `- **${humanizeQualityCode(item.code)}**${item.candidate ? ` — \`${item.candidate}\`` : ""}: ${item.evidence || "Ocorrência tratada."}`).join("\n")
     : "- Nenhuma ocorrência tratada.";
-  const reviews = (history?.reviews ?? []).length
-    ? history.reviews.map((review) => `- **${review.reviewer_name || review.reviewer_role || "Avaliador"}** — ${review.decision || ""}${review.comments ? `: ${review.comments}` : ""}`).join("\n")
-    : "- Nenhum parecer humano registrado.";
-  return `# Questão HAILA\n\n**Request ID:** ${state.result?.request_id || history?.request?.id || "—"}\n\n## Enunciado\n\n${question.enunciado}\n\n## Alternativas\n\n${alternatives}\n\n## Gabarito\n\n**${String.fromCharCode(65 + question.correta)}**\n\n${question.explicacao || "Sem justificativa."}\n\n## Qualidade automática\n\n- ⚑ Red Flags finais: **${trace.final_warning_count ?? 0}**\n- ✓ Ocorrências tratadas: **${trace.treated_occurrence_count ?? 0}**\n- Rejeições de qualidade: **${metrics.quality_rejections ?? 0}**\n- Reservas promovidas: **${trace.reserve_promotion_count ?? 0}**\n- Chamadas SLM: **${metrics.slm_calls ?? 0}**\n- Candidatos gerados: **${metrics.candidates_generated ?? 0}**\n- Tempo: **${metrics.duration_seconds == null ? "—" : `${Number(metrics.duration_seconds).toFixed(2)} s`}**\n\n### Red Flags finais\n\n${warnings}\n\n### Ocorrências tratadas\n\n${treated}\n\n## Revisão humana\n\n${reviews}\n`;
+  return `# Questão HAILA\n\n**Request ID:** ${state.result?.request_id || history?.request?.id || "—"}\n\n## Enunciado\n\n${question.enunciado}\n\n## Alternativas\n\n${alternatives}\n\n## Gabarito\n\n**${String.fromCharCode(65 + question.correta)}**\n\n${question.explicacao || "Sem justificativa."}\n\n## Qualidade automática\n\n- ⚑ Red Flags finais: **${trace.final_warning_count ?? 0}**\n- ✓ Ocorrências tratadas: **${trace.treated_occurrence_count ?? 0}**\n- Rejeições de qualidade: **${metrics.quality_rejections ?? 0}**\n- Reservas promovidas: **${trace.reserve_promotion_count ?? 0}**\n- Chamadas SLM: **${metrics.slm_calls ?? 0}**\n- Candidatos gerados: **${metrics.candidates_generated ?? 0}**\n- Tempo: **${metrics.duration_seconds == null ? "—" : `${Number(metrics.duration_seconds).toFixed(2)} s`}**\n\n### Red Flags finais\n\n${warnings}\n\n### Ocorrências tratadas\n\n${treated}\n\n${reportSectionsMarkdown(history)}\n`;
 }
 
 function exportMarkdown() {
