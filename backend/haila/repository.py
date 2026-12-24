@@ -37,6 +37,14 @@ def _quality_trace(req, artifacts, flags, events):
         for item in (summary_payload.get("warnings") or [])
     ]
 
+    if req.get("state") in {"REJECTED_BY_RED_FLAGS", "BLOCKED_BY_RED_FLAGS"}:
+        block = next((a for a in reversed(artifacts) if a.get("kind") == "DETERMINISTIC_BLOCK"), None)
+        if block:
+            final_warnings = [
+                {**_normalizar_flag_visual(item), "action": "bloqueio_obrigatorio"}
+                for item in (block.get("payload") or {}).get("flags", [])
+            ]
+
     treated = []
     for artifact in artifacts:
         kind = artifact.get("kind")
@@ -44,7 +52,11 @@ def _quality_trace(req, artifacts, flags, events):
         prov = artifact.get("provenance") or {}
         texto = payload.get("texto") if isinstance(payload, dict) else None
 
-        if kind == "DISTRACTOR_CANDIDATE_REJECTED":
+        if kind == "DETERMINISTIC_REPAIR":
+            for raw in payload.get("flags", []):
+                treated.append({**_normalizar_flag_visual(raw),
+                    "type": "reparo_deterministico", "action": "reparo_solicitado"})
+        elif kind == "DISTRACTOR_CANDIDATE_REJECTED":
             artifact_flags = prov.get("flags") or []
             if artifact_flags:
                 for raw in artifact_flags:
@@ -136,6 +148,7 @@ def _quality_trace(req, artifacts, flags, events):
         "reserve_promotion_count": len(promotions),
         "metrics": {
             "stem_attempts": req.get("stem_attempts", 0),
+            "deterministic_repairs": sum(a.get("kind") == "DETERMINISTIC_REPAIR" for a in artifacts),
             "slm_calls": req.get("distractor_attempts", 0),
             "distractor_batches": len(batches),
             "candidates_generated": generated,
@@ -304,3 +317,4 @@ class HailaRepository:
     @staticmethod
     def _event(con,rid,vid,old,new,component,reason,evidence): con.execute("INSERT INTO events(request_id,version_id,from_state,to_state,component,reason,evidence_json,created_at) VALUES(?,?,?,?,?,?,?,?)",
         (rid,vid,old.value if old else None,new.value,component,reason,json.dumps(evidence or {},ensure_ascii=False),agora()))
+
