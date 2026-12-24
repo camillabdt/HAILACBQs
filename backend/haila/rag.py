@@ -260,6 +260,15 @@ class CorpusJsonlRAG:
             evidence = evidence and (focus_cov >= self.min_focus or len(focus_common) >= 2 or area_bonus >= 2.0)
         return score, sorted(common), focus_cov, fuzzy, evidence
 
+    def retrieve_distractor_context(self, specification, stem):
+        query = dict(specification)
+        query["objetivo_pedagogico"] = " ".join(
+            str(x or "") for x in (specification.get("objetivo_pedagogico"),
+            stem.get("resposta_correta"), stem.get("explicacao"),
+            "conceitos relacionados e condições de aplicação")
+        )
+        return self(query)
+
     def __call__(self, specification: dict[str, Any]) -> ReferenciaRAG:
         query = " ".join(str(specification.get(k) or "") for k in ("objetivo_pedagogico","competencia","habilidade","objeto_conhecimento"))
         q_terms = _terms(query)
@@ -333,13 +342,13 @@ class CorpusJsonlRAG:
         return ReferenciaRAG(id=primary["id"], texto="\n\n".join(blocks), exame=primary["exame"], ano=primary["ano"], metadados=metadata)
 
 
-def rag_from_env() -> CorpusJsonlRAG:
+def rag_from_env(default_mode="lexical") -> CorpusJsonlRAG:
     project_root = Path(__file__).resolve().parents[2]
     default = Path(__file__).resolve().parents[1] / "fontes_rag.jsonl"
     path = Path(os.getenv("HAILA_RAG_CORPUS", str(default))).expanduser()
     if not path.is_absolute():
         path = project_root / path
-    mode = os.getenv("HAILA_RAG_MODE", "lexical").strip().lower()
+    mode = os.getenv("HAILA_RAG_MODE", default_mode).strip().lower()
     if mode == "lexical":
         return CorpusJsonlRAG(path.resolve())
     if mode not in ("hybrid", "rerank"):

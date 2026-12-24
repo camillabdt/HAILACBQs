@@ -129,6 +129,9 @@ class SemanticRAG(CorpusJsonlRAG):
             return False
         return not (area and r.get("area") and _ascii(area) != _ascii(r["area"]))
 
+    def retrieve_distractor_context(self, specification, stem):
+        return self(specification, stem=stem)
+
     def __call__(self, specification, *, stem=None):
         import numpy as np
         started = time.perf_counter()

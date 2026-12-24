@@ -18,6 +18,7 @@ from .redflags import deterministic_analyzer_from_env
 from .repository import HailaRepository
 from .slm_config import resolve_adapter_path, runtime_status, slm_base_model, slm_backend
 from .jev import jev_evaluator_from_env, jev_runtime_status
+from .jev_repair import runtime_status as jev_repair_status
 from .jury_integration import jury_runtime_status, run_optional_jury
 from .human_jury import HumanJurySubmission, human_rubric, submit_human_jury
 
@@ -27,7 +28,7 @@ _DEFAULT_DB = _PROJECT_ROOT / "runtime" / "haila.sqlite3"
 _db_raw = Path(os.getenv("HAILA_DB", str(_DEFAULT_DB))).expanduser()
 _DB_PATH = _db_raw if _db_raw.is_absolute() else _PROJECT_ROOT / _db_raw
 repo=HailaRepository(str(_DB_PATH.resolve())); haila=HailaOrchestrator(repo)
-API_BUILD="20261223-sustainable-quality-strict-retry-v3"
+API_BUILD="20261224-rag2-jev-repair-v1"
 
 _OBJETIVO_GENERICO = {
     "analisar", "analise", "compreender", "entender", "saber", "responder",
@@ -128,7 +129,10 @@ def health():
         "red_flags":"deterministic-v3.2-alias-catalog",
         "deterministic_release_policy":"blocking_before_release_v3",
         "deterministic_retry_policy":"until_clear_if_request_limits_zero",
-        "jev_enabled":jev["enabled"],
+        "jev_enabled":False,  # Studio does not call the historical final Jev
+        "jev_repair":jev_repair_status(),
+        "rag_mode":os.getenv("HAILA_RAG_MODE", "hybrid"),
+        "rag2_enabled":os.getenv("HAILA_SUSTAINABLE_PIPELINE", "1") == "1",
         "jev_configured":jev["configured"],
         "jev_mode":jev["mode"],
         "jev_model":jev["model"],
@@ -197,11 +201,11 @@ def gerar(request_id:str):
     try:
         return executar(lambda:haila.executar(
             request_id,
-            rag_from_env(),
+            rag_from_env(default_mode="hybrid"),
             stem_generator_from_env(),
             slm_generator_from_env(),
             deterministic_analyzer_from_env(),
-            jev_evaluator_from_env(),
+            None,  # final evaluation belongs to the optional jury, not Jev
         ))
     except HTTPException:
         raise
