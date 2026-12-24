@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any, Callable, Protocol
 
 from .contracts import DistratorGerado, NucleoQuestao, ReferenciaRAG
+from .structural import validar_rejeicoes_qualidade
 from .slm_config import adapter_is_complete, allow_base_qwen, resolve_adapter_path, slm_backend, slm_base_model
 
 
@@ -687,7 +688,7 @@ class QwenDistractorGenerator:
             "ao mesmo domínio e nível conceitual do gabarito; (c) representar um erro "
             "ou confusão plausível de estudante; (d) ser inequivocamente incorreto no "
             "cenário; e (e) não ser sinônimo, equivalente, caso especial, papel "
-            "sobreposto ou segunda resposta defensável. Rejeite pseudo-termos, rótulos "
+            "sobreposto ou segunda resposta defensável, inclusive traduções entre idiomas, siglas ou nomes alternativos. Compare cada distrator também com os demais para identificar equivalência. Rejeite pseudo-termos, rótulos "
             "inventados, palavras sem relação, alternativas absurdas/fáceis demais e "
             "conceitos corretos no cenário. Não rejeite um conceito real só por ele ser "
             "plausível: plausibilidade é desejável quando continua falso. Use somente "
@@ -739,51 +740,21 @@ class QwenDistractorGenerator:
 
         try:
             data = _extrair_json(bruto)
-            raw_rejections = data.get("rejeicoes", []) if isinstance(data, dict) else []
-        except ValueError:
+            raw_rejections = validar_rejeicoes_qualidade(data, len(candidates))
+            parse_ok = True
+        except (ValueError, TypeError):
             raw_rejections = []
-            data = None
-
-        allowed_codes = {
-            "segunda_resposta",
-            "equivalente_gabarito",
-            "termo_nao_padronizado",
-            "fora_do_dominio",
-            "implausivel",
-            "nivel_conceitual_incompativel",
-        }
-        rejeicoes = []
-        vistos = set()
-        if isinstance(raw_rejections, list):
-            for item in raw_rejections:
-                if not isinstance(item, dict):
-                    continue
-                try:
-                    indice = int(item.get("indice"))
-                except (TypeError, ValueError):
-                    continue
-                if indice < 0 or indice >= len(candidates) or indice in vistos:
-                    continue
-                vistos.add(indice)
-                codigo = str(item.get("codigo") or "implausivel").strip()
-                if codigo not in allowed_codes:
-                    codigo = "implausivel"
-                motivo = str(
-                    item.get("motivo")
-                    or "candidato não atende aos critérios de qualidade do distrator"
-                ).strip()
-                rejeicoes.append({
-                    "indice": indice,
-                    "codigo": codigo,
-                    "motivo": motivo[:500],
-                    "texto": candidates[indice].texto,
-                })
+            parse_ok = False
+        rejeicoes = [
+            {**item, "motivo": item["motivo"][:500], "texto": candidates[item["indice"]].texto}
+            for item in raw_rejections
+        ]
 
         return rejeicoes, {
             "enabled": True,
             "modelo": self.model,
             "modo": "local_batched_distractor_quality_gate",
-            "prompt_version": "distractor-quality-gate-2.0.0",
+            "prompt_version": "distractor-quality-gate-2.1.0",
             "criterios": [
                 "terminologia_padronizada",
                 "mesmo_dominio",
@@ -793,7 +764,7 @@ class QwenDistractorGenerator:
             ],
             "candidatos_avaliados": len(candidates),
             "rejeitados": len(rejeicoes),
-            "parse_ok": data is not None,
+            "parse_ok": parse_ok,
             "token_usage_local": {
                 "input_tokens": int(entrada["input_ids"].shape[1]),
                 "output_tokens": output_tokens,
@@ -1365,3 +1336,4 @@ def slm_generator_from_env() -> TinyLlamaLoraDistractorGenerator:
         hibrido = HybridDistractorGenerator(slm, use_memory=use_memory, use_rules=use_rules)
         _LOCAL_SLM_CACHE[cache_key] = hibrido
     return BestOfNDistractorGenerator(hibrido, DeterministicPoolSelector())
+
