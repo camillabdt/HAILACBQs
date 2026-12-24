@@ -1,4 +1,4 @@
-import { HailaApi } from "./api.js?v=20261021-front-final-v1";
+import { HailaApi } from "./api.js?v=20261223-jury-human-v1";
 import { demoEvents, demoQuestion } from "./demo.js?v=20260920-9";
 import { registerStudioTools } from "./webmcp.js?v=20260920-9";
 
@@ -747,6 +747,7 @@ function renderReviewPanel() {
     reviews.append(card);
   }
   renderJuryPanel(record);
+  renderHumanJuryPanel(record);
 }
 
 const juryFlagNames = {
@@ -759,6 +760,110 @@ const juryFlagNames = {
   RF7: "Avaliação pouco clara",
   RF8: "Distratores fracos",
 };
+
+function renderHumanJuryPanel(record = currentRecord()) {
+  const version = record?.history?.latest_version?.id;
+  const form = byId("human-jury-form");
+  const fields = byId("human-jury-fields");
+  const root = byId("human-jury-results");
+  const status = byId("human-jury-status");
+  const artifacts = (record?.history?.artifacts ?? []).filter(a =>
+    a.kind === "JURY_HUMAN_EVALUATION" && a.payload?.version_id === version);
+  if (form.dataset.version !== (version || "")) {
+    form.reset();
+    fields.replaceChildren();
+    form.dataset.version = version || "";
+    for (const [id, name] of Object.entries(juryFlagNames)) {
+      const group = element("div", undefined, "jury-report");
+      const label = element("label", `${id} · ${name}`);
+      label.htmlFor = `human-${id}`;
+      const select = element("select");
+      select.id = `human-${id}`;
+      select.required = true;
+      for (const [value, title] of [["", "Selecione"], ["false", "Não detectado"], ["true", "Detectado"]]) {
+        const option = element("option", title);
+        option.value = value;
+        select.append(option);
+      }
+      const evidence = element("textarea");
+      evidence.id = `human-${id}-evidence`;
+      evidence.rows = 2;
+      evidence.maxLength = 2000;
+      evidence.placeholder = "Evidência do problema";
+      evidence.setAttribute("aria-label", `Evidência para ${id}`);
+      evidence.hidden = true;
+      select.addEventListener("change", () => {
+        evidence.hidden = select.value !== "true";
+        evidence.required = select.value === "true";
+        if (evidence.hidden) evidence.value = "";
+      });
+      group.append(label, select, evidence);
+      fields.append(group);
+    }
+  }
+  byId("save-human-jury").disabled = !version || !isCompleted(record) || Boolean(state.busy);
+  status.textContent = artifacts.length
+    ? `${artifacts.length} parecer(es) de juiz humano registrado(s) nesta versão`
+    : "Não avaliada por juiz humano";
+  root.replaceChildren();
+  for (const artifact of artifacts) {
+    const evaluation = artifact.payload.evaluation;
+    const card = element("div", undefined, "jury-report");
+    card.append(element("strong", evaluation.metadata.reviewer_name),
+      element("small", "Juiz humano · " + evaluation.created_at),
+      element("p", "Recomendação da rubrica: " + evaluation.final_action));
+    for (const finding of evaluation.reports[0].findings) {
+      card.append(element("p", `${finding.red_flag_id} · ${finding.detected ? "Detectado" : "Não detectado"}${finding.evidence.length ? ": " + finding.evidence.join(" · ") : ""}`));
+    }
+    if (evaluation.metadata.comments) card.append(element("p", evaluation.metadata.comments));
+    root.append(card);
+  }
+}
+
+async function submitHumanJury(event) {
+  event.preventDefault();
+  const record = currentRecord();
+  const form = byId("human-jury-form");
+  const button = byId("save-human-jury");
+  if (button.disabled || !record?.requestId || !isCompleted(record)) return;
+  const name = fieldValue("reviewer-name").trim();
+  if (name.length < 2) {
+    setNotice("Informe seu nome no parecer docente.", "warning");
+    byId("reviewer-name").focus();
+    return;
+  }
+  const findings = Object.keys(juryFlagNames).map(id => ({
+    red_flag_id: id,
+    detected: byId(`human-${id}`).value === "true",
+    evidence: byId(`human-${id}-evidence`).value.trim(),
+  }));
+  if (findings.some(f => !byId(`human-${f.red_flag_id}`).value || (f.detected && !f.evidence))) {
+    setNotice("Responda todos os critérios e informe as evidências dos problemas.", "warning");
+    return;
+  }
+  button.disabled = true;
+  try {
+    await api.saveHumanJury(record.requestId, {
+      version_id: form.dataset.version,
+      reviewer_role: fieldValue("review-role"),
+      reviewer_name: name,
+      findings,
+      comments: fieldValue("human-jury-comments").trim(),
+    });
+    record.history = await api.history(record.requestId);
+    if (currentRecord()?.requestId === record.requestId) {
+      state.history = record.history;
+      form.dataset.version = "";
+      renderHumanJuryPanel(record);
+      byId("human-jury-details").open = false;
+    }
+    setNotice("Avaliação humana registrada. O parecer de uso permanece independente.", "success");
+  } catch (error) {
+    setNotice(error.message, "error");
+  } finally {
+    button.disabled = !isCompleted(currentRecord()) || Boolean(state.busy);
+  }
+}
 
 function latestJuryArtifact(history) {
   return [...(history?.artifacts ?? [])]
@@ -1542,6 +1647,7 @@ byId("export-pdf").addEventListener("click", exportPdf);
 byId("export-md").addEventListener("click", exportMarkdown);
 byId("export-flags").addEventListener("click", exportFlags);
 byId("run-jury").addEventListener("click", runJuryEvaluation);
+byId("human-jury-form").addEventListener("submit", submitHumanJury);
 byId("approve-question").addEventListener("click", () => saveHumanReview("APROVAR"));
 byId("reject-question").addEventListener("click", () => saveHumanReview("REJEITAR"));
 byId("new-question").addEventListener("click", startNewQuestion);
@@ -1575,3 +1681,4 @@ Promise.all([checkHealth(), loadGroqSettings(), loadJurySettings()]).then(async 
   }
 });
 if (new URLSearchParams(location.search).get("demo") === "1") showDemo();
+
