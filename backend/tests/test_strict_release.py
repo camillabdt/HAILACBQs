@@ -9,7 +9,7 @@ from haila.domain import Estado
 from haila.orchestrator import HailaOrchestrator
 from haila.redflags import DeterministicRedFlagAnalyzer
 from haila.repository import HailaRepository
-from haila.structural import avaliar_distratores, avaliar_item, validar_rejeicoes_qualidade
+from haila.structural import avaliar_nucleo, avaliar_distratores, avaliar_item, validar_rejeicoes_qualidade
 
 
 class StrictReleaseTests(unittest.TestCase):
@@ -179,6 +179,33 @@ class StrictReleaseTests(unittest.TestCase):
         self.assertEqual(source["request_id"], self.rid)
         self.assertEqual(source["version_id"], result["version"]["id"])
         self.assertEqual(self.repo.history(self.rid), previous)
+
+    def test_real_validators_full_pipeline_after_model_outputs(self):
+        from dataclasses import replace
+        self.rid = self.runner.solicitar("test", {"objetivo_pedagogico": "SQL"}, 0, 0)["id"]
+        clean = NucleoQuestao(
+            "Uma operação relacional preserva os registros da primeira tabela e preenche campos sem correspondência com NULL. Qual operação produz esse resultado?",
+            "Junção externa esquerda", "A primeira relação é preservada.",
+            "Analisar consultas SQL", "Identificar operações", "Banco de Dados")
+        self.assertEqual(avaliar_nucleo(clean, "Referência técnica."), [])
+        contaminated = replace(clean, enunciado=clean.enunciado + " Junção externa esquerda.")
+        llm = Mock(model="llm-test", side_effect=[(contaminated, {}), (clean, {})])
+        candidates = [DistratorGerado(x) for x in [
+            '"Left outer" join', "Junção externa direita", "Junção interna",
+            "Junção externa completa", "Junção cruzada"]]
+        slm = Mock(model="slm-test")
+        slm.generate_candidates.return_value = (candidates, {})
+        slm.validate_candidates_quality.return_value = ([], {"parse_ok": True, "enabled": True})
+        with patch.dict("os.environ", {"HAILA_SUSTAINABLE_PIPELINE": "1", "HAILA_DISTRACTOR_QUALITY_GATE": "1"}):
+            result = self.runner.executar(self.rid, Mock(return_value=self.ref), llm, slm, DeterministicRedFlagAnalyzer())
+        self.assertEqual(result["state"], "GENERATION_COMPLETED")
+        self.assertEqual(llm.call_count, 2)
+        self.assertEqual(slm.generate_candidates.call_count, 1)
+        self.assertNotIn('"Left outer" join', result["version"]["question"]["alternativas"])
+        self.assertEqual(result["red_flags"], [])
+        codes = {f["code"] for f in self.repo.history(self.rid)["red_flags"]}
+        self.assertIn("gabarito_repetido_no_enunciado", codes)
+        self.assertIn("distrator_equivalente_gabarito_catalogo", codes)
 
 
 if __name__ == "__main__":
