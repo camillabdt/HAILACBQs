@@ -1,4 +1,4 @@
-import { HailaApi } from "./api.js?v=20261223-jury-human-v1";
+import { HailaApi } from "./api.js?v=20261224-regeneration-v3";
 import { demoEvents, demoQuestion } from "./demo.js?v=20260920-9";
 import { registerStudioTools } from "./webmcp.js?v=20260920-9";
 
@@ -16,6 +16,7 @@ const state = {
   activeBatchIndex: -1,
   auditConfig: { owner: 100, guest: 0 },
   jurySettings: null,
+  juryRunning: false,
 };
 const STORAGE_KEY = "haila:last-request-id";
 function isCompatibleBackend(health) {
@@ -34,6 +35,23 @@ function setStudioMode(mode) {
   const resultScreen = byId("result-screen");
   if (createScreen) createScreen.hidden = visualMode !== "create";
   if (resultScreen) resultScreen.hidden = visualMode === "create";
+  syncRegenerateButton();
+}
+
+function syncRegenerateButton() {
+  const button = byId("regenerate-question");
+  if (!button) return;
+  const record = currentRecord();
+  const status = record?.history?.request?.state || record?.result?.state;
+  const terminal = ["GENERATION_COMPLETED", "GENERATION_FAILED", "REJECTED_BY_RED_FLAGS", "ATTEMPTS_EXHAUSTED"].includes(status);
+  button.disabled = state.busy || state.juryRunning || !record?.requestId || !terminal || state.mode === "demo";
+}
+
+async function regenerateQuestion() {
+  if (state.busy || state.juryRunning) return;
+  const record = currentRecord();
+  if (!record?.requestId) return;
+  await generate({ preventDefault() {} }, record.requestId);
 }
 
 function startNewQuestion() {
@@ -213,6 +231,21 @@ async function restoreLastRequest() {
         state: history.request?.state,
         version: history.latest_version,
       };
+      const source = [...(history.artifacts ?? [])].reverse().find(a => a.kind === "REGENERATION_SOURCE");
+      if (source?.payload?.request_id) {
+        try {
+          const parent = await api.history(source.payload.request_id);
+          state.batchResults = [
+            { index: 0, requestId: parent.request.id, history: parent,
+              result: { request_id: parent.request.id, state: parent.request.state, version: parent.latest_version } },
+            { index: 1, requestId, history, result: state.result },
+          ];
+          state.activeBatchIndex = 1;
+          renderBatchResults();
+        } catch {
+          // The saved child remains available even if its parent cannot be loaded.
+        }
+      }
       setStudioMode("review");
       renderQuestion(history.latest_version.question);
       byId("result-status").textContent = "Última geração recuperada";
@@ -224,8 +257,8 @@ async function restoreLastRequest() {
       .reverse()
       .find((artifact) => artifact.kind === "provider_error");
     const deterministicBlock = [...(history.artifacts ?? [])].reverse()
-      .find(artifact => artifact.kind === "DETERMINISTIC_BLOCK");
-    const error = (deterministicBlock ? "Questão bloqueada pelas Red Flags determinísticas. Nenhum item foi liberado." : null)
+      .find(artifact => ["DETERMINISTIC_BLOCK", "DISTRACTOR_QUALITY_BLOCK"].includes(artifact.kind));
+    const error = (deterministicBlock ? "Questão bloqueada pelo controle de qualidade. Nenhum item foi liberado." : null)
       || providerError?.payload?.message
       || providerError?.payload?.mensagem
       || (history.latest_version?.question
@@ -1000,13 +1033,15 @@ async function loadJurySettings() {
 }
 
 async function runJuryEvaluation() {
-  if (state.busy) return;
+  if (state.busy || state.juryRunning) return;
   const record = currentRecord();
   if (!record?.requestId || !isCompleted(record)) {
     setNotice("Selecione uma questão concluída antes de solicitar a avaliação por IA.", "warning");
     return;
   }
   const button = byId("run-jury");
+  state.juryRunning = true;
+  syncRegenerateButton();
   button.disabled = true;
   button.textContent = "Avaliando com IA…";
   byId("jury-status").textContent = "Dois juízes estão analisando a questão";
@@ -1022,6 +1057,8 @@ async function runJuryEvaluation() {
     renderJuryPanel(record);
     setNotice(error.message, error.status === 429 ? "warning" : "error");
   } finally {
+    state.juryRunning = false;
+    syncRegenerateButton();
     button.textContent = "Avaliar com IA";
     renderJuryPanel(currentRecord());
   }
@@ -1211,6 +1248,7 @@ function selectBatchResult(index) {
   state.history = record.history ?? null;
   renderBatchResults();
   renderHistory(state.history ?? { events: [], red_flags: [] });
+  syncRegenerateButton();
 
   if (isCompleted(record)) {
     renderQuestion(record.result.version.question);
@@ -1255,12 +1293,12 @@ function renderBatchResults() {
   renderSessionDashboard();
 }
 
-async function generateOne(payload, index, total) {
+async function generateOne(payload, index, total, parentId = null) {
   let poll;
   let requestId;
   let history = null;
   try {
-    const request = await api.createRequest(payload);
+    const request = parentId ? await api.regenerateRequest(parentId) : await api.createRequest(payload);
     requestId = request.id;
     localStorage.setItem(STORAGE_KEY, requestId);
     byId("result-status").textContent = `Gerando ${index + 1} de ${total}`;
@@ -1312,9 +1350,12 @@ async function generateOne(payload, index, total) {
   }
 }
 
-async function generate(event) {
+async function generate(event, parentId = null) {
   event.preventDefault();
-  if (state.busy) return;
+  if (state.busy || state.juryRunning) return;
+  const previous = parentId ? dashboardRecords().filter(record => record?.requestId) : [];
+  const offset = previous.length;
+  const currentRun = [];
   state.busy = true;
   state.mode = "generating";
   history.replaceState(null, "", "studio.html");
@@ -1329,11 +1370,12 @@ async function generate(event) {
     element("span", "●", "button-progress"),
   );
   setExportAvailability();
-  state.batchResults = [];
+  state.batchResults = [...previous];
   state.activeBatchIndex = -1;
   renderBatchResults();
   byId("question").hidden = true;
-  renderGenerationLoader(0, Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1)));
+  byId("review-panel").hidden = true;
+  renderGenerationLoader(0, parentId ? 1 : Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1)));
   byId("result-status").textContent = "Conectando…";
   setNotice("Verificando o motor antes de iniciar a geração.");
 
@@ -1345,15 +1387,17 @@ async function generate(event) {
     if (!health.llm_configured || !health.slm_configured) {
       throw new Error("O motor precisa ter LLM e SLM configurados para gerar uma questão.");
     }
-    const quantity = Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1));
+    const quantity = parentId ? 1 : Math.min(10, Math.max(1, Number.parseInt(fieldValue("quantity"), 10) || 1));
     byId("quantity").value = String(quantity);
-    state.auditConfig = readAuditConfig();
-    const payload = buildPayload();
+    if (!parentId) state.auditConfig = readAuditConfig();
+    const payload = parentId ? null : buildPayload();
 
     for (let index = 0; index < quantity; index += 1) {
-      const record = await generateOne(payload, index, quantity);
+      const record = await generateOne(payload, index, quantity, parentId);
+      record.index = offset + index;
+      currentRun.push(record);
       state.batchResults.push(record);
-      state.activeBatchIndex = index;
+      state.activeBatchIndex = offset + index;
       renderBatchResults();
       if (isCompleted(record)) {
         state.result = record.result;
@@ -1363,9 +1407,9 @@ async function generate(event) {
       if (record.errorStatus === 429) break;
     }
 
-    const completed = state.batchResults.filter(isCompleted).length;
+    const completed = currentRun.filter(isCompleted).length;
     let lastCompletedIndex = -1;
-    for (let index = state.batchResults.length - 1; index >= 0; index -= 1) {
+    for (let index = state.batchResults.length - 1; index >= offset; index -= 1) {
       if (isCompleted(state.batchResults[index])) {
         lastCompletedIndex = index;
         break;
@@ -1374,12 +1418,12 @@ async function generate(event) {
     const selectedIndex = lastCompletedIndex >= 0 ? lastCompletedIndex : state.batchResults.length - 1;
     selectBatchResult(selectedIndex);
 
-    const attempted = state.batchResults.length;
-    const rateLimited = state.batchResults.some((record) => record.errorStatus === 429);
+    const attempted = currentRun.length;
+    const rateLimited = currentRun.some((record) => record.errorStatus === 429);
     if (completed === quantity) {
       state.mode = "complete";
       byId("result-status").textContent = quantity === 1 ? "Geração concluída" : `${completed} questões concluídas`;
-      setNotice(`${completed} de ${quantity} questões foram concluídas. A revisão humana ainda é necessária.`, "success");
+      setNotice(parentId ? "Nova questão gerada com a mesma especificação. A anterior foi preservada no histórico." : `${completed} de ${quantity} questões foram concluídas. A revisão humana ainda é necessária.`, "success");
     } else if (completed > 0) {
       state.mode = "review";
       byId("result-status").textContent = `${completed} de ${quantity} concluídas`;
@@ -1681,6 +1725,7 @@ byId("human-jury-form").addEventListener("submit", submitHumanJury);
 byId("approve-question").addEventListener("click", () => saveHumanReview("APROVAR"));
 byId("reject-question").addEventListener("click", () => saveHumanReview("REJEITAR"));
 byId("new-question").addEventListener("click", startNewQuestion);
+byId("regenerate-question").addEventListener("click", regenerateQuestion);
 
 for (const key of ["question", "trace"]) {
   byId(`${key}-tab`).addEventListener("click", () => setTab(key));
