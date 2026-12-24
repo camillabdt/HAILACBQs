@@ -1025,6 +1025,11 @@ class HailaOrchestrator:
                 "red_flags": [],
                 "resumed": True,
             }
+        if current == Estado.REJECTED_BY_RED_FLAGS:
+            block = self.repo.latest_artifact(request_id, "DETERMINISTIC_BLOCK")
+            return {"request_id": request_id, "state": current.value,
+                    "red_flags": (block or {}).get("payload", {}).get("flags", []),
+                    "error": "Questão bloqueada pelas Red Flags determinísticas. Nenhum item foi liberado."}
         if current in {Estado.ATTEMPTS_EXHAUSTED, Estado.GENERATION_FAILED}:
             raise RuntimeError(
                 "solicitação antiga já está em estado terminal; crie uma nova para usar o pipeline sustentável"
@@ -1117,7 +1122,7 @@ class HailaOrchestrator:
                 "rag_id": referencia.id,
                 "llm": stem_generator.model,
                 "slm": distractor_generator.model,
-                "pipeline": "sustainable-quality-v3",
+                "pipeline": "sustainable-quality-v3-strict-rf-v1",
                 "candidate_bank_size": len(pool),
             },
         )
@@ -1146,13 +1151,43 @@ class HailaOrchestrator:
             [f.to_dict() for f in deterministic_flags],
             {
                 **deterministic_prov,
-                "policy": "advisory_after_structural_validation",
+                "policy": "blocking_before_release_v1",
             },
         )
         if deterministic_flags:
             payload = [f.to_dict() for f in deterministic_flags]
             self.repo.record_flags(request_id, payload)
-            warnings.extend(deterministic_flags)
+
+
+        # Deterministic rules are release gates, not advisory warnings.
+        # Keep the assembled version as audit evidence; never return it as a
+        # completed question or invoke a semantic judge on this blocked item.
+        blocking_flags = list(stem_warnings) + list(full_flags) + list(deterministic_flags)
+        if blocking_flags:
+            blocking_payload = [flag.to_dict() for flag in blocking_flags]
+            self.repo.save_artifact(
+                request_id, "DETERMINISTIC_BLOCK",
+                {"version_id": version["id"], "flags": blocking_payload,
+                 "blocking_count": len(blocking_payload)},
+                {"policy": "blocking_before_release_v1", "release": False},
+            )
+            self.repo.transition(
+                request_id, version["id"], Estado.BLOCKED_BY_RED_FLAGS,
+                "HAILA_RED_FLAGS", "montagem bloqueada pelas verificações determinísticas",
+                {"red_flags": blocking_payload, "release": False},
+            )
+            self.repo.transition(
+                request_id, version["id"], Estado.REJECTED_BY_RED_FLAGS,
+                "HAILA_RED_FLAGS", "modo incremental encerrado sem item liberado",
+                {"red_flags": blocking_payload, "reason": "deterministic_release_gate"},
+            )
+            return {
+                "request_id": request_id,
+                "state": Estado.REJECTED_BY_RED_FLAGS.value,
+                "red_flags": blocking_payload,
+                "error": "Questão bloqueada pelas Red Flags determinísticas. Nenhum item foi liberado.",
+                "blocked_version_id": version["id"],
+            }
 
         jev_completed = False
         if jev_evaluator is not None:
@@ -1269,3 +1304,4 @@ def montar_item(
         "recurso_visual": nucleo.recurso_visual,
         "rastreio_distratores": rastreio,
     }
+
