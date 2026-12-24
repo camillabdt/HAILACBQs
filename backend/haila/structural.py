@@ -383,19 +383,6 @@ def avaliar_nucleo(n: NucleoQuestao, referencia: str = "") -> list[RedFlag]:
     if not n.competencia.strip(): add("competencia_ausente", "competencia", "campo vazio")
     if not n.habilidade.strip(): add("habilidade_ausente", "habilidade", "campo vazio")
     if not n.objeto_conhecimento.strip(): add("objeto_conhecimento_ausente", "objeto_conhecimento", "campo vazio")
-    conceito_gabarito = conceito_equivalente(n.resposta_correta)
-    conceitos_vistos = {}
-    for i, texto in enumerate(textos):
-        conceito = conceito_equivalente(texto)
-        if conceito is None:
-            continue
-        if conceito == conceito_gabarito:
-            add("distrator_equivalente_gabarito_catalogo", f"distratores[{i}]",
-                f'"{texto}" e "{n.resposta_correta}" identificam {conceito}')
-        elif conceito in conceitos_vistos:
-            add("distratores_equivalentes_catalogo", f"distratores[{i}]",
-                f'"{texto}" e "{textos[conceitos_vistos[conceito]]}" identificam {conceito}')
-        conceitos_vistos[conceito] = i
     resposta_norm = _normalizar(n.resposta_correta)
     enunciado_norm = _normalizar(n.enunciado)
 
