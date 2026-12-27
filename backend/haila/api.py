@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 import re
 import unicodedata
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
 from fastapi import FastAPI, HTTPException
@@ -18,6 +19,7 @@ from .redflags import deterministic_analyzer_from_env
 from .repository import HailaRepository
 from .slm_config import resolve_adapter_path, runtime_status, slm_base_model, slm_backend
 from .jev import jev_evaluator_from_env, jev_runtime_status
+from .jev_repair import runtime_status as jev_repair_status
 from .jury_integration import jury_runtime_status, run_optional_jury
 from .human_jury import HumanJurySubmission, human_rubric, submit_human_jury
 
@@ -27,7 +29,7 @@ _DEFAULT_DB = _PROJECT_ROOT / "runtime" / "haila.sqlite3"
 _db_raw = Path(os.getenv("HAILA_DB", str(_DEFAULT_DB))).expanduser()
 _DB_PATH = _db_raw if _db_raw.is_absolute() else _PROJECT_ROOT / _db_raw
 repo=HailaRepository(str(_DB_PATH.resolve())); haila=HailaOrchestrator(repo)
-API_BUILD="20261223-sustainable-quality-strict-retry-v3"
+API_BUILD="20261224-directed-repair-v2"
 
 _OBJETIVO_GENERICO = {
     "analisar", "analise", "compreender", "entender", "saber", "responder",
@@ -125,10 +127,14 @@ def health():
         "distractor_memory":os.getenv("HAILA_USE_CURATED_MEMORY","1") == "1",
         "distractor_rules":os.getenv("HAILA_USE_DETERMINISTIC_DISTRACTOR_RULES","1") == "1",
         "rag_corpus":os.getenv("HAILA_RAG_CORPUS",str(Path(__file__).resolve().parents[1]/"fontes_rag.jsonl")),
-        "red_flags":"deterministic-v3.2-alias-catalog",
+        "red_flags":"deterministic-v3.2-directed-repair",
         "deterministic_release_policy":"blocking_before_release_v3",
         "deterministic_retry_policy":"until_clear_if_request_limits_zero",
-        "jev_enabled":jev["enabled"],
+        "deterministic_repair_routing":"field-aware-local-first-v2",
+        "jev_enabled":False,  # Studio does not call the historical final Jev
+        "jev_repair":jev_repair_status(),
+        "rag_mode":os.getenv("HAILA_RAG_MODE", "hybrid"),
+        "rag2_enabled":os.getenv("HAILA_SUSTAINABLE_PIPELINE", "1") == "1",
         "jev_configured":jev["configured"],
         "jev_mode":jev["mode"],
         "jev_model":jev["model"],
@@ -139,7 +145,7 @@ def health():
         "jury_profile_id":jury_runtime_status()["profile_id"],
         "database":"configured",
         "generation_pipeline":(
-            "sustainable-quality-v3"
+            "sustainable-quality-v4-directed-repair"
             if os.getenv("HAILA_SUSTAINABLE_PIPELINE", "1") == "1"
             else "legacy-retry-v1"
         ),
@@ -192,16 +198,29 @@ def criar_solicitacao(payload:Solicitacao):
 def regenerar(request_id:str):
     return executar(lambda:haila.regenerar(request_id))
 
+@lru_cache(maxsize=1)
+def _cached_studio_rag(config, corpus_version):
+    return rag_from_env(default_mode="hybrid")
+
+
+def _studio_rag():
+    corpus = Path(os.getenv("HAILA_RAG_CORPUS", str(_PROJECT_ROOT / "backend/fontes_rag.jsonl"))).expanduser()
+    if not corpus.is_absolute():
+        corpus = _PROJECT_ROOT / corpus
+    config = tuple(sorted((k,v) for k,v in os.environ.items() if k.startswith("HAILA_RAG_")))
+    return _cached_studio_rag(config, (str(corpus.resolve()), corpus.stat().st_mtime_ns))
+
+
 @app.post("/requests/{request_id}/generate")
 def gerar(request_id:str):
     try:
         return executar(lambda:haila.executar(
             request_id,
-            rag_from_env(),
+            _studio_rag(),
             stem_generator_from_env(),
             slm_generator_from_env(),
             deterministic_analyzer_from_env(),
-            jev_evaluator_from_env(),
+            None,  # final evaluation belongs to the optional jury, not Jev
         ))
     except HTTPException:
         raise

@@ -25,8 +25,13 @@ class NucleoQuestao:
     objeto_conhecimento: str = ""
     tem_imagem: bool = False
     recurso_visual: str | None = None
+    contexto_distratores: str = ""
 
-    def to_dict(self) -> dict[str, Any]: return asdict(self)
+    def to_dict(self) -> dict[str, Any]:
+        data = asdict(self)
+        if not self.contexto_distratores:
+            data.pop("contexto_distratores")
+        return data
 
 
 @dataclass(frozen=True)
@@ -47,3 +52,4 @@ class RedFlag:
     reparo: str  # NUCLEO ou DISTRATORES
 
     def to_dict(self) -> dict[str, str]: return asdict(self)
+

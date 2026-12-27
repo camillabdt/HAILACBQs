@@ -370,6 +370,16 @@ class GroqAreaJudge:
         }
 
         if previous_error:
+            system += (
+                " Corrija exclusivamente a estrutura da resposta inválida. "
+                "Cada objeto de findings deve conter obrigatoriamente "
+                "detected, severity, confidence, evidence e recommendation. "
+                "Nunca omita recommendation, mesmo quando detected=true. "
+                "Quando uma falha for detectada, escreva uma recomendação "
+                "corretiva breve. Quando não for detectada, use "
+                "recommendation como string vazia. "
+                "Mantenha todos os IDs exigidos e os critérios originais."
+            )
             payload["previous_error"] = previous_error
 
         return [

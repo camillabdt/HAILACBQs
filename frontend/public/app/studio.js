@@ -533,6 +533,21 @@ function renderQualityTrace(data, { demo = false } = {}) {
   if (trace.reserve_promotion_count) chips.append(metricChip("reservas promovidas", trace.reserve_promotion_count));
   if (metrics.duration_seconds != null) chips.append(metricChip("s", metrics.duration_seconds));
   root.append(chips);
+  const retrievals = (data?.artifacts ?? []).filter(a => ["REFERENCE", "REFERENCE_DISTRACTORS"].includes(a.kind));
+  const jevRepairs = (data?.artifacts ?? []).filter(a => a.kind === "JEV_DISTRACTOR_REPAIR");
+  const support = element("details", undefined, "quality-details");
+  support.append(element("summary", "Recuperação de referências e Jev auxiliar"));
+  const supportBody = element("div", undefined, "quality-details-body");
+  for (const a of retrievals) {
+    const sources = a.payload?.metadados?.fontes_ids ?? [a.payload?.id];
+    supportBody.append(element("p", `${a.kind === "REFERENCE" ? "RAG 1" : "RAG 2"}: ${sources.filter(Boolean).join(", ")}`));
+  }
+  supportBody.append(element("p", jevRepairs.length
+    ? jevRepairs.map(a => a.payload?.status === "completed"
+      ? "Jev: diagnóstico auxiliar concluído" : `Jev indisponível: ${a.payload?.reason || "erro"}`).join("; ")
+    : "Jev: nenhum diagnóstico auxiliar registrado."));
+  support.append(supportBody);
+  root.append(support);
 
   const finalSection = element("details", undefined, "quality-details");
   finalSection.open = Boolean(trace.final_warning_count);
@@ -1592,6 +1607,20 @@ function reportSections(history = {}) {
     line("Reservas promovidas", trace.reserve_promotion_count),
     line("Tempo registrado (s)", metrics.duration_seconds),
   ]]);
+  const ragEntries = artifacts.filter(a => ["REFERENCE", "REFERENCE_DISTRACTORS"].includes(a.kind));
+  const repairEntries = artifacts.filter(a => a.kind === "JEV_DISTRACTOR_REPAIR");
+  sections.push(["Referências e diagnóstico auxiliar", [
+    ...ragEntries.map(a => line(a.kind === "REFERENCE" ? "RAG 1" : "RAG 2",
+      (a.payload?.metadados?.fontes_ids ?? [a.payload?.id]).filter(Boolean).join(", "))),
+    ...repairEntries.flatMap(a => [
+      line("Estado Jev", a.payload?.status),
+      line("Modelo", a.provenance?.model),
+      line("Motivo de indisponibilidade", a.payload?.reason),
+      ...Object.entries(a.payload?.scores ?? {}).map(([k, v]) => line(k, v)),
+    ]),
+    ...(!repairEntries.length ? ["Nenhum diagnóstico auxiliar Jev registrado."] : []),
+    "O Jev auxilia o reparo; não aprova a questão.",
+  ]]);
   const juryEntries = artifacts.filter(a => a.kind === "JURY_LLM_EVALUATION");
   if (!juryEntries.length) sections.push(["Júri LLM — avaliação complementar", ["Nenhuma avaliação LLM registrada."]]);
   for (const a of juryEntries) {
@@ -1710,6 +1739,7 @@ function exportCsv() {
     "juri_llm_estado", "juri_llm_recomendacao", "juri_llm_concordancia",
     "juri_llm_discordancias", "juri_llm_tokens_entrada", "juri_llm_tokens_saida",
     "juri_llm_tokens_total", "juri_llm_tempo_ms", "rubricas_humanas_registradas",
+    "rag1_fontes", "rag2_fontes", "jev_reparo_concluido", "jev_reparo_indisponivel",
   ];
   const rows = records.map((record, index) => {
     const history = record.history ?? {};
@@ -1745,6 +1775,12 @@ function exportCsv() {
       summary.total_tokens ?? "",
       jury?.wall_latency_ms ?? "",
       humanRubrics,
+      ...["REFERENCE", "REFERENCE_DISTRACTORS"].map(kind => {
+        const a = latestArtifact(history, kind);
+        return (a?.payload?.metadados?.fontes_ids ?? [a?.payload?.id]).filter(Boolean).join("; ");
+      }),
+      (history.artifacts ?? []).filter(a => a.kind === "JEV_DISTRACTOR_REPAIR" && a.payload?.status === "completed").length,
+      (history.artifacts ?? []).filter(a => a.kind === "JEV_DISTRACTOR_REPAIR" && a.payload?.status === "unavailable").length,
     ];
   });
   const csv = [header, ...rows].map((row) => row.map(csvEscape).join(",")).join("\n");

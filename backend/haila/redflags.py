@@ -14,11 +14,37 @@ def _normalizar(texto: Any) -> str:
     return re.sub(r"\s+", " ", texto).strip().casefold()
 
 
+_TERM_RULES = (
+    ("iwf_termo_absoluto", r"\b(sempre|nunca|jamais|todos?|nenhum)\b", "absolutos"),
+    ("iwf_termo_vago", r"\b(frequentemente|ocasionalmente|geralmente|raramente|muitas vezes)\b", "vagos"),
+)
+
+
+def flags_termos(texto: str, campo: str, reparo: str, etapa: str) -> list[RedFlag]:
+    flags = []
+    for codigo, pattern, descricao in _TERM_RULES:
+        termos = sorted(set(re.findall(pattern, _normalizar(texto))))
+        if termos:
+            flags.append(RedFlag(codigo, etapa, campo,
+                                 f"termos {descricao} encontrados: {', '.join(termos)}", reparo))
+    return flags
+
+
+def flags_nucleo_iwf(nucleo) -> list[RedFlag]:
+    """Only checks independent of the distractor set; no synthetic options."""
+    flags = flags_termos(nucleo.enunciado, "enunciado", "NUCLEO", "NUCLEO")
+    flags += flags_termos(nucleo.resposta_correta, "resposta_correta", "NUCLEO", "NUCLEO")
+    if re.search(r"\b(exceto|incorreta|nao corresponde|nao e)\b", _normalizar(nucleo.enunciado)):
+        flags.append(RedFlag("iwf_comando_negativo", "NUCLEO", "enunciado",
+                             "reformule o comando de maneira afirmativa", "NUCLEO"))
+    return flags
+
+
 class DeterministicRedFlagAnalyzer:
     """Detecta problemas observáveis sem chamar outro modelo generativo."""
 
     model = "haila-deterministic-redflags-v3"
-    catalog_version = "haila-redflags-3.1.0"
+    catalog_version = "haila-redflags-3.2.0-directed-repair"
 
     def __call__(self, questao, specification, referencia):
         flags: list[RedFlag] = []
@@ -87,31 +113,24 @@ class DeterministicRedFlagAnalyzer:
             if pistas:
                 add(
                     "iwf_repeticao_entrega_gabarito",
-                    "enunciado",
+                    "alternativas",
                     f"termos exclusivos repetidos no gabarito: {', '.join(pistas)}",
-                    "NUCLEO",
+                    "DISTRATORES",
                 )
 
         if re.search(r"\b(exceto|incorreta|nao corresponde|nao e)\b", _normalizar(enunciado)):
             add("iwf_comando_negativo", "enunciado", "reformule o comando de maneira afirmativa", "NUCLEO")
 
-        absolutos = re.findall(r"\b(sempre|nunca|jamais|todos?|nenhum)\b", normalizado)
-        if absolutos:
-            add(
-                "iwf_termo_absoluto",
-                "questao",
-                f"termos absolutos encontrados: {', '.join(sorted(set(absolutos)))}",
-                "NUCLEO",
-            )
-
-        vagos = re.findall(r"\b(frequentemente|ocasionalmente|geralmente|raramente|muitas vezes)\b", normalizado)
-        if vagos:
-            add(
-                "iwf_termo_vago",
-                "questao",
-                f"termos vagos encontrados: {', '.join(sorted(set(vagos)))}",
-                "NUCLEO",
-            )
+        # Same patterns, now attributed to the field that actually contains them.
+        flags.extend(flags_termos(enunciado, "enunciado", "NUCLEO", "DETERMINISTICA"))
+        for i, alternativa in enumerate(alternativas):
+            is_key = i == correta or not isinstance(correta, int) or not 0 <= correta < len(alternativas)
+            flags.extend(flags_termos(alternativa, f"alternativas[{i}]",
+                                      "NUCLEO" if is_key else "DISTRATORES", "DETERMINISTICA"))
+        # Preserve the previous whole-item coverage (e.g. phrase across fields).
+        for flag in flags_termos(todos, "questao", "NUCLEO", "DETERMINISTICA"):
+            if not any(f.codigo == flag.codigo for f in flags):
+                flags.append(flag)
 
         return flags, {
             "modelo": self.model,

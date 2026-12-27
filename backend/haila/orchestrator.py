@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import hashlib
+import json
+from dataclasses import replace
 import os
 import random
 import time
@@ -11,6 +13,8 @@ from typing import Any
 from .contracts import DistratorGerado, NucleoQuestao, RedFlag, ReferenciaRAG
 from .domain import ESTADOS_TERMINAIS, TRANSICOES_PERMITIDAS, Estado
 from .repository import HailaRepository
+from .jev_repair import assist as assist_jev_repair
+from .redflags import flags_nucleo_iwf, flags_termos
 from .structural import avaliar_distratores, avaliar_item, avaliar_nucleo
 
 
@@ -52,7 +56,7 @@ def _candidate_flags(nucleo: NucleoQuestao, candidato: DistratorGerado) -> list[
         flag
         for flag in avaliar_distratores(nucleo, [candidato])
         if flag.codigo != "quantidade_distratores_invalida"
-    ]
+    ] + flags_termos(candidato.texto, "distratores[0]", "DISTRATORES", "DISTRATORES")
 
 
 def _flagged_indices(flags: list[RedFlag], question: dict[str, Any]) -> set[int]:
@@ -251,7 +255,7 @@ class HailaOrchestrator:
                     "núcleo gerado",
                     prov,
                 )
-                stem_flags = avaliar_nucleo(nucleo, referencia.texto)
+                stem_flags = avaliar_nucleo(nucleo, referencia.texto) + flags_nucleo_iwf(nucleo)
                 if stem_flags:
                     feedback_nucleo = [f.to_dict() for f in stem_flags]
                     self.repo.record_flags(request_id, feedback_nucleo)
@@ -490,12 +494,29 @@ class HailaOrchestrator:
         )
         return referencia
 
+    def _load_distractor_reference(self, request_id, specification, rag, nucleus):
+        if getattr(type(rag), "retrieve_distractor_context", None) is None:
+            return None  # legacy/test providers without a second retrieval
+        fingerprint = hashlib.sha256(json.dumps(nucleus.to_dict(), sort_keys=True,
+                                                ensure_ascii=False).encode()).hexdigest()
+        checkpoint = self.repo.latest_artifact(request_id, "REFERENCE_DISTRACTORS")
+        if checkpoint and checkpoint["provenance"].get("nucleus_sha256") == fingerprint:
+            return ReferenciaRAG(**checkpoint["payload"])
+        started = time.perf_counter()
+        reference = rag.retrieve_distractor_context(specification, nucleus.to_dict())
+        if not reference.texto.strip():
+            raise ValueError("RAG 2 sem evidência técnica")
+        self.repo.save_artifact(request_id, "REFERENCE_DISTRACTORS", reference.to_dict(),
+                                {"nucleus_sha256": fingerprint, "phase": "rag2",
+                                 "seconds": round(time.perf_counter()-started, 4)})
+        return reference
+
     def _last_repair(self, request_id, target=None):
         repairs = self.repo.artifacts_by_kind(request_id, "DETERMINISTIC_REPAIR")
         return next((r for r in reversed(repairs)
                      if target is None or r["payload"]["target"] == target), None)
 
-    def _block_and_plan(self, request_id, flags, version_id=None, pool=None, gate="deterministic"):
+    def _block_and_plan(self, request_id, flags, version_id=None, pool=None, gate="deterministic", nucleus=None, question=None):
         """Persist rejected attempt and schedule a new one without weakening rules."""
         req = self.repo.get_request(request_id)
         payload = [flag.to_dict() for flag in flags]
@@ -522,11 +543,43 @@ class HailaOrchestrator:
                 {"red_flags": payload})
             return {"request_id": request_id, "state": Estado.REJECTED_BY_RED_FLAGS.value,
                     "red_flags": payload, "error": "Questão bloqueada; limite configurado atingido."}
-        # Only unselected reserves can be reused with the exact same nucleus.
-        retained = [d.to_dict() for d in (pool or [])[4:]] if target == "DISTRATORES" else []
+        # Preserve unaffected active candidates and reserves for the same nucleus.
+        bank = list(pool or [])
+        rejected_indices = set(range(min(4, len(bank))))
+        if target == "DISTRATORES" and question is not None and len(bank) >= 4:
+            group_codes = {"iwf_gabarito_mais_longo", "iwf_repeticao_entrega_gabarito"}
+            local_indices = set()
+            mapped = True
+            for flag in flags:
+                if flag.codigo in group_codes:
+                    continue
+                match = re.fullmatch(r"alternativas\[(\d+)\]", flag.campo)
+                if match and flag.etapa == "DETERMINISTICA":
+                    i = int(match.group(1))
+                    alts = question.get("alternativas", [])
+                    if i < len(alts) and i != question.get("correta"):
+                        matches = [j for j, d in enumerate(bank[:4]) if _candidate_key(d.texto) == _candidate_key(alts[i])]
+                        if len(matches) == 1:
+                            local_indices.add(matches[0])
+                            continue
+                # Unknown/mixed flags retain conservative full active-set repair.
+                mapped = False
+                break
+            if mapped:
+                # Length/lexical exclusivity are set-level signals: try replacing
+                # one candidate with a natural, plausible peer, then recheck.
+                if not local_indices and any(f.codigo in group_codes for f in flags):
+                    local_indices.add(min(range(4), key=lambda j: len(re.findall(r"\w+", bank[j].texto))))
+                if local_indices:
+                    rejected_indices = local_indices
+        rejected = [d.texto for j, d in enumerate(bank[:4]) if j in rejected_indices] if target == "DISTRATORES" else []
+        retained = [d.to_dict() for j, d in enumerate(bank) if j not in rejected_indices] if target == "DISTRATORES" else []
+        hints = []
+        if target == "DISTRATORES" and gate == "deterministic" and nucleus is not None and rejected:
+            hints = assist_jev_repair(self.repo, request_id, nucleus, rejected)
         self.repo.save_artifact(request_id, "DETERMINISTIC_REPAIR",
-            {"target": target, "flags": payload, "retained_pool": retained,
-             "rejected_texts": [d.texto for d in (pool or [])[:4]] if target == "DISTRATORES" else []},
+            {"target": target, "flags": payload, "jev_hints": hints, "retained_pool": retained,
+             "rejected_texts": rejected},
             {"policy": "retry_until_gate_clear", "gate": gate, "unlimited": req["max_attempts"] == 0})
         return {"retry": True, "target": target}
 
@@ -581,7 +634,7 @@ class HailaOrchestrator:
             prov,
         )
 
-        flags = avaliar_nucleo(nucleo, referencia.texto)
+        flags = avaliar_nucleo(nucleo, referencia.texto) + flags_nucleo_iwf(nucleo)
         if previous_stem and _candidate_key(previous_stem) == _candidate_key(nucleo.enunciado):
             flags.append(RedFlag("enunciado_repetido_na_regeneracao", "NUCLEO", "enunciado",
                                  "enunciado coincide com o da solicitação anterior", "NUCLEO"))
@@ -806,6 +859,12 @@ class HailaOrchestrator:
                 no_progress = 0
             else:
                 no_progress += 1
+            if round_feedback:
+                rejected_for_jev = list(dict.fromkeys(
+                    item["alternativa_rejeitada"] for item in round_feedback
+                    if item.get("alternativa_rejeitada")
+                ))
+                round_feedback.extend(assist_jev_repair(self.repo, request_id, nucleo, rejected_for_jev))
             feedback = round_feedback or feedback
 
             if no_progress >= no_progress_limit:
@@ -1152,9 +1211,14 @@ class HailaOrchestrator:
         if stem_warnings:
             return self._block_and_plan(request_id, stem_warnings)
 
+        referencia2 = self._load_distractor_reference(request_id, req["specification"], rag, nucleo)
+        if referencia2 is not None:
+            nucleo = replace(nucleo, contexto_distratores=referencia2.texto[:1200])
+
         pool = self._load_pool(request_id)
         recent_repair = self._last_repair(request_id)
-        feedback: list[dict[str, Any]] = (recent_repair or {}).get("payload", {}).get("flags", [])
+        repair_payload = (recent_repair or {}).get("payload", {})
+        feedback: list[dict[str, Any]] = repair_payload.get("flags", []) + repair_payload.get("jev_hints", [])
         try:
             pool, feedback = self._grow_pool(
                 request_id,
@@ -1229,7 +1293,7 @@ class HailaOrchestrator:
         if item_flags:
             payload = [f.to_dict() for f in item_flags]
             self.repo.record_flags(request_id, payload)
-            return self._block_and_plan(request_id, item_flags, pool=pool)
+            return self._block_and_plan(request_id, item_flags, pool=pool, nucleus=nucleo)
 
         version = self.repo.add_version(
             request_id,
@@ -1238,7 +1302,9 @@ class HailaOrchestrator:
                 "rag_id": referencia.id,
                 "llm": stem_generator.model,
                 "slm": distractor_generator.model,
-                "pipeline": "sustainable-quality-v3-strict-retry-v3",
+                "pipeline": "sustainable-quality-v4-directed-repair",
+                "rag2_id": referencia2.id if referencia2 else None,
+                "rag2_source_ids": referencia2.metadados.get("fontes_ids", []) if referencia2 else [],
                 "candidate_bank_size": len(pool),
             },
         )
@@ -1280,7 +1346,7 @@ class HailaOrchestrator:
         # completed question or invoke a semantic judge on this blocked item.
         blocking_flags = list(stem_warnings) + list(full_flags) + list(deterministic_flags)
         if blocking_flags:
-            return self._block_and_plan(request_id, blocking_flags, version["id"], pool)
+            return self._block_and_plan(request_id, blocking_flags, version["id"], pool, nucleus=nucleo, question=questao)
 
         jev_completed = False
         if jev_evaluator is not None:
