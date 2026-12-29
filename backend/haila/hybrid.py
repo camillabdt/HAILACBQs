@@ -1,4 +1,6 @@
 from __future__ import annotations
+# HAILA_REPARO_LOCAL_V2
+from .reparo_local import needs_slm
 
 import json
 import os
@@ -424,21 +426,26 @@ class HybridDistractorGenerator:
                 ds_memoria, prov_memoria = recuperado
                 adicionar(ds_memoria, prov_memoria.get("modelo", "slm-memory-curated-v1"))
 
-        if len(saida) < target_count:
-            faltam = target_count - len(saida)
+        repair_needs_slm = needs_slm(nucleo, saida, feedback)
+        if len(saida) < target_count or repair_needs_slm:
+            faltam = max(1, target_count - len(saida))
             evitar = [*list(avoid_texts or []), *(d.texto for d in saida)]
-            if hasattr(self.slm, "generate_candidates"):
-                ds_slm, prov_slm = self.slm.generate_candidates(
-                    nucleo,
-                    feedback,
-                    target_count=faltam,
-                    avoid_texts=evitar,
-                    max_samples=max_samples,
-                )
-            else:
-                ds_slm, prov_slm = self.slm(nucleo, feedback)
-            adicionar(ds_slm, prov_slm.get("modelo", getattr(self.slm, "model", "slm")))
-            slm_prov = prov_slm
+            try:
+                if hasattr(self.slm, "generate_candidates"):
+                    ds_slm, prov_slm = self.slm.generate_candidates(
+                        nucleo,
+                        feedback,
+                        target_count=faltam,
+                        avoid_texts=evitar,
+                        max_samples=max_samples,
+                    )
+                else:
+                    ds_slm, prov_slm = self.slm(nucleo, feedback)
+                adicionar(ds_slm, prov_slm.get("modelo", getattr(self.slm, "model", "slm")))
+                slm_prov = prov_slm
+            except ValueError as exc:
+                if not saida:raise
+                slm_prov = {"erro_lote_slm": str(exc)[:700], "status": "sem_candidato", "memoria_regras_preservadas": True}
         else:
             slm_prov = None
 
@@ -448,7 +455,8 @@ class HybridDistractorGenerator:
         return saida, {
             "modelo": self.model,
             "familia": familia.value,
-            "roteador": "hybrid-v10-incremental",
+            "roteador": "hybrid-v11-directed-repair",
+            "repair_needs_slm": repair_needs_slm,
             "modo_incremental": True,
             "target_count": target_count,
             "fontes": fontes,

@@ -15,6 +15,8 @@ from .domain import ESTADOS_TERMINAIS, TRANSICOES_PERMITIDAS, Estado
 from .repository import HailaRepository
 from .jev_repair import assist as assist_jev_repair
 from .redflags import flags_nucleo_iwf, flags_termos
+# HAILA_REPARO_LOCAL_V2
+from . import reparo_local as rl
 from .structural import avaliar_distratores, avaliar_item, avaliar_nucleo
 
 
@@ -533,7 +535,7 @@ class HailaOrchestrator:
                                  for r in repairs)
         # No global cap in unlimited mode. Rotate the nucleus when localized
         # distractor repair stagnates, rather than retrying the same stem forever.
-        local_budget = req["max_distractor_attempts"] or 3
+        local_budget = req["max_distractor_attempts"] or (rl.LOCAL_BUDGET if any(f.codigo in rl.GROUP or f.codigo == rl.STALL for f in flags) else 3)
         target = "NUCLEO" if any(f.reparo != "DISTRATORES" for f in flags) else "DISTRATORES"
         if target == "DISTRATORES" and distractor_repairs >= max(0, local_budget - 1):
             target = "NUCLEO"
@@ -546,6 +548,8 @@ class HailaOrchestrator:
         # Preserve unaffected active candidates and reserves for the same nucleus.
         bank = list(pool or [])
         rejected_indices = set(range(min(4, len(bank))))
+        if target == "DISTRATORES" and flags and all(f.codigo == rl.STALL for f in flags):
+            rejected_indices = set()  # estagnação não invalida candidatos aceitos
         if target == "DISTRATORES" and question is not None and len(bank) >= 4:
             group_codes = {"iwf_gabarito_mais_longo", "iwf_repeticao_entrega_gabarito"}
             local_indices = set()
@@ -569,7 +573,7 @@ class HailaOrchestrator:
                 # Length/lexical exclusivity are set-level signals: try replacing
                 # one candidate with a natural, plausible peer, then recheck.
                 if not local_indices and any(f.codigo in group_codes for f in flags):
-                    local_indices.add(min(range(4), key=lambda j: len(re.findall(r"\w+", bank[j].texto))))
+                    local_indices.add(rl.choose_replacement(nucleus, bank, flags) if nucleus is not None else min(range(4), key=lambda j: len(re.findall(r"\w+", bank[j].texto))))
                 if local_indices:
                     rejected_indices = local_indices
         rejected = [d.texto for j, d in enumerate(bank[:4]) if j in rejected_indices] if target == "DISTRATORES" else []
@@ -580,7 +584,9 @@ class HailaOrchestrator:
         self.repo.save_artifact(request_id, "DETERMINISTIC_REPAIR",
             {"target": target, "flags": payload, "jev_hints": hints, "retained_pool": retained,
              "rejected_texts": rejected},
-            {"policy": "retry_until_gate_clear", "gate": gate, "unlimited": req["max_attempts"] == 0})
+            {"policy": rl.VERSION, "gate": gate, "unlimited": req["max_attempts"] == 0,
+             "local_budget": local_budget, "previous_local_repairs": distractor_repairs,
+             "escalated": target == "NUCLEO" and all(f.reparo == "DISTRATORES" for f in flags)})
         return {"retry": True, "target": target}
 
     def _load_or_generate_stem(
@@ -754,7 +760,7 @@ class HailaOrchestrator:
                     {"message": str(exc)[:1200], "missing": missing},
                     {"round": round_no, "pool_size": len(pool)},
                 )
-                feedback = [
+                feedback = rl.merge_feedback(feedback, [
                     {
                         "codigo": "lote_sem_candidato_utilizavel",
                         "etapa": "DISTRATORES",
@@ -762,7 +768,7 @@ class HailaOrchestrator:
                         "evidencia": str(exc)[:700],
                         "reparo": "DISTRATORES",
                     }
-                ]
+                ])
                 no_progress += 1
                 if no_progress >= no_progress_limit:
                     raise DistractorStalled(
@@ -781,7 +787,7 @@ class HailaOrchestrator:
 
             accepted_this_round = 0
             round_feedback: list[dict[str, Any]] = []
-            for index, candidato in enumerate(candidates):
+            for index, candidato in rl.prioritize_candidates(nucleo, pool, candidates, feedback):
                 if len(pool) >= bank_max:
                     self.repo.save_artifact(
                         request_id,
@@ -865,7 +871,7 @@ class HailaOrchestrator:
                     if item.get("alternativa_rejeitada")
                 ))
                 round_feedback.extend(assist_jev_repair(self.repo, request_id, nucleo, rejected_for_jev))
-            feedback = round_feedback or feedback
+            feedback = rl.merge_feedback(feedback, round_feedback)
 
             if no_progress >= no_progress_limit:
                 raise DistractorStalled(
@@ -936,6 +942,17 @@ class HailaOrchestrator:
                     pool,
                 )
 
+            proposed = rl.promote_reserves(nucleo, pool)
+            if proposed != pool:
+                previous_keys = {_candidate_key(d.texto) for d in pool[:4]}
+                for i, candidate in enumerate(proposed[:4]):
+                    if _candidate_key(candidate.texto) not in previous_keys:
+                        self.repo.save_artifact(request_id, "DISTRACTOR_RESERVE_PROMOTED",
+                            candidate.to_dict(), {"reason": "group_repair_before_semantic_audit",
+                            "promoted_to_index": i, "policy": rl.VERSION})
+                pool = proposed
+                self.repo.save_distractor_pool(request_id, pool,
+                    {"policy": rl.VERSION, "reason": "group_repair_before_semantic_audit"})
             current = list(pool[:4])
             checks += 1
             rejections, provenance = validator(nucleo, current)
@@ -1138,7 +1155,7 @@ class HailaOrchestrator:
                     "quality_rejections": len(rejected_keys),
                 },
             )
-            feedback = round_feedback or feedback
+            feedback = rl.merge_feedback(feedback, round_feedback)
             # The next loop promotes existing reserves automatically. Only when
             # fewer than four remain will _grow_pool call the local SLM again.
 
@@ -1238,9 +1255,9 @@ class HailaOrchestrator:
             )
         except DistractorStalled as exc:
             flag = RedFlag("lote_sem_candidato_utilizavel", "DISTRATORES", "saida_slm",
-                           str(exc)[:500], "NUCLEO")
+                           str(exc)[:500], "DISTRATORES")
             self.repo.record_flags(request_id, [flag.to_dict()])
-            return self._block_and_plan(request_id, [flag])
+            return self._block_and_plan(request_id, [flag], pool=self._load_pool(request_id), nucleus=nucleo)
 
         if quality_gate_warnings:
             self.repo.record_flags(request_id, [f.to_dict() for f in quality_gate_warnings])

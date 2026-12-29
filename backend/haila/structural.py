@@ -1,5 +1,8 @@
 from __future__ import annotations
 
+# HAILA_CONTROLES_REGRESSAO_20261227
+from . import novos_controles as _regressao
+
 import re
 import unicodedata
 from difflib import SequenceMatcher
@@ -210,27 +213,7 @@ def _opostos_conceituais_validos(a: str, b: str) -> bool:
 
 
 def _tem_comando_explicito(enunciado: str) -> bool:
-    """
-    Verifica se o estudante recebe uma tarefa explícita.
-    Aceita tanto pergunta interrogativa quanto comandos típicos
-    de itens objetivos.
-    """
-    texto = _normalizar(enunciado)
-
-    if "?" in str(enunciado):
-        return True
-
-    padrao = re.compile(
-        r"\b(?:"
-        r"assinale|selecione|indique|identifique|classifique|"
-        r"determine|calcule|avalie|aponte|escolha|informe|"
-        r"marque|qual|quais|"
-        r"que alternativa|que opcao"
-        r")\b",
-        re.I,
-    )
-
-    return bool(padrao.search(texto))
+    return _regressao.tem_comando_explicito(enunciado)
 
 
 def _mistura_funcao_e_atributo_sem_foco(n: NucleoQuestao) -> bool:
@@ -503,6 +486,7 @@ def avaliar_nucleo(n: NucleoQuestao, referencia: str = "") -> list[RedFlag]:
             "enunciado",
             "outros protocolos podem satisfazer o cenário; avalie garantias ou compare explicitamente TCP e UDP",
         )
+    flags.extend(_regressao.flags_nucleo(n))
     return flags
 
 
@@ -735,6 +719,7 @@ def avaliar_distratores(n: NucleoQuestao, distratores: list[DistratorGerado]) ->
     # apenas pela repetição do rótulo causa falsos positivos e impede que a
     # memória curada seja usada. Duplicidade textual e equivalência com o
     # gabarito continuam verificadas acima; a plausibilidade é auditada depois.
+    flags.extend(_regressao.flags_distratores(n, distratores))
     return flags
 
 
@@ -756,6 +741,7 @@ def avaliar_item(questao: dict[str, Any]) -> list[RedFlag]:
             codigo = "distrator_equivalente_gabarito_catalogo" if correta in (i,j) else "distratores_equivalentes_catalogo"
             add(codigo, "alternativas", f"alternativas {chr(65+j)} e {chr(65+i)} identificam {conceito}")
         conceitos[conceito] = i
+    flags.extend(_regressao.flags_item(questao))
     return flags
 
 
